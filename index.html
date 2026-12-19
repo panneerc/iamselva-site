@@ -148,6 +148,11 @@
   .tv-earn{height:640px}
   .mentions a{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
   .mentions a:hover{text-decoration-color:var(--ink)}
+  .tbl.cat{font-size:14.5px}
+  .tbl.cat td,.tbl.cat th{padding-left:8px;padding-right:8px}
+  .tbl.cat td.ev{min-width:200px;max-width:290px}
+  .tbl.cat td.wh{white-space:nowrap}
+  .tbl.cat td.ev .bar-cap{white-space:normal}
   @media(max-width:620px){ .hide-sm{display:none} .tbl td,.tbl th{padding-left:8px;padding-right:8px} }
 
   /* ---------- My Watchlist ---------- */
@@ -228,7 +233,8 @@ const SPECIAL_TABS = [
   { id: "stocks",   title: "Top 100 Stocks" },
   { id: "analysts", title: "Analyst Ratings" },
   { id: "earnings", title: "Earnings" },
-  { id: "penny",    title: "Penny Stocks" }
+  { id: "penny",    title: "Penny Stocks" },
+  { id: "catalysts", title: "Biotech Catalysts" }
 ];
 const REFRESH_MINUTES = 5;
 // --------------------------------------------
@@ -280,7 +286,8 @@ function ago(iso) {
   if (m < 1) return "just now";
   if (m < 60) return m + " min ago";
   if (m < 1440) return Math.round(m / 60) + " hr ago";
-  return Math.round(m / 1440) + " days ago";
+  const d = Math.round(m / 1440);
+  return d + (d === 1 ? " day ago" : " days ago");
 }
 const money = v => v == null ? "–" : "$" + Number(v).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: v < 1 ? 4 : 2 });
 const pct = v => v == null ? "–" : (v > 0 ? "+" : "") + Number(v).toFixed(2) + "%";
@@ -297,7 +304,7 @@ const shortDay = d => new Date(d + "T12:00:00").toLocaleDateString(undefined, { 
 const HOURS = { bmo: "Before open", amc: "After close", dmh: "During market" };
 const yahoo = sym => `https://finance.yahoo.com/quote/${encodeURIComponent(sym)}`;
 
-let NEWS = null, RES = null, TABS = [], current = "markets", firm = "all";
+let NEWS = null, RES = null, CAT = null, TABS = [], current = "markets", firm = "all";
 
 // ---------- headline lists ----------
 function newsList(items, q) {
@@ -474,6 +481,64 @@ function fillPenny() {
   $("#subtitle").textContent = `Stocks under $${max} that Yahoo Finance and other publishers wrote about this week`;
 }
 
+// ---------- tab: Biotech Catalysts ----------
+const PRIO = { High: 0, Medium: 1, Low: 2, Skip: 3 };
+const PRIO_BADGE = { High: "b-down", Medium: "b-new", Low: "b-flat", Skip: "b-flat" };
+let catShow = "all", catSort = "priority", catAsc = true;
+
+function daysAway(d) {
+  const t = new Date(); t.setHours(0, 0, 0, 0);
+  return Math.round((new Date(d + "T00:00:00") - t) / 86400000);
+}
+
+function fillCatalysts() {
+  const items = CAT?.items || [];
+  const q = $("#q").value.trim().toLowerCase();
+  const filters = [["all", "All"], ["High", "High"], ["Medium", "Medium"], ["Low", "Low"], ["FDA", "FDA decisions"], ["Trial", "Trial results"]];
+  const count = f => items.filter(r => f === "all" || r.priority === f || r.type === f).length;
+  $("#cat-chips").innerHTML = filters.map(([f, t]) =>
+    `<button class="chip" type="button" data-f="${f}" aria-pressed="${catShow === f}">${t}<small>${count(f)}</small></button>`).join("");
+
+  let rows = items.filter(r => catShow === "all" || r.priority === catShow || r.type === catShow)
+    .filter(r => !q || [r.ticker, r.company, r.event, r.note].join(" ").toLowerCase().includes(q));
+  const val = r => catSort === "priority" ? PRIO[r.priority] * 1e6 + daysAway(r.date)
+    : catSort === "date" ? daysAway(r.date) : catSort === "ticker" ? r.ticker : r[catSort];
+  rows.sort((a, b) => {
+    const x = val(a), y = val(b);
+    if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1;
+    return (x < y ? -1 : x > y ? 1 : 0) * (catAsc ? 1 : -1);
+  });
+
+  const th = (k, t, num, extra = "") => `<th class="${num ? "num " : ""}${extra}${catSort === k ? " sorted" + (catAsc ? " asc" : "") : ""}"><button type="button" data-sort="${k}">${t}</button></th>`;
+  const when = r => {
+    const d = daysAway(r.date);
+    if (!r.exact) return `<b>${esc(r.when || shortDay(r.date))}</b><div class="bar-cap">Company guidance</div>`;
+    const cap = d < 0 ? `<span class="down">Passed, check the result</span>` : d === 0 ? "<b>Today</b>" : `in ${d} day${d === 1 ? "" : "s"}`;
+    return `<b>${shortDay(r.date)}</b><div class="bar-cap">${cap}</div>`;
+  };
+  $("#cat-table").innerHTML = !rows.length ? `<div class="empty">Nothing matches. Clear the filter to see every stock.</div>`
+    : `<div class="scroll-x"><table class="tbl cat"><thead><tr>${th("priority", "Priority", false)}${th("ticker", "Stock", false)}<th>Event</th>${th("date", "When", false)}
+        ${th("price", "Price", true)}${th("today", "Today", true)}${th("week", "1 week", true, "hide-sm ")}${th("since_added", "Since added", true)}<th class="hide-sm">Est. move</th></tr></thead><tbody>
+      ${rows.map(r => `<tr class="${r.priority === "Skip" ? "bench" : ""}">
+        <td><span class="badge ${PRIO_BADGE[r.priority] || "b-flat"}">${esc(r.priority)}</span></td>
+        <td><a class="sym" href="${yahoo(r.ticker)}" target="_blank" rel="noopener">${esc(r.ticker)}</a><div class="bar-cap">${esc(r.company)}</div></td>
+        <td class="ev">${esc(r.event)}${r.note ? `<div class="bar-cap">${esc(r.note)}</div>` : ""}</td>
+        <td class="wh">${when(r)}</td>
+        <td class="num">${money(r.price)}</td>
+        <td class="num ${cls(r.today)}">${pct(r.today)}</td>
+        <td class="num hide-sm ${cls(r.week)}">${pct(r.week)}</td>
+        <td class="num ${cls(r.since_added)}">${pct(r.since_added)}<div class="bar-cap">from ${money(r.added_price)}</div></td>
+        <td class="hide-sm" style="white-space:nowrap">${esc(r.est_move)}</td></tr>`).join("")}
+      </tbody></table></div>`;
+
+  const next = items.filter(r => r.exact && daysAway(r.date) >= 0).sort((a, b) => daysAway(a.date) - daysAway(b.date))[0];
+  $("#subtitle").textContent = next ? `Next FDA decision: ${next.ticker} on ${shortDay(next.date)} (${daysAway(next.date)} days). ${items.length} stocks tracked.` : `${items.length} stocks tracked.`;
+  $("#cat-note").innerHTML = (CAT?.finnhub === "missing_key" ? "Prices update once the FINNHUB_API_KEY secret is set. " : "")
+    + `Prices refresh every few minutes${CAT?.updated ? ` (last update ${ago(CAT.updated)})` : ""}. “Since added” compares with the close on ${CAT?.added_on ? shortDay(CAT.added_on) : "the day it was added"}.
+    Est. move is a rough guess from company size; check the real expected move on your option chain (straddle price ÷ stock price).
+    FDA dates can be pushed back about 3 months or come early. Edit the list in catalysts.json.`;
+}
+
 // ---------- page building ----------
 let builtKey = null;
 
@@ -572,6 +637,19 @@ function build(theme) {
     return;
   }
 
+  if (current === "catalysts") {
+    $("#q").placeholder = "Filter by stock, company or disease";
+    $("#view").innerHTML = `<div class="risk">Upcoming FDA decisions and trial results that can move a stock 20–70% in a day, up or down.
+        Priority means how much one event could move the stock, not a guess that it will succeed. Option prices already include the expected move,
+        and they usually drop sharply right after the news (IV crush). Nothing here is financial advice.</div>
+      <div id="cat-chips" class="chips" role="group" aria-label="Show"></div>
+      <section class="panel"><div class="panel-title">Catalyst calendar</div><div class="panel-note" id="cat-note"></div><div id="cat-table"></div></section>`;
+    $("#cat-chips").onclick = e => { const b = e.target.closest(".chip"); if (!b) return; catShow = b.dataset.f; fillCatalysts(); };
+    $("#cat-table").onclick = e => { const b = e.target.closest("[data-sort]"); if (!b) return;
+      const k = b.dataset.sort; catAsc = catSort === k ? !catAsc : ["date", "priority", "ticker"].includes(k); catSort = k; fillCatalysts(); };
+    return;
+  }
+
   if (current === "markets") {
     $("#view").innerHTML = `<div class="split"><div id="list"></div>
       <section class="panel"><div class="panel-title">Market overview</div><div class="tv-overview" id="tv"></div></section></div>`;
@@ -598,6 +676,7 @@ function fill() {
   if (current === "analysts") return fillAnalysts();
   if (current === "earnings") return fillEarnings();
   if (current === "penny") return fillPenny();
+  if (current === "catalysts") return fillCatalysts();
   const el = $("#list");
   if (!el) return;
   const sec = NEWS?.sections?.[current] || { title: current, items: [] };
@@ -617,6 +696,7 @@ async function load() {
   const t = "?t=" + Date.now();
   try { NEWS = await (await fetch("data/news.json" + t)).json(); } catch { NEWS = { order: [], sections: {} }; }
   try { RES = await (await fetch("data/research.json" + t)).json(); } catch { RES = null; }
+  try { CAT = await (await fetch("data/catalysts.json" + t)).json(); } catch { CAT = null; }
   const order = (NEWS.order?.length ? NEWS.order : ["markets", "sports", "teams", "tech", "india", "richmond"])
     .filter(id => NEWS.sections?.[id] || !NEWS.order?.length);
   TABS = order.map(id => ({ id, title: NEWS.sections?.[id]?.title || id }));

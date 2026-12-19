@@ -519,6 +519,57 @@ def build_research():
     log(f"Wrote {RESEARCH_FILE.relative_to(ROOT)} ({fh.calls if fh else 0} Finnhub calls)")
 
 
+# ---------------------------------------------------------------- biotech catalysts
+CATALYST_CONFIG = ROOT / "catalysts.json"
+CATALYST_FILE = DATA / "catalysts.json"
+
+
+def build_catalysts():
+    """Live price, today's move and move since added for each stock in catalysts.json.
+    Keeps one closing price per trading day so the page can show the daily trend."""
+    cfg = load_json(CATALYST_CONFIG, None)
+    if not cfg:
+        return
+    old = load_json(CATALYST_FILE, {})
+    old_rows = {r["ticker"]: r for r in old.get("items", [])}
+    key = os.environ.get("FINNHUB_API_KEY", "").strip()
+    fh = Finnhub(key) if key else None
+    rows = []
+    for item in cfg.get("items", []):
+        sym = item["ticker"]
+        prev = old_rows.get(sym, {})
+        row = {**item, "history": prev.get("history", {})}
+        for k in ("price", "today", "prev_close", "as_of"):
+            if k in prev:
+                row[k] = prev[k]
+        if fh:
+            try:
+                q = fh.get("/quote", symbol=sym)
+                if q and q.get("c"):
+                    row.update(price=q["c"], today=q.get("dp"), prev_close=q.get("pc"),
+                               as_of=datetime.fromtimestamp(q["t"], tz=timezone.utc).isoformat() if q.get("t") else None)
+                    if q.get("t"):
+                        h = row["history"]
+                        h[(datetime.fromtimestamp(q["t"], tz=timezone.utc) - timedelta(hours=5)).date().isoformat()] = q["c"]
+                        for d in sorted(h)[:-90]:
+                            del h[d]
+            except Exception as ex:
+                log(f"  catalyst quote {sym}: {ex}")
+        base = item.get("added_price")
+        row["since_added"] = round((row["price"] / base - 1) * 100, 2) if row.get("price") and base else None
+        hist = [row["history"][d] for d in sorted(row["history"])]
+        row["week"] = round((hist[-1] / hist[-6] - 1) * 100, 2) if len(hist) >= 6 else None
+        rows.append(row)
+    out = {"updated": NOW.isoformat() if fh else old.get("updated"), "finnhub": "ok" if fh else "missing_key",
+           "added_on": cfg.get("added_on"), "items": rows}
+    CATALYST_FILE.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    log(f"Wrote {CATALYST_FILE.relative_to(ROOT)} ({len(rows)} stocks)")
+
+
 if __name__ == "__main__":
     build_news()
     build_research()
+    try:
+        build_catalysts()
+    except Exception as ex:
+        log(f"catalysts FAILED -> {ex}")

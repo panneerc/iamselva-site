@@ -10,6 +10,7 @@ A free, self-updating website, hosted on GitHub Pages and refreshed every 5 minu
 | **Analyst Ratings** | Upgrades, downgrades, new coverage and price-target changes (JPMorgan, Goldman Sachs, Morgan Stanley, BofA and more), plus buy/hold/sell counts for your watchlist and whether analysts got more or less bullish since last month | News headlines (parsed), Finnhub |
 | **Earnings** | Your watchlist's next results, everyone reporting in the next 2 weeks (biggest first), and the US/India economic calendar | Finnhub, TradingView |
 | **Penny Stocks** | This week's penny-stock articles (Yahoo Finance and others) and live prices for the stocks under $5 they name | Google News, Finnhub |
+| **Biotech Catalysts** (iamselva.com/#catalysts) | Upcoming FDA decisions and Phase 3 trial results, with priority, event date, live price, today's move, 1-week move and change since the stock was added. Edit the list in `catalysts.json` | Finnhub |
 | **Sports, Arsenal & CSK, Tech & Azure, India, Richmond** | Headlines | RSS feeds |
 
 **How it works:** GitHub Actions runs `scripts/fetch_news.py` every 5 minutes. It reads the feeds in `feeds.json`, asks Finnhub for quotes, analyst counts and earnings dates, saves `data/news.json` and `data/research.json`, and republishes the site. Hosting is free; you only pay GoDaddy for the domain.
