@@ -6,6 +6,8 @@ A free, self-updating website, hosted on GitHub Pages and refreshed every 5 minu
 |---|---|---|
 | **Markets** | Ticker tape, market overview (SPY, QQQ, DIA, IWM, Sensex, Nifty) and market headlines | TradingView, MarketWatch, Yahoo Finance, Google News |
 | **My Watchlist** (iamselva.com/#watchlist) | How your stocks did today, 1 week, 1 month, 3 months, year to date and 1 year, ranked and compared with the S&P 500 and Nasdaq 100, plus each stock's 52-week range | Finnhub |
+| **S&P 500** | All ~500 members with sector moves, search and sorting | Finnhub, public S&P 500 list |
+| **India** | Dollar/euro/pound to rupee with a 1-year chart and transfer calculator, 22K/24K gold (Chennai rate from news, plus an estimate from the world price), Nifty 50, Sensex, India and Tamil Nadu news | ECB rates (Frankfurter), gold-api.com, TradingView, RSS |
 | **Top 100 Stocks** | S&P 500 heat map and the biggest US stocks by market value | TradingView |
 | **Analyst Ratings** | Upgrades, downgrades, new coverage and price-target changes (JPMorgan, Goldman Sachs, Morgan Stanley, BofA and more), plus buy/hold/sell counts for your watchlist and whether analysts got more or less bullish since last month | News headlines (parsed), Finnhub |
 | **Earnings** | Your watchlist's next results, everyone reporting in the next 2 weeks (biggest first), and the US/India economic calendar | Finnhub, TradingView |

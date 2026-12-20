@@ -111,5 +111,23 @@
     "_help": "S&P 500 tab. Finnhub's free plan allows about 60 requests a minute, so each update refreshes the oldest prices first. Raise quotes_per_run to refresh faster (each 60 adds about a minute to every update).",
     "quotes_per_run": 150,
     "metrics_per_run": 25
+  },
+  "india": {
+    "_help": "India tab. Rupee rates are ECB reference rates (updated each working day). Gold estimate = world gold price in rupees plus import duty and GST below; edit them if the budget changes the rates.",
+    "currencies": [
+      "USD",
+      "EUR",
+      "GBP",
+      "SGD",
+      "CAD",
+      "AUD"
+    ],
+    "gold_import_duty_pct": 6,
+    "gold_gst_pct": 3,
+    "gold_feeds": [
+      "https://news.google.com/rss/search?q=gold+rate+Chennai+22+carat+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "https://news.google.com/rss/search?q=Chennai+gold+price+today+sovereign+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "https://news.google.com/rss/search?q=gold+rate+today+Tamil+Nadu+22K+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+    ]
   }
 }

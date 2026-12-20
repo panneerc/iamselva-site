@@ -9,86 +9,94 @@
 <meta property="og:description" content="Live market tickers, top 100 stocks and headlines, updated every few minutes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <script>
   // Apply saved theme before paint (no flash)
   try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
 </script>
 <style>
   :root{
-    --band:#14213D;      /* CSK navy */
-    --band-2:#1D2F55;
-    --yellow:#F9C80E;    /* CSK yellow */
-    --yellow-ink:#2B2200;
-    --red:#C8102E;       /* Arsenal red */
-    --bg:#F2F4F8; --surface:#FFFFFF; --ink:#14213D; --muted:#5B6780; --line:#DCE1EA; --hover:#F7F8FB;
-    --tv:"light";
+    --bg:#F4F5F2; --surface:#FFFFFF; --ink:#1D2321; --muted:#626B66; --line:#E3E5E0; --hover:#F7F8F5;
+    --accent:#0F766E; --accent-soft:#E3F1EF; --accent-ink:#0B5C55;
+    --band:#1D2321;      /* dark ink for pressed chips */
+    --yellow:#0F766E; --yellow-ink:#FFFFFF;   /* highlight color (kept name for older styles) */
+    --red:#C8102E;
+    --sans:"Plus Jakarta Sans",system-ui,sans-serif; --serif:"Source Serif 4",Georgia,serif;
+    color-scheme:light;
   }
   @media (prefers-color-scheme: dark){
     :root:not([data-theme="light"]){
-      --bg:#0D1526; --surface:#142038; --ink:#E8EEF8; --muted:#9AA8C2; --line:#22304D; --hover:#1A2844;
+      --bg:#0F1312; --surface:#171C1A; --ink:#E6EBE8; --muted:#9AA39E; --line:#27302C; --hover:#1D2421;
+      --accent:#2DD4BF; --accent-soft:#12302C; --accent-ink:#5EEAD4; --band:#E6EBE8; --yellow:#2DD4BF; --yellow-ink:#04201D; color-scheme:dark;
     }
   }
   :root[data-theme="dark"]{
-    --bg:#0D1526; --surface:#142038; --ink:#E8EEF8; --muted:#9AA8C2; --line:#22304D; --hover:#1A2844;
+    --bg:#0F1312; --surface:#171C1A; --ink:#E6EBE8; --muted:#9AA39E; --line:#27302C; --hover:#1D2421;
+    --accent:#2DD4BF; --accent-soft:#12302C; --accent-ink:#5EEAD4; --band:#E6EBE8; --yellow:#2DD4BF; --yellow-ink:#04201D; color-scheme:dark;
   }
 
   *{box-sizing:border-box}
   html,body{margin:0}
-  body{background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,sans-serif;-webkit-font-smoothing:antialiased;transition:background .2s}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;-webkit-font-smoothing:antialiased}
   a{color:inherit;text-decoration:none}
-  :focus-visible{outline:3px solid var(--yellow);outline-offset:2px;border-radius:6px}
-  .wrap{max-width:1200px;margin:0 auto;padding-left:16px;padding-right:16px}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+  .wrap{max-width:1240px;margin:0 auto;padding-left:36px;padding-right:36px}
 
-  /* ---------- Navy band: wordmark, ticker, tabs ---------- */
-  .band{background:var(--band);color:#fff}
-  .top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:22px;padding-bottom:14px}
-  .mark{display:flex;align-items:baseline;gap:2px;font-weight:800;font-size:clamp(30px,5vw,44px);letter-spacing:-1.5px;line-height:1}
-  .mark .sq{width:.42em;height:.42em;background:var(--yellow);border-radius:3px;margin-right:10px;align-self:center;transform:rotate(8deg)}
-  .mark .tld{color:#8FA3C8;font-weight:600}
-  .tools{display:flex;align-items:center;gap:14px;font-size:13px;color:#B9C6DE}
-  .live{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--yellow);margin-right:7px;vertical-align:1px}
+  /* ---------- Layout: side menu + content ---------- */
+  .app{display:flex;min-height:100vh}
+  .side{width:232px;flex:none;position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--surface);border-right:1px solid var(--line);padding:22px 14px 18px;display:flex;flex-direction:column;z-index:20}
+  .mark{display:flex;align-items:center;gap:9px;font-weight:800;font-size:21px;letter-spacing:-.5px;padding:0 10px 14px}
+  .mark .dot{width:11px;height:11px;border-radius:50%;background:var(--accent)}
+  .mark .tld{color:var(--muted);font-weight:500}
+  .grp{font-size:12px;font-weight:600;color:var(--muted);padding:16px 10px 5px;letter-spacing:.2px}
+  .tab{display:block;width:100%;text-align:left;font:inherit;font-size:14.5px;font-weight:500;color:var(--ink);opacity:.86;background:none;border:0;border-radius:8px;padding:7px 10px;cursor:pointer}
+  .tab:hover{background:var(--hover);opacity:1}
+  .tab.on{background:var(--accent-soft);color:var(--accent-ink);font-weight:700;opacity:1}
+  .side-foot{margin-top:auto;padding:18px 10px 0;font-size:12.5px;color:var(--muted);display:grid;gap:10px}
+  .live{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-right:7px;vertical-align:1px}
   @media (prefers-reduced-motion:no-preference){ .live{animation:pulse 2.4s ease-in-out infinite} }
   @keyframes pulse{50%{opacity:.35}}
-  .theme-btn{white-space:nowrap;font:inherit;font-size:13px;font-weight:600;color:#fff;background:var(--band-2);border:1px solid #2E4373;border-radius:999px;padding:7px 14px;cursor:pointer}
-  .theme-btn:hover{border-color:var(--yellow)}
-  @media(max-width:560px){ .stamp{display:none} }
-  .tape{min-height:46px;border-top:1px solid #22355E}
-  nav{position:sticky;top:0;z-index:5;background:var(--band);border-top:1px solid #22355E;box-shadow:0 6px 18px -12px rgba(0,0,0,.6)}
-  .tabs{display:flex;flex-wrap:wrap;gap:4px 6px;padding-top:10px;padding-bottom:10px}
-  @media(max-width:760px){
-    .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:40px}
+  .theme-btn{font:inherit;font-size:13px;font-weight:600;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:7px 10px;cursor:pointer;text-align:left}
+  .theme-btn:hover{border-color:var(--muted)}
+  .content{flex:1;min-width:0}
+  .tape{min-height:46px;border-bottom:1px solid var(--line);background:var(--surface)}
+  .mtop{display:none}
+  .scrim{display:none}
+  @media(max-width:900px){
+    .side{position:fixed;left:0;top:0;bottom:0;transform:translateX(-100%);transition:transform .2s}
+    body.menu-open .side{transform:none;box-shadow:0 0 40px rgba(0,0,0,.2)}
+    body.menu-open .scrim{display:block;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:15}
+    .mtop{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:10;background:var(--surface);border-bottom:1px solid var(--line);padding:10px 16px}
+    .mtop .mark{padding:0;font-size:19px}
+    .menu-btn{font:inherit;font-size:14px;font-weight:600;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:7px 12px;cursor:pointer}
+    .wrap{padding-left:16px;padding-right:16px}
   }
-  .tabs::-webkit-scrollbar{display:none}
-  .tab{flex:none;font:inherit;font-size:15px;font-weight:600;color:#C9D4EA;background:none;border:0;border-radius:10px;padding:8px 14px;cursor:pointer}
-  .tab:hover{color:#fff;background:var(--band-2)}
-  .tab.on{color:var(--yellow-ink);background:var(--yellow)}
 
   /* ---------- Page ---------- */
-  main.wrap{padding-top:30px;padding-bottom:56px}
+  main.wrap{padding-top:28px;padding-bottom:56px}
   .head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
-  h1{font-size:clamp(30px,4.4vw,42px);font-weight:800;letter-spacing:-1.2px;margin:0;line-height:1.05}
-  .sub{color:var(--muted);font-size:15px;margin-top:6px}
-  input[type=search]{font:inherit;font-size:15px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;width:260px;max-width:100%}
+  h1{font-family:var(--serif);font-size:clamp(28px,3.6vw,36px);font-weight:600;letter-spacing:-.4px;margin:0;line-height:1.1}
+  .sub{color:var(--muted);font-size:14.5px;margin-top:6px}
+  input[type=search]{font:inherit;font-size:14.5px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 14px;width:260px;max-width:100%}
   input[type=search]::placeholder{color:var(--muted)}
 
-  .split{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
-  @media(max-width:920px){.split{grid-template-columns:minmax(0,1fr)}}
+  .split{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px;align-items:start}
+  @media(max-width:1100px){.split{grid-template-columns:minmax(0,1fr)}}
   .narrow{max-width:820px}
 
-  .panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-  .panel-title{font-size:17px;font-weight:700;padding:16px 18px 4px}
-  .panel-note{font-size:14px;color:var(--muted);padding:0 18px 12px}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .panel-title{font-size:15.5px;font-weight:700;padding:16px 18px 4px}
+  .panel-note{font-size:13.5px;color:var(--muted);padding:0 18px 12px}
 
   /* Headlines: a list, not cards */
-  .news{list-style:none;margin:0;padding:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .news{list-style:none;margin:0;padding:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
   .news li + li{border-top:1px solid var(--line)}
-  .news a{display:block;padding:16px 20px;border-left:4px solid transparent;transition:background .15s,border-color .15s}
-  .news a:hover{background:var(--hover);border-left-color:var(--yellow)}
-  .meta{font-size:13px;color:var(--muted);margin-bottom:5px}
+  .news a{display:block;padding:14px 18px;border-left:3px solid transparent;transition:background .15s,border-color .15s}
+  .news a:hover{background:var(--hover);border-left-color:var(--accent)}
+  .meta{font-size:12.5px;color:var(--muted);margin-bottom:4px}
   .meta b{color:var(--ink);font-weight:600}
-  .t{font-family:Newsreader,Georgia,serif;font-size:20px;font-weight:600;line-height:1.3;letter-spacing:-.1px}
-  .s{font-family:Newsreader,Georgia,serif;font-size:16px;line-height:1.55;color:var(--muted);margin-top:5px;max-width:68ch}
+  .t{font-family:var(--serif);font-size:18.5px;font-weight:600;line-height:1.35}
+  .s{font-size:14.5px;line-height:1.55;color:var(--muted);margin-top:5px;max-width:68ch}
   .empty{padding:28px 20px;color:var(--muted);font-size:15px}
 
   .tv-overview{height:560px}
@@ -200,39 +208,66 @@
   .stale{opacity:.55}
   @media(max-width:620px){ .sectors{grid-template-columns:1fr 1fr;gap:6px} .sector{padding:8px 10px} .sector .nm{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .sector .nm small{display:none} .sector .mv{font-size:17px} }
 
+  /* ---------- India ---------- */
+  .tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}
+  @media(max-width:1100px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;min-height:128px;display:flex;flex-direction:column}
+  .tile .l{font-size:13px;color:var(--muted)}
+  .tile .v{font-size:26px;font-weight:700;letter-spacing:-.4px;margin:4px 0 2px;font-variant-numeric:tabular-nums}
+  .tile .row{display:flex;justify-content:space-between;align-items:flex-end;gap:8px;margin-top:auto;font-size:13px}
+  .tile .note{font-size:12px;color:var(--muted)}
+  .tile.tv{padding:0;overflow:hidden}
+  .tile.tv > div{height:128px}
+  .calc{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:4px 18px 16px;font-size:14px}
+  .calc input,.calc select{font:inherit;font-size:15px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+  .calc input{width:130px}
+  .calc .out{font-size:22px;font-weight:700;color:var(--accent-ink);font-variant-numeric:tabular-nums}
+  .ranges{display:flex;gap:4px;padding:0 18px}
+  .ranges button{font:inherit;font-size:13px;font-weight:600;color:var(--muted);background:none;border:0;border-radius:6px;padding:4px 10px;cursor:pointer}
+  .ranges button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent-ink)}
+  .chartbox{position:relative;padding:6px 18px 4px}
+  .chartbox svg{display:block;width:100%;height:220px}
+  .ranges .tip{margin-left:auto;align-self:center;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .ranges .tip b{color:var(--ink)}
+  .india-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:start}
+  @media(max-width:1100px){.india-grid{grid-template-columns:minmax(0,1fr)}}
+  .india-grid .stack{gap:16px}
+  .tbl.fx td{padding-top:10px;padding-bottom:10px}
+
   footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.7;padding-top:22px;padding-bottom:44px}
 </style>
 </head>
 <body>
-<div class="band">
-  <header class="wrap top">
-    <a class="mark" href="#markets" aria-label="iamselva.com home"><span class="sq"></span>iamselva<span class="tld">.com</span></a>
-    <div class="tools">
+<div class="app">
+  <aside class="side" id="side" aria-label="Menu">
+    <a class="mark" href="#markets" aria-label="iamselva.com home"><span class="dot"></span><span>iamselva<span class="tld">.com</span></span></a>
+    <nav id="tabs" aria-label="Sections"></nav>
+    <div class="side-foot">
       <span class="stamp"><span class="live"></span><span id="updated">Loading…</span></span>
       <button class="theme-btn" id="themeBtn" type="button">Dark mode</button>
     </div>
-  </header>
-  <!-- Live ticker tape (TradingView free widget). Edit WATCHLIST below to change symbols. -->
-  <div class="tape" id="tape"></div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <div class="content">
+    <div class="mtop"><a class="mark" href="#markets"><span class="dot"></span>iamselva</a><button class="menu-btn" id="menuBtn" type="button" aria-controls="side" aria-expanded="false">Menu</button></div>
+    <!-- Live ticker tape (TradingView free widget). Edit WATCHLIST below to change symbols. -->
+    <div class="tape" id="tape"></div>
+    <main class="wrap">
+      <div class="head">
+        <div><h1 id="title">Markets</h1><div class="sub" id="subtitle"></div></div>
+        <input type="search" id="q" placeholder="Filter headlines" aria-label="Filter headlines">
+      </div>
+      <div id="view"></div>
+    </main>
+    <footer>
+      <div class="wrap">
+        Headlines link to the original publishers; all articles belong to them. Charts by TradingView. Quotes, analyst counts and earnings dates by Finnhub. Rupee rates are European Central Bank reference rates.
+        Analyst ratings are opinions, and nothing on this site is financial advice. Penny stocks can lose most of their value quickly.<br>
+        © <span id="yr"></span> iamselva.com
+      </div>
+    </footer>
+  </div>
 </div>
-
-<nav aria-label="Sections"><div class="wrap tabs" id="tabs"></div></nav>
-
-<main class="wrap">
-  <div class="head">
-    <div><h1 id="title">Markets</h1><div class="sub" id="subtitle"></div></div>
-    <input type="search" id="q" placeholder="Filter headlines" aria-label="Filter headlines">
-  </div>
-  <div id="view"></div>
-</main>
-
-<footer>
-  <div class="wrap">
-    Headlines link to the original publishers; all articles belong to them. Charts by TradingView. Quotes, analyst counts and earnings dates by Finnhub.
-    Analyst ratings are opinions, and nothing on this site is financial advice. Penny stocks can lose most of their value quickly.<br>
-    © <span id="yr"></span> iamselva.com
-  </div>
-</footer>
 
 <script>
 // ---------- Settings you can edit ----------
@@ -275,7 +310,7 @@ $("#themeBtn").onclick = () => {
   const next = isDark() ? "light" : "dark";
   root.dataset.theme = next;
   try { localStorage.setItem("theme", next); } catch (e) {}
-  syncThemeBtn(); render();
+  syncThemeBtn(); drawTape(); render();
 };
 syncThemeBtn();
 
@@ -294,11 +329,21 @@ function tvWidget(el, name, config) {
   el.appendChild(box);
 }
 
-// Ticker sits on the navy band, so it always uses the dark widget theme
-tvWidget($("#tape"), "ticker-tape", {
-  symbols: WATCHLIST, showSymbolLogo: true, isTransparent: true,
-  displayMode: "adaptive", colorTheme: "dark", locale: "en"
-});
+// Ticker across the top; redrawn when light/dark mode changes
+let tapeTheme = null;
+function drawTape() {
+  const th = isDark() ? "dark" : "light";
+  if (th === tapeTheme) return;
+  tapeTheme = th;
+  tvWidget($("#tape"), "ticker-tape", { symbols: WATCHLIST, showSymbolLogo: true, isTransparent: true, displayMode: "adaptive", colorTheme: th, locale: "en" });
+}
+drawTape();
+
+// Phone menu
+function setMenu(open) { document.body.classList.toggle("menu-open", open); $("#menuBtn").setAttribute("aria-expanded", open); }
+$("#menuBtn").onclick = () => setMenu(!document.body.classList.contains("menu-open"));
+$("#scrim").onclick = () => setMenu(false);
+document.addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
 
 // ---------- small helpers ----------
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
@@ -358,6 +403,80 @@ function trendCell(c) {
 function keyNotice() {
   return `<div style="padding:0 18px 18px"><div class="notice"><b>This part needs a free data key.</b> Sign up at finnhub.io, then add the key to GitHub as a secret named
     <b>FINNHUB_API_KEY</b>. The README in your repo has the steps. Everything else on this page already works without it.</div></div>`;
+}
+
+// ---------- tab: India ----------
+let IND = null, inRange = 90, inCur = "USD";
+const inr = (v, d = 0) => v == null ? "–" : "₹" + Number(v).toLocaleString("en-IN", { minimumFractionDigits: d, maximumFractionDigits: d });
+
+function sparkPath(vals, w, h, pad = 3) {
+  const lo = Math.min(...vals), hi = Math.max(...vals), span = hi - lo || 1;
+  return vals.map((v, i) => `${i ? "L" : "M"}${(pad + i * (w - 2 * pad) / Math.max(1, vals.length - 1)).toFixed(1)},${(pad + (hi - v) / span * (h - 2 * pad)).toFixed(1)}`).join(" ");
+}
+
+function drawInrChart() {
+  const hist = (IND?.usd_history || []).slice(-Math.round(inRange * 5 / 7));
+  const box = $("#in-chart");
+  if (!box) return;
+  if (hist.length < 2) { box.innerHTML = `<div class="empty">The rupee chart fills in after the next update.</div>`; return; }
+  const W = 640, H = 220, vals = hist.map(h => h[1]);
+  const lo = Math.min(...vals), hi = Math.max(...vals);
+  const color = "var(--accent)";
+  box.innerHTML = `
+    <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="US dollar to rupee, last ${inRange} days">
+      <path d="${sparkPath(vals, W, H, 8)}" fill="none" stroke="${color}" stroke-width="2" vector-effect="non-scaling-stroke"/>
+      <line id="in-x" x1="0" x2="0" y1="0" y2="${H}" stroke="var(--line)" stroke-width="1" vector-effect="non-scaling-stroke" visibility="hidden"/>
+    </svg>
+    <div class="bar-cap" style="display:flex;justify-content:space-between"><span>${shortDay(hist[0][0])}</span><span>Low ₹${lo.toFixed(2)}, high ₹${hi.toFixed(2)}</span><span>${shortDay(hist[hist.length - 1][0])}</span></div>`;
+  const svg = box.querySelector("svg"), tip = $("#in-tip"), x = $("#in-x");
+  const show = i => { const h = hist[i]; tip.innerHTML = `${shortDay(h[0])}: <b>₹${h[1].toFixed(2)}</b>`; };
+  show(hist.length - 1);
+  svg.onmousemove = e => { const r = svg.getBoundingClientRect(); const i = Math.max(0, Math.min(hist.length - 1, Math.round((e.clientX - r.left) / r.width * (hist.length - 1))));
+    x.setAttribute("x1", i / (hist.length - 1) * W); x.setAttribute("x2", i / (hist.length - 1) * W); x.setAttribute("visibility", "visible"); show(i); };
+  svg.onmouseleave = () => { x.setAttribute("visibility", "hidden"); show(hist.length - 1); };
+}
+
+function calcInr() {
+  const r = (IND?.fx || []).find(x => x.code === inCur);
+  const amt = parseFloat(($("#in-amt")?.value || "").replace(/,/g, ""));
+  if (!$("#in-out")) return;
+  $("#in-out").textContent = r && amt > 0 ? inr(amt * r.rate) : "–";
+}
+
+function fillIndia() {
+  const fx = IND?.fx || [], usd = fx.find(x => x.code === "USD");
+  const g = IND?.gold || {}, est = g.est, ch = g.chennai;
+  const hist = (IND?.usd_history || []).slice(-65).map(h => h[1]);
+  // Tile: dollar
+  $("#t-usd").innerHTML = usd ? `<div class="l">US dollar to rupee</div><div class="v">₹${usd.rate.toFixed(2)}</div>
+    <div class="row"><span class="${cls(usd.change)}">${usd.change > 0 ? "+" : ""}${usd.change.toFixed(2)} (${pct(usd.change_pct)})</span>
+    ${hist.length > 2 ? `<svg width="110" height="34"><path d="${sparkPath(hist, 110, 34)}" fill="none" stroke="var(--accent)" stroke-width="1.6"/></svg>` : ""}</div>`
+    : `<div class="l">US dollar to rupee</div><div class="note" style="margin-top:8px">Fills in after the next update.</div>`;
+  // Tile: gold
+  const k22 = ch?.k22 ?? est?.k22;
+  $("#t-gold").innerHTML = `<div class="l">Gold 22K, per gram</div><div class="v">${inr(k22)}</div>
+    <div class="row"><span class="note">${ch ? `Chennai rate, <a href="${esc(ch.link)}" target="_blank" rel="noopener" style="text-decoration:underline">${esc(ch.source)}</a> ${ago(ch.published)}`
+      : est ? `Estimate from world gold price` : "Fills in after the next update."}</span>
+    ${!ch && est?.prev_k22 ? `<span class="${cls(est.k22 - est.prev_k22)}">${est.k22 >= est.prev_k22 ? "+" : "−"}${inr(Math.abs(est.k22 - est.prev_k22))}</span>` : ""}</div>`;
+  // Rates table
+  const rows = fx.map(r => `<tr><td><b>${esc(r.code)}</b> <span class="bar-cap" style="display:inline">${esc(r.name)}</span></td>
+      <td class="num">₹${r.rate.toFixed(2)}</td><td class="num ${cls(r.change)}">${r.change > 0 ? "+" : ""}${r.change.toFixed(2)}</td><td class="num ${cls(r.change_pct)}">${pct(r.change_pct)}</td></tr>`).join("");
+  const goldRows = est ? `
+      <tr><td><b>Gold 24K</b> <span class="bar-cap" style="display:inline">per gram, estimate</span></td><td class="num">${inr(est.k24)}</td><td></td><td></td></tr>
+      <tr><td><b>Gold 22K</b> <span class="bar-cap" style="display:inline">per gram, estimate</span></td><td class="num">${inr(est.k22)}</td><td></td><td></td></tr>
+      <tr><td><b>Gold 22K</b> <span class="bar-cap" style="display:inline">per sovereign (8 g), estimate</span></td><td class="num">${inr(est.k22 * 8)}</td><td></td><td></td></tr>` : "";
+  $("#in-rates").innerHTML = fx.length || est ? `<div class="scroll-x"><table class="tbl fx"><thead><tr><th>1 unit of</th><th class="num">In rupees</th><th class="num">Change</th><th class="num">%</th></tr></thead><tbody>${rows}${goldRows}</tbody></table></div>`
+    : `<div class="empty">Rates fill in after the next update.</div>`;
+  $("#in-rates-note").textContent = `${usd ? `Currency rates are the European Central Bank reference rates for ${shortDay(usd.as_of)}; banks and transfer services pay a little less. ` : ""}${est ? `Gold estimates use the world price ($${est.world_usd_oz.toLocaleString()}/oz) plus ${est.duty_pct}% import duty and ${est.gst_pct}% GST; jewellers in Chennai add their own margin.` : ""}`;
+  // Calculator currencies
+  const sel = $("#in-cur");
+  if (sel && !sel.options.length) sel.innerHTML = fx.map(r => `<option value="${r.code}" ${r.code === inCur ? "selected" : ""}>${r.code}</option>`).join("");
+  calcInr();
+  drawInrChart();
+  // Headlines
+  const sec = NEWS?.sections?.india || { items: [] };
+  $("#in-news").innerHTML = newsList(sec.items, $("#q").value.trim().toLowerCase());
+  $("#subtitle").textContent = "Rupee, gold and Indian markets, with news from India and Tamil Nadu.";
 }
 
 // ---------- tab: S&P 500 ----------
@@ -626,7 +745,6 @@ let builtKey = null;
 function render() {
   const theme = isDark() ? "dark" : "light";
   document.querySelectorAll(".tab").forEach(t => t.classList.toggle("on", t.dataset.id === current));
-  document.querySelector(".tab.on")?.scrollIntoView({ block: "nearest", inline: "nearest" });
   const key = current + "|" + theme;
   if (key !== builtKey) { build(theme); builtKey = key; }
   fill();
@@ -660,6 +778,31 @@ function build(theme) {
       width: "100%", height: "100%", defaultColumn: "overview", defaultScreen: "most_capitalized",
       market: "america", showToolbar: true, colorTheme: theme, locale: "en", isTransparent: true
     });
+    return;
+  }
+
+  if (current === "india") {
+    $("#title").textContent = "India";
+    $("#q").placeholder = "Filter India headlines";
+    $("#view").innerHTML = `<div class="tiles">
+        <div class="tile" id="t-usd"></div><div class="tile" id="t-gold"></div>
+        <div class="tile tv"><div id="t-nifty"></div></div><div class="tile tv"><div id="t-sensex"></div></div></div>
+      <div class="india-grid"><div class="stack">
+        <section class="panel"><div class="panel-title">Sending money home</div>
+          <div class="calc"><input id="in-amt" inputmode="decimal" value="1,000" aria-label="Amount to send"><select id="in-cur" aria-label="Currency"></select>
+            <span aria-hidden="true">→</span><span class="out" id="in-out">–</span><span class="note" style="color:var(--muted);font-size:13px">at today's rate, before fees</span></div>
+          <div class="ranges" id="in-ranges">${[[30, "1M"], [90, "3M"], [365, "1Y"]].map(([d, l]) => `<button type="button" data-d="${d}" aria-pressed="${inRange === d}">${l}</button>`).join("")}<span class="tip" id="in-tip"></span></div>
+          <div class="chartbox" id="in-chart"></div><div style="height:12px"></div></section>
+        <section class="panel"><div class="panel-title">Rupee rates and gold</div><div class="panel-note" id="in-rates-note"></div><div id="in-rates"></div></section>
+      </div>
+      <div><h2 class="panel-title" style="padding:0 0 10px">India and Tamil Nadu</h2><div id="in-news"></div></div></div>`;
+    $("#in-amt").oninput = calcInr;
+    $("#in-cur").onchange = e => { inCur = e.target.value; calcInr(); };
+    $("#in-ranges").onclick = e => { const b = e.target.closest("button[data-d]"); if (!b) return; inRange = +b.dataset.d;
+      $("#in-ranges").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); drawInrChart(); };
+    const mini = (el, sym, name) => tvWidget($(el), "mini-symbol-overview", { symbol: sym, width: "100%", height: "100%", locale: "en", dateRange: "3M",
+      colorTheme: theme, isTransparent: true, autosize: true, largeChartUrl: "", chartOnly: false, noTimeScale: true });
+    mini("#t-nifty", "NSE:NIFTY", "Nifty 50"); mini("#t-sensex", "BSE:SENSEX", "Sensex");
     return;
   }
 
@@ -764,6 +907,7 @@ function build(theme) {
 
 // Fills in the data (runs on filter typing and on every background refresh)
 function fill() {
+  if (current === "india") return fillIndia();
   if (current === "sp500") return fillSp500();
   if (current === "watchlist") return fillWatchlist();
   if (current === "analysts") return fillAnalysts();
@@ -780,7 +924,8 @@ function fill() {
 
 async function go(id) {
   if (id === "sp500" && !SP) { try { SP = await (await fetch("data/sp500.json?t=" + Date.now())).json(); } catch { SP = null; } }
-  if (id !== current) $("#q").value = "";
+  setMenu(false);
+  if (id !== current) { $("#q").value = ""; window.scrollTo({ top: 0 }); }
   current = id;
   if (location.hash !== "#" + id) history.replaceState(null, "", "#" + id);
   render();
@@ -791,6 +936,7 @@ async function load() {
   try { NEWS = await (await fetch("data/news.json" + t)).json(); } catch { NEWS = { order: [], sections: {} }; }
   try { RES = await (await fetch("data/research.json" + t)).json(); } catch { RES = null; }
   try { CAT = await (await fetch("data/catalysts.json" + t)).json(); } catch { CAT = null; }
+  try { IND = await (await fetch("data/india.json" + t)).json(); } catch { IND = IND || null; }
   if (current === "sp500" || location.hash === "#sp500" || SP) {
     try { SP = await (await fetch("data/sp500.json" + t)).json(); } catch { SP = SP || null; }
   }
@@ -798,7 +944,14 @@ async function load() {
     .filter(id => NEWS.sections?.[id] || !NEWS.order?.length);
   TABS = order.map(id => ({ id, title: NEWS.sections?.[id]?.title || id }));
   TABS.splice(TABS.findIndex(t => t.id === "markets") + 1, 0, ...SPECIAL_TABS);
-  $("#tabs").innerHTML = TABS.map(t => `<button class="tab" type="button" data-id="${t.id}">${esc(t.title)}</button>`).join("");
+  const GROUPS = [["Markets", ["markets", "watchlist", "stocks", "sp500", "analysts", "earnings", "penny", "catalysts"]], ["India", ["india"]], ["Sports", ["sports", "teams"]]];
+  const placed = new Set(GROUPS.flatMap(g => g[1]));
+  const groups = [...GROUPS, ["News", TABS.map(t => t.id).filter(id => !placed.has(id))]];
+  const label = t => t.id === "markets" ? "Overview" : t.id === "india" ? "India" : t.title;
+  $("#tabs").innerHTML = groups.map(([g, ids]) => {
+    const items = ids.map(id => TABS.find(t => t.id === id)).filter(Boolean);
+    return items.length ? `<div class="grp">${g}</div>` + items.map(t => `<button class="tab" type="button" data-id="${t.id}">${esc(label(t))}</button>`).join("") : "";
+  }).join("");
   $("#tabs").onclick = e => { const b = e.target.closest(".tab"); if (b) go(b.dataset.id); };
   $("#updated").textContent = NEWS.updated ? "Updated " + ago(NEWS.updated) : "Waiting for first update";
 

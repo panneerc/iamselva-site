@@ -69,6 +69,8 @@ def short_source(name):
         if low.startswith(key):
             return nice
     name = re.split(r"\s+[-|:–]\s+", name)[0]          # "MarketWatch.com - Top Stories" -> "MarketWatch.com"
+    if len(name) > 32:
+        name = re.split(r"[:|]", name)[0]                  # "India Latest News: Top National ..." -> "India Latest News"
     name = re.sub(r"\.(com|net|org|co\.uk|in)$", "", name, flags=re.I)
     return name.strip() or "News"
 
@@ -566,6 +568,120 @@ def build_catalysts():
     log(f"Wrote {CATALYST_FILE.relative_to(ROOT)} ({len(rows)} stocks)")
 
 
+# ---------------------------------------------------------------- India: rupee, gold, markets
+INDIA_FILE = DATA / "india.json"
+FX_HOSTS = ["https://api.frankfurter.dev/v1", "https://api.frankfurter.app"]   # ECB reference rates, free, no key
+
+
+def fx_get(path, **params):
+    last = None
+    for host in FX_HOSTS:
+        try:
+            r = requests.get(f"{host}/{path}", params=params, headers=UA, timeout=20)
+            r.raise_for_status()
+            return r.json()
+        except Exception as ex:
+            last = ex
+    raise last
+
+
+GOLD_PATTERNS = [
+    r"22\s*(?:k|kt|ct|carat|karat)\b[^0-9₹]{0,60}?(?:₹|rs\.?|inr)\s*([\d,]{4,9})",
+    r"(?:₹|rs\.?|inr)\s*([\d,]{4,9})[^.]{0,50}?22\s*(?:k|kt|carat|karat)\b",
+]
+
+
+def gold_from_news(feeds):
+    """Chennai 22K rate when a headline or teaser states it (per gram, per 8 g sovereign or per 10 g)."""
+    items, _ = gather(feeds, 60, max_age_days=3, label="gold")
+    for it in items:
+        text = it["title"] + " " + it.get("summary", "")
+        low = text.lower()
+        for pat in GOLD_PATTERNS:
+            m = re.search(pat, low)
+            if not m:
+                continue
+            v = float(m.group(1).replace(",", ""))
+            if "sovereign" in low or "pavan" in low or "8 gram" in low or "8 gm" in low:
+                v /= 8
+            elif v > 40000 or "10 gram" in low or "10 gm" in low or "10g" in low:
+                v /= 10
+            if 4000 <= v <= 40000:
+                return {"k22": round(v), "source": it["source"], "link": it["link"], "published": it["published"], "title": it["title"]}
+    return None
+
+
+def world_gold_usd(fh):
+    """Spot gold in US$ per troy ounce from free sources, first that answers."""
+    for url, pick in [("https://api.gold-api.com/price/XAU", lambda j: j.get("price")),
+                      ("https://api.metals.live/v1/spot/gold", lambda j: (j[0] if isinstance(j, list) and j else {}).get("price"))]:
+        try:
+            r = requests.get(url, headers=UA, timeout=15)
+            r.raise_for_status()
+            v = pick(r.json())
+            if v:
+                return float(v), url.split("/")[2]
+        except Exception as ex:
+            log(f"  india: gold source {url.split('/')[2]} failed -> {ex}")
+    if fh:
+        try:
+            q = fh.get("/quote", symbol="OANDA:XAU_USD")
+            if q and q.get("c"):
+                return float(q["c"]), "finnhub"
+        except Exception:
+            pass
+    return None, None
+
+
+def build_india(fh, icfg):
+    old = load_json(INDIA_FILE, {})
+    out = {"updated": NOW.isoformat()}
+    codes = icfg.get("currencies", ["USD", "EUR", "GBP", "SGD", "CAD", "AUD"])
+    names = {"USD": "US dollar", "EUR": "Euro", "GBP": "British pound", "SGD": "Singapore dollar", "CAD": "Canadian dollar", "AUD": "Australian dollar"}
+    try:
+        start = (date.today() - timedelta(days=370)).isoformat()
+        hist = fx_get(f"{start}..", base="INR", symbols=",".join(codes))
+        days = sorted(hist.get("rates", {}))
+        series = {c: [[d, round(1 / hist["rates"][d][c], 4)] for d in days if hist["rates"][d].get(c)] for c in codes}
+        rates = []
+        for c in codes:
+            s_ = series.get(c) or []
+            if len(s_) >= 2:
+                rate, prev = s_[-1][1], s_[-2][1]
+                rates.append({"code": c, "name": names.get(c, c), "rate": rate, "prev": prev, "as_of": s_[-1][0],
+                              "change": round(rate - prev, 4), "change_pct": round((rate / prev - 1) * 100, 3)})
+        out["fx"] = rates
+        out["usd_history"] = series.get("USD", [])
+        log(f"  india: {len(rates)} rupee rates, {len(out['usd_history'])} days of USD history")
+    except Exception as ex:
+        log(f"  india: rupee rates FAILED -> {ex}")
+        out["fx"], out["usd_history"] = old.get("fx", []), old.get("usd_history", [])
+
+    usd = next((r["rate"] for r in out["fx"] if r["code"] == "USD"), None)
+    gold = {}
+    xau, src = world_gold_usd(fh)
+    if xau and usd:
+        per_g = xau * usd / 31.1035
+        duty, gst = icfg.get("gold_import_duty_pct", 6), icfg.get("gold_gst_pct", 3)
+        k24 = per_g * (1 + duty / 100) * (1 + gst / 100)
+        prev_est = (old.get("gold") or {}).get("est")
+        gold["est"] = {"k24": round(k24), "k22": round(k24 * 0.916), "world_usd_oz": round(xau, 2), "source": src,
+                       "duty_pct": duty, "gst_pct": gst, "at": NOW.isoformat(),
+                       "prev_k22": (prev_est or {}).get("k22") if prev_est and prev_est.get("at", "")[:10] != NOW.date().isoformat() else (prev_est or {}).get("prev_k22")}
+    elif (old.get("gold") or {}).get("est"):
+        gold["est"] = old["gold"]["est"]
+    try:
+        news = gold_from_news(icfg.get("gold_feeds", []))
+        gold["chennai"] = news or (old.get("gold") or {}).get("chennai")
+    except Exception as ex:
+        log(f"  india: gold news FAILED -> {ex}")
+        gold["chennai"] = (old.get("gold") or {}).get("chennai")
+    out["gold"] = gold
+    log(f"  india: gold estimate {'ok' if gold.get('est') else 'missing'}, Chennai rate from news {'found' if gold.get('chennai') else 'not found'}")
+    INDIA_FILE.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    log(f"Wrote {INDIA_FILE.relative_to(ROOT)}")
+
+
 # ---------------------------------------------------------------- S&P 500
 SP500_FILE = DATA / "sp500.json"
 SP500_LIST_URL = "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv"
@@ -649,8 +765,12 @@ if __name__ == "__main__":
         build_catalysts()
     except Exception as ex:
         log(f"catalysts FAILED -> {ex}")
+    key = os.environ.get("FINNHUB_API_KEY", "").strip()
     try:
-        key = os.environ.get("FINNHUB_API_KEY", "").strip()
+        build_india(Finnhub(key) if key else None, CONFIG.get("india", {}))
+    except Exception as ex:
+        log(f"india FAILED -> {ex}")
+    try:
         build_sp500(Finnhub(key) if key else None, CONFIG.get("sp500", {}))
     except Exception as ex:
         log(f"sp500 FAILED -> {ex}")
