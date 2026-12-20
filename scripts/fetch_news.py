@@ -606,6 +606,8 @@ def build_sp500(fh, scfg):
     if fh:
         quote_budget = scfg.get("quotes_per_run", 150)
         metric_budget = scfg.get("metrics_per_run", 25)
+        if sum(1 for r in rows if not r.get("m_at")) > 50:
+            metric_budget = scfg.get("first_fill_metrics_per_run", 120)  # catch up faster on first fill
         # stalest first
         by_quote = sorted(rows, key=lambda r: r.get("q_at") or "")
         n = 0
