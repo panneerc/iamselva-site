@@ -128,6 +128,23 @@
       "https://news.google.com/rss/search?q=gold+rate+Chennai+22+carat+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
       "https://news.google.com/rss/search?q=Chennai+gold+price+today+sovereign+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
       "https://news.google.com/rss/search?q=gold+rate+today+Tamil+Nadu+22K+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+    ],
+    "indices": [
+      [
+        "NIFTY",
+        "Nifty 50",
+        "^NSEI"
+      ],
+      [
+        "SENSEX",
+        "Sensex",
+        "^BSESN"
+      ],
+      [
+        "BANKNIFTY",
+        "Bank Nifty",
+        "^NSEBANK"
+      ]
     ]
   }
 }

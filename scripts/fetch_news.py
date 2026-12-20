@@ -646,6 +646,37 @@ def world_gold_usd(fh):
     return None, None
 
 
+def india_indices(icfg):
+    """Nifty 50 and Sensex: latest level plus 3 months of daily closes. TradingView's free charts block NSE data,
+    so these come from Yahoo Finance's public chart endpoint (delayed)."""
+    out = []
+    for code, name, sym in icfg.get("indices", [["NIFTY", "Nifty 50", "^NSEI"], ["SENSEX", "Sensex", "^BSESN"], ["BANKNIFTY", "Bank Nifty", "^NSEBANK"]]):
+        for host in ("query1", "query2"):
+            try:
+                r = requests.get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{requests.utils.quote(sym)}",
+                                 params={"range": "3mo", "interval": "1d"}, headers={"User-Agent": "Mozilla/5.0"}, timeout=20)
+                r.raise_for_status()
+                res = r.json()["chart"]["result"][0]
+                meta = res["meta"]
+                closes = [c for c in res["indicators"]["quote"][0]["close"] if c is not None]
+                price = meta.get("regularMarketPrice") or closes[-1]
+                ts = meta.get("regularMarketTime")
+                last_day = datetime.fromtimestamp(res["timestamp"][-1], tz=timezone.utc).date()
+                # previous close = the close before the latest session
+                prev = closes[-2] if len(closes) >= 2 else meta.get("chartPreviousClose")
+                if closes:
+                    closes[-1] = price
+                out.append({"code": code, "name": name, "price": round(price, 2), "prev": round(prev, 2) if prev else None,
+                            "change": round(price - prev, 2) if prev else None, "change_pct": round((price / prev - 1) * 100, 3) if prev else None,
+                            "as_of": datetime.fromtimestamp(ts, tz=timezone.utc).isoformat() if ts else last_day.isoformat(),
+                            "hist": [round(c, 2) for c in closes]})
+                break
+            except Exception as ex:
+                log(f"  india: {name} from {host} failed -> {ex}")
+    log(f"  india: {len(out)} market indexes")
+    return out
+
+
 def build_india(fh, icfg):
     old = load_json(INDIA_FILE, {})
     out = {"updated": NOW.isoformat()}
@@ -670,6 +701,7 @@ def build_india(fh, icfg):
         log(f"  india: rupee rates FAILED -> {ex}")
         out["fx"], out["usd_history"] = old.get("fx", []), old.get("usd_history", [])
 
+    out["indices"] = india_indices(icfg) or old.get("indices", [])
     usd = next((r["rate"] for r in out["fx"] if r["code"] == "USD"), None)
     gold = {}
     xau, src = world_gold_usd(fh)

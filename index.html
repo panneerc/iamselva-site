@@ -216,8 +216,6 @@
   .tile .v{font-size:26px;font-weight:700;letter-spacing:-.4px;margin:4px 0 2px;font-variant-numeric:tabular-nums}
   .tile .row{display:flex;justify-content:space-between;align-items:flex-end;gap:8px;margin-top:auto;font-size:13px}
   .tile .note{font-size:12px;color:var(--muted)}
-  .tile.tv{padding:0;overflow:hidden}
-  .tile.tv > div{height:128px}
   .calc{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:4px 18px 16px;font-size:14px}
   .calc input,.calc select{font:inherit;font-size:15px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
   .calc input{width:130px}
@@ -452,6 +450,14 @@ function fillIndia() {
     <div class="row"><span class="${cls(usd.change)}">${usd.change > 0 ? "+" : ""}${usd.change.toFixed(2)} (${pct(usd.change_pct)})</span>
     ${hist.length > 2 ? `<svg width="110" height="34"><path d="${sparkPath(hist, 110, 34)}" fill="none" stroke="var(--accent)" stroke-width="1.6"/></svg>` : ""}</div>`
     : `<div class="l">US dollar to rupee</div><div class="note" style="margin-top:8px">Fills in after the next update.</div>`;
+  // Tiles: Nifty and Sensex
+  for (const [el, code, label] of [["#t-nifty", "NIFTY", "Nifty 50"], ["#t-sensex", "SENSEX", "Sensex"]]) {
+    const x = (IND?.indices || []).find(i => i.code === code);
+    $(el).innerHTML = x ? `<div class="l">${label}</div><div class="v">${x.price.toLocaleString("en-IN", { maximumFractionDigits: 2 })}</div>
+      <div class="row"><span class="${cls(x.change)}">${x.change > 0 ? "+" : ""}${x.change?.toLocaleString("en-IN", { maximumFractionDigits: 2 }) ?? "–"} (${pct(x.change_pct)})</span>
+      ${x.hist?.length > 2 ? `<svg width="110" height="34"><path d="${sparkPath(x.hist, 110, 34)}" fill="none" stroke="${x.hist[x.hist.length - 1] >= x.hist[0] ? "var(--up)" : "var(--down)"}" stroke-width="1.6"/></svg>` : ""}</div>`
+      : `<div class="l">${label}</div><div class="note" style="margin-top:8px">Fills in after the next update.</div>`;
+  }
   // Tile: gold
   const k22 = ch?.k22 ?? est?.k22;
   $("#t-gold").innerHTML = `<div class="l">Gold 22K, per gram</div><div class="v">${inr(k22)}</div>
@@ -786,7 +792,7 @@ function build(theme) {
     $("#q").placeholder = "Filter India headlines";
     $("#view").innerHTML = `<div class="tiles">
         <div class="tile" id="t-usd"></div><div class="tile" id="t-gold"></div>
-        <div class="tile tv"><div id="t-nifty"></div></div><div class="tile tv"><div id="t-sensex"></div></div></div>
+        <div class="tile" id="t-nifty"></div><div class="tile" id="t-sensex"></div></div>
       <div class="india-grid"><div class="stack">
         <section class="panel"><div class="panel-title">Sending money home</div>
           <div class="calc"><input id="in-amt" inputmode="decimal" value="1,000" aria-label="Amount to send"><select id="in-cur" aria-label="Currency"></select>
@@ -800,9 +806,6 @@ function build(theme) {
     $("#in-cur").onchange = e => { inCur = e.target.value; calcInr(); };
     $("#in-ranges").onclick = e => { const b = e.target.closest("button[data-d]"); if (!b) return; inRange = +b.dataset.d;
       $("#in-ranges").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); drawInrChart(); };
-    const mini = (el, sym, name) => tvWidget($(el), "mini-symbol-overview", { symbol: sym, width: "100%", height: "100%", locale: "en", dateRange: "3M",
-      colorTheme: theme, isTransparent: true, autosize: true, largeChartUrl: "", chartOnly: false, noTimeScale: true });
-    mini("#t-nifty", "NSE:NIFTY", "Nifty 50"); mini("#t-sensex", "BSE:SENSEX", "Sensex");
     return;
   }
 
