@@ -106,5 +106,10 @@
       "https://news.google.com/rss/search?q=%22stocks+under+%245%22+OR+%22stocks+under+%2410%22+when:7d&hl=en-US&gl=US&ceid=US:en",
       "https://news.google.com/rss/search?q=site:finance.yahoo.com+%22penny+stocks%22+when:14d&hl=en-US&gl=US&ceid=US:en"
     ]
+  },
+  "sp500": {
+    "_help": "S&P 500 tab. Finnhub's free plan allows about 60 requests a minute, so each update refreshes the oldest prices first. Raise quotes_per_run to refresh faster (each 60 adds about a minute to every update).",
+    "quotes_per_run": 150,
+    "metrics_per_run": 25
   }
 }

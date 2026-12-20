@@ -566,6 +566,80 @@ def build_catalysts():
     log(f"Wrote {CATALYST_FILE.relative_to(ROOT)} ({len(rows)} stocks)")
 
 
+# ---------------------------------------------------------------- S&P 500
+SP500_FILE = DATA / "sp500.json"
+SP500_LIST_URL = "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv"
+
+
+def sp500_members(old):
+    """Member list (symbol, name, sector) from a maintained public dataset, refreshed weekly."""
+    import csv, io
+    fetched = old.get("list_fetched")
+    if old.get("members") and fetched and NOW - datetime.fromisoformat(fetched) < timedelta(days=7):
+        return old["members"], fetched
+    try:
+        r = requests.get(SP500_LIST_URL, headers=UA, timeout=30)
+        r.raise_for_status()
+        rows = list(csv.DictReader(io.StringIO(r.text)))
+        members = [{"s": x["Symbol"].strip(), "n": x["Security"].strip(), "sec": x["GICS Sector"].strip(),
+                    "sub": x["GICS Sub-Industry"].strip(), "ex": (x.get("Exchange") or "").strip()} for x in rows if x.get("Symbol")]
+        if len(members) > 450:
+            log(f"  sp500: member list refreshed ({len(members)} stocks)")
+            return members, NOW.isoformat()
+    except Exception as ex:
+        log(f"  sp500: member list download FAILED -> {ex}")
+    return old.get("members", []), fetched
+
+
+def build_sp500(fh, scfg):
+    """Prices for all ~500 stocks. Finnhub's free plan allows ~60 calls a minute, so each run
+    refreshes the stalest quotes within a time budget, and week/month/year returns about once a day."""
+    old = load_json(SP500_FILE, {})
+    members, list_fetched = sp500_members(old)
+    if not members:
+        return
+    prev = {r["s"]: r for r in old.get("stocks", [])}
+    rows = []
+    for m in members:
+        r = {**prev.get(m["s"], {}), **m}
+        rows.append(r)
+    if fh:
+        quote_budget = scfg.get("quotes_per_run", 150)
+        metric_budget = scfg.get("metrics_per_run", 25)
+        # stalest first
+        by_quote = sorted(rows, key=lambda r: r.get("q_at") or "")
+        n = 0
+        for r in by_quote[:quote_budget]:
+            try:
+                q = fh.get("/quote", symbol=r["s"])
+                if q and q.get("c"):
+                    r.update(p=q["c"], d=q.get("dp"), q_at=NOW.isoformat())
+                    n += 1
+            except Exception as ex:
+                log(f"  sp500 quote {r['s']}: {ex}")
+        by_metric = sorted(rows, key=lambda r: r.get("m_at") or "")
+        k = 0
+        for r in by_metric[:metric_budget]:
+            if r.get("m_at") and NOW - datetime.fromisoformat(r["m_at"]) < timedelta(hours=20):
+                break
+            try:
+                m = fh.get("/stock/metric", symbol=r["s"], metric="all")
+                if m is not None:
+                    met = m.get("metric") or {}
+                    r.update(w=met.get("5DayPriceReturnDaily"), mtd=met.get("monthToDatePriceReturnDaily"),
+                             ytd=met.get("yearToDatePriceReturnDaily"), y=met.get("52WeekPriceReturnDaily"),
+                             cap=met.get("marketCapitalization"), m_at=NOW.isoformat())
+                    k += 1
+            except Exception as ex:
+                log(f"  sp500 metric {r['s']}: {ex}")
+        log(f"  sp500: refreshed {n} quotes and {k} return sets")
+    keep = ("s", "n", "sec", "sub", "ex", "p", "d", "w", "mtd", "ytd", "y", "cap", "q_at", "m_at")
+    out = {"updated": NOW.isoformat(), "list_fetched": list_fetched, "members": members,
+           "stocks": [{k2: r.get(k2) for k2 in keep if r.get(k2) is not None} for r in rows]}
+    SP500_FILE.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    log(f"Wrote {SP500_FILE.relative_to(ROOT)}")
+
+
 if __name__ == "__main__":
     build_news()
     build_research()
@@ -573,3 +647,8 @@ if __name__ == "__main__":
         build_catalysts()
     except Exception as ex:
         log(f"catalysts FAILED -> {ex}")
+    try:
+        key = os.environ.get("FINNHUB_API_KEY", "").strip()
+        build_sp500(Finnhub(key) if key else None, CONFIG.get("sp500", {}))
+    except Exception as ex:
+        log(f"sp500 FAILED -> {ex}")

@@ -55,9 +55,12 @@
   @media(max-width:560px){ .stamp{display:none} }
   .tape{min-height:46px;border-top:1px solid #22355E}
   nav{position:sticky;top:0;z-index:5;background:var(--band);border-top:1px solid #22355E;box-shadow:0 6px 18px -12px rgba(0,0,0,.6)}
-  .tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-top:10px;padding-bottom:10px}
+  .tabs{display:flex;flex-wrap:wrap;gap:4px 6px;padding-top:10px;padding-bottom:10px}
+  @media(max-width:760px){
+    .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:40px}
+  }
   .tabs::-webkit-scrollbar{display:none}
-  .tab{flex:none;font:inherit;font-size:15px;font-weight:600;color:#C9D4EA;background:none;border:0;border-radius:10px;padding:9px 15px;cursor:pointer}
+  .tab{flex:none;font:inherit;font-size:15px;font-weight:600;color:#C9D4EA;background:none;border:0;border-radius:10px;padding:8px 14px;cursor:pointer}
   .tab:hover{color:#fff;background:var(--band-2)}
   .tab.on{color:var(--yellow-ink);background:var(--yellow)}
 
@@ -179,6 +182,24 @@
   .range i{position:absolute;top:-3px;width:4px;height:12px;border-radius:2px;background:var(--ink);transform:translateX(-50%)}
   @media(max-width:620px){ .prow{grid-template-columns:96px minmax(0,1fr) 64px;gap:8px} .prow .who small{display:none} }
 
+  /* ---------- S&P 500 ---------- */
+  .sectors{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:8px;margin-bottom:18px}
+  .sector{font:inherit;text-align:left;cursor:pointer;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;color:var(--ink)}
+  .sector:hover{border-color:var(--muted)}
+  .sector[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+  .sector .nm{font-size:14px;font-weight:700;display:flex;justify-content:space-between;gap:8px}
+  .sector .nm small{font-weight:400;color:var(--muted)}
+  .sector .mv{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums;margin-top:2px}
+  .sector .br{display:flex;gap:2px;height:5px;margin-top:6px;border-radius:3px;overflow:hidden;background:var(--neutral-bg)}
+  .sector .br i{display:block}
+  .sp-tools{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--muted);padding:12px 18px}
+  .sp-tools button{font:inherit;font-size:14px;font-weight:600;color:var(--ink);background:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer}
+  .tbl.sp td{padding-top:9px;padding-bottom:9px}
+  .tbl.sp .co{max-width:230px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted);font-size:13.5px}
+  .tbl.sp .sec{font-size:13px;color:var(--muted);white-space:nowrap}
+  .stale{opacity:.55}
+  @media(max-width:620px){ .sectors{grid-template-columns:1fr 1fr;gap:6px} .sector{padding:8px 10px} .sector .nm{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .sector .nm small{display:none} .sector .mv{font-size:17px} }
+
   footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.7;padding-top:22px;padding-bottom:44px}
 </style>
 </head>
@@ -231,6 +252,7 @@ const WATCHLIST = [
 const SPECIAL_TABS = [
   { id: "watchlist", title: "My Watchlist" },
   { id: "stocks",   title: "Top 100 Stocks" },
+  { id: "sp500",    title: "S&P 500" },
   { id: "analysts", title: "Analyst Ratings" },
   { id: "earnings", title: "Earnings" },
   { id: "penny",    title: "Penny Stocks" },
@@ -336,6 +358,65 @@ function trendCell(c) {
 function keyNotice() {
   return `<div style="padding:0 18px 18px"><div class="notice"><b>This part needs a free data key.</b> Sign up at finnhub.io, then add the key to GitHub as a secret named
     <b>FINNHUB_API_KEY</b>. The README in your repo has the steps. Everything else on this page already works without it.</div></div>`;
+}
+
+// ---------- tab: S&P 500 ----------
+let SP = null, spSector = "all", spSort = "cap", spAsc = false, spShowAll = false;
+const SP_COLS = [["p", "Price"], ["d", "Today"], ["w", "1 week"], ["mtd", "Month to date"], ["ytd", "Year to date"], ["y", "1 year"], ["cap", "Market value"]];
+const bigCap = m => m == null ? "–" : m >= 1e6 ? "$" + (m / 1e6).toFixed(2) + "T" : m >= 1e3 ? "$" + (m / 1e3).toFixed(0) + "B" : "$" + Math.round(m) + "M";
+
+function fillSp500() {
+  const rows = SP?.stocks || [];
+  if (!rows.length) { $("#sp-sectors").innerHTML = ""; $("#sp-table").innerHTML = `<div class="empty">The S&P 500 list fills in after the next update, within a few minutes.</div>`; return; }
+  const priced = rows.filter(r => r.d != null);
+
+  // Sector cards: today's move weighted by company value
+  const secs = {};
+  rows.forEach(r => { const k = r.sec || "Other"; (secs[k] ||= []).push(r); });
+  const secMove = list => { const w = list.filter(r => r.d != null && r.cap); const tot = w.reduce((a, r) => a + r.cap, 0);
+    return tot ? w.reduce((a, r) => a + r.d * r.cap, 0) / tot : null; };
+  const all = { name: "All sectors", list: rows, move: secMove(rows) };
+  const cards = [all, ...Object.entries(secs).map(([name, list]) => ({ name, list, move: secMove(list) }))
+    .sort((a, b) => (b.move ?? -99) - (a.move ?? -99))];
+  $("#sp-sectors").innerHTML = cards.map(c => {
+    const up = c.list.filter(r => r.d > 0).length, dn = c.list.filter(r => r.d < 0).length, n = c.list.length || 1;
+    const id = c === all ? "all" : c.name;
+    return `<button class="sector" type="button" data-sec="${esc(id)}" aria-pressed="${spSector === id}">
+      <div class="nm">${esc(c.name)}<small>${c.list.length}</small></div>
+      <div class="mv ${cls(c.move)}">${c.move == null ? "–" : pct(c.move)}</div>
+      <div class="br" title="${up} up, ${dn} down today"><i style="width:${up / n * 100}%;background:var(--up)"></i><i style="flex:1"></i><i style="width:${dn / n * 100}%;background:var(--down)"></i></div></button>`;
+  }).join("");
+
+  // Table
+  const q = $("#q").value.trim().toLowerCase();
+  let list = rows.filter(r => (spSector === "all" || r.sec === spSector) &&
+    (!q || (r.s + " " + r.n + " " + (r.sub || "")).toLowerCase().includes(q)));
+  list.sort((a, b) => {
+    const av = spSort === "s" ? a.s : a[spSort], bv = spSort === "s" ? b.s : b[spSort];
+    if (av == null) return 1; if (bv == null) return -1;
+    return (av > bv ? 1 : av < bv ? -1 : 0) * (spAsc ? 1 : -1);
+  });
+  const total = list.length;
+  if (!spShowAll && !q) list = list.slice(0, 100);
+  const th = (key, text, num, hide) => `<th class="${num ? "num" : ""} ${hide ? "hide-sm" : ""} ${spSort === key ? "sorted" + (spAsc ? " asc" : "") : ""}"><button type="button" data-sort="${key}">${text}</button></th>`;
+  const staleCut = Date.now() - 3 * 3600e3;
+  $("#sp-table").innerHTML = `<div class="scroll-x"><table class="tbl sp"><thead><tr>${th("s", "Stock", false)}<th class="hide-sm">Sector</th>
+      ${SP_COLS.map(([k, t]) => th(k, t, true, !["p", "d"].includes(k) && k !== spSort)).join("")}</tr></thead><tbody>
+    ${list.map(r => `<tr class="${r.q_at && new Date(r.q_at) < staleCut ? "stale" : ""}">
+      <td><a class="sym" href="${yahoo(r.s.replace(".", "-"))}" target="_blank" rel="noopener">${esc(r.s)}</a><div class="co">${esc(r.n)}</div></td>
+      <td class="hide-sm sec">${esc(r.sec)}</td>
+      <td class="num">${money(r.p)}</td>
+      ${["d", "w", "mtd", "ytd", "y"].map(k => `<td class="num ${cls(r[k])} ${k !== "d" && k !== spSort ? "hide-sm" : ""} ${k === spSort ? "hl" : ""}">${pct(r[k])}</td>`).join("")}
+      <td class="num ${spSort === "cap" ? "" : "hide-sm"}">${bigCap(r.cap)}</td></tr>`).join("")}
+    </tbody></table></div>`;
+  const oldest = priced.reduce((a, r) => (!a || r.q_at < a) ? r.q_at : a, null);
+  $("#sp-count").textContent = `${q || spSector !== "all" ? `${total} of ${rows.length}` : rows.length} stocks${!spShowAll && !q && total > 100 ? `, top 100 shown` : ""}`;
+  $("#sp-more").hidden = q || total <= 100;
+  $("#sp-more").textContent = spShowAll ? "Show top 100" : `Show all ${total}`;
+  const up = priced.filter(r => r.d > 0).length;
+  $("#subtitle").textContent = priced.length
+    ? `${up} of ${priced.length} stocks are up today. Prices refresh in turns; the oldest is from ${ago(oldest)}.`
+    : "Prices fill in over the next few updates.";
 }
 
 // ---------- tab: My Watchlist ----------
@@ -582,6 +663,17 @@ function build(theme) {
     return;
   }
 
+  if (current === "sp500") {
+    $("#q").placeholder = "Find a stock or industry";
+    $("#view").innerHTML = `<div class="sectors" id="sp-sectors" role="group" aria-label="Sectors"></div>
+      <section class="panel"><div class="sp-tools"><span id="sp-count"></span><button type="button" id="sp-more" hidden></button></div><div id="sp-table"></div></section>`;
+    $("#sp-sectors").onclick = e => { const b = e.target.closest(".sector"); if (b) { spSector = b.dataset.sec; fillSp500(); } };
+    $("#sp-table").onclick = e => { const b = e.target.closest("[data-sort]"); if (!b) return;
+      const k = b.dataset.sort; spAsc = spSort === k ? !spAsc : k === "s"; spSort = k; fillSp500(); };
+    $("#sp-more").onclick = () => { spShowAll = !spShowAll; fillSp500(); };
+    return;
+  }
+
   if (current === "watchlist") {
     $("#q").hidden = true;
     $("#view").innerHTML = `<div id="wl-chips" class="chips" role="group" aria-label="Time period"></div>
@@ -672,6 +764,7 @@ function build(theme) {
 
 // Fills in the data (runs on filter typing and on every background refresh)
 function fill() {
+  if (current === "sp500") return fillSp500();
   if (current === "watchlist") return fillWatchlist();
   if (current === "analysts") return fillAnalysts();
   if (current === "earnings") return fillEarnings();
@@ -685,7 +778,8 @@ function fill() {
   el.innerHTML = newsList(sec.items, $("#q").value.trim().toLowerCase());
 }
 
-function go(id) {
+async function go(id) {
+  if (id === "sp500" && !SP) { try { SP = await (await fetch("data/sp500.json?t=" + Date.now())).json(); } catch { SP = null; } }
   if (id !== current) $("#q").value = "";
   current = id;
   if (location.hash !== "#" + id) history.replaceState(null, "", "#" + id);
@@ -697,6 +791,9 @@ async function load() {
   try { NEWS = await (await fetch("data/news.json" + t)).json(); } catch { NEWS = { order: [], sections: {} }; }
   try { RES = await (await fetch("data/research.json" + t)).json(); } catch { RES = null; }
   try { CAT = await (await fetch("data/catalysts.json" + t)).json(); } catch { CAT = null; }
+  if (current === "sp500" || location.hash === "#sp500" || SP) {
+    try { SP = await (await fetch("data/sp500.json" + t)).json(); } catch { SP = SP || null; }
+  }
   const order = (NEWS.order?.length ? NEWS.order : ["markets", "sports", "teams", "tech", "india", "richmond"])
     .filter(id => NEWS.sections?.[id] || !NEWS.order?.length);
   TABS = order.map(id => ({ id, title: NEWS.sections?.[id]?.title || id }));
