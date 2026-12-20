@@ -83,8 +83,19 @@ def entry_time(e):
     return None
 
 
+_last_google = [0.0]
+
+
 def fetch_feed(url):
+    if "news.google.com" in url:   # space out Google News requests; too many at once returns 429
+        wait = 1.5 - (time.time() - _last_google[0])
+        if wait > 0:
+            time.sleep(wait)
+        _last_google[0] = time.time()
     resp = requests.get(url, headers=UA, timeout=20)
+    if resp.status_code == 429 and "news.google.com" in url:
+        time.sleep(8)
+        resp = requests.get(url, headers=UA, timeout=20)
     resp.raise_for_status()
     feed = feedparser.parse(resp.content)
     site = clean(feed.feed.get("title", ""), 60)
@@ -608,6 +619,8 @@ def gold_from_news(feeds):
                 v /= 10
             if 4000 <= v <= 40000:
                 return {"k22": round(v), "source": it["source"], "link": it["link"], "published": it["published"], "title": it["title"]}
+    for it in items[:8]:
+        log(f"    gold headline (no rate found): {it['title'][:120]} | {it.get('summary', '')[:80]}")
     return None
 
 
