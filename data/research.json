@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:56:11.466516+00:00",
+ "updated": "2026-12-24T10:01:19.540392+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -1117,6 +1117,18 @@
    "rating": null,
    "target": null,
    "ticker": null
+  },
+  {
+   "title": "Sturm, Ruger & Company, Inc. (NYSE:RGR) Stock Rating Upgraded by Weiss Ratings",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS0JobXZLRXdkUXJGMGw2MGhyVkh0ZnkzbDBNR0lBYTNjWHltQVRESWRXVE5NY1oyNXg5Qkd3VW5PUDBCWlRTOHc3NW5oUHprUHR2V0I0cWQzT1VCX2t6MGdpemFJNUJPR2FRRnR4cFpqR2c5LVo1aUtvdkJiQUY3QXZDLTcyNkZiQUlOOXR0Z2NaYTE5Z2IzUXFFT3VVSkZMREJWZXpGYl9oMjFxM3lDaE1mN2tQeDMxR2wwLVRUVUJOQmU1SGwyNkE3eThkdw?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-23T11:24:51+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "RGR"
   },
   {
    "title": "Erste Group upgrades Broadcom stock rating on AI revenue surge",
@@ -3392,6 +3404,13 @@
     "published": "2026-12-24T02:35:00+00:00"
    },
    {
+    "title": "Explore Penny Stocks: Aurora (NASDAQ:AUR) Bets on Driverless Trucks Beyond Its Low Price",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRkxtQjltdkg3RDNxU3FJd2s4RFktWF9aNFVmTS01SFFhNEJ4Qm5YeWh2X2t0TUcyMVBFQVVOazlGbE1Tbjh5c2lIRUhJUGt3LWJSNHFKYTBuTGRjQndITzdEaHZyZUJwNjJOako3TjFOODJzUHZKUVlMZ01NcXdvamd1UExkRUxadzg3UUdMUzlROGRQM1ZHS05VcWtXbXE4UGZtcExtbGFVcHg3VFVtQ3d2dC1EYlpoSjdQaTVMTDFrVEk?oc=5",
+    "source": "Kalkine Media",
+    "summary": "",
+    "published": "2026-12-23T23:23:00+00:00"
+   },
+   {
     "title": "What Makes Medical Properties Trust (MPT) a Compelling Idea for Hedge Funds?",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOckI4akpsR19PNThWNW5CYXJ0QU1CWEFuQmxvcmlraExyWWtnLTFRelFSeTl4aDc3YThkUEJUbVR2dmpyMWV1c1d1aEJlWS1uaUZ0bEVpd1d3eFRWU19pckZGb0NkNVBzUFRrWVBuUnJJbko5eXZpaHMwT0FpamgzX3N4QmZKbkFIWXZlYTJWWlNFS1h6R1Q4ZnpfM2g?oc=5",
     "source": "Yahoo Finance",
@@ -3616,12 +3635,36 @@
      "trend": "flat"
     },
     "mentions": {
-     "count": 1,
+     "count": 2,
      "headlines": [
+      {
+       "title": "Explore Penny Stocks: Aurora (NASDAQ:AUR) Bets on Driverless Trucks Beyond Its Low Price",
+       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRkxtQjltdkg3RDNxU3FJd2s4RFktWF9aNFVmTS01SFFhNEJ4Qm5YeWh2X2t0TUcyMVBFQVVOazlGbE1Tbjh5c2lIRUhJUGt3LWJSNHFKYTBuTGRjQndITzdEaHZyZUJwNjJOako3TjFOODJzUHZKUVlMZ01NcXdvamd1UExkRUxadzg3UUdMUzlROGRQM1ZHS05VcWtXbXE4UGZtcExtbGFVcHg3VFVtQ3d2dC1EYlpoSjdQaTVMTDFrVEk?oc=5",
+       "source": "Kalkine Media"
+      },
       {
        "title": "Why Is Aurora Innovation (NASDAQ:AUR) Penny Stock Trading Down 4% Today? A Truck Ramp Delay Meets a Heavy Cash Burn",
        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaHNwcTBuemlwbGJlTHNFcXB6YWZSVXBJRVgxYWVweTUtdmI3VWY0eFAwSW9QT0UzU1hFaTRuSDU3NlJqOXZMcExZT0dUN1pMeUl2NFlXZFFsTlhpdGFnbndyTjZYT3ZraG0wWkJ0UG0xMVlURzQwRGt0REh0WUlUaEk1ZlRGZHYyMm1kTXdYNEpDbTZZLWQ0WmdrZXNnMm5MZ1U3QWMtbTU4YVdZWFFDcDVQTk5Nd05oRnZpc2ZPWWllWDlMcWNBS1pJT1dzb0JQSm03cGJrUkFkOXlFQTM4?oc=5",
        "source": "kalkine"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
+    "symbol": "PMAX",
+    "price": 0.7957,
+    "change": -0.2943,
+    "change_pct": -27,
+    "prev_close": 1.09,
+    "as_of": "2026-12-23T21:00:00+00:00",
+    "mentions": {
+     "count": 1,
+     "headlines": [
+      {
+       "title": "Nasdaq Composite Stock in Focus: Powell Max Brand and Nasdaq Listing Frame the Powell Max (NASDAQ:PMAX) Story",
+       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbzNVQm9hX0ZRTnZCeTVlZFRaaUVWSV9kWUEwNjZIbjlSdkw2QWtUM2JLb090RjVrRXB3OXJlVS1ibDA2TEx3bC1GOGJndFNkczdzQVdzWkcxclJldnhjTjdiSVp2d0FLVGM0WDVYLU53LV9tTzVYcE5jRFJaY0J5Mk5XY1NhNWZBbjc5cmhGemNiZGMwYWtqbzctX3pRWklZS3gyRWMxcGpuaDZ0NGVTOGZMOXBnVVY2TjBmR3ZaaGZpcjRNUHFCWjV5Q0dtd1JSRklqVWh1M1lCZ0syM2o4?oc=5",
+       "source": "Kalkine Media"
       }
      ]
     },
@@ -3901,68 +3944,6 @@
        "title": "Critical Metals (NASDAQ:CRML) Penny Stock Trading Up 37% Today on Report of China Rare Earth Export Curbs",
        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOUNnWVJ4S1NzN01VMDczZ0pBb0dfT2duWkFVTUlzNE4zS3Z3UTRKdmhQN1liallTb3NWRDFHZlRTYXhNUURlMWg4V2w2d2dNdVBUQldKd3ozUldHNkJobUZoU2NjQ21aMUZXbG9neExfYjJJOUpjQnQ1Q25RWjVCTUd1OHJEZ0VRR2RQM3NfZC1ZMmdEUi1FbEoxbXJza0haYTJrN3EtSk9VaTVVOWZEc0F0aHFrVEdGdDhjRzdlSjZQYlZfR01tS0tjTkhrQQ?oc=5",
        "source": "kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "HEPS",
-    "price": 1.75,
-    "change": -0.06,
-    "change_pct": -3.3149,
-    "prev_close": 1.81,
-    "as_of": "2026-12-23T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 3,
-     "buy": 3,
-     "hold": 2,
-     "sell": 0,
-     "strong_sell": 0,
-     "score": 1.12,
-     "verdict": "Buy",
-     "prev_score": 1.12,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "Which of These Three Year-End Deadlines Holds the Highest Stakes for Holders: Hepsiburada (NASDAQ:HEPS), Gilead Sciences (NASDAQ:GILD) or Destination XL (NASDAQ:DXLG)?",
-       "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNd255VmJtd1JfLXNMWktyenB5bUtneXJUeXg2X2tfR3pmeExQZThxRjA1b0wybEdRRDQ4UmhCTzlocWdBWEhVbzN0NU5qZE9RZ1NpYXNwdmNHYmh5eWRlQ0VHWTRxRWNHVndMUVlDVHM4ZmFaRjB0azlqdU9lV2p2ZVlIYnVpc0JudWRNV1lTbXVSdkhPS1lDNGFyRUxSeExneUd3TDdOY2dkOGhMa1B0enlWX2tBcEJ3UWRJRGlneTFEOGVUWWlIOVhwNm1KSzhaR0ZXRXlKQnpsWFR1UFRjVy1mbmJjbGhEUmYwaXJiU0Jpb2s5d0xid0lZMEhiZng3MWhPbXBwOGFDN1pKY0JpdDJvQlgxelZjbEYzNQ?oc=5",
-       "source": "kalkine.ca"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "DXLG",
-    "price": 0.4987,
-    "change": 0.0137,
-    "change_pct": 2.8247,
-    "prev_close": 0.485,
-    "as_of": "2026-12-23T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 2,
-     "buy": 4,
-     "hold": 1,
-     "sell": 0,
-     "strong_sell": 0,
-     "score": 1.14,
-     "verdict": "Buy",
-     "prev_score": 1.14,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "Which of These Three Year-End Deadlines Holds the Highest Stakes for Holders: Hepsiburada (NASDAQ:HEPS), Gilead Sciences (NASDAQ:GILD) or Destination XL (NASDAQ:DXLG)?",
-       "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNd255VmJtd1JfLXNMWktyenB5bUtneXJUeXg2X2tfR3pmeExQZThxRjA1b0wybEdRRDQ4UmhCTzlocWdBWEhVbzN0NU5qZE9RZ1NpYXNwdmNHYmh5eWRlQ0VHWTRxRWNHVndMUVlDVHM4ZmFaRjB0azlqdU9lV2p2ZVlIYnVpc0JudWRNV1lTbXVSdkhPS1lDNGFyRUxSeExneUd3TDdOY2dkOGhMa1B0enlWX2tBcEJ3UWRJRGlneTFEOGVUWWlIOVhwNm1KSzhaR0ZXRXlKQnpsWFR1UFRjVy1mbmJjbGhEUmYwaXJiU0Jpb2s5d0xid0lZMEhiZng3MWhPbXBwOGFDN1pKY0JpdDJvQlgxelZjbEYzNQ?oc=5",
-       "source": "kalkine.ca"
       }
      ]
     },
