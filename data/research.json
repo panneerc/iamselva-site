@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-24T11:17:03.382023+00:00",
+ "updated": "2026-12-24T11:22:45.063217+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
-   "title": "Hamilton Insurance Group (NYSE:HG) Downgraded by Weiss Ratings to Buy (A-)",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNjU3SUFOR1ZqdXJrUVpBLTZCY1B5aEs2R29wSnFUOEFWbm4wOHB1X2RnVmlxRXFHb3J6OG5oS3Z5NDVmTWZPTTRUZUFkbUFrb2txalJwc0ZJSnNlLW5FX2p0T010aWxxcGFNanJBcEc3Y1JjT0EwTmxka045bWpxWWJMXzF3RjdZNTlxd0NscTE2YXJmUE1Majh1UTh3MWRLME5fd1MzTmdJU0ZObTdIV1lYVjFGaVlTWVZSS3ZQY25BNW90RldYMWtCdw?oc=5",
+   "title": "Flowserve (NYSE:FLS) Stock Rating Upgraded by Weiss Ratings",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObEVicXd5cDlkTzJxOTJCV0tuNGh1c2xaMFdfeVJHYmZzZVFMZ0VTVkxtb2FIenJQY0FVSGlQUkdVcFVCYUkydU53WUJBSXFkMDNwcFdYSWlOM2V3V3dIRndZTHN4d3FKWDBTM19mZ2J6cnFWbTFWbHRfZ0VqLTFrbHZCYjBNOG1FbTk3Vk9vRHc0SVEweGUzNUIyMUt5QThxTERxNHBQVG9RckU0M285S2JEZExhbTBQVW9n?oc=5",
    "source": "MarketBeat",
    "summary": "",
-   "published": "2026-12-24T11:16:01+00:00",
+   "published": "2026-12-24T11:18:03+00:00",
    "firm": null,
-   "action": "Downgrade",
-   "rating": "Buy",
+   "action": "Upgrade",
+   "rating": null,
    "target": null,
-   "ticker": "HG"
+   "ticker": "FLS"
+  },
+  {
+   "title": "JPMorgan Chase & Co. (NYSE:JPM) Downgraded by Weiss Ratings to \"Buy (B)\"",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmNCUDdCREtNb2pvRjBiTnBEeVNFb09VTkprWF9OakRRSlhnbTA5T2FmeW1sRlByd2hNVzdBQzIxNkNrd0xoX2VvV2duUXlGX1dfTGpubzJFZFZqVVZka0NwSUR1VUdfWm1sX1dCdTZhbGZSbTVjTTlDN1d0YjEyRExwVDBadWlzWDhLbU9oODgtWDFjeUIxZzIwQ0RMVFlfdDBMdWxmdTU0ZWJHT0xLOWNpelBYTVEyRU5qaUxuSDZEUTA?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-24T11:18:02+00:00",
+   "firm": "JPMorgan",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "JPM"
   },
   {
    "title": "Satellogic (NASDAQ:SATL) Downgraded by Weiss Ratings to \"Sell (E+)\"",
@@ -39,18 +51,6 @@
    "ticker": "PDD"
   },
   {
-   "title": "Weiss Ratings Upgrades EverQuote (NASDAQ:EVER) to \"Buy (B)\"",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHlxR1k4VHZyZngtUEh4T1RLeU85clh1OXNzb1hES0dkV0IwLWV2SGRYYjFwWE94bmJ5YVdNeE1xT0tiLUozVUI5Y0l5NEpzcS14MUJXaUNhekdqSjU2ejA0RkUwWGQzY19aSTN6Q3dzaFlZUlZ4QkhJQzJHWXpSYV9ZMm5IUVlxS0tsWGpLX3l5UGJ3V2pvNjhMV3g0cW1ycjN5NnhvT09NTXRQSDZJVmlxRmxUUQ?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-24T11:08:00+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "EVER"
-  },
-  {
    "title": "JPMorgan Upgrades Tesla 2027 Delivery and Earnings Forecasts Amid Delivery Recovery",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN2Jqa01aNHJOdE80LVhmdW1ickNheVRDYU15eFV0ZEl6NUdUeXFUa2lzTHQwU1BPTkgwekV2ZWxTcjkzX3FqVVlXNFQzbjZmWk04OXlsSHo5eTg4ZWJOYVZxYzFmWnU2U0FLQXJDNmIxei1SbWZMUnVmVW5LN01uNVdMY0h5NDRpMW5RSEZLSmZ2OVljajVWTTJ0VzZRcHBMWG5KejRGSDBKMHdyaG4wWDRwNjJRNDRF?oc=5",
    "source": "KuCoin",
@@ -58,6 +58,30 @@
    "published": "2026-12-24T10:15:02+00:00",
    "firm": "JPMorgan",
    "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Did Earnings Upgrades Just Shift Luckin Coffee (LKNC.Y) Investment Narrative?",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR0w5czJwbkdSY0NHVWJoNjRhTEcyVF9XQ29uZWREX29KNW9KOTNRV2FsQXVpXzVmVkxycVNaazdSZ1ZYX1UtNEg5eDRHOVhaeFNJM0V1VUY1UGZweURlNlBhM29XQjBFTmdJaHhFLWZpVGtITXA0X3pQUmR1bkQ4eDlTblNwVGg2R3R6S1NhV2tOS3FVRVRMcmNYTDRVUDJ6aEhFMEFnZXlHVV9TbVdOYTN2UEU4aWJfYnBOOGJjeTcxTEczazRBTEFISUkxci0zNUVKcTZMONIB3AFBVV95cUxPQTdhWkVBaEpBN2QxUkM4SWZsc0ZMYnM2TlFSeHJKdm52WUE1b2VMX2pNM0RPa2MzajBaX0tUWFlLbDJWbmtFQmNQV01TT0FFUUxIMThBX09WbmF6QXBmdVFhSFFUN2JqMWFKMXFwSWdPS2tBUlE4X0hBek9qbVhHSmI1TkRJSGpCTE9XOThmcm8yU0M5N2lBQzFtRFpKMzRUSlNMRGRBMmVxQ3BEX3lZM3BrWjktVzJETkwwU1JVS3dtV1JBNW9SS2c1R1UwSlk1dUEyZVNwZjBnY0JH?oc=5",
+   "source": "Simply Wall St",
+   "summary": "",
+   "published": "2026-12-24T10:12:11+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Carlsberg India shares: Anand Rathi, Elara & 6 others initiate coverage; check price targets",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPOG1WY1dvaDFmN2xUeS10SWswRkJBSEN0X2tIbDg4MGxrUktGc081eUJoV0RtRXlKSWxuWHBWWjV3TUYySUo2SjVlTmtLSXFzc2lBTGtUM3gtcFAxQU44V3RDZGVDWFN5SXRaOUxaMm92Ymx6SUdIZmt4bVlwQU9qS1RtZ0pCdnR0cHhXT1VRcmZ4QXpUbGt3dlNfaGx6eWtFUTFEOExBWVBiN3o0NkYwTHZEMEN3TXpoUkZxZGRESEdubzNJdXF2a05XS0wzWDhmOXN6aDNwYzBwU3NXUEZJVjkyTlBMcEtzWWVjRHFnRWhrR0t2U1lIdndIUEjSAfwBQVVfeXFMTzhtVmNXb2gxZjdsVHktdElrMEZCQUhDdF9rSGw4ODBsa1JLRnNPNXlCaFdEbUV5SklsblhwVlo1d01GMklKNko1ZU5rS0lxc3NpQUxrVDN4LXBQMUFOOFd0Q2RlQ1hTeUl0WjlMWjJvdmJseklHSGZreG1ZcEFPaktUbWdKQnZ0dHB4V09VUXJmeEF6VGxrd3ZTX2hsenlrRVExRDhMQVlQYjd6NDZGMEx2RDBDd016aFJGcWRkREhHbm8zSXVxdmtOV0tMM1g4ZjlzemgzcGMwcFNzV1BGSVY5Mk5QTHBLc1llY0RxZ0Voa0dLdlNZSHZ3SFBI?oc=5",
+   "source": "Business Today",
+   "summary": "",
+   "published": "2026-12-24T09:48:38+00:00",
+   "firm": null,
+   "action": "New coverage",
    "rating": null,
    "target": null,
    "ticker": null
@@ -975,18 +999,6 @@
    "ticker": "WHWK"
   },
   {
-   "title": "SpaceX (NASDAQ:SPCX) Upgraded at Erste Group Bank",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT3FjT1pzeTVrYkVFSzBUVnNaVC1jZi14ZWo2MU5ReTBvNW1yamoxTHpTdjVuQlJhQ3N5dUt4LW92TXAyN0pwM1Zsc2RVaVBiUFRaVi12UjNtdnBWcXlPVWpibWt1UlJFSExZVjZMNGpxWl9VbGxfcExJaTRYYzZKdjZFY3BnVkVYWF8tc2s5eGZsYzlVYTJRc3V0Z1dFdndLSlNPZGoxUWZ4dXRQMkE?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-23T13:21:44+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "SPCX"
-  },
-  {
    "title": "Why 1 Veteran Analyst Downgraded Nebius Stock and Slashed Its Price Target for 2027",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZzZFeTZYSWlqN251cVJHR1hVZ1N6S2otSDZoZDdmYmJiY1pMM3ZaWkdNNW1kRkc4dHJGVkZESjR5YWZ6NnBPWVhuMFRzbmhJUVh0NkF5a2pUUWxkZHV2OE5lZnNXR2NOYXY2R2Jfa1BlTVRWaU83ZmhtZWdZMTFQbTlPRE1QRTJpOGlIUVRJTUttem4yU29NTi1BX2NHZw?oc=5",
    "source": "Yahoo Finance",
@@ -1428,18 +1440,6 @@
    "action": "New coverage",
    "rating": null,
    "target": "$8.00",
-   "ticker": null
-  },
-  {
-   "title": "Trex upgraded by Stephens with a new price target",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUTlBUUVMNXk1RC1KNzlSdmdPRFoxU0hxMEx6MUN6SHNYa3F0dWhqVEUyaldabVYwOTJDekZmSFFYQTR0Mmh1Y1N4eFcxdWZhWWdmamFQNUEyaVFWM2VkVDRXS29aYTFxLWc0Q0dlXzg2Ym9TSFBPekJjczZoSV9Oa0xON1M5LUJsbEw1SnNfSHdaR2VyV3RR?oc=5",
-   "source": "Quantisnow",
-   "summary": "",
-   "published": "2026-12-22T20:15:15+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
    "ticker": null
   }
  ],
@@ -3357,13 +3357,6 @@
     "published": "2026-12-24T06:11:00+00:00"
    },
    {
-    "title": "Matinas BioPharma (NYSE American:MTNB) Holds the Picture",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOFY0cVlVaXZQR0ZGdU9FY0w5UE5kZDdiWXQ4MnBoa1pHVUxmRGFOOFBNYW5OZ1hkbnZEYXU1dFE1NFd2cFdlOW1GbWdueE1XUXc1RjJZTWxKQk53WmJQWjlkbGdLQ3hxY2dvM2tyX1lxWF8tN0xlZUl6cUNZVmc4Rnlma2FhNi1IdU1Nb2hKX0MzbWd6eGRKdFRn?oc=5",
-    "source": "Kalkine Media",
-    "summary": "",
-    "published": "2026-12-24T05:59:00+00:00"
-   },
-   {
     "title": "Nasdaq Composite Stock in Focus: Powell Max Brand and Nasdaq Listing Frame the Powell Max (NASDAQ:PMAX) Story",
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbzNVQm9hX0ZRTnZCeTVlZFRaaUVWSV9kWUEwNjZIbjlSdkw2QWtUM2JLb090RjVrRXB3OXJlVS1ibDA2TEx3bC1GOGJndFNkczdzQVdzWkcxclJldnhjTjdiSVp2d0FLVGM0WDVYLU53LV9tTzVYcE5jRFJaY0J5Mk5XY1NhNWZBbjc5cmhGemNiZGMwYWtqbzctX3pRWklZS3gyRWMxcGpuaDZ0NGVTOGZMOXBnVVY2TjBmR3ZaaGZpcjRNUHFCWjV5Q0dtd1JSRklqVWh1M1lCZ0syM2o4?oc=5",
     "source": "Kalkine Media",
@@ -3560,13 +3553,6 @@
     "published": "2026-12-23T12:47:19+00:00"
    },
    {
-    "title": "Elon Musk sends strong signal to SpaceX stock investors",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV25VX1hTc1BEdDBGWWlsT3FiZzNZNm5CREU3UTFQWDhJM1hqSU4xX1RVdG1faFB1V0I1T19FaFpCbTlGbmdWRHJCRmVOY1lfYUlsMkFPRFZ5MkxSR1Y4QmdNZ0EtU3pobFI1MERYeVZWZXNfZldkb1pKWjJiamY0eURqMG5STGVfRUNieTlzSE5aa2l4VTVRRkpn?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-23T11:20:45+00:00"
-   },
-   {
     "title": "3 Penny Stocks to Watch Today, December 23",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wYXBGdFhWQjRscG1MVktnVTlDdWpvelZrdDN2ajNYRHZ5RXRhQ0NISVZNd3pVQTdnbGp6QzIwclROc25zMEtTV0pvZXdHTXVtM3lCcEZRWkt1WmhUaWluVmlCUUdNcmdlM1N2dld3dWRtZk41dE1hQ1otOA?oc=5",
     "source": "TipRanks",
@@ -3641,37 +3627,6 @@
        "title": "Why Is Aurora Innovation (NASDAQ:AUR) Penny Stock Trading Down 4% Today? A Truck Ramp Delay Meets a Heavy Cash Burn",
        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaHNwcTBuemlwbGJlTHNFcXB6YWZSVXBJRVgxYWVweTUtdmI3VWY0eFAwSW9QT0UzU1hFaTRuSDU3NlJqOXZMcExZT0dUN1pMeUl2NFlXZFFsTlhpdGFnbndyTjZYT3ZraG0wWkJ0UG0xMVlURzQwRGt0REh0WUlUaEk1ZlRGZHYyMm1kTXdYNEpDbTZZLWQ0WmdrZXNnMm5MZ1U3QWMtbTU4YVdZWFFDcDVQTk5Nd05oRnZpc2ZPWWllWDlMcWNBS1pJT1dzb0JQSm03cGJrUkFkOXlFQTM4?oc=5",
        "source": "kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "MTNB",
-    "price": 0.8561,
-    "change": -0.3439,
-    "change_pct": -28.6583,
-    "prev_close": 1.2,
-    "as_of": "2026-12-23T21:00:00+00:00",
-    "consensus": {
-     "period": "2025-10-01",
-     "strong_buy": 0,
-     "buy": 0,
-     "hold": 4,
-     "sell": 1,
-     "strong_sell": 2,
-     "score": -0.71,
-     "verdict": "Sell",
-     "prev_score": -0.71,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "Matinas BioPharma (NYSE American:MTNB) Holds the Picture",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOFY0cVlVaXZQR0ZGdU9FY0w5UE5kZDdiWXQ4MnBoa1pHVUxmRGFOOFBNYW5OZ1hkbnZEYXU1dFE1NFd2cFdlOW1GbWdueE1XUXc1RjJZTWxKQk53WmJQWjlkbGdLQ3hxY2dvM2tyX1lxWF8tN0xlZUl6cUNZVmc4Rnlma2FhNi1IdU1Nb2hKX0MzbWd6eGRKdFRn?oc=5",
-       "source": "Kalkine Media"
       }
      ]
     },
