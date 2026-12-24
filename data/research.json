@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:53:32.183410+00:00",
+ "updated": "2026-12-24T04:59:02.035728+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -267,6 +267,18 @@
    "ticker": null
   },
   {
+   "title": "TD Cowen maintains PayPal Holdings at Hold, lowers price target to $59 from $60",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSlBzNFdlYktOOWNKNl9pazlEY01zUlJCcjRISzRpUWs1VDdYeklqWlZUa0Jka2JpOHdUdjh6dXRmdGVxUHFQNWpzWmh2Z2Z6OVpESUxPdVctdHAyc0k2UVRxMTN0emlhd1VZSXplRHJxdDhQaXZRckRnZ1VYQ1g1aUsyTmV1ZF9pNDlablBycEdFVklXWEhSM2VtTUgtZEdJX3BkSXpoVkExM0pTMWhGUFl6N2pRRm1ZYnI1LVBPX0RMaE1HN0duWTR2WVlmSWF6RkgxNQ?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T16:59:05+00:00",
+   "firm": "TD Cowen",
+   "action": "Target cut",
+   "rating": "Hold",
+   "target": "$59",
+   "ticker": null
+  },
+  {
    "title": "Stephens & Co. initiates coverage of Georgia Banking Co at Overweight, sets price target at $45",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSWJVS1p6TzEwNXNIaUZFN0JnakUyS2pwVlNtRzhqVG14blVDek1GcGZodDVWMlBMc1ZGWmtsZV9yTmcwNnBjNHVkZzRpT2FlZFNrWDR0MVczejQ5d3NrTHc2MkdMZjA0cXZsTW9OZEs5NTIxZ1dwZHBvY19ROVNReE9zZGJYbk95NHhVRk83TWNMRXQydm9FSTJ3emhHSUJfNGtEd1lSVjd3cndPU3Q2MEhURENWUUV3SjhuTmRpbDdxQjlWc3prY29UUEF3RkJvamNLWmhoLVNZVkcxdEdRTmg2b1lzdWc?oc=5",
    "source": "TradingView",
@@ -440,18 +452,6 @@
    "source": "TradingView",
    "summary": "",
    "published": "2026-12-23T15:57:16+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": "Buy",
-   "target": "$8",
-   "ticker": null
-  },
-  {
-   "title": "B. Riley Securities maintains Aspen Aerogels at Buy, lowers price target to $8 from $9",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdWlrVjh0enZ6VmItRlZBRW40c3FCeW1tSWMzaWpiaVlyNkpXQ0NhdXBubWVVVmNfWkdVUWpGTGZveDRBWXlRQlFjT2pkcThMRm01V3FMUlBrZ2R0WmVmQ0o2ZTFkN3lYS1FoQkJERk5RdWJBTzVyZlJTeEZ2Z2RhYXo5b19lcXNfYlYwN3BiM1VWUVVnV2VDbHlQZDBkaWNmRDZiMnF5Y2FRUVA4Ri1XZUZlZFdoa3ZWS3Y1dnF3RlB2TVY0SGFOVWtUQXQ0Qm1OVGV4Y1haY0NGQ2p0?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T15:52:57+00:00",
    "firm": null,
    "action": "Target cut",
    "rating": "Buy",
@@ -903,8 +903,20 @@
    "ticker": null
   },
   {
-   "title": "Broadcom upgraded by Erste Group",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOazBGdXNGTkdPWkt5VkZELVhJM3FBUXlTdmh5RGh4NXdVTy1jdkVwTVNKN25hOE80VWNfZXV1bk5RdFFVSHpxZm8zSWNieXM2akdMM2dqbFktN3BHM2hDOTZhUTV2UDRuZndMeWlqOFFlczY3dFlFYUZvdUphSXVaNQ?oc=5",
+   "title": "Barclays initiates coverage of InnovAge Holding at Equal-Weight, sets price target at $11",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTGEwMXMwMjM2LTgxNzRKMWdvRElYVXVoWXdrWE5yUTdvc3VGdmhvaFZhc0xlMTkwU0VjX09hb0xPOXRfVlZ0dEJjTW54bUdSX3E1VF9VdTJHaGdrSVA0UkRiMVBzLURQeTlaOWt5S3M3eU1ucDVTZGNpbS14aVRURFNPUGF5cmFoOVA0Ql9nM2xnb19kOXFTVktzSGNMMGJVX1hmem9HRUNVNGxXUXYwS3BPNkgyam53UUVDdmNFdzBZNS10S3pGREU4RGh6NDNsSXFOUktfWTRoaFVzNGdmd28xOA?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T12:33:47+00:00",
+   "firm": "Barclays",
+   "action": "New coverage",
+   "rating": "Equal-weight",
+   "target": "$11",
+   "ticker": null
+  },
+  {
+   "title": "SpaceX upgraded by Erste Group",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11YkRXX3N1VGE0Um5XSm9XOWZuRklyS1h0cnZkQnc3MUFEVGY5ZGtJYmtpUFBuRHpDdmR3MDZTejl1Skp0NXBsZmVYWlVYbE5fNE44a1VrVFlValY0R3VGMVBjU2ZTaTRIenB1eXZRd1JveExiOGloNDQ4NV9Jdw?oc=5",
    "source": "Quantisnow",
    "summary": "",
    "published": "2026-12-23T12:31:21+00:00",
@@ -915,8 +927,8 @@
    "ticker": null
   },
   {
-   "title": "SpaceX upgraded by Erste Group",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11YkRXX3N1VGE0Um5XSm9XOWZuRklyS1h0cnZkQnc3MUFEVGY5ZGtJYmtpUFBuRHpDdmR3MDZTejl1Skp0NXBsZmVYWlVYbE5fNE44a1VrVFlValY0R3VGMVBjU2ZTaTRIenB1eXZRd1JveExiOGloNDQ4NV9Jdw?oc=5",
+   "title": "Broadcom upgraded by Erste Group",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOazBGdXNGTkdPWkt5VkZELVhJM3FBUXlTdmh5RGh4NXdVTy1jdkVwTVNKN25hOE80VWNfZXV1bk5RdFFVSHpxZm8zSWNieXM2akdMM2dqbFktN3BHM2hDOTZhUTV2UDRuZndMeWlqOFFlczY3dFlFYUZvdUphSXVaNQ?oc=5",
    "source": "Quantisnow",
    "summary": "",
    "published": "2026-12-23T12:31:21+00:00",
@@ -1019,18 +1031,6 @@
    "firm": null,
    "action": "Upgrade",
    "rating": "Buy",
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Erste Group downgrades eBay stock rating on restructuring and GameStop deal risk",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYlBMXzRmR05TM1g4TWVmTXExVWgta3BUWkxLZWFScG9WR3o3ejUzcHRsWXg5bzlQRmt1bWktbm9NZUw4SWFFc2tzMElNRFZRN0M5YVZLR2pMcDQ5TGhJbnZxUHRCQldBNmVkaUdCOTVmVGRPZ0wtT3BqUWFjdVQ0LUpKWGV2YVd3bnJ3a1lyQkw2YW9WaERBeTBGQm1TdzJQOXhfYmVDNkRnWkxwbExlSHoyMElTX0hxX3o2ZDRmOVczNHF5OHpqUHk5bFBBYl9YRDdMLVhHVQ?oc=5",
-   "source": "Investing",
-   "summary": "",
-   "published": "2026-12-23T11:32:29+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
    "target": null,
    "ticker": null
   },
@@ -1167,24 +1167,24 @@
    "ticker": null
   },
   {
-   "title": "Hub Group stock rating downgraded by Raymond James on accounting uncertainty",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHp4MFNDb1VBWThtYV9mWTZCMUYtOFNETF9NaEFaU1dUbXZVLW95ZnU3WHAtMmptN0t4SVNmd3pYRjZDUlZVRVlWbDFUUXBwMUlFNXExYUhkS2dQTl9OVWhJaTFlQW9VajVfa0pPMy15VnM0TnB0aGpQbVcyNlotNTNYTTRpdG9EeVcwR2dtcVdfT2FDZk03RlpDRllrUEVsTzFsWTZfQTBLMVlud2VpcFZuYnNWNktHVS1UenlaRUpTeUVqSTJ1VGFaWWlscl8tdkE?oc=5",
-   "source": "Investing",
+   "title": "Morgan Stanley downgrades Reckitt to 'equal weight', cites China concerns",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYnBiTF8xRDh4TFFtZVd1M0VqTm1rX25naWVYOGJ4SHV3UUJENkNPS293UzVWeGlNRDNwMUFUWDNId1g4U1h6ZzF6WmdqYllwRlNPOUt2bFFiQkJHN0FwWnpXM25nQ19xYk4teFlhRFlQTzRFSFduRThaZnpNc1M0ZnQ3RWtpaXZaS1VvRno2U1pabkpmV3dYb1RZWlpZN2E4dTBrVkFYZkFfVW1uN2JQa0YyX014TDBFR2ZwQzJkandhSm44TnV3Vm5NSlBNRXhRaWl6OVE2VQ?oc=5",
+   "source": "TradingView",
    "summary": "",
-   "published": "2026-12-23T09:15:46+00:00",
-   "firm": "Raymond James",
+   "published": "2026-12-23T09:38:03+00:00",
+   "firm": "Morgan Stanley",
    "action": "Downgrade",
    "rating": null,
    "target": null,
    "ticker": null
   },
   {
-   "title": "This Nebius Group Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Monday",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb1dQbVc2LVhoTC1YbWQ5QnV4Z0FkYWF6OGhSNW0wNGRRQkVxM3pUNTg2Y0Z6TnR2V0xuSXlDZ1E3SE9rMExIRUpPTWFrSWk5WXp4TW9ua3BSR0NtM0ppWE5iM1czQ1phakxvWGR5VV9ncm8wYnhOdC1uLXQxMTlwVk9rUEVwMU1sWTd3NnRpSENJODlKdml3NmE0ejhpZjdjOXB0aHhON1BJcGY1aXhoaUlkSFZaNGJ0Zzd6REM2YkwtVEZfSDcwVWI3a3hyVGlHNkZVRGhB?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
+   "title": "Hub Group stock rating downgraded by Raymond James on accounting uncertainty",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHp4MFNDb1VBWThtYV9mWTZCMUYtOFNETF9NaEFaU1dUbXZVLW95ZnU3WHAtMmptN0t4SVNmd3pYRjZDUlZVRVlWbDFUUXBwMUlFNXExYUhkS2dQTl9OVWhJaTFlQW9VajVfa0pPMy15VnM0TnB0aGpQbVcyNlotNTNYTTRpdG9EeVcwR2dtcVdfT2FDZk03RlpDRllrUEVsTzFsWTZfQTBLMVlud2VpcFZuYnNWNktHVS1UenlaRUpTeUVqSTJ1VGFaWWlscl8tdkE?oc=5",
+   "source": "Investing",
    "summary": "",
-   "published": "2026-12-23T08:16:54+00:00",
-   "firm": null,
+   "published": "2026-12-23T09:15:46+00:00",
+   "firm": "Raymond James",
    "action": "Downgrade",
    "rating": null,
    "target": null,
@@ -1429,6 +1429,18 @@
    "rating": null,
    "target": null,
    "ticker": null
+  },
+  {
+   "title": "SA analyst upgrades/downgrades: ORCL, AMD, GAP, BIIB (AMD)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYUR0VjJxRkk1LTRCQnhHU3B5Ymt2Q19xRlBIVFcyU3NibVZvN2VPVWQwSDFUR3R6WEMzU2RiMkgzcl9UMHpXVFU4Sk9udnJjbzhRbW1LZmFDcFNkdC1jbnVCZVZZdUlMU0xEVlpLdmxBWko1YnlPTXlVM1daTTdXTkhuamttOUo1OVRaNzl3?oc=5",
+   "source": "Seeking Alpha",
+   "summary": "",
+   "published": "2026-12-22T15:41:11+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "AMD"
   }
  ],
  "consensus": [
@@ -2170,7 +2182,7 @@
   }
  },
  "earnings": {
-  "fetched": "2026-12-24T00:57:28.788229+00:00",
+  "fetched": "2026-12-24T04:59:02.035728+00:00",
   "from": "2026-12-24",
   "to": "2027-01-07",
   "days": [
@@ -3352,6 +3364,13 @@
     "published": "2026-12-23T21:02:33+00:00"
    },
    {
+    "title": "Citi Reveals Its Top REIT Stocks for 2027",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ2liV002bnVBSktGUk9uVlJqNDZiOFlLRGhZQzlqU2E1a0pycnpMaHB0VV92RDJJaVkzWDlVZHZFZzVYWUJONjBvZ2VrVWR6Z0Z5bUxHUm1uR3BQN2pOdWpDdVN2blhTTE1UUnZULTlhTDhNdk13c0JMbFI2STh4RVk2Tm9HRF9samxjZUlNZUh2NE1M?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-23T20:57:34+00:00"
+   },
+   {
     "title": "Why Is Aurora Innovation (NASDAQ:AUR) Penny Stock Trading Down 4% Today? A Truck Ramp Delay Meets a Heavy Cash Burn",
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaHNwcTBuemlwbGJlTHNFcXB6YWZSVXBJRVgxYWVweTUtdmI3VWY0eFAwSW9QT0UzU1hFaTRuSDU3NlJqOXZMcExZT0dUN1pMeUl2NFlXZFFsTlhpdGFnbndyTjZYT3ZraG0wWkJ0UG0xMVlURzQwRGt0REh0WUlUaEk1ZlRGZHYyMm1kTXdYNEpDbTZZLWQ0WmdrZXNnMm5MZ1U3QWMtbTU4YVdZWFFDcDVQTk5Nd05oRnZpc2ZPWWllWDlMcWNBS1pJT1dzb0JQSm03cGJrUkFkOXlFQTM4?oc=5",
     "source": "kalkine",
@@ -3450,6 +3469,13 @@
     "published": "2026-12-23T15:14:58+00:00"
    },
    {
+    "title": "Penny Stock Cellectar Jumps on One Patient’s ‘Complete Response’—but Real Test Is Repeatability",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZXNPQVU5MXFYdWlQdTJJREhhVmN1M0xqVWhhbkFBTjlmazVIOXN4T3A3ZG9tUHE4TlpFVUVlQzB1Skh4cXF2YnhOLU9EanUtblhzV0xCa0Y5emRjVnJ5UWRlOE9tS1BnVUd3TUdmRXZwUGV5cEVxbnhIVGY1UVE0aEJ0Ul9Kb1ZHeVVjNVlRQm5yd3Q0QjBWZzRXWXJUdnM3c1JxQWZHMW5aRjZmTTR4c25uR055MHFZQ2cyRmw0TWhNYkVsWDdBdkRCdUwzR3BjLWJOQnRYTkM3eUV2bndzY0VJTQ?oc=5",
+    "source": "NewsBreak: Local News & Alerts",
+    "summary": "",
+    "published": "2026-12-23T13:47:59+00:00"
+   },
+   {
     "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkw1cDE1SmR2Z0dCNTNnX3VsQkh3ZHNyTVprN1dranJscmw0RHJfNXI1WktpZWJGMkhkOHZHaXljOUJrWVc2aFRpTmdYTjg2OVljVmtyN01EWU1zS0g4aEtuaUlvcU5DVXlybkxEemx1UWpqZVNfTGNRRjV3SFdRQzlXdEZGcDIyU29iNUMwUWdvN3hGNWYwVEc4Y2xKSXVNMHc?oc=5",
     "source": "Yahoo Finance",
@@ -3497,13 +3523,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-23T03:43:00+00:00"
-   },
-   {
-    "title": "5 Stocks I'm Most Excited to Own in 2027",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTzFjcFdlYzhLWUJTVzMydkFzN3I1amdsSi13UnhfOEdiY2xRaUJBd2dfM1UtSWZTY2t2Z2xSRFFKMnRQbllVeUVJbERpNzcyYnc3bEZkX1hmTzdGNWNQRGk5Y0N1TEprUFhsQUNfd2swQ1kzRVZ4RFFHS19jZmdVR21RbVg3ZC13aWRfV0lUR1o2WlU?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-23T02:50:00+00:00"
    },
    {
     "title": "10 Best NYSE Penny Stocks to Buy According to Hedge Funds",
@@ -3581,13 +3600,6 @@
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-22T13:30:04+00:00"
-   },
-   {
-    "title": "Top Wide-Moat Stocks to Invest in for Sustainable Growth",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaXhGeHJBZXhhOVZrNlJLR0lJbHg2TzRGS21aczNsNk5adjB3amR2YW1NcmU0aXdEbFAwajA3T3I2WU9BbUc1UEk0NTBzV0k0NUFIMWx1WEVtcjFHQm5yYndvWFU2bXhXTExDX1c4ZERCdjJYVDBKNERCYjN4Z2NPbE10Wmk5Q3VNNkdVdjVOaHpEMXhKZ0xJ?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-22T13:04:00+00:00"
    }
   ],
   "stocks": [
