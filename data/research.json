@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:37:26.412833+00:00",
+ "updated": "2026-12-24T23:43:25.304359+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -567,6 +567,18 @@
    "ticker": "EVER"
   },
   {
+   "title": "Regeneron Pharmaceuticals (NASDAQ:REGN) Upgraded at Weiss Ratings",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQTJpeGpBSFJXcWpyUFRseHlKSG5HTDhzZ0ZyUlowVGw5MFp2ZzVzdG9IYUFYR0hrUGkyUWQyNy0tclVCazN6WHIzMXZaRTZrRlY3Rm9hYXpRUUlBNERabEdBcW9IWW5VV1ZJdmNZcFVPMjZmQzVEYXpJNHhsQUQ5YVVHdUM0d0E5SGVWWHJtRTNhSm11MTNET1k1eVZTMTBTemVMYWhrd2lEZWZjY3hfMkJVOUVjSzBFajBGQ2kxUnJzaUU?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-24T11:08:00+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "REGN"
+  },
+  {
    "title": "Golar LNG (NASDAQ:GLNG) Downgraded by Weiss Ratings to Hold (C+)",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYWpHVFktUWZiTGtiR1pHZVY2dzRkeEtxckZQTlBXTjJkYU5tM2lLdV8yTkh0TE9xbDNpOWxFWWdYcTJubFJpVVgzN1JIYTRsNkdoc0M4VFVYaE93WGpEVmZZS3k3U1hGZjRRaGt1VU5vOHQ5a2VkWFdNM184ejZlRzdoRTFBUUI3RzNpdWZqcU10WFk4bXJiOE82MDRwZkc0M3gyU3FweUE5LVF0R21FZ1pwbFBkd0tSOXVUT2VR?oc=5",
    "source": "MarketBeat",
@@ -672,6 +684,18 @@
    "action": "Upgrade",
    "rating": "Overweight",
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "KBW Cuts Circle Price Target to $50 From $90, Keeps Rating",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13UExCbnloeE85TzlVLS1oMk0zazVVRzRzVkw4ZlY3T1JER0tiRFVJbkh2SkVGRHhjYjUzMnNQMER6NnlGT0dDMU93SWdJSTdjSWFWbk5LaUd1Zw?oc=5",
+   "source": "TOKENPOST",
+   "summary": "",
+   "published": "2026-12-24T08:42:33+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": null,
+   "target": "$50",
    "ticker": null
   },
   {
@@ -1417,30 +1441,6 @@
    "rating": null,
    "target": null,
    "ticker": null
-  },
-  {
-   "title": "Broadcom upgraded by Erste Group",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOazBGdXNGTkdPWkt5VkZELVhJM3FBUXlTdmh5RGh4NXdVTy1jdkVwTVNKN25hOE80VWNfZXV1bk5RdFFVSHpxZm8zSWNieXM2akdMM2dqbFktN3BHM2hDOTZhUTV2UDRuZndMeWlqOFFlczY3dFlFYUZvdUphSXVaNQ?oc=5",
-   "source": "Quantisnow",
-   "summary": "",
-   "published": "2026-12-23T12:31:21+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Innovative Aerosystems shares downgraded by Freedom Broker to Hold after rally",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaFBqT1c1cWRyVEFab0pfQ21kMFNvSVR6bjdOS1pBZ0FTNEpNRUcxTU5UaTVOdXFlM2tkTUQyUGU4bUVCRDNkX0F4LThId0laZzlRQTNiSDZWVVJYQktSUGFRTVFCMFlvVDJJdEVaclJJOVFhSXZaUnF3RVFrYTJEVWppUUhuUTlLU2MyRC13X0lWYXBTbVFKNlBkbnVZZlhyWXg2dkVfNVpOQjhaNWFiN29KeUs2WWxvUkVKQVlnRkNaa1BtMWYzYVB2NGJnTmdQM19HTA?oc=5",
-   "source": "Investing",
-   "summary": "",
-   "published": "2026-12-23T12:18:35+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Hold",
-   "target": null,
-   "ticker": null
   }
  ],
  "consensus": [
@@ -1721,7 +1721,7 @@
    },
    {
     "symbol": "NVDA",
-    "name": "NVIDIA Corporation",
+    "name": "Nvidia Corp",
     "price": 141.83,
     "today": 0.7244,
     "high52": 243.37,
@@ -1933,7 +1933,7 @@
     "yearToDatePriceReturnDaily": 25.8037
    },
    "name": "Apple Inc.",
-   "name_fetched": "2026-12-17T23:40:03.691389+00:00"
+   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
   },
   "MSFT": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -1952,7 +1952,7 @@
     "yearToDatePriceReturnDaily": -5.1094
    },
    "name": "Microsoft Corporation",
-   "name_fetched": "2026-12-17T23:40:03.691389+00:00"
+   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
   },
   "NVDA": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -1970,8 +1970,8 @@
     "monthToDatePriceReturnDaily": -11.5503,
     "yearToDatePriceReturnDaily": -27.6515
    },
-   "name": "NVIDIA Corporation",
-   "name_fetched": "2026-12-17T23:40:03.691389+00:00"
+   "name": "Nvidia Corp",
+   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
   },
   "AMZN": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -1990,7 +1990,7 @@
     "yearToDatePriceReturnDaily": 18.2003
    },
    "name": "Amazon.com Inc",
-   "name_fetched": "2026-12-17T23:40:03.691389+00:00"
+   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
   },
   "GOOGL": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -2009,7 +2009,7 @@
     "yearToDatePriceReturnDaily": -7.3738
    },
    "name": "Alphabet Inc.",
-   "name_fetched": "2026-12-17T23:40:03.691389+00:00"
+   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
   },
   "META": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -2028,7 +2028,7 @@
     "yearToDatePriceReturnDaily": 10.9
    },
    "name": "Meta Platforms, Inc.",
-   "name_fetched": "2026-12-17T23:40:03.691389+00:00"
+   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
   },
   "TSLA": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -2047,7 +2047,7 @@
     "yearToDatePriceReturnDaily": -12.7991
    },
    "name": "Tesla Inc",
-   "name_fetched": "2026-12-17T23:40:03.691389+00:00"
+   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
   },
   "AVGO": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -2066,7 +2066,7 @@
     "yearToDatePriceReturnDaily": 12.3779
    },
    "name": "Broadcom Inc",
-   "name_fetched": "2026-12-17T23:40:03.691389+00:00"
+   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
   },
   "AMD": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -2085,7 +2085,7 @@
     "yearToDatePriceReturnDaily": 135.777
    },
    "name": "Advanced Micro Devices, Inc.",
-   "name_fetched": "2026-12-17T23:40:03.691389+00:00"
+   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
   },
   "JPM": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -2104,7 +2104,7 @@
     "yearToDatePriceReturnDaily": -4.5683
    },
    "name": "JPMorgan Chase & Co.",
-   "name_fetched": "2026-12-17T23:40:03.691389+00:00"
+   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
   },
   "NFLX": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -2123,7 +2123,7 @@
     "yearToDatePriceReturnDaily": -32.5939
    },
    "name": "Netflix, Inc.",
-   "name_fetched": "2026-12-17T23:40:03.691389+00:00"
+   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
   },
   "PLTR": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -2142,7 +2142,7 @@
     "yearToDatePriceReturnDaily": 15.7525
    },
    "name": "Palantir Technologies Inc.",
-   "name_fetched": "2026-12-17T23:40:03.691389+00:00"
+   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
   },
   "SPY": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -2160,7 +2160,7 @@
     "yearToDatePriceReturnDaily": 6.86
    },
    "name": null,
-   "name_fetched": "2026-12-17T23:40:03.691389+00:00"
+   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
   },
   "QQQ": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -2178,7 +2178,7 @@
     "yearToDatePriceReturnDaily": 8.9336
    },
    "name": null,
-   "name_fetched": "2026-12-17T23:40:03.691389+00:00"
+   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
   }
  },
  "earnings": {
@@ -3448,6 +3448,13 @@
     "published": "2026-12-24T19:33:00+00:00"
    },
    {
+    "title": "CoreCivic (NYSE:CXW) Stock Falls 4% With $14.49 Third-Quarter Earnings Per Share in Focus",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUWRpbFVrWk1tbEQ4M0FhbFh0SXNPQWRneUZUX3lRNDZRaC1DZERnd1ZTVW9BUzJDWmU2UlFtQXRnRnFkRzUyUmh4TlN3S2w0M3BPdmlBTW11VzExcEFQYXdZSkktWllFWmV4bU44b3AyU2d3MEhKd3Z0WUp4QUZ5NWJERjdJa2F5UmR3ZXFjZDhxUXh3aXlvSGFMMm9kTUttSlBCNWozTng2RmlXM21pWGdGcWd4dC1PVEZCYg?oc=5",
+    "source": "kalkine",
+    "summary": "",
+    "published": "2026-12-24T19:33:00+00:00"
+   },
+   {
     "title": "UBS Names 5 Top Pharma and Biotech Stocks for 2027",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbEdub2tGWGlDb01JbGZFZXNSYVZ1WFJHX2ZKSGZOREE2ZVhGYk9Majl4QWlRZXJQd005OVZFLUFnWXB5eHJYS0VYNXlab3p6RjgtWjloekp4Q1VuQUlXVjFldHUtTDlTR0ozWGFpZVNwdGZqOGZHMEpXeUdyTHg5NEZLSlNaN3h6M0pZ?oc=5",
     "source": "Yahoo Finance",
@@ -3593,13 +3600,6 @@
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-23T20:35:00+00:00"
-   },
-   {
-    "title": "5 Next Generation Stocks to Buy According to Hedge Funds",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPak1fYVppckw0SlVYVHowZ09KZjRlZWhSckVENU03eFR3WU5NcTRROWNPTXFmclN3S1JHVTdBc1ZweWtkT3JMdmd2UXZwMTB1eWtUNFE0Y0RPZVViazdHSnA2dmpSMUFRZ2RYNGdVNjhVM0RJU2duYjJSVTFJWEw5VTFNU0M4SzJQdTF5SXkyTjFCVlVDU3QyOA?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-23T20:15:50+00:00"
    }
   ],
   "stocks": [
