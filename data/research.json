@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:21:56.819235+00:00",
+ "updated": "2026-12-24T18:27:31.236233+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -315,24 +315,24 @@
    "ticker": null
   },
   {
-   "title": "Freedom Broker initiated coverage on Visteon with a new price target",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV3p5WDAxdTRqZGduZW13Vy1yeDhMM1dGN2hlamhfNWhVY29hMi1neDhraUxxYkxEQU01eDh4ZlJucTdQM0d3OTdYOGVIcnBLSl9IaHFSNjJWenRZOGxfSjhxVGlUY0FCSmxySGItM3FyOE5GUlByM1R0dllfekhVM0pIT1hRdnVjTHRNZWdVcGZ5a2RzZjZwa0p2Uk81S3pzd1E?oc=5",
-   "source": "Quantisnow",
-   "summary": "",
-   "published": "2026-12-24T12:24:15+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Raymond James initiated coverage on Independence Realty Trust with a new price target",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcmN0VTM2VVBXZFVnSGtLdmU1WUFjeGxHMjN5ZC1zSkg4b3lzVTA0NUVRX245cm1iV1RoYVIwMHpod1pXLWl6emJrSTFjU2hqaVpfbnJSa2NJdHJWdFZjbWE3U3hXdDNaWlJjQ05RQUpvVEJ3c2VDWlBibWpYMjZ5LXRZekVTcFY5Nk1mZEEzVlQ0cW80c2pHSGxROTlVcTF4S29sY0Y4OVM3WDA2T2VJXw?oc=5",
    "source": "Quantisnow",
    "summary": "",
    "published": "2026-12-24T12:24:01+00:00",
    "firm": "Raymond James",
+   "action": "New coverage",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Freedom Broker initiated coverage on Visteon with a new price target",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWWJSZ0VaLXZmRk9JeUU1UGhnbHR5OFdfYjZWWmY2QmJRODhVbmtZeGtEcDRIQlVNRDhOMnlCbDU3NzZiMjUxcExHaV90Slk1aXhKMEpvYnJaOGpjZkpqY19kU0U4NmFGZ1BNeVRQR2ZaX0U1U1Y3cE5DblV5UzNLS25kMXVLeWhTRTEwU0xJZ1F4Z2Z1VG42RGlkY25WdEwxVDhpVU5MYw?oc=5",
+   "source": "Quantisnow",
+   "summary": "",
+   "published": "2026-12-24T12:24:01+00:00",
+   "firm": null,
    "action": "New coverage",
    "rating": null,
    "target": null,
@@ -399,6 +399,18 @@
    "ticker": "FLS"
   },
   {
+   "title": "XPENG (NYSE:XPEV) Upgraded to \"Sell (D-)\" at Weiss Ratings",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWjlNbkVLQ2p6empEdk1xQ0VDb2hIY0g0QzF3QWdIQ3hseWZ5ODdDZkE3cmNXR3pIQ2ZJNEJabUloNUQ2NWtPSkFvcTR6OW5XSElZMmVheGQ4RFZjQUt3d01oNGFYQU14Wm5hMmVVUDVQT1VYMnF2LXZjQXBMbWt0a0NUUXpPSUF3Smg2eE11VzBVQks4SzdJakl2cWk1QzdmYWFOd3luZmZPNHpKU3VIR3hmWQ?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-24T11:18:03+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "XPEV"
+  },
+  {
    "title": "JPMorgan Chase & Co. (NYSE:JPM) Downgraded by Weiss Ratings to \"Buy (B)\"",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmNCUDdCREtNb2pvRjBiTnBEeVNFb09VTkprWF9OakRRSlhnbTA5T2FmeW1sRlByd2hNVzdBQzIxNkNrd0xoX2VvV2duUXlGX1dfTGpubzJFZFZqVVZka0NwSUR1VUdfWm1sX1dCdTZhbGZSbTVjTTlDN1d0YjEyRExwVDBadWlzWDhLbU9oODgtWDFjeUIxZzIwQ0RMVFlfdDBMdWxmdTU0ZWJHT0xLOWNpelBYTVEyRU5qaUxuSDZEUTA?oc=5",
    "source": "MarketBeat",
@@ -457,18 +469,6 @@
    "rating": null,
    "target": null,
    "ticker": "EVER"
-  },
-  {
-   "title": "Golar LNG (NASDAQ:GLNG) Downgraded by Weiss Ratings to Hold (C+)",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYWpHVFktUWZiTGtiR1pHZVY2dzRkeEtxckZQTlBXTjJkYU5tM2lLdV8yTkh0TE9xbDNpOWxFWWdYcTJubFJpVVgzN1JIYTRsNkdoc0M4VFVYaE93WGpEVmZZS3k3U1hGZjRRaGt1VU5vOHQ5a2VkWFdNM184ejZlRzdoRTFBUUI3RzNpdWZqcU10WFk4bXJiOE82MDRwZkc0M3gyU3FweUE5LVF0R21FZ1pwbFBkd0tSOXVUT2VR?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-24T11:08:00+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Hold",
-   "target": null,
-   "ticker": "GLNG"
   },
   {
    "title": "JPMorgan Upgrades Tesla 2027 Delivery and Earnings Forecasts Amid Delivery Recovery",
@@ -564,6 +564,18 @@
    "action": "Upgrade",
    "rating": "Overweight",
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "KBW Cuts Circle Price Target to $50 From $90, Keeps Rating",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13UExCbnloeE85TzlVLS1oMk0zazVVRzRzVkw4ZlY3T1JER0tiRFVJbkh2SkVGRHhjYjUzMnNQMER6NnlGT0dDMU93SWdJSTdjSWFWbk5LaUd1Zw?oc=5",
+   "source": "TOKENPOST",
+   "summary": "",
+   "published": "2026-12-24T08:42:33+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": null,
+   "target": "$50",
    "ticker": null
   },
   {
@@ -795,18 +807,6 @@
    "ticker": null
   },
   {
-   "title": "Goldman Sachs lowers Par Pacific price target to $71, maintains neutral",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQTR2SGJXSi14UTI4ZjhWbGJJU2cxay1HOVYwTTF2VjZUOTkxME8yQjRnYnVNZlBya1lNY2pPTHpWRnhZN2VPemZ1Z2o1Um5ka1dDSUM3UW5sZjhDLWl6cW5XRjJyYmhCR29Va29YOHVkNkdCdmJsZjNhUTZ5RnZkQ3ZCNmNlenNMSUVCRF95clVJV00waGJ0WkxoX0RBT1V5ZUJ0SFhxNlluZEJTcTQ2V3NwN2RuNEg1UnVmUnFXenM?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-24T00:45:42+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$71",
-   "ticker": null
-  },
-  {
    "title": "BNK sees earnings potential at Hansol Holdings, cuts price target",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNkNuclBwb0MyYUxBZlFFbVJhTUxaZ3I3NVNqZ1lsMlVSek5odzMtMEthMXl4MFVPNEppRUJPXzNUZFJDeHdlQUh2cE9KYUoyWnY1UGc0S1NBeVFUUU9iQVcxVmZOY0dTcDhGM3BfWlhNTURmR1A3cHZIaDlvY1plbNIBlAFBVV95cUxNYS1wVzQ3Zm5sMTg4OTVsa09yd2lYRFBrcUV6b1VObGwtMXcyQnZGOVRaUURqb1o0UGw5SC16elFOWjNYODNWU2JmSlkxUUhUQjhaaDJtUEdSNy05bnVGYUk4dXhsc3FFQk1KYXVBV3lqZTE2MUdWN1lCZ3lNRXRUWkxYSEpIZE9POEl4cF9GRjBxNDJx?oc=5",
    "source": "Chosunbiz",
@@ -816,18 +816,6 @@
    "action": "Target cut",
    "rating": null,
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Barclays raises Fidelity National Financial price target to $49",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcG1BckRzZWVRUG1zZnRqcnc2Q0F3aTc1cVlubnpsTzlTMk1vVEYyTmE2U1pOQzB0UXYwMXhfLWRGU3FJZ1VaUE1RNXFiNGRGVnNIdVdtbExkX1NXS2V0WnZCQWdHV3NYaXM4UHpyWTZPQzFyZzRsUl9aWk15cWRrVzJWZ1ZRM0I3UVRiWWhIWDg5a0hMZl8wNHl6LUs0V1lBNS1XdFMxTWNQeV9BVDJKME1keTJ4bFE?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-23T21:33:10+00:00",
-   "firm": "Barclays",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$49",
    "ticker": null
   },
   {
@@ -948,18 +936,6 @@
    "action": "Target cut",
    "rating": "Strong Buy",
    "target": "$360",
-   "ticker": null
-  },
-  {
-   "title": "Maxim Group maintains Citius Oncology at Buy, lowers price target to $2 from $4",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcjRMTVBTaDR0UFNGYVRtYzA5VEFvRURvQkZvcGNfWFljYWxmSjJMcmpVS2Q0SmVQWUFMOVJsYk5rRDNuMHNrOGUwdGhYNEw5Q1ZBZlNGQ1JUSVp3bUhRTUdiQW5nVnAzMjZaM2RjYXhxSVV6VkdGZ1hQMDNybDUyOVFubkloTTEzNzJHVFE4czZTbVNUOTRIc1YxY2dVXzhCQzY3STZYMENUcnA4X3F6VFdmZnMzcWJ6UDZTc295S3dheE5kQVdyWW9BeWUtVHZ5ZGllZw?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T18:23:06+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": "Buy",
-   "target": "$2",
    "ticker": null
   },
   {
@@ -1383,8 +1359,8 @@
    "ticker": null
   },
   {
-   "title": "Broadcom upgraded by Erste Group",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOazBGdXNGTkdPWkt5VkZELVhJM3FBUXlTdmh5RGh4NXdVTy1jdkVwTVNKN25hOE80VWNfZXV1bk5RdFFVSHpxZm8zSWNieXM2akdMM2dqbFktN3BHM2hDOTZhUTV2UDRuZndMeWlqOFFlczY3dFlFYUZvdUphSXVaNQ?oc=5",
+   "title": "SpaceX upgraded by Erste Group",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11YkRXX3N1VGE0Um5XSm9XOWZuRklyS1h0cnZkQnc3MUFEVGY5ZGtJYmtpUFBuRHpDdmR3MDZTejl1Skp0NXBsZmVYWlVYbE5fNE44a1VrVFlValY0R3VGMVBjU2ZTaTRIenB1eXZRd1JveExiOGloNDQ4NV9Jdw?oc=5",
    "source": "Quantisnow",
    "summary": "",
    "published": "2026-12-23T12:31:21+00:00",
@@ -1395,8 +1371,8 @@
    "ticker": null
   },
   {
-   "title": "SpaceX upgraded by Erste Group",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11YkRXX3N1VGE0Um5XSm9XOWZuRklyS1h0cnZkQnc3MUFEVGY5ZGtJYmtpUFBuRHpDdmR3MDZTejl1Skp0NXBsZmVYWlVYbE5fNE44a1VrVFlValY0R3VGMVBjU2ZTaTRIenB1eXZRd1JveExiOGloNDQ4NV9Jdw?oc=5",
+   "title": "Broadcom upgraded by Erste Group",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOazBGdXNGTkdPWkt5VkZELVhJM3FBUXlTdmh5RGh4NXdVTy1jdkVwTVNKN25hOE80VWNfZXV1bk5RdFFVSHpxZm8zSWNieXM2akdMM2dqbFktN3BHM2hDOTZhUTV2UDRuZndMeWlqOFFlczY3dFlFYUZvdUphSXVaNQ?oc=5",
    "source": "Quantisnow",
    "summary": "",
    "published": "2026-12-23T12:31:21+00:00",
@@ -1419,18 +1395,6 @@
    "ticker": null
   },
   {
-   "title": "Stonex Financial Upgrades First Hawaiian (NASDAQ:FHB) to Strong-Buy",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS3NINFRIczlGWWVCUTdKMjd3QlltSnZTTFJvVnVPc2o3LVJWaFphQ1lCN0pKSkhBeGxYdEQ5ZVk3UmVDMlNGX3VKMWMyS19ubUhER3dUZGlvcUFzTHJCeEU4VVo0d3NCNTc1SEE1Z1RlZFRaRHQ1RF9TT2piRk1jTnY5bHZ4b3oyQzFXWmRDM3NfLU9kc1ZOTHJ6MFBaUDdEUGNaYURhaUZHa3pVelNoQnhwaUN5bW1ic3BsTWUtMmhlT3NialE?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-23T12:03:29+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "FHB"
-  },
-  {
    "title": "Sonoco Products (NYSE:SON) Upgraded to \"Hold\" at Zacks Research",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0FaYkhrcG1RZ1lzcTB1UmtfdEZhbW96WnFKUTdNdXJ4aHkySWlDQXM2SG82eE5EalZOMTBiMzFiQkV1WVFQNUMtS1BPVXVPUEpJLVpNWVVFbEljWTBHX2xGV3l2ZEIzc1BTV2NmZnRNbWhaZXFSU0hsOHJweXpVOTdzQ0QwRTNXc09TX1dPZUJNODA3aHFOeVA3R2Y3QjQ2QlJrT3ZmX3kyeHdndzVLTTBwR3JUWkswTkpYY3RR?oc=5",
    "source": "MarketBeat",
@@ -1441,6 +1405,42 @@
    "rating": null,
    "target": null,
    "ticker": "SON"
+  },
+  {
+   "title": "Pembina Pipeline (NYSE:PBA) Downgraded by ATB Cormark Capital Markets to Hold",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUlEwaDZ5cDhJaFhpTUpNYlVFNUFiZy13ZTNMZXFfSjFxak5sdXNiV2hBRUNnTWxwWWlZbnVYeHZEVXQzdlQ2Q283bnlSaVBTaTdqYVdvQWpsc1ZabHV5aEJ3dkt3ZkZaLW9Ic0VYSndDQnE2ZThiNXpoQXFIbVVyM3pER0NRRjVQLVVuMVczX2lBcW1QeWpFR282aXdjbGlrcnVxM0g5Sy01UHRQcm9fbmM0X1VUZEJ0b3FKbmdPdzU0ZDBiaEZpLVBlTEF2U0hRU1hz?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-23T12:03:28+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Hold",
+   "target": null,
+   "ticker": "PBA"
+  },
+  {
+   "title": "Morgan Stanley downgrades Reckitt after profit warning",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM1VTdlRvN0lReDItTHpKcHJzYUk2ZkZhZUVFQmpvYnlsdlc4R2R4cE5hRE9FVmdPNFhRSDh0aHhSMUN3dW52Nm1nck1sM3hlQWNycXE2d1Q4RlRrTnh6N1lLSEJXU1hKWnBwQTRyN2hzUGlkWkdPVkh0anpZUTlwQ3BjNnpoVjFMTUwwWThfNk5oT2RDMlVPbHBKeldvaEN2YUhzdlJha2dsMzlESWVyeQ?oc=5",
+   "source": "Investing",
+   "summary": "",
+   "published": "2026-12-23T12:01:42+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Wednesday’s analyst upgrades and downgrades",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOEpBSlA0NTVsMHJpNHdaM3I1SlN6WXFxQXVkWlpNSUNIVU1HeEZNN3N2Z3ZKZ19vNjVsYlZHTm1NVUdRRkFqMWl4cXhad0JBQnNtaGNFcEJILV94UnRqZHY4eVNtd0ctXzNJS0FZVFRNTzJuSmk5YlhfVGh0SWtmdk1ia010QXFwVl93ZHFzMl92ZW1FcVIzVjBBYnZQQ1pabnNxS1hmbVlBUzdnZk9zamVWM2o5bmhmNFFUYUlkQUU?oc=5",
+   "source": "The Globe and Mail",
+   "summary": "",
+   "published": "2026-12-23T11:41:24+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
   }
  ],
  "consensus": [
@@ -1450,7 +1450,7 @@
    "change": 3.28,
    "change_pct": 0.9579,
    "prev_close": 342.43,
-   "as_of": "2026-12-24T18:22:02+00:00",
+   "as_of": "2026-12-24T18:27:33+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 12,
@@ -1470,7 +1470,7 @@
    "change": 6.46,
    "change_pct": 1.4037,
    "prev_close": 460.21,
-   "as_of": "2026-12-24T18:22:06+00:00",
+   "as_of": "2026-12-24T18:27:41+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 22,
@@ -1490,7 +1490,7 @@
    "change": 1.05,
    "change_pct": 0.7457,
    "prev_close": 140.81,
-   "as_of": "2026-12-24T18:22:06+00:00",
+   "as_of": "2026-12-24T18:27:44+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 21,
@@ -1510,7 +1510,7 @@
    "change": 1.01,
    "change_pct": 0.3696,
    "prev_close": 273.24,
-   "as_of": "2026-12-24T18:22:03+00:00",
+   "as_of": "2026-12-24T18:27:34+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 19,
@@ -1530,7 +1530,7 @@
    "change": 3.53,
    "change_pct": 1.2197,
    "prev_close": 289.42,
-   "as_of": "2026-12-24T18:22:06+00:00",
+   "as_of": "2026-12-24T18:27:34+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 20,
@@ -1550,7 +1550,7 @@
    "change": 6.71,
    "change_pct": 0.9189,
    "prev_close": 730.22,
-   "as_of": "2026-12-24T18:22:06+00:00",
+   "as_of": "2026-12-24T18:26:51+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 20,
@@ -1570,7 +1570,7 @@
    "change": -0.46,
    "change_pct": -0.1167,
    "prev_close": 394.02,
-   "as_of": "2026-12-24T18:21:50+00:00",
+   "as_of": "2026-12-24T18:27:08+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 9,
@@ -1590,7 +1590,7 @@
    "change": -1.23,
    "change_pct": -0.3078,
    "prev_close": 399.65,
-   "as_of": "2026-12-24T18:22:06+00:00",
+   "as_of": "2026-12-24T18:27:29+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 17,
@@ -1610,7 +1610,7 @@
    "change": -6.48,
    "change_pct": -1.3289,
    "prev_close": 487.62,
-   "as_of": "2026-12-24T18:22:06+00:00",
+   "as_of": "2026-12-24T18:27:45+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 17,
@@ -1650,7 +1650,7 @@
    "change": 0.86,
    "change_pct": 1.3282,
    "prev_close": 64.75,
-   "as_of": "2026-12-24T18:21:47+00:00",
+   "as_of": "2026-12-24T18:27:41+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 13,
@@ -1670,7 +1670,7 @@
    "change": 0.37,
    "change_pct": 0.178,
    "prev_close": 207.83,
-   "as_of": "2026-12-24T18:20:21+00:00",
+   "as_of": "2026-12-24T18:27:38+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 12,
@@ -3322,6 +3322,13 @@
  "penny": {
   "news": [
    {
+    "title": "Cable giant serving nearly 1M customers across 24 states delisted from NYSE as possible bankruptcy looms",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbGhGRjYzenU3RWFZYmdfOXBDNjBrLWs4UmFkTXRJS0pUMkRReDJmUExqTFVFTy05UU1QUEVmTXE0QWRvQnZka2ROWUhUMWJpZ3gtSjBRRnZ2Qi1PQ1R3SVhoWjZXTWNOMkVrM0RMYzFsaHFUQm9OcmEtZ0FJWnEyV25yUlRaOGFULVhYNEZ6UVJBODNMZ0oyV2diX0RtVjZ3Zm1KSnoySl92Vl9LdUFBdVVCN19icDBCdGNFZnNpQ3hXOTlhVmw3RA?oc=5",
+    "source": "New York Post",
+    "summary": "",
+    "published": "2026-12-24T18:20:00+00:00"
+   },
+   {
     "title": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazN3RHowSUtGbWExUGRiX3ZBMTFQNFFraU8yUmNOd3ZEQUpfdXE1Y3Q1UFk3UVZuVVBDSmdYRi03TVA1N2ktXzZMSkNXZ0ZWQS04aFBBTXluclFYUlpUaldFdGJvZUx2bW93NHozUUcyQ1lBYUdRRndYbmxWaHVFTXF3U0pBSFdJODFRQUVweEpsY05iMjBnZkV1WjRZZlJuczZJR1pMdUdGNnRBdGxjZGNzRXNIMU1NREtINA?oc=5",
     "source": "Yahoo Finance",
@@ -3364,6 +3371,20 @@
     "published": "2026-12-24T07:56:00+00:00"
    },
    {
+    "title": "Stock Market News for Dec 24, 2026",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpUS1lem1BdEllVUVXcVU2YlU2T1pnXzNkSmNuRndtRjBTSWdXdkMxaEViWmhweXRRLXNybUpRMk5jSnVUemQ0RlBMa1hYMzhvODdzVWlR?oc=5",
+    "source": "StockTitan",
+    "summary": "",
+    "published": "2026-12-24T07:43:06+00:00"
+   },
+   {
+    "title": "How Is Dazed Inc. (OTC:DAZD) Planning LazyDaze's Texas Expansion in 2027?",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLW9FZjFhMHB6cXQzY28wX0JieVBlZUxWeTlQMkpZTDRrcmI4YzJLa0dLcTZWemhqYklSWGQtUGFrX0VqUXRwZk5IR2NLb3RfbUhXeXBLU2hvY2lkdEd3Wkc1aTloNkttWDlWYTQ3NVhQdzFxdXo1RVJqQnh0ZFdZWHFSQ2tLNGdGLVFNUDlWT2Nyc1VvMDdZNFEzZHFROTdKSnRYcVh1ajdqX01Q?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-24T06:48:00+00:00"
+   },
+   {
     "title": "Zoono Group (ASX:ZNO): Shelf-Life Trials Advance After Capital Raising",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGhYemVqYTFvdEN6UDc1S2V0cENHd09hX2tEUVpsMXdzT2tKUFBpTGZtdThQMmhEekRBcmRkbnpkdkF2V0pCWVB4bGotNENlbkM0Z2t5VzBtWGVfRVFQNzctcGRyWm1Icjl5RjUyQ05fbGd1RUdvUXV0UTJJZ05vWmZoV1R3cFZCa2hhTW4zYXFmMFRxNHY2YTFRRlBueV9uZlMxWG1SRkgwb1k?oc=5",
     "source": "Kalkine",
@@ -3383,13 +3404,6 @@
     "source": "Kalkine",
     "summary": "",
     "published": "2026-12-24T06:11:00+00:00"
-   },
-   {
-    "title": "Nasdaq Composite Stock in Focus: Powell Max Brand and Nasdaq Listing Frame the Powell Max (NASDAQ:PMAX) Story",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbzNVQm9hX0ZRTnZCeTVlZFRaaUVWSV9kWUEwNjZIbjlSdkw2QWtUM2JLb090RjVrRXB3OXJlVS1ibDA2TEx3bC1GOGJndFNkczdzQVdzWkcxclJldnhjTjdiSVp2d0FLVGM0WDVYLU53LV9tTzVYcE5jRFJaY0J5Mk5XY1NhNWZBbjc5cmhGemNiZGMwYWtqbzctX3pRWklZS3gyRWMxcGpuaDZ0NGVTOGZMOXBnVVY2TjBmR3ZaaGZpcjRNUHFCWjV5Q0dtd1JSRklqVWh1M1lCZ0syM2o4?oc=5",
-    "source": "Kalkine Media",
-    "summary": "",
-    "published": "2026-12-24T05:57:00+00:00"
    },
    {
     "title": "Amplia Therapeutics (ASX:ATX): Where Are Its Narmafotinib Cancer Trials Heading?",
@@ -3464,13 +3478,6 @@
    {
     "title": "Why Is Dave (NASDAQ:DAVE) Stock Trading Higher Today While Consumer-Lending Peers Slide?",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNnpiQm1mYzJZVm9pTGtFZUwzNHNoODAxZnJsZ1BabWhmakhGbTRscXVGNHRDb3gwaXNqbDJEalBweXJqcElZM05KX1JPVE5OaGlwUDNYQVZzM21WY2ttMzFjTmotZ0FISThoalF6Zm1udTh3UkdyWHJoSk5wVmtWR0pCRzAyVVdfdHd6MDExa2FwbGRQcGFDSFM2M2w1cE5uYkZiM3JCNnhPbWpsT19PUGpqUzV6SzNQOWVV?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-23T20:35:00+00:00"
-   },
-   {
-    "title": "AT&T (NYSE:T) Stock Edges Higher Today as Fiber Momentum and a Record Margin Keep Carrier Shares Firm",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbWNqbFBvSnJQZkE1NW5nS0JGcTZEUmJZSmM5bXdBMGNOS3lDRzY5MEpxS2wxcExsWWhWSnA1bTBlQ0Ryb2lZMVNQREVvUkdSRTdia1U0d2JIX3lJYkgzSURoZHVBTlNvS0hyZFFLaDRUTFNzcjd3MlRwWlBUU21zX0p1bU1HdGF0MG9SUXJGODF6ZzZTVzE2cEFFOEhIWkhtM0tjYm9pOGQ0Tldfb3pjclRsVzZNNy0tS0EwYk1wT3lmLUtDV1puOE1mVlRIdw?oc=5",
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-23T20:35:00+00:00"
@@ -3567,13 +3574,6 @@
     "published": "2026-12-23T14:51:02+00:00"
    },
    {
-    "title": "Penny Stock Cellectar Jumps on One Patient’s ‘Complete Response’—but Real Test Is Repeatability",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZXNPQVU5MXFYdWlQdTJJREhhVmN1M0xqVWhhbkFBTjlmazVIOXN4T3A3ZG9tUHE4TlpFVUVlQzB1Skh4cXF2YnhOLU9EanUtblhzV0xCa0Y5emRjVnJ5UWRlOE9tS1BnVUd3TUdmRXZwUGV5cEVxbnhIVGY1UVE0aEJ0Ul9Kb1ZHeVVjNVlRQm5yd3Q0QjBWZzRXWXJUdnM3c1JxQWZHMW5aRjZmTTR4c25uR055MHFZQ2cyRmw0TWhNYkVsWDdBdkRCdUwzR3BjLWJOQnRYTkM3eUV2bndzY0VJTQ?oc=5",
-    "source": "NewsBreak: Local News & Alerts",
-    "summary": "",
-    "published": "2026-12-23T13:47:59+00:00"
-   },
-   {
     "title": "AI chip stocks shed up to half their value since October, study shows",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWUd1T3dtMU1Za3BNTGJNMWt2TW12LVNTcHc0UnM0SDg3T2g4QXVRRm9kV3laMlViWjM1UndYSjYyeTdBbkFGOHdKeHhRdV9YdzY3cGJ0UXpmQlhubl9YNlRRaDdsbXk1bTZPUVM1OTFKdEtmekpYbjRJYlVZZFMzOVR2TDk0RnFUN1NYY05XeUdkWU0?oc=5",
     "source": "Yahoo Finance",
@@ -3640,31 +3640,12 @@
     "watch": false
    },
    {
-    "symbol": "PMAX",
-    "price": 0.8219,
-    "change": 0.0262,
-    "change_pct": 3.2927,
-    "prev_close": 0.7957,
-    "as_of": "2026-12-24T18:22:11+00:00",
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "Nasdaq Composite Stock in Focus: Powell Max Brand and Nasdaq Listing Frame the Powell Max (NASDAQ:PMAX) Story",
-       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbzNVQm9hX0ZRTnZCeTVlZFRaaUVWSV9kWUEwNjZIbjlSdkw2QWtUM2JLb090RjVrRXB3OXJlVS1ibDA2TEx3bC1GOGJndFNkczdzQVdzWkcxclJldnhjTjdiSVp2d0FLVGM0WDVYLU53LV9tTzVYcE5jRFJaY0J5Mk5XY1NhNWZBbjc5cmhGemNiZGMwYWtqbzctX3pRWklZS3gyRWMxcGpuaDZ0NGVTOGZMOXBnVVY2TjBmR3ZaaGZpcjRNUHFCWjV5Q0dtd1JSRklqVWh1M1lCZ0syM2o4?oc=5",
-       "source": "Kalkine Media"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
     "symbol": "XXI",
     "price": 4.48,
     "change": 0.15,
     "change_pct": 3.4642,
     "prev_close": 4.33,
-    "as_of": "2026-12-24T18:21:49+00:00",
+    "as_of": "2026-12-24T18:24:57+00:00",
     "consensus": {
      "period": "2026-12-01",
      "strong_buy": 0,
@@ -3726,7 +3707,7 @@
     "change": 0.02,
     "change_pct": 0.6993,
     "prev_close": 2.86,
-    "as_of": "2026-12-24T18:22:20+00:00",
+    "as_of": "2026-12-24T18:26:31+00:00",
     "consensus": {
      "period": "2026-12-01",
      "strong_buy": 2,
@@ -3819,7 +3800,7 @@
     "change": 0.09,
     "change_pct": 4.2857,
     "prev_close": 2.1,
-    "as_of": "2026-12-24T18:21:14+00:00",
+    "as_of": "2026-12-24T18:27:34+00:00",
     "consensus": {
      "period": "2026-12-01",
      "strong_buy": 3,
@@ -3881,7 +3862,7 @@
     "change": -0.11,
     "change_pct": -3.1429,
     "prev_close": 3.5,
-    "as_of": "2026-12-24T18:22:47+00:00",
+    "as_of": "2026-12-24T18:25:04+00:00",
     "consensus": {
      "period": "2026-12-01",
      "strong_buy": 2,
@@ -3912,7 +3893,7 @@
     "change": 0.08,
     "change_pct": 2.7778,
     "prev_close": 2.88,
-    "as_of": "2026-12-24T18:22:53+00:00",
+    "as_of": "2026-12-24T18:28:10+00:00",
     "consensus": {
      "period": "2026-12-01",
      "strong_buy": 2,
