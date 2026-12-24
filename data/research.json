@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:57:28.788229+00:00",
+ "updated": "2026-12-24T01:08:53.719987+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -240,18 +240,6 @@
    "action": "Target cut",
    "rating": "Buy",
    "target": "$5",
-   "ticker": null
-  },
-  {
-   "title": "Maxim Group maintains MetaVia at Buy, lowers price target to $4 from $8",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQkRKU0U2bGVxSUZEY2IxanFqd1JNd0NXVENrbXN0WGprU25hQVNFRXlPdUt4Z0NCd2JQSGR4b3JlN29vZklETXU3N0haVmZTR3dMZ3REb0czcThkeGpVVDBQNExwX0tmOHplNmVxTzBkN2hhODN2OVFlSHF4N1JXcEhsZkJwcFBJdFJBSG9XTnJtRk9hMnRrOXZENXNWRFpuU1VKVjlRUXRkdzBUMWcxblNnMXA2UFJKeHBuS05kbWVzd3Atbi13bWNn?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T16:42:03+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": "Buy",
-   "target": "$4",
    "ticker": null
   },
   {
@@ -528,6 +516,18 @@
    "action": "Downgrade",
    "rating": "Sell",
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Wells Fargo maintains Equifax at Overweight, lowers price target to $195 from $200",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWDF0UTN2cnU0elBNdmJKN19Od3JQeF94UUptNEFwR2NYbnM5cEZ0ZVZZVk9TZnVGd1RESjBrOUIyZG9IWEYxb1hBV2xTOWdiTGZFUXk5RUlYNHZDYmhvZjNRT0J4TkdXM2lQdHJ0c0hKLXZaV1VpY08xNU4zcFY4bUdEbGw5TXo2UTQ3UEVBejV3c25IekczamdrY1pzNzhCUDZZWFdJakt2RmJPblp1Mk82bEZLTmU1ZWlrbTBvRG5NTkV2S3lFOXVYSnJFVVBEZmthTmNHMFo?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T15:00:29+00:00",
+   "firm": "Wells Fargo",
+   "action": "Target cut",
+   "rating": "Overweight",
+   "target": "$195",
    "ticker": null
   },
   {
@@ -843,8 +843,8 @@
    "ticker": null
   },
   {
-   "title": "Broadcom upgraded by Erste Group",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOazBGdXNGTkdPWkt5VkZELVhJM3FBUXlTdmh5RGh4NXdVTy1jdkVwTVNKN25hOE80VWNfZXV1bk5RdFFVSHpxZm8zSWNieXM2akdMM2dqbFktN3BHM2hDOTZhUTV2UDRuZndMeWlqOFFlczY3dFlFYUZvdUphSXVaNQ?oc=5",
+   "title": "SpaceX upgraded by Erste Group",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11YkRXX3N1VGE0Um5XSm9XOWZuRklyS1h0cnZkQnc3MUFEVGY5ZGtJYmtpUFBuRHpDdmR3MDZTejl1Skp0NXBsZmVYWlVYbE5fNE44a1VrVFlValY0R3VGMVBjU2ZTaTRIenB1eXZRd1JveExiOGloNDQ4NV9Jdw?oc=5",
    "source": "Quantisnow",
    "summary": "",
    "published": "2026-12-23T12:31:21+00:00",
@@ -855,8 +855,8 @@
    "ticker": null
   },
   {
-   "title": "SpaceX upgraded by Erste Group",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11YkRXX3N1VGE0Um5XSm9XOWZuRklyS1h0cnZkQnc3MUFEVGY5ZGtJYmtpUFBuRHpDdmR3MDZTejl1Skp0NXBsZmVYWlVYbE5fNE44a1VrVFlValY0R3VGMVBjU2ZTaTRIenB1eXZRd1JveExiOGloNDQ4NV9Jdw?oc=5",
+   "title": "Broadcom upgraded by Erste Group",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOazBGdXNGTkdPWkt5VkZELVhJM3FBUXlTdmh5RGh4NXdVTy1jdkVwTVNKN25hOE80VWNfZXV1bk5RdFFVSHpxZm8zSWNieXM2akdMM2dqbFktN3BHM2hDOTZhUTV2UDRuZndMeWlqOFFlczY3dFlFYUZvdUphSXVaNQ?oc=5",
    "source": "Quantisnow",
    "summary": "",
    "published": "2026-12-23T12:31:21+00:00",
@@ -1071,6 +1071,18 @@
    "ticker": null
   },
   {
+   "title": "Weekly Recap: Northrop Grumman schedules 2026 results and Morgan Stanley cuts price target",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdnQ1X3ZLS3plLVVxSm1RV25Fb3lEMXVfcHNBam1faUZGYWpWeGM1UU90YnBBLWNSejNZQmpsX28wMHE4d1hXdkN0bFJIeXRtN1ppWHNvdWhQWjk2aDlkUHBmMWhpSmRJZ292M3psUzQwZ3Z0OEZaQ2dDeHUxc1JlUjhIUGZGUXdaOVZ6MHdNWGRZT3o2UTI0bzlIb0xTUUd2eGhFR2Nzc2JKVmhUWExLWW8wQUlpZktFV2dEVVZoZHVWUGZHeXF3cHFJbnZMMjlOZ2VyM25rZjRjN0lpX3RQbnZ0WDNFdw?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T10:00:00+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Target cut",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Weekly Recap: Marvell revenue rises 52% and Bank of America upgrades to Buy",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLUpVY2Y4eXVNUG1pQXJ3NzQ5b1QxN3FjVk93c2d3cW5EWjhjQkt2eVJLMVhKQTVXY0t2SGY1bHZTdkR1VlpFSXNmSTdwdEpRT08xN2lEdGY0N1VoWFdtQXlFWUlSMGdYbkxvUE5PWmN1eU9XT1VkOUxEUS1VTEl2VDZIYmFJOVp2aHk3Tmozb2s4UndIc1NscW1mbXVndnVCUjJ3NnRFWk5VWWpnSVdWX3V6VHVwTE11YTVGTFRodGxwRUljNU9fZDZKbXNpdy1P?oc=5",
    "source": "TradingView",
@@ -1167,18 +1179,6 @@
    "ticker": null
   },
   {
-   "title": "ATB Cormark Capital Markets Downgrades Pembina Pipeline(PBA.US) to Hold Rating, Raises Target Price to $55.07",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN20xMVZNQWlDQWs1djdVeWdNUkNPZENIQU5nOFRBSFhWZ2NhYWdZNXFDbWwxMjFka0huU21FbUQ5VndCUWk5eGxqaXgyRVVKOFZTUi1ER0E5TkFvdDYzbGczT2N3Q1R1S1FuMThJa2xyUWtFWnp4RzBSNGhaQVNBU3R5Q3FWVHFhTG45YU8wUk53WWVhdmdwOTN0aFZSMUNlN1lWUndPZl9xZkcwLVAtM3hqTQ?oc=5",
-   "source": "Moomoo",
-   "summary": "",
-   "published": "2026-12-23T06:37:52+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Hold",
-   "target": "$55.07",
-   "ticker": null
-  },
-  {
    "title": "Motilal Oswal initiates coverage on Poly Medicure with a Buy rating. Check bull and bear case scenarios",
    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQOXNnMWdPaldYNC1pVG5CVXpsYmIwQjl1VEtFSkQyQlJyNGVYeFdsOURrSXp4M1RLZURJNHBvQ0tJWG9zOHE4RkZHUHBEQWV3Wi1xaUM4YW1rbjZWSzVZdEdXR19QOHlEX3k1eUQxb2d4Nzlmbjh5VDNCUGRrNmFibW9LNkxYUWt0Wmx6cXh5d0puYTA5VzgzLUlpWXRUckR0bC0xZEQ2ZXU3cnVCdDZwZ2pDVDZwM1dPTU5QTmpTOUZ3aFdrMEI5cjF2OVBJTzdzYkgwUzBjaUJuZHpOQTRnQ29Qc0Izd0hZOWVsMDVJOGhvOTNOSEJ4aVQ3RDJwRWxQUzU4U2xVd9IBjAJBVV95cUxQUlpROEtkYi11S3BxbzhRWjdQTkY5OWxlMnloWjhRaGJkZkhqakZqWlhDS3hzS2Y0QzlaTTFsWFVwNm1sbTJjZGtrM1lLZlhXQThiVFMzbDdJRXBhMV9PcEtMYS1qWVVoV09OQUNWZnZYLUh5UVJWa0R3LXhNY190SXRxRHBST2plMldkcjJtdkFFVm5xT2VEMUNXWHhrVkd3ZUtQaVNqclUzQnBfVU9iY1dCRXJKSWJPTkY3dmNQNXR5R0hyaE5DaGx5MTJmcGZMdWhTb1gxb3B5VWhudGtrNEViZF9MRUtSNlNFVnFVaUV3TERYZUphY2g2dXBNcDRubTlJc1ZObGEtVXVu?oc=5",
    "source": "The Economic Times",
@@ -1199,6 +1199,18 @@
    "firm": null,
    "action": "New coverage",
    "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Raymond James Downgrades Brown & Brown(BRO.US) to Hold Rating",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGZtUklqTDRFNlhubzlETzJPWFRTUWNGVXhmRFpOYWtVVms0UFprYXVnWldZbGtVVC1vOHU0UFFkczhXRXp4WjRWRzgzR1RaOVhyVS05MG4yUThKZlZkRXM3SjRDaVkxRmdqWjZNSHpTNkQzQ3NPOFcwNmxRRDJOUmx3ZVZ1QjR3UlE3dEdDaHV4SUpRMnRycGxHWHRNQ3lrUEhB?oc=5",
+   "source": "Moomoo",
+   "summary": "",
+   "published": "2026-12-23T05:09:50+00:00",
+   "firm": "Raymond James",
+   "action": "Downgrade",
+   "rating": "Hold",
    "target": null,
    "ticker": null
   },
@@ -1426,18 +1438,6 @@
    "published": "2026-12-22T14:59:22+00:00",
    "firm": "Morgan Stanley",
    "action": "Target cut",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "IIFL Finance drops 15% in two days as JPMorgan downgrades the stock",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTE1VNlY0WkdXdnp4bHVSSXpURkVXNjB1RjdaVU1NRGhybkxTWjlqS1p2MDZNWDhOVXFKREd2dGRUQTk4N2xhWnJrWXY3X3Y5VzRnTmdobW9mcHd5QVhOSzF6YksxZ21hcmZXVGR4Y1g1YjNoX2wxN2xtQ3U2RWJZaXJxMl9kVEpDUzVpcHNWQ1JtSFFhTlZxeA?oc=5",
-   "source": "FlipItMoney",
-   "summary": "",
-   "published": "2026-12-22T14:50:17+00:00",
-   "firm": "JPMorgan",
-   "action": "Downgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -3364,13 +3364,6 @@
     "published": "2026-12-23T18:40:00+00:00"
    },
    {
-    "title": "Which cheap chip stocks are winning out",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYkljcXhKYzN3cnptTkJocGZROXlKMDZkVkRweGphV1l6cS1aalFMbTRfSGVuNzlRdlVTaXBReG05Znh1cDlYWWstMEhYU0VlWnJlZEZkVGJPOUhxaS1oc2FFZmxsbGNWbDdnWndnUWYzdC01LW1xbjRxNm85WjZidWw5YlZkc2p5aWlLM1Ntaw?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-23T18:15:22+00:00"
-   },
-   {
     "title": "Jim Cramer on 4 Stocks to Buy and 1 to Avoid After the Fed Hike",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdTZDbU5QMmFzaE1NMXc3OUJqNkdtZHRTdHdERHZxbEp5M0x4RFFDMnFEM2pkTGVla0N3ekZjczlodXRTcnBsb1dEU1EtTVpFU0FqODEzSDlxWTZFaThWa1NRMmZQV1FWX0pKaE1Db2x0c19rcFo1UWNkYzRqVGdyNkdUaHN2cnE1emllNkZpVkVBZw?oc=5",
     "source": "Yahoo Finance",
@@ -3392,13 +3385,6 @@
     "published": "2026-12-23T13:47:59+00:00"
    },
    {
-    "title": "Rare earth stocks rally on U.S. chip curbs as China retaliation fears grow",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2pBRmJ1UFRtS1A5amdIYlhJTDdaa0JHaG5ITHRkWnNuTHFQUFVYS3FnTUl2ZmZpLXVZUjRNelo5QkpWbGtUUkgyNWpHcy1ud0N4aXpfX2QtcUxQenZGZXdCUHhVZm42ekRBQkl4cEowQ2lMd3BxcWdfdnhub2paMDVsYmlMN3luZnJCZlU4ZFBBMVFEUGVz?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-23T11:27:01+00:00"
-   },
-   {
     "title": "3 Penny Stocks to Watch Today, December 23",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wYXBGdFhWQjRscG1MVktnVTlDdWpvelZrdDN2ajNYRHZ5RXRhQ0NISVZNd3pVQTdnbGp6QzIwclROc25zMEtTV0pvZXdHTXVtM3lCcEZRWkt1WmhUaWluVmlCUUdNcmdlM1N2dld3dWRtZk41dE1hQ1otOA?oc=5",
     "source": "TipRanks",
@@ -3411,13 +3397,6 @@
     "source": "Free Malaysia Today",
     "summary": "",
     "published": "2026-12-23T10:03:00+00:00"
-   },
-   {
-    "title": "Top 10 Adani Shares List To Watch Out For In December 2026",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX0Q3dWt1S3V1MkNyMU9rZlJoWU5uY053WXNyb2JTQi0yTTAxTnJiYmFOb2RYcEF5NFFYMzFjS0RSVjBWYmxfTFJHNUFOc2MybXl2cXR3dXJZbDdodUZiTUdXTmw4VGJSMDl6VHM1QXp0QUNCZmdJNldGLW5CWWRJVWNnSFk?oc=5",
-    "source": "Samco",
-    "summary": "",
-    "published": "2026-12-23T06:51:02+00:00"
    },
    {
     "title": "3 Cybersecurity Stocks To Watch As AI Threats Put Financial Security In Focus",
@@ -3469,6 +3448,13 @@
     "published": "2026-12-23T00:17:00+00:00"
    },
    {
+    "title": "META_TITLE_QUOTE",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zaktoTG5FRnlHVGZqN3I5R0p6M3B1ZVdiUXdGbW83cTJKWXk2M05PT0otSDVKNzZOYm1WMUpqbmxMWFI2ZXZNV3YxcHU0Zw?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-22T23:38:27+00:00"
+   },
+   {
     "title": "Most active stocks: US stocks with the highest trading volume today - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qOWlqTHdSdXBYcW1zcHNoZU1yX3ZsMV9ITk45SjM3TWw3NmlUMDcwVHZRQ2Zfei1tOHVXNlZGTEk0RF92SWs2ZjgtbWJWUjZiODE4dl91U01QS1NvbnhZcE5hRjNoVVE?oc=5",
     "source": "Yahoo Finance",
@@ -3488,6 +3474,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-22T21:20:02+00:00"
+   },
+   {
+    "title": "Cathie Wood Sells $8.5 Million in Tech Stocks, Buys Archer",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTUdyeEhjSnZNTzlCSHBRT21PaGFyc1Z0ZTNwcW5KQi1YMjdTS05ER2Q5YVI5bHJVZ292MVRTcDRBUVdtTjY2OTYtN09tcEFzcmlrMEdzc0FEUUtFc3BFV1NCMU8yMXNJVjJsUUxPSFI0ZWhiT1BnWTduX0RiUU56M3c5S1N1eUJVeWFjbmpiNA?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-22T18:02:42+00:00"
    },
    {
     "title": "Xerox Stock Surges On Unexpected Twist",
@@ -3567,6 +3560,13 @@
     "published": "2026-12-22T08:22:00+00:00"
    },
    {
+    "title": "GeoVax Labs (NASDAQ:GOVX) Completes Financing as Vaccine and Oncology Programmes Advance",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVkpUclk1N3cxRjNnUk1Cbk1yLXEzb29fb2dfcjJNendYc3p3ak9DU2ltS2MtRGgyNWdXZWt1a1R5VWpHTk5aOG5VVU51c3YwVS1XY1JJQ2JhdDRQN1J6WDZTd0hGUjd2V2ZPVnBiYnRtOFBrYW5pR19VUDhvUXNnMnB1WU5tMGxfSjQwUnFKaVRJRy1FREo1TUJLbm03WktXZ21mREoxWUtURVVpbmxzeVgwREpqUTFxTFF2LS1CUnVUUFlu?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-22T07:22:00+00:00"
+   },
+   {
     "title": "Top 10 52-Week Low Shares To Buy In India December 2026",
     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RSERnMHJOMFZWbERwRE04WjRzYjNoYUxBQVJONTZSNGJsX01zRlhkUlN2ZlE2aEdCcDBRTm8xM09tajQ5Z1lvWlZxWUNEdWVxSFI4NWtURkg0UWNQaXBjVHBhSUtjYUtzWlZOZDFtc2czLXUyTnpoQw?oc=5",
     "source": "Samco",
@@ -3595,11 +3595,11 @@
     "published": "2026-12-22T06:51:01+00:00"
    },
    {
-    "title": "Top 14 Pharma Stocks To Buy In India December 2026",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSmxaNUxpT2wtdzdBOEMwZ18tbzhmM3NVOXN1RXlaTy1wR1N2SmZRb0RKSlZPSUpvRnhxaTlHQnBpYXV5X2RhNHNlYnEtYjctblphSkpUbWJHRDRoRWZwY3ZXMmMwRlBYZWR2TFhMcUhHU0lOd19VVmY4a0pxYUF2djNyOWp0TE9Rc0E?oc=5",
+    "title": "Top 10 Adani Shares List To Watch Out For In December 2026",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX0Q3dWt1S3V1MkNyMU9rZlJoWU5uY053WXNyb2JTQi0yTTAxTnJiYmFOb2RYcEF5NFFYMzFjS0RSVjBWYmxfTFJHNUFOc2MybXl2cXR3dXJZbDdodUZiTUdXTmw4VGJSMDl6VHM1QXp0QUNCZmdJNldGLW5CWWRJVWNnSFk?oc=5",
     "source": "Samco",
     "summary": "",
-    "published": "2026-12-22T06:50:54+00:00"
+    "published": "2026-12-22T06:50:55+00:00"
    }
   ],
   "stocks": [
