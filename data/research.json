@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:12:24.912825+00:00",
+ "updated": "2026-12-24T09:17:36.454053+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -22,18 +22,6 @@
    "published": "2026-12-24T08:12:43+00:00",
    "firm": null,
    "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Investec raises Cipla share price target by 20%; Here's what will drive growth going forward - CNBC TV18",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUVBwMzI3aE03SVRNNmJkRXFmM3cxdXhFanBGb1NQb2JZYWNoR3pOLVVqbHg0alFXZ0l2VDVTcWtIXzdRQ1JQRVlVTWpPaWhUSlFnS0c1YjVZOWlmSWVVSmpjWXlCdDhEUElMa0VWZVpSbWhxSENOd3hKMGUtd3N6Zkc3VlF3RXZjc3RHcldVWFNqTU02WUVFZFNCTG5fNEpkNzRNR1FKT2Uta0V6QmllQ2V3QVZHdw?oc=5",
-   "source": "LinkedIn",
-   "summary": "",
-   "published": "2026-12-24T08:11:15+00:00",
-   "firm": null,
-   "action": "Target raised",
    "rating": null,
    "target": null,
    "ticker": null
@@ -169,6 +157,18 @@
    "rating": null,
    "target": null,
    "ticker": null
+  },
+  {
+   "title": "PPL (PPL) was downgraded to a Hold Rating at ATB Cormark Capital Markets",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPczQ1M1pzaDA2X0NWbjBjMWlIdFU0TGJCMXJNRHJsMUxhQTlROFJJQVd4d3M2dzB4QTlocTdQTGluYV9tTTBHekhXUDFfbHZOd1FNWHAxLVF0UVJvdGl3N2lVR2N2TnlaTmpPRjctNjhDcTNudmVYejE2YlZMbENoRVBmY1FkVGJseVFreUZ5cXdSNGJkUGRlbXpYblM5OFhfZ21OQTdUVGpMNEh3b3RlYllJMC1QbFFMSW9uaklPSlVWNzdJNmxvQXU1SVAydFBlZ3dTeWJOelc0NjlvQ2tzZnlQbFVJZDRtV0E?oc=5",
+   "source": "The Globe and Mail",
+   "summary": "",
+   "published": "2026-12-24T02:39:16+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Hold",
+   "target": null,
+   "ticker": "PPL"
   },
   {
    "title": "Georgia Banking Shares Rise After Stephens Initiates Coverage",
@@ -399,6 +399,18 @@
    "ticker": null
   },
   {
+   "title": "Maxim Group maintains Ocugen at Buy, lowers price target to $5 from $8",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMEtLa3FFOTV0SDVGYjJQb05lZGcwZlg1T2FTTnBGQnhtVDNyTFgzS2V0RG44ZDdCLXFjVmcwRm9RMjZLbHBNMnhJLW1DNHZzM05ua3RmM1VEb09GbkFQMkI1WUNBUmVJZXVDWHA1QXp4SXdZSGNrWS0wMEFJaGdpWU5LUEJYRTk4aVhyd2NXMGd4Zk04dlJLbDZGYThxSzN3QV85QXRncHZHM2JldDVOQnBHNEZMWklMOFc3ekVvbE9HSHRiRmJkTA?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T16:44:45+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": "Buy",
+   "target": "$5",
+   "ticker": null
+  },
+  {
    "title": "Maxim Group maintains Imunon at Buy, lowers price target to $1.50 from $10",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc1hNeWxzVXdLclF1SDZoc19fT2ljaWJlNDFHWldvcWN1ZDF4OFhmWkRSM05FWVZpMlhhSjRrai1wcUkzTG4xbGtQT2lqNnRWM1Z1YjBxUXZScndsUnk2aVBqVFFvTDB5bG1VN3JUNkw0NjBHbXdwbWNqSEpWMk5UTkUyd2dxNEs3NDBYTmNaYlFGUU04M2ZsYV9WMGN1VUFLSkJ1bTlLaGtFMVg0NnRRSUYwMXlQejBGMy1NRjVjODc3ZUFwTEs0V25iRHhEdw?oc=5",
    "source": "TradingView",
@@ -420,6 +432,18 @@
    "action": "Target cut",
    "rating": "Sector Perform",
    "target": "$44",
+   "ticker": null
+  },
+  {
+   "title": "Citizens maintains KB Home at Market Outperform, lowers price target to $67 from $70",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVk9QbFhCajdvbDNGMzBfd3J4SWY5Slp3dS1uTEVaZTExY29TQ1RjeDVLVHFlUXlMUUpBTmZrRkhmVGVRRmxiWTl0SmVpLWdIcDVoZTkyalkzOXVOblZBRm9La3dZYmR2MjFmV0d6amxWWGFKZ3ZNczVycnV0T1VEX01CaWRfd3ZGZ2xwMi0tcjFaRHJjUTlJYTZJZE51X2M3N2cxSnRta09Sc1A4d0dLV1JTLWlaUTJXYnpHVnRSZmYwR19hZkQ1QjQwa0xERmVkSEU2eUttT2wzdEU?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T16:28:54+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": null,
+   "target": "$67",
    "ticker": null
   },
   {
@@ -495,18 +519,6 @@
    "ticker": null
   },
   {
-   "title": "BMO Capital maintains Dover at Outperform, lowers price target to $234 from $238",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZl94RWdCSmVMWTRUSlhjUks3RFFjWk9SVXpZbmY3cVVBRzI2dVlHNlFSbHlWV0RWZVYyajk2RHV4QWQ4Zm50RFRKel9tRmxQcWZDbzdMSmV0Y3VNSnE4aDBvLXRYdHNwMllZUGpPM1VxaHh3OUU4bDZVU2pscnpXdFB1SEFjVEFlRjNHNWZMekI2dVZuQlhJTGtOSWZQTlpodVhleXIwMjY0ZHN1RUVkaURST1lhWmNaTE9WQnJJSTN0TW5xc2NsZjVnNW9OeUpyU21zZ1NR?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T16:09:06+00:00",
-   "firm": "BMO",
-   "action": "Target cut",
-   "rating": "Outperform",
-   "target": "$234",
-   "ticker": null
-  },
-  {
    "title": "Needham Names Disney Its Top Media Stock for 2027 -- Raises Price Target to $160",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTUNiOXJsa2lCMUdvcC1IOWV5MHBqR3gyLUI3UTc4SkR4anV3Vy1WRWIzcUFoSWJxUVpYWE5wYTd0VnJ0WF9ncTZMOWVQa3gtRGlUQ09DTWZBX2k1UmVYdjc3WHZMTXE3dzFEZlQwX1J2a19LaEV4QTV5V21Od2J3TmcySE8yU0FRUE1HUVlWT19OTEg1THAtTWdjYm8tYms?oc=5",
    "source": "Yahoo Finance",
@@ -537,33 +549,9 @@
    "summary": "",
    "published": "2026-12-23T16:02:14+00:00",
    "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Maxim Group maintains Cellectar Biosciences at Buy, lowers price target to $3 from $10",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeXl1eUdsLWJFaEFZS2d5MENfa1Yzd21QZER6RkxNcmJJVlgycGdFaUsyaVg4N2psbHdsZmxRTG1WSWthSmhjMkpYLXcyUld0UGpMM2NfRmVlNDFXM1NRdjN1TUhlT09qaWxFQjYyeW5Dbjg2UG5IR2kzZmY2OUtRTjBWYUtmMUJVdVc4cE1kdjkzMmd6d3BEYmtBVWh6ZHdIOTM5cXJPM1Z6V3RQNklSTVhZbUc0LW5KQlVvRGNlZzVQWU9YSEphSmdHeVJLbEhfVzJ2djNWQXZzWG12YVE?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T16:02:14+00:00",
-   "firm": null,
    "action": "Target cut",
    "rating": "Buy",
    "target": "$3",
-   "ticker": null
-  },
-  {
-   "title": "B. Riley Securities maintains Telos at Buy, raises price target to $16 from $11",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUEpOUU5lQ0xiM0VHbkhJMzU3VUVmSnNySXkzbmpkZlE4ZVVMaFEwdE14VmVNbmRseDQtQWo5Q1d4MVpWSTNPN1l3NklBNFF6ZDVvSF9vVUo4dUdBbnFRT0J5SlVKS3VXSHJvRFhNSjFVVGR1SFdkMkZTaWV4eVFZWFBmTTY1YjJ1S0JLZkZRVGk0UkpRZW9CZU95TWpUTjZtd0prcUlEV2dHTVZoSTh0SXBDaEhHV1VnQm5BM2lZVXpLM1UyM2RXOFZLcTRUVkFIT1VF?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T16:00:09+00:00",
-   "firm": null,
-   "action": "Target raised",
-   "rating": "Buy",
-   "target": "$16",
    "ticker": null
   },
   {
@@ -660,6 +648,18 @@
    "action": "Target raised",
    "rating": "Buy",
    "target": "$144",
+   "ticker": null
+  },
+  {
+   "title": "Evercore ISI Group maintains Canadian Pacific Kansas at Outperform, raises price target to $103 from $96",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVUFtdm1sMHg1X25CX1psQ2ppUHZybTVvNENoMDJHa0lnaTA5dnAxRUxKb3NyTzRfamdWT0dEWUxBRHB6MVJwUjEwVjh3b3ZpanlsQ3ZpRzJPODlULW1SY3VlMEFwOFVtWDRNMlozajBRTVg0LS13SnlZdURFNGV0bHl0aXRHbUNNY2xqWjRkSGdpS19tOW92eVVoMXZDZ3VsTUxlME1yQ1BicUc2dWVYUUtlN3NqY0c4bUQ1QzRIVkJCS3lMTmxMZERRRkdvRUJCZTZ4ODlsbkppTmpRVUcwdGYzUTlWeGVnY0ZyNmpfVkNsYzVObmc?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T15:29:33+00:00",
+   "firm": "Evercore",
+   "action": "Target raised",
+   "rating": "Outperform",
+   "target": "$103",
    "ticker": null
   },
   {
@@ -903,18 +903,6 @@
    "ticker": null
   },
   {
-   "title": "Erste Group Bank Upgrades Broadcom (NASDAQ:AVGO) to \"Buy\"",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLWFEa3Jhel9TeVUtZWZic0FBNjAtM0FnOXUwdm5VTTFnSVl5QVAyVUl0QUhwbFowWGlPSUk5V29fdFJ1SHlkMUM5aVhmaWJUUXBBUlR4cUgzcFhvUUk2TXUzaEl3V2VJcTdrSXFJRVhvaXhPZW9ZTklGYV9acUpzY3FMMXZKcGgzMlVlOFVwOUQtSjJxVmY3WE95a01Va01GZFFwV3Z1N29JN2t4TEUtc3h4OU4wQQ?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-23T13:21:45+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "AVGO"
-  },
-  {
    "title": "William Blair Initiates Coverage on Whitehawk Therapeutics (NASDAQ:WHWK)",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSzg2b2k0cmhpX21qTEJVLTMtWjFKS1NlUndlQnJYcklYMWxSNTh0Y25HTHdPMjF1Mmh1SUo5NTZqSkxUalZLQ2lIbi1rZHFXd1lGeTRycUU3LTlpdkduc1lCOVBBeFF5VFpDQ0pUeUFxT1JRWmdhLWdTa245Ym1uY3EtdDhUOFZfMFRwODE1NmpmdUhzNUwybWZoUzZqZTJIVGEzTVlyUU9NTFYwOXcwdGZhOVJjbmxIRkZZenZtRGdIOU8xa295QlJtdEo?oc=5",
    "source": "MarketBeat",
@@ -1011,18 +999,6 @@
    "ticker": null
   },
   {
-   "title": "Barclays initiates coverage of InnovAge Holding at Equal-Weight, sets price target at $11",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTGEwMXMwMjM2LTgxNzRKMWdvRElYVXVoWXdrWE5yUTdvc3VGdmhvaFZhc0xlMTkwU0VjX09hb0xPOXRfVlZ0dEJjTW54bUdSX3E1VF9VdTJHaGdrSVA0UkRiMVBzLURQeTlaOWt5S3M3eU1ucDVTZGNpbS14aVRURFNPUGF5cmFoOVA0Ql9nM2xnb19kOXFTVktzSGNMMGJVX1hmem9HRUNVNGxXUXYwS3BPNkgyam53UUVDdmNFdzBZNS10S3pGREU4RGh6NDNsSXFOUktfWTRoaFVzNGdmd28xOA?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T12:33:47+00:00",
-   "firm": "Barclays",
-   "action": "New coverage",
-   "rating": "Equal-weight",
-   "target": "$11",
-   "ticker": null
-  },
-  {
    "title": "SpaceX upgraded by Erste Group",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11YkRXX3N1VGE0Um5XSm9XOWZuRklyS1h0cnZkQnc3MUFEVGY5ZGtJYmtpUFBuRHpDdmR3MDZTejl1Skp0NXBsZmVYWlVYbE5fNE44a1VrVFlValY0R3VGMVBjU2ZTaTRIenB1eXZRd1JveExiOGloNDQ4NV9Jdw?oc=5",
    "source": "Quantisnow",
@@ -1083,18 +1059,6 @@
    "ticker": "STBA"
   },
   {
-   "title": "Chord Energy (NASDAQ:CHRD) Downgraded by Zacks Research to \"Hold\"",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZnk2NXZSeWpIY0M0NmhNYzhnaXg2aEFpWXpVd09LLWdnajFqQkk3NkZzdFRqeDlGOXoxQm84bU1JMUswZVVIZWg1U2RwSEZaeTJrRTNPM1RsQ1pwNTVvdVJfTTJWcWlwWWF1dVJfX3kzZm1mVTYtQjZmdnIzWkoyWHljVGRfWDN2QmdVSkkzWFBzelR2SGJDdWhmUlUxRkpocldsYy04WWFKd2Fwc3VUdHkxeVZEUVZZTHJ3aGRPYXQ?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-23T12:03:28+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "STBA"
-  },
-  {
    "title": "Morgan Stanley downgrades Reckitt after profit warning",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM1VTdlRvN0lReDItTHpKcHJzYUk2ZkZhZUVFQmpvYnlsdlc4R2R4cE5hRE9FVmdPNFhRSDh0aHhSMUN3dW52Nm1nck1sM3hlQWNycXE2d1Q4RlRrTnh6N1lLSEJXU1hKWnBwQTRyN2hzUGlkWkdPVkh0anpZUTlwQ3BjNnpoVjFMTUwwWThfNk5oT2RDMlVPbHBKeldvaEN2YUhzdlJha2dsMzlESWVyeQ?oc=5",
    "source": "Investing",
@@ -1131,11 +1095,11 @@
    "ticker": null
   },
   {
-   "title": "Africa’s ratings upgrades face 2027 test as debt bills mount",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTWh3X3I3WlJFVmtrV2hMT19xTkZXS1hQQXJmVDdnRlo3VFRTNFZ0dFFLbEdiWEw0azhTYXVWaXQ4VEZFVzZMbkVIdGMwR2Zmc0d4WktwUkZCLTNjV0c3WHMyQzZ1Ulh5RHVyLUFHcXA3WjB5ODN3TFQ1UlBhNlNqM1NReDdtU3B3S3pLd3NLNl9uVjJv?oc=5",
-   "source": "WTVB",
+   "title": "Erste Group downgrades eBay stock rating on restructuring and GameStop deal risk",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYlBMXzRmR05TM1g4TWVmTXExVWgta3BUWkxLZWFScG9WR3o3ejUzcHRsWXg5bzlQRmt1bWktbm9NZUw4SWFFc2tzMElNRFZRN0M5YVZLR2pMcDQ5TGhJbnZxUHRCQldBNmVkaUdCOTVmVGRPZ0wtT3BqUWFjdVQ0LUpKWGV2YVd3bnJ3a1lyQkw2YW9WaERBeTBGQm1TdzJQOXhfYmVDNkRnWkxwbExlSHoyMElTX0hxX3o2ZDRmOVczNHF5OHpqUHk5bFBBYl9YRDdMLVhHVQ?oc=5",
+   "source": "Investing",
    "summary": "",
-   "published": "2026-12-23T11:31:12+00:00",
+   "published": "2026-12-23T11:32:29+00:00",
    "firm": null,
    "action": "Downgrade",
    "rating": null,
@@ -1143,16 +1107,16 @@
    "ticker": null
   },
   {
-   "title": "Africa’s ratings upgrades face 2027 test as debt bills mount",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTWh3X3I3WlJFVmtrV2hMT19xTkZXS1hQQXJmVDdnRlo3VFRTNFZ0dFFLbEdiWEw0azhTYXVWaXQ4VEZFVzZMbkVIdGMwR2Zmc0d4WktwUkZCLTNjV0c3WHMyQzZ1Ulh5RHVyLUFHcXA3WjB5ODN3TFQ1UlBhNlNqM1NReDdtU3B3S3pLd3NLNl9uVjJv?oc=5",
-   "source": "WTVB",
+   "title": "Sturm, Ruger & Company, Inc. (NYSE:RGR) Stock Rating Upgraded by Weiss Ratings",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS0JobXZLRXdkUXJGMGw2MGhyVkh0ZnkzbDBNR0lBYTNjWHltQVRESWRXVE5NY1oyNXg5Qkd3VW5PUDBCWlRTOHc3NW5oUHprUHR2V0I0cWQzT1VCX2t6MGdpemFJNUJPR2FRRnR4cFpqR2c5LVo1aUtvdkJiQUY3QXZDLTcyNkZiQUlOOXR0Z2NaYTE5Z2IzUXFFT3VVSkZMREJWZXpGYl9oMjFxM3lDaE1mN2tQeDMxR2wwLVRUVUJOQmU1SGwyNkE3eThkdw?oc=5",
+   "source": "MarketBeat",
    "summary": "",
-   "published": "2026-12-23T11:31:12+00:00",
+   "published": "2026-12-23T11:24:51+00:00",
    "firm": null,
    "action": "Upgrade",
    "rating": null,
    "target": null,
-   "ticker": null
+   "ticker": "RGR"
   },
   {
    "title": "Erste Group upgrades Broadcom stock rating on AI revenue surge",
@@ -1215,6 +1179,18 @@
    "ticker": null
   },
   {
+   "title": "Africa’s ratings upgrades face 2027 test as debt bills mount",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPak1XVkdkUjl5ZXByZU9rbVl5b2NkaVZyeU10b3NlNi1FZVZFazhVUWlhWXVvVmdQMGJuMnhUSnV2WEJyMHhicThsRUZOUm9xU0E2azdqdWdndTNBNjdycTJLSUlaeW1fUkpaMnFqZmtxaWJrRUZiekJtZVhrQ0dNRExKb0JybU90aWgtUThmcHFoZw?oc=5",
+   "source": "KELO-AM",
+   "summary": "",
+   "published": "2026-12-23T10:40:42+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Disney price target raised to $155 from $143 at Goldman Sachs",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVFlEc0FoaWpqUU5HcFRYWm1XLWVIRl80VzdSa19uUF84a2NJUFZYR1FJcHhkd0N6WllMZno1TGQzLW1JY2lQU1d5THdaVjRiVGo2ZEpmQW9IdC1MWGV1N2VyRWZVMmwyMHNyQlhONkppbmZ1LXhjM2hfNEY5a1BkRVFFS0ZiQzFBQXUxUHFrZm5zVWR0Z1VIcTNDeWFWcUd2LXZUTUhQSzFzS0JfMHc?oc=5",
    "source": "TipRanks",
@@ -1246,6 +1222,18 @@
    "published": "2026-12-23T10:00:00+00:00",
    "firm": "Goldman Sachs",
    "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Weekly Recap: Northrop Grumman schedules 2026 results and Morgan Stanley cuts price target",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdnQ1X3ZLS3plLVVxSm1RV25Fb3lEMXVfcHNBam1faUZGYWpWeGM1UU90YnBBLWNSejNZQmpsX28wMHE4d1hXdkN0bFJIeXRtN1ppWHNvdWhQWjk2aDlkUHBmMWhpSmRJZ292M3psUzQwZ3Z0OEZaQ2dDeHUxc1JlUjhIUGZGUXdaOVZ6MHdNWGRZT3o2UTI0bzlIb0xTUUd2eGhFR2Nzc2JKVmhUWExLWW8wQUlpZktFV2dEVVZoZHVWUGZHeXF3cHFJbnZMMjlOZ2VyM25rZjRjN0lpX3RQbnZ0WDNFdw?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T10:00:00+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Target cut",
    "rating": null,
    "target": null,
    "ticker": null
@@ -1453,18 +1441,6 @@
    "rating": "Buy",
    "target": "$10",
    "ticker": "GFUZ"
-  },
-  {
-   "title": "2026’s 5 Most Upgraded Stocks: Which Can Keep Their Momentum in 2027?",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY2pCTm53cjc3em82S0F3SU8yUThwY3dRQVY5OXRrcGNGRV85YTcxaV9sbnQxVzlVRzVsb2dKX1ZKRE9sMl9uSzhITjl1M3ppNVJfWUdES0hiWUFteUtOS1Mzam92NDdIbmhiQll1dWVRczhsZXYxMDM4dUNJaTlFTFJGMkUzSVhHZlQ4TzVNeE83VTdQR1Vv?oc=5",
-   "source": "Yahoo Finance",
-   "summary": "",
-   "published": "2026-12-22T16:40:00+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
   }
  ],
  "consensus": [
@@ -1718,7 +1694,7 @@
     "today": 0.2606,
     "high52": 360.83,
     "low52": 243.42,
-    "as_of_close": "2026-12-24T06:15:29.683457+00:00",
+    "as_of_close": "2026-12-24T09:17:36.454053+00:00",
     "week": 4.3732,
     "month": -3.2875,
     "mtd": -3.387,
@@ -1734,7 +1710,7 @@
     "today": 0.2833,
     "high52": 559.15,
     "low52": 349.2,
-    "as_of_close": "2026-12-24T06:15:29.683457+00:00",
+    "as_of_close": "2026-12-24T09:17:36.454053+00:00",
     "week": 8.6718,
     "month": -7.24,
     "mtd": -5.8067,
@@ -1750,7 +1726,7 @@
     "today": 4.3578,
     "high52": 243.37,
     "low52": 118.25,
-    "as_of_close": "2026-12-24T06:15:29.683457+00:00",
+    "as_of_close": "2026-12-24T09:17:36.454053+00:00",
     "week": 9.45,
     "month": -9.377,
     "mtd": -11.5503,
@@ -1766,7 +1742,7 @@
     "today": 0.1503,
     "high52": 287.2,
     "low52": 196,
-    "as_of_close": "2026-12-24T06:15:29.683457+00:00",
+    "as_of_close": "2026-12-24T09:17:36.454053+00:00",
     "week": 9.0056,
     "month": 8.3039,
     "mtd": 5.4456,
@@ -1782,7 +1758,7 @@
     "today": -0.1725,
     "high52": 408.61,
     "low52": 259,
-    "as_of_close": "2026-12-24T06:15:29.683457+00:00",
+    "as_of_close": "2026-12-24T09:17:36.454053+00:00",
     "week": 8.9925,
     "month": 3.7162,
     "mtd": -1.7753,
@@ -1798,7 +1774,7 @@
     "today": -0.2486,
     "high52": 779.8192,
     "low52": 520.26,
-    "as_of_close": "2026-12-24T06:15:29.683457+00:00",
+    "as_of_close": "2026-12-24T09:17:36.454053+00:00",
     "week": 7.9848,
     "month": 23.8039,
     "mtd": 15.5603,
@@ -1814,7 +1790,7 @@
     "today": 0.4743,
     "high52": 498.83,
     "low52": 297.38,
-    "as_of_close": "2026-12-24T06:15:29.683457+00:00",
+    "as_of_close": "2026-12-24T09:17:36.454053+00:00",
     "week": 7.8667,
     "month": 2.428,
     "mtd": -5.2135,
@@ -1830,7 +1806,7 @@
     "today": 2.7536,
     "high52": 495,
     "low52": 278,
-    "as_of_close": "2026-12-24T06:15:29.683457+00:00",
+    "as_of_close": "2026-12-24T09:17:36.454053+00:00",
     "week": 7.8352,
     "month": 32.7388,
     "mtd": 19.9322,
@@ -1846,7 +1822,7 @@
     "today": 2.5187,
     "high52": 658.52,
     "low52": 188.22,
-    "as_of_close": "2026-12-24T06:15:29.683457+00:00",
+    "as_of_close": "2026-12-24T09:17:36.454053+00:00",
     "week": 21.4411,
     "month": 17.9907,
     "mtd": 18.0373,
@@ -1862,7 +1838,7 @@
     "today": 0.4846,
     "high52": 366.5,
     "low52": 279.1,
-    "as_of_close": "2026-12-24T06:15:29.683457+00:00",
+    "as_of_close": "2026-12-24T09:17:36.454053+00:00",
     "week": 5.3046,
     "month": -2.5576,
     "mtd": -4.595,
@@ -1878,7 +1854,7 @@
     "today": 2.4525,
     "high52": 108.95,
     "low52": 56.56,
-    "as_of_close": "2026-12-24T06:15:29.683457+00:00",
+    "as_of_close": "2026-12-24T09:17:36.454053+00:00",
     "week": 6.0403,
     "month": 9.9881,
     "mtd": 2.6307,
@@ -1894,7 +1870,7 @@
     "today": 1.0109,
     "high52": 212.9399,
     "low52": 106.37,
-    "as_of_close": "2026-12-24T06:15:29.683457+00:00",
+    "as_of_close": "2026-12-24T09:17:36.454053+00:00",
     "week": 12.4563,
     "month": 28.9428,
     "mtd": 22.1866,
@@ -1912,7 +1888,7 @@
     "today": 0.7877,
     "high52": 781.62,
     "low52": 629.28,
-    "as_of_close": "2026-12-24T06:15:29.683457+00:00",
+    "as_of_close": "2026-12-24T09:17:36.454053+00:00",
     "week": 4.6757,
     "month": 2.1787,
     "mtd": -0.5758,
@@ -1928,7 +1904,7 @@
     "today": 1.2059,
     "high52": 762.86,
     "low52": 555.6,
-    "as_of_close": "2026-12-24T06:15:29.683457+00:00",
+    "as_of_close": "2026-12-24T09:17:36.454053+00:00",
     "week": 4.7344,
     "month": 6.137,
     "mtd": 1.6774,
@@ -1941,7 +1917,7 @@
  },
  "_metric_cache": {
   "AAPL": {
-   "fetched": "2026-12-24T06:15:29.683457+00:00",
+   "fetched": "2026-12-24T09:17:36.454053+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 0.8939,
     "26WeekPriceReturnDaily": 15.5634,
@@ -1960,7 +1936,7 @@
    "name_fetched": "2026-12-17T23:40:03.691389+00:00"
   },
   "MSFT": {
-   "fetched": "2026-12-24T06:15:29.683457+00:00",
+   "fetched": "2026-12-24T09:17:36.454053+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -7.8494,
     "26WeekPriceReturnDaily": 20.9568,
@@ -1979,7 +1955,7 @@
    "name_fetched": "2026-12-17T23:40:03.691389+00:00"
   },
   "NVDA": {
-   "fetched": "2026-12-24T06:15:29.683457+00:00",
+   "fetched": "2026-12-24T09:17:36.454053+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -41.0451,
     "26WeekPriceReturnDaily": -35.958,
@@ -1998,7 +1974,7 @@
    "name_fetched": "2026-12-17T23:40:03.691389+00:00"
   },
   "AMZN": {
-   "fetched": "2026-12-24T06:15:29.683457+00:00",
+   "fetched": "2026-12-24T09:17:36.454053+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 7.0005,
     "26WeekPriceReturnDaily": 11.6371,
@@ -2017,7 +1993,7 @@
    "name_fetched": "2026-12-17T23:40:03.691389+00:00"
   },
   "GOOGL": {
-   "fetched": "2026-12-24T06:15:29.683457+00:00",
+   "fetched": "2026-12-24T09:17:36.454053+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -17.4393,
     "26WeekPriceReturnDaily": -21.2238,
@@ -2036,7 +2012,7 @@
    "name_fetched": "2026-12-17T23:40:03.691389+00:00"
   },
   "META": {
-   "fetched": "2026-12-24T06:15:29.683457+00:00",
+   "fetched": "2026-12-24T09:17:36.454053+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -0.6184,
     "26WeekPriceReturnDaily": 26.8217,
@@ -2055,7 +2031,7 @@
    "name_fetched": "2026-12-17T23:40:03.691389+00:00"
   },
   "TSLA": {
-   "fetched": "2026-12-24T06:15:29.683457+00:00",
+   "fetched": "2026-12-24T09:17:36.454053+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 3.4996,
     "26WeekPriceReturnDaily": -2.08,
@@ -2074,7 +2050,7 @@
    "name_fetched": "2026-12-17T23:40:03.691389+00:00"
   },
   "AVGO": {
-   "fetched": "2026-12-24T06:15:29.683457+00:00",
+   "fetched": "2026-12-24T09:17:36.454053+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 6.6934,
     "26WeekPriceReturnDaily": -5.4479,
@@ -2093,7 +2069,7 @@
    "name_fetched": "2026-12-17T23:40:03.691389+00:00"
   },
   "AMD": {
-   "fetched": "2026-12-24T06:15:29.683457+00:00",
+   "fetched": "2026-12-24T09:17:36.454053+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -17.9653,
     "26WeekPriceReturnDaily": -1.4713,
@@ -2112,7 +2088,7 @@
    "name_fetched": "2026-12-17T23:40:03.691389+00:00"
   },
   "JPM": {
-   "fetched": "2026-12-24T06:15:29.683457+00:00",
+   "fetched": "2026-12-24T09:17:36.454053+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -9.5588,
     "26WeekPriceReturnDaily": -5.4486,
@@ -2131,7 +2107,7 @@
    "name_fetched": "2026-12-17T23:40:03.691389+00:00"
   },
   "NFLX": {
-   "fetched": "2026-12-24T06:15:29.683457+00:00",
+   "fetched": "2026-12-24T09:17:36.454053+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -12.4169,
     "26WeekPriceReturnDaily": -18.3251,
@@ -2150,7 +2126,7 @@
    "name_fetched": "2026-12-17T23:40:03.691389+00:00"
   },
   "PLTR": {
-   "fetched": "2026-12-24T06:15:29.683457+00:00",
+   "fetched": "2026-12-24T09:17:36.454053+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 11.2222,
     "26WeekPriceReturnDaily": 60.1541,
@@ -2169,7 +2145,7 @@
    "name_fetched": "2026-12-17T23:40:03.691389+00:00"
   },
   "SPY": {
-   "fetched": "2026-12-24T06:15:29.683457+00:00",
+   "fetched": "2026-12-24T09:17:36.454053+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -5.7772,
     "26WeekPriceReturnDaily": -2.4158,
@@ -2187,7 +2163,7 @@
    "name_fetched": "2026-12-17T23:40:03.691389+00:00"
   },
   "QQQ": {
-   "fetched": "2026-12-24T06:15:29.683457+00:00",
+   "fetched": "2026-12-24T09:17:36.454053+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -10.4715,
     "26WeekPriceReturnDaily": -9.6446,
