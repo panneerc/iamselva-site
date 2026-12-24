@@ -1,19 +1,7 @@
 {
- "updated": "2026-12-24T06:47:48.576158+00:00",
+ "updated": "2026-12-24T06:52:58.628535+00:00",
  "finnhub": "ok",
  "analyst_moves": [
-  {
-   "title": "Three analysts raised their price targets for Disney shares ahead of 2027. What convinced them?",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV2g1R2hYTkxTQTJuVUExWEI5RFFPdFJpT2J2UkUxUzNodUszTWROQWRWSUNwaXY0bWdfOHFvaFB6dXhiU3FmeXlaNTR6Sl9YajlOU242djR5VGMxOXB4ckRyNmZVMkpaSmp1U3ZpdUM5YUhlS2V4SWpPRVJudTA5TjBVZzNuLUtQd084dndzSTNLWlhMNXhDYW1ld2R5MVR4RUpyWXdQcTFHLURtUUlLZ3FFYzdTNGhwRmxySXNOR3V6bG8?oc=5",
-   "source": "Oninvest",
-   "summary": "",
-   "published": "2026-12-24T05:00:00+00:00",
-   "firm": null,
-   "action": "Target raised",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
   {
    "title": "Africa Faces $6.6 Billion in Bond Redemptions in 2027 Despite Rating Upgrades; Interest Payments Exceed 20% of Revenue in Some Countries",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92VUctNUtOMTMxdkkwcXp5MnJuMVk1NTdjYl9QS0FoUk9QSE8zdG9Danh6MTFQWE00OFBwM09yeDl6WkJ6N3FTUDZkU1oxSmdMbFdtbVV4Q0lWLUlJcHlHeVhYWkxxM3pSZ1FmTEgzTmRmRTRGR3c?oc=5",
@@ -735,6 +723,18 @@
    "ticker": null
   },
   {
+   "title": "Stifel maintains SpaceX at Buy, raises price target to $225 from $190",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU2FOZkI1X214a3ZkTXozZFI4ZXgwSkRUTFc2bTkyS3BvbVkwZnFnN1R2RllpUkVhdUQxTTZxQUJMRmUxOHNZMjlQWGUwOVFOY0lORWxRTGZtdktHajdEQ0ZFMGtEX3A3cjYwNmgyeFdLbmdocEl5M2k2LUVvS0h3TVZyX1kwcjhBbmFrVFMwV1duaUp6bGVaV3N4ZlJOb09SM3BlbzVobmtyMHNtaG1UNWJ2bU9ncmtuWklScVdYUG00Sl8yQmhn?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T14:42:09+00:00",
+   "firm": "Stifel",
+   "action": "Target raised",
+   "rating": "Buy",
+   "target": "$225",
+   "ticker": null
+  },
+  {
    "title": "SpaceX upgraded, eBay downgraded: Wall Street's top analyst calls",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM1NQZ2JiRUlLbm90aVg4MkJJRk1SZW9abS1yRXNzaEJGMGlrZXBYVmFkRXRwTU5UUlVISzdPTUxpaENvY1VMbG5yYzA0VHR2bUxrUG8wLW5zZGZ4NDFrWVFHZ2xPT2t4OXpWeWVoRmdyMWc3WTd0VGVKa3VHbFRZU1NSTTUybmVuY0V4YVF0bzNPN0RITlZiYTl4Z21KaURjaEQ0ejlEdG1EZFZLYnc?oc=5",
    "source": "Yahoo Finance",
@@ -780,18 +780,6 @@
    "action": "Target raised",
    "rating": "Buy",
    "target": "$156",
-   "ticker": null
-  },
-  {
-   "title": "Stifel maintains SpaceX at Buy, raises price target to $225 from $190",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU2FOZkI1X214a3ZkTXozZFI4ZXgwSkRUTFc2bTkyS3BvbVkwZnFnN1R2RllpUkVhdUQxTTZxQUJMRmUxOHNZMjlQWGUwOVFOY0lORWxRTGZtdktHajdEQ0ZFMGtEX3A3cjYwNmgyeFdLbmdocEl5M2k2LUVvS0h3TVZyX1kwcjhBbmFrVFMwV1duaUp6bGVaV3N4ZlJOb09SM3BlbzVobmtyMHNtaG1UNWJ2bU9ncmtuWklScVdYUG00Sl8yQmhn?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T14:18:13+00:00",
-   "firm": "Stifel",
-   "action": "Target raised",
-   "rating": "Buy",
-   "target": "$225",
    "ticker": null
   },
   {
@@ -1071,21 +1059,9 @@
    "ticker": null
   },
   {
-   "title": "Africa’s ratings upgrades face 2027 test as debt bills mount",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTWh3X3I3WlJFVmtrV2hMT19xTkZXS1hQQXJmVDdnRlo3VFRTNFZ0dFFLbEdiWEw0azhTYXVWaXQ4VEZFVzZMbkVIdGMwR2Zmc0d4WktwUkZCLTNjV0c3WHMyQzZ1Ulh5RHVyLUFHcXA3WjB5ODN3TFQ1UlBhNlNqM1NReDdtU3B3S3pLd3NLNl9uVjJv?oc=5",
-   "source": "WTVB",
-   "summary": "",
-   "published": "2026-12-23T11:31:12+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Africa’s ratings upgrades face 2027 test as debt bills mount",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTWh3X3I3WlJFVmtrV2hMT19xTkZXS1hQQXJmVDdnRlo3VFRTNFZ0dFFLbEdiWEw0azhTYXVWaXQ4VEZFVzZMbkVIdGMwR2Zmc0d4WktwUkZCLTNjV0c3WHMyQzZ1Ulh5RHVyLUFHcXA3WjB5ODN3TFQ1UlBhNlNqM1NReDdtU3B3S3pLd3NLNl9uVjJv?oc=5",
-   "source": "WTVB",
+   "title": "Sturm, Ruger & Company, Inc. (NYSE:RGR) Stock Rating Upgraded by Weiss Ratings",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS0JobXZLRXdkUXJGMGw2MGhyVkh0ZnkzbDBNR0lBYTNjWHltQVRESWRXVE5NY1oyNXg5Qkd3VW5PUDBCWlRTOHc3NW5oUHprUHR2V0I0cWQzT1VCX2t6MGdpemFJNUJPR2FRRnR4cFpqR2c5LVo1aUtvdkJiQUY3QXZDLTcyNkZiQUlOOXR0Z2NaYTE5Z2IzUXFFT3VVSkZMREJWZXpGYl9oMjFxM3lDaE1mN2tQeDMxR2wwLVRUVUJOQmU1SGwyNkE3eThkdw?oc=5",
+   "source": "MarketBeat",
    "summary": "",
    "published": "2026-12-23T11:31:12+00:00",
    "firm": null,
@@ -1131,6 +1107,18 @@
    "ticker": null
   },
   {
+   "title": "Africa’s ratings upgrades face 2027 test as debt bills mount",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPak1XVkdkUjl5ZXByZU9rbVl5b2NkaVZyeU10b3NlNi1FZVZFazhVUWlhWXVvVmdQMGJuMnhUSnV2WEJyMHhicThsRUZOUm9xU0E2azdqdWdndTNBNjdycTJLSUlaeW1fUkpaMnFqZmtxaWJrRUZiekJtZVhrQ0dNRExKb0JybU90aWgtUThmcHFoZw?oc=5",
+   "source": "KELO-AM",
+   "summary": "",
+   "published": "2026-12-23T10:40:42+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Disney price target raised to $155 from $143 at Goldman Sachs",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVFlEc0FoaWpqUU5HcFRYWm1XLWVIRl80VzdSa19uUF84a2NJUFZYR1FJcHhkd0N6WllMZno1TGQzLW1JY2lQU1d5THdaVjRiVGo2ZEpmQW9IdC1MWGV1N2VyRWZVMmwyMHNyQlhONkppbmZ1LXhjM2hfNEY5a1BkRVFFS0ZiQzFBQXUxUHFrZm5zVWR0Z1VIcTNDeWFWcUd2LXZUTUhQSzFzS0JfMHc?oc=5",
    "source": "TipRanks",
@@ -1140,18 +1128,6 @@
    "action": "Target raised",
    "rating": null,
    "target": "$155",
-   "ticker": null
-  },
-  {
-   "title": "Weekly Recap: Coherent Q1 revenue rises 50% and BofA upgrades, Piper initiates coverage",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWlU4TVdPV1JrSk8ydDF0bkZOWWVCWTNiNVNJSFZ1a19jRmRyNElQQ2NCMEgzd2lKaVpJY1ZpWDV0cGIwY21KOUU3RlRqVHFvTUZ2X2c2cG1JM3k5TDltRm1PQ2J2ZFROZlhiRVI4MHdpUVdrSUdxcVl3VW96OHBpaWpOOHZOcEdfakdzZ2tsMlNWX0lpbDc3elk4ZHhseUZSTUUzM3B5djZjZDRzWFlGM0JzckFlVDhyRDZhWEFNVTc3QXFjajlrN0pCS3dRMHE2R3hhbFV4bmQycjRuNHpj?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T10:00:00+00:00",
-   "firm": "Bank of America",
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
    "ticker": null
   },
   {
@@ -1167,18 +1143,6 @@
    "ticker": null
   },
   {
-   "title": "Weekly Recap: Northrop Grumman schedules 2026 results and Morgan Stanley cuts price target",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdnQ1X3ZLS3plLVVxSm1RV25Fb3lEMXVfcHNBam1faUZGYWpWeGM1UU90YnBBLWNSejNZQmpsX28wMHE4d1hXdkN0bFJIeXRtN1ppWHNvdWhQWjk2aDlkUHBmMWhpSmRJZ292M3psUzQwZ3Z0OEZaQ2dDeHUxc1JlUjhIUGZGUXdaOVZ6MHdNWGRZT3o2UTI0bzlIb0xTUUd2eGhFR2Nzc2JKVmhUWExLWW8wQUlpZktFV2dEVVZoZHVWUGZHeXF3cHFJbnZMMjlOZ2VyM25rZjRjN0lpX3RQbnZ0WDNFdw?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T10:00:00+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Target cut",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Weekly Recap: Marvell revenue rises 52% and Bank of America upgrades to Buy",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLUpVY2Y4eXVNUG1pQXJ3NzQ5b1QxN3FjVk93c2d3cW5EWjhjQkt2eVJLMVhKQTVXY0t2SGY1bHZTdkR1VlpFSXNmSTdwdEpRT08xN2lEdGY0N1VoWFdtQXlFWUlSMGdYbkxvUE5PWmN1eU9XT1VkOUxEUS1VTEl2VDZIYmFJOVp2aHk3Tmozb2s4UndIc1NscW1mbXVndnVCUjJ3NnRFWk5VWWpnSVdWX3V6VHVwTE11YTVGTFRodGxwRUljNU9fZDZKbXNpdy1P?oc=5",
    "source": "TradingView",
@@ -1187,6 +1151,18 @@
    "firm": "Bank of America",
    "action": "Upgrade",
    "rating": "Buy",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Weekly Recap: Coherent Q1 revenue rises 50% and BofA upgrades, Piper initiates coverage",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWlU4TVdPV1JrSk8ydDF0bkZOWWVCWTNiNVNJSFZ1a19jRmRyNElQQ2NCMEgzd2lKaVpJY1ZpWDV0cGIwY21KOUU3RlRqVHFvTUZ2X2c2cG1JM3k5TDltRm1PQ2J2ZFROZlhiRVI4MHdpUVdrSUdxcVl3VW96OHBpaWpOOHZOcEdfakdzZ2tsMlNWX0lpbDc3elk4ZHhseUZSTUUzM3B5djZjZDRzWFlGM0JzckFlVDhyRDZhWEFNVTc3QXFjajlrN0pCS3dRMHE2R3hhbFV4bmQycjRuNHpj?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T10:00:00+00:00",
+   "firm": "Bank of America",
+   "action": "Upgrade",
+   "rating": null,
    "target": null,
    "ticker": null
   },
@@ -1227,6 +1203,18 @@
    "ticker": null
   },
   {
+   "title": "This Nebius Group Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Monday",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb1dQbVc2LVhoTC1YbWQ5QnV4Z0FkYWF6OGhSNW0wNGRRQkVxM3pUNTg2Y0Z6TnR2V0xuSXlDZ1E3SE9rMExIRUpPTWFrSWk5WXp4TW9ua3BSR0NtM0ppWE5iM1czQ1phakxvWGR5VV9ncm8wYnhOdC1uLXQxMTlwVk9rUEVwMU1sWTd3NnRpSENJODlKdml3NmE0ejhpZjdjOXB0aHhON1BJcGY1aXhoaUlkSFZaNGJ0Zzd6REM2YkwtVEZfSDcwVWI3a3hyVGlHNkZVRGhB?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "summary": "",
+   "published": "2026-12-23T08:16:54+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Barclays initiates Innovage stock coverage with Equalweight rating By Investing.com",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWXhnRU0yVV9PUGZxTDNvUTVfLTNUZFktbmlVR3lTcnNfSWtQb3lYbHNkSjFQeGtydjFUTGdKcFdWdXZPVkp5bE9PUk1DZmlsaXdSUHc1T295eUpzX05LSW4wbW92dklKbTExX0hTYVRIUlVJVjJNdHQ0bUNsU1lzQXBtb0lyODRhMVQxSTNFblBwODh1dFpJTlBmUGEwX2N3VmxjNFRrVWNqR3J3eU9aWkVwSUEwdDRidjZSQkdhdkdBcW9NbFE?oc=5",
    "source": "Investing.com Nigeria",
@@ -1234,18 +1222,6 @@
    "published": "2026-12-23T08:02:58+00:00",
    "firm": "Barclays",
    "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Key facts: COHR Q1 revenue up 50%, guides Q2; BofA upgrades, Piper starts coverage",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZ3ZCM1VVZEdkX3YxS1l3bFBZNlZkQmFEbWMwVmF0OFJtRlp3d3lPSzNrZGpMR3JGZEx4NjRXRHNzSHA4QUhCRGlTcV91TE9CdGlnZ3BRMTdPUGxVZ1VWbDZzZDNSeEo3NVJNbS1VY3QxZXp4UkFlV19NUjRUemZJT2g3d3JIR3NlRHotaDExUmltNEZ4MnJEM2U0LWp2SW5LN01WM3RpR2t1M2VqdzdSYWNsNGJiUlZHbUd0NENMZm1PNVdYdWlSaEttRThDUjJhcEMtQjRB?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T08:00:00+00:00",
-   "firm": "Bank of America",
-   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -1437,6 +1413,42 @@
    "summary": "",
    "published": "2026-12-22T16:20:14+00:00",
    "firm": "JPMorgan",
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Alector (ALEC) Upgraded to Buy: Here's Why",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oUUg3Q2tOeHF5VWNjek5Uc1cxT09QN3pzQzBaQ24tSmhSUkstLUl2alhPdG16LUtESVhSZWFzTFN2VUVHaEk3ckZKa0JMVnRObzgyeEhKUHU2XzVPeHZEbWx3emI4blN6TTJKdVlkR1JBTmdxUmc?oc=5",
+   "source": "Nasdaq",
+   "summary": "",
+   "published": "2026-12-22T16:00:00+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": "Buy",
+   "target": null,
+   "ticker": "ALEC"
+  },
+  {
+   "title": "Light & Wonder (LNWO) Upgraded to Strong Buy: Here's What You Should Know",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlliQmFSN3BoS1pBdm1pWFlMZjRNTjFlVEZ6V1pycVdoQkxlTFRPY2ZzZVgtbUo1aUxlamw2c3pzTHNQOVdVc2hET3Jsak9wZ1ZYZFdKMU1USlNJazJ1NkFyNnFxMW1zRHdFb0hBRFlHaDNOUTdGTFV0cDJyaVhRcXN1R2dyN3IxY182TzIwUkxkTVIyUXNtRTd6Vlk?oc=5",
+   "source": "Nasdaq",
+   "summary": "",
+   "published": "2026-12-22T16:00:00+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": "Strong Buy",
+   "target": null,
+   "ticker": "LNWO"
+  },
+  {
+   "title": "CNH: DCF upgrade by 22.3%",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTDVDZUNwczFRNUVwN1RKeU5lLWRkYjZZQXBOX0RyZllLZ1habkxtUjdNWnFHdmFZaVZwRkU1eDlqYWF3TDEyZWJVZW1FWFNucXJwa1ljZEpYLTRIemtkS1hGOHdEWTVVMjl1S0Z3YlllOWU2WTd3ZmE0NklJMTB0TXRB?oc=5",
+   "source": "marketscreener",
+   "summary": "",
+   "published": "2026-12-22T15:48:18+00:00",
+   "firm": null,
    "action": "Upgrade",
    "rating": null,
    "target": null,
@@ -3336,13 +3348,6 @@
     "published": "2026-12-24T06:11:00+00:00"
    },
    {
-    "title": "Invex Therapeutics (ASX:IXC): What Does the Rekover Acquisition Add?",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbHRHVDNTNHk0TGQ5SGdZc3NvRmViaVlxVGhJbExKSmQxVVVnc2xjRVJDcVU0N0tURFJ1V25rMGhsaDV2bnd5dGlXZmEzcF9RLXRxWEtZTTJLTGZoeUNqQWdGLXUxRG1LQzZqNEs0d3pZdVlSYmV4SUoyY0YwdC15QXNVOW9MX0RiemNNZ3l3MDI4RkdNMVJBZ21kSGNoeXBtRWNMRkltSQ?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-24T06:11:00+00:00"
-   },
-   {
     "title": "Stock Market News for Dec 23, 2026",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wU2c2MDE3ZEJ6Wl9Jc0Z6QnViSk9DTVUzaElRR2hvQm92b3ViOVVsa284RVNZb1FoU3plNDRqZjdEUzZGT3NDQmZJWEtDYzR4ZW5Vdi1n?oc=5",
     "source": "StockTitan",
@@ -3369,6 +3374,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-23T23:16:55+00:00"
+   },
+   {
+    "title": "Tech leads stocks higher as Trump weighs China trade risks",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVlQeEVEdWVtbTJ2M1pkQ084NHB1ak1BX012bzNtVjRxR2pLTXY3RVhfS1NPODNFa3BlY3NuM1Y0Y3ZiWC1qT0I0U3NhWjVDcDJhRkZ3RUkyOW9xRFpMYW5RWVJGY2VySXNBY1k5TnhUOC1nSTB5QmsxbUo3dEVtaWZvMVRjd2FYZXBUR09ibHlfSlJFc2tOa09OMGZ5V3hab0hfQ0FpTlM?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-23T21:12:12+00:00"
    },
    {
     "title": "Truth Social Could Be Sold or Spun Off, and Trump Media Stock Is Down to a Record Low",
@@ -3497,13 +3509,6 @@
     "published": "2026-12-23T14:40:00+00:00"
    },
    {
-    "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkw1cDE1SmR2Z0dCNTNnX3VsQkh3ZHNyTVprN1dranJscmw0RHJfNXI1WktpZWJGMkhkOHZHaXljOUJrWVc2aFRpTmdYTjg2OVljVmtyN01EWU1zS0g4aEtuaUlvcU5DVXlybkxEemx1UWpqZVNfTGNRRjV3SFdRQzlXdEZGcDIyU29iNUMwUWdvN3hGNWYwVEc4Y2xKSXVNMHc?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-23T12:47:19+00:00"
-   },
-   {
     "title": "Rare earth stocks rally on U.S. chip curbs as China retaliation fears grow",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2pBRmJ1UFRtS1A5amdIYlhJTDdaa0JHaG5ITHRkWnNuTHFQUFVYS3FnTUl2ZmZpLXVZUjRNelo5QkpWbGtUUkgyNWpHcy1ud0N4aXpfX2QtcUxQenZGZXdCUHhVZm42ekRBQkl4cEowQ2lMd3BxcWdfdnhub2paMDVsYmlMN3luZnJCZlU4ZFBBMVFEUGVz?oc=5",
     "source": "Yahoo Finance",
@@ -3600,6 +3605,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-22T21:20:02+00:00"
+   },
+   {
+    "title": "Xerox Stock Surges On Unexpected Twist",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbjhhcnhuUzdTaXJlcWJWS0JjeG8zelZkOXRJa3p5VkJ3Z0J0UkNxbTNMWElvdEs0NlJEOGg4TVctZmw3NWRKWGtUZzhMaEdObHhzRmxGSXVycnRYN2tsd2xWMWIzMGJLZ2duNlJIMkhBQlRYWDZDaDhNMEc2c3dsYnB1MXhVMUFtcWpCM2lFLWFSaTlrOUcwN1AyTVlWbC0tY3c?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-22T18:01:43+00:00"
    }
   ],
   "stocks": [
