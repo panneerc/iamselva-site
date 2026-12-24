@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:33:41.979136+00:00",
+ "updated": "2026-12-24T09:39:34.007053+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -34,18 +34,6 @@
    "published": "2026-12-24T08:12:43+00:00",
    "firm": null,
    "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Investec raises Cipla share price target by 20%; Here's what will drive growth going forward - CNBC TV18",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUVBwMzI3aE03SVRNNmJkRXFmM3cxdXhFanBGb1NQb2JZYWNoR3pOLVVqbHg0alFXZ0l2VDVTcWtIXzdRQ1JQRVlVTWpPaWhUSlFnS0c1YjVZOWlmSWVVSmpjWXlCdDhEUElMa0VWZVpSbWhxSENOd3hKMGUtd3N6Zkc3VlF3RXZjc3RHcldVWFNqTU02WUVFZFNCTG5fNEpkNzRNR1FKT2Uta0V6QmllQ2V3QVZHdw?oc=5",
-   "source": "LinkedIn",
-   "summary": "",
-   "published": "2026-12-24T08:11:15+00:00",
-   "firm": null,
-   "action": "Target raised",
    "rating": null,
    "target": null,
    "ticker": null
@@ -420,6 +408,18 @@
    "action": "Target raised",
    "rating": null,
    "target": "$18.50",
+   "ticker": null
+  },
+  {
+   "title": "Maxim Group maintains Ocugen at Buy, lowers price target to $5 from $8",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMEtLa3FFOTV0SDVGYjJQb05lZGcwZlg1T2FTTnBGQnhtVDNyTFgzS2V0RG44ZDdCLXFjVmcwRm9RMjZLbHBNMnhJLW1DNHZzM05ua3RmM1VEb09GbkFQMkI1WUNBUmVJZXVDWHA1QXp4SXdZSGNrWS0wMEFJaGdpWU5LUEJYRTk4aVhyd2NXMGd4Zk04dlJLbDZGYThxSzN3QV85QXRncHZHM2JldDVOQnBHNEZMWklMOFc3ekVvbE9HSHRiRmJkTA?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T16:44:45+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": "Buy",
+   "target": "$5",
    "ticker": null
   },
   {
@@ -1215,6 +1215,18 @@
    "ticker": null
   },
   {
+   "title": "Weekly Recap: Northrop Grumman schedules 2026 results and Morgan Stanley cuts price target",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdnQ1X3ZLS3plLVVxSm1RV25Fb3lEMXVfcHNBam1faUZGYWpWeGM1UU90YnBBLWNSejNZQmpsX28wMHE4d1hXdkN0bFJIeXRtN1ppWHNvdWhQWjk2aDlkUHBmMWhpSmRJZ292M3psUzQwZ3Z0OEZaQ2dDeHUxc1JlUjhIUGZGUXdaOVZ6MHdNWGRZT3o2UTI0bzlIb0xTUUd2eGhFR2Nzc2JKVmhUWExLWW8wQUlpZktFV2dEVVZoZHVWUGZHeXF3cHFJbnZMMjlOZ2VyM25rZjRjN0lpX3RQbnZ0WDNFdw?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T10:00:00+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Target cut",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Weekly Recap: Marvell revenue rises 52% and Bank of America upgrades to Buy",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLUpVY2Y4eXVNUG1pQXJ3NzQ5b1QxN3FjVk93c2d3cW5EWjhjQkt2eVJLMVhKQTVXY0t2SGY1bHZTdkR1VlpFSXNmSTdwdEpRT08xN2lEdGY0N1VoWFdtQXlFWUlSMGdYbkxvUE5PWmN1eU9XT1VkOUxEUS1VTEl2VDZIYmFJOVp2aHk3Tmozb2s4UndIc1NscW1mbXVndnVCUjJ3NnRFWk5VWWpnSVdWX3V6VHVwTE11YTVGTFRodGxwRUljNU9fZDZKbXNpdy1P?oc=5",
    "source": "TradingView",
@@ -1417,30 +1429,6 @@
    "rating": "Buy",
    "target": "$10",
    "ticker": "GFUZ"
-  },
-  {
-   "title": "2026’s 5 Most Upgraded Stocks: Which Can Keep Their Momentum in 2027?",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY2pCTm53cjc3em82S0F3SU8yUThwY3dRQVY5OXRrcGNGRV85YTcxaV9sbnQxVzlVRzVsb2dKX1ZKRE9sMl9uSzhITjl1M3ppNVJfWUdES0hiWUFteUtOS1Mzam92NDdIbmhiQll1dWVRczhsZXYxMDM4dUNJaTlFTFJGMkUzSVhHZlQ4TzVNeE83VTdQR1Vv?oc=5",
-   "source": "Yahoo Finance",
-   "summary": "",
-   "published": "2026-12-22T16:40:00+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Morgan Stanley maintains Marriott Vacations at Underweight, raises price target to $86 from $65",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMzhaSHgyUW5tTkRGWmFtbnRSWGRSQU9DM0RqUFFYdWQ5TzBVUllKMGRzMzVEVFh0OHdqUnNNMlUwOVRaOEJIOVZobW9hd2hOTDI4djJiazE1bXhNb3ZFZ19sRnhWTW1TOTJrZ1VZTzYyRzk3MURsbE9fa0JSSk1wMmhZdlFISkhIRVB4SVJhcTZfME85YXRuanJscU55S0ZmbmRDUXVNTkhiOHhtSmxoZkEyWC1mQ2EwMjVSUUNVQTJBTjFSeUNYSFJHR1JZazJ4TFkwN0l0bm1pLTJMRkFzTW5Ya2F6eG5FQlE?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-22T16:35:48+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Target raised",
-   "rating": "Underweight",
-   "target": "$86",
-   "ticker": null
   }
  ],
  "consensus": [
@@ -3350,13 +3338,6 @@
     "published": "2026-12-24T06:11:00+00:00"
    },
    {
-    "title": "Matinas BioPharma (NYSE American:MTNB) Holds the Picture",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOFY0cVlVaXZQR0ZGdU9FY0w5UE5kZDdiWXQ4MnBoa1pHVUxmRGFOOFBNYW5OZ1hkbnZEYXU1dFE1NFd2cFdlOW1GbWdueE1XUXc1RjJZTWxKQk53WmJQWjlkbGdLQ3hxY2dvM2tyX1lxWF8tN0xlZUl6cUNZVmc4Rnlma2FhNi1IdU1Nb2hKX0MzbWd6eGRKdFRn?oc=5",
-    "source": "Kalkine Media",
-    "summary": "",
-    "published": "2026-12-24T05:59:00+00:00"
-   },
-   {
     "title": "Nasdaq Composite Stock in Focus: Powell Max Brand and Nasdaq Listing Frame the Powell Max (NASDAQ:PMAX) Story",
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbzNVQm9hX0ZRTnZCeTVlZFRaaUVWSV9kWUEwNjZIbjlSdkw2QWtUM2JLb090RjVrRXB3OXJlVS1ibDA2TEx3bC1GOGJndFNkczdzQVdzWkcxclJldnhjTjdiSVp2d0FLVGM0WDVYLU53LV9tTzVYcE5jRFJaY0J5Mk5XY1NhNWZBbjc5cmhGemNiZGMwYWtqbzctX3pRWklZS3gyRWMxcGpuaDZ0NGVTOGZMOXBnVVY2TjBmR3ZaaGZpcjRNUHFCWjV5Q0dtd1JSRklqVWh1M1lCZ0syM2o4?oc=5",
     "source": "Kalkine Media",
@@ -3634,37 +3615,6 @@
        "title": "Why Is Aurora Innovation (NASDAQ:AUR) Penny Stock Trading Down 4% Today? A Truck Ramp Delay Meets a Heavy Cash Burn",
        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaHNwcTBuemlwbGJlTHNFcXB6YWZSVXBJRVgxYWVweTUtdmI3VWY0eFAwSW9QT0UzU1hFaTRuSDU3NlJqOXZMcExZT0dUN1pMeUl2NFlXZFFsTlhpdGFnbndyTjZYT3ZraG0wWkJ0UG0xMVlURzQwRGt0REh0WUlUaEk1ZlRGZHYyMm1kTXdYNEpDbTZZLWQ0WmdrZXNnMm5MZ1U3QWMtbTU4YVdZWFFDcDVQTk5Nd05oRnZpc2ZPWWllWDlMcWNBS1pJT1dzb0JQSm03cGJrUkFkOXlFQTM4?oc=5",
        "source": "kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "MTNB",
-    "price": 0.8561,
-    "change": -0.3439,
-    "change_pct": -28.6583,
-    "prev_close": 1.2,
-    "as_of": "2026-12-23T21:00:00+00:00",
-    "consensus": {
-     "period": "2025-10-01",
-     "strong_buy": 0,
-     "buy": 0,
-     "hold": 4,
-     "sell": 1,
-     "strong_sell": 2,
-     "score": -0.71,
-     "verdict": "Sell",
-     "prev_score": -0.71,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "Matinas BioPharma (NYSE American:MTNB) Holds the Picture",
-       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOFY0cVlVaXZQR0ZGdU9FY0w5UE5kZDdiWXQ4MnBoa1pHVUxmRGFOOFBNYW5OZ1hkbnZEYXU1dFE1NFd2cFdlOW1GbWdueE1XUXc1RjJZTWxKQk53WmJQWjlkbGdLQ3hxY2dvM2tyX1lxWF8tN0xlZUl6cUNZVmc4Rnlma2FhNi1IdU1Nb2hKX0MzbWd6eGRKdFRn?oc=5",
-       "source": "Kalkine Media"
       }
      ]
     },
