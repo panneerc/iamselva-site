@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:25:24.848113+00:00",
+ "updated": "2026-12-24T21:31:25.952956+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -445,6 +445,18 @@
    "rating": null,
    "target": null,
    "ticker": "XPEV"
+  },
+  {
+   "title": "Wolverine World Wide (NYSE:WWW) Upgraded to Buy (B-) at Weiss Ratings",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeEgzcndrZnVMN0N0b3gwTmlxdGFmODNld3VNYWFZekVTNUVKRWtRNlV6VE9GS2F5aW9BT2t4d1otRVFIdWpHRWZkdklsMXR3WHYtcWNFam5aVkRqbk5aRC1yZ2VtdHJIaXUxU1ZQUHpEWUZJQmhOcTdKTWtWeWhBbmtuY0dzel9EdW5sMXR0R1FjMHpMcHoxdnJpd1A4djUzZlVBVkthTWFsWTBzRkgxMW5UdUs1bXc0WTNwRW1UVW9xRzU1?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-24T11:18:03+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": "Buy",
+   "target": null,
+   "ticker": "WWW"
   },
   {
    "title": "JPMorgan Chase & Co. (NYSE:JPM) Downgraded by Weiss Ratings to \"Buy (B)\"",
@@ -1261,6 +1273,18 @@
    "rating": null,
    "target": null,
    "ticker": "WHWK"
+  },
+  {
+   "title": "SpaceX (NASDAQ:SPCX) Upgraded at Erste Group Bank",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT3FjT1pzeTVrYkVFSzBUVnNaVC1jZi14ZWo2MU5ReTBvNW1yamoxTHpTdjVuQlJhQ3N5dUt4LW92TXAyN0pwM1Zsc2RVaVBiUFRaVi12UjNtdnBWcXlPVWpibWt1UlJFSExZVjZMNGpxWl9VbGxfcExJaTRYYzZKdjZFY3BnVkVYWF8tc2s5eGZsYzlVYTJRc3V0Z1dFdndLSlNPZGoxUWZ4dXRQMkE?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-23T13:21:44+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "SPCX"
   },
   {
    "title": "Why 1 Veteran Analyst Downgraded Nebius Stock and Slashed Its Price Target for 2027",
@@ -2170,7 +2194,7 @@
   }
  },
  "earnings": {
-  "fetched": "2026-12-24T17:31:05.501420+00:00",
+  "fetched": "2026-12-24T21:31:25.952956+00:00",
   "from": "2026-12-24",
   "to": "2027-01-07",
   "days": [
@@ -3408,9 +3432,9 @@
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
-    "title": "CrossAmerica Partners (NYSE:CAPL) Jumps 6% on Christmas Eve After Plan to Trim Payout and Boost Reinvestment",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRXpXWXMya2RpbkRqM2I5d00xRGxQVjRmak5BWWl4VFJ1OEItQlIxTnNVUEo4blRGc0RWUXhERzJWaThKTkVZbUNJM2FLdzQ3QXVZTVRfTXNoeVJTdEN4MldCVllJN1RGNk1Vc01NalctbTBDTlhnemlnbEoxUG5zV0lLOVByVE91ZUx5d1pxeFByd0tHeE90UFZ5UDZhSHBOYjNPQ1lGZ3dOdkNNU0w1eWZGd3h5MjhHdUZVNk9scXVxUWg0NjZDTTVES1lIWlp1?oc=5",
-    "source": "kalkine.ca",
+    "title": "CoreCivic (NYSE:CXW) Stock Falls 4% With $14.49 Third-Quarter Earnings Per Share in Focus",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUWRpbFVrWk1tbEQ4M0FhbFh0SXNPQWRneUZUX3lRNDZRaC1DZERnd1ZTVW9BUzJDWmU2UlFtQXRnRnFkRzUyUmh4TlN3S2w0M3BPdmlBTW11VzExcEFQYXdZSkktWllFWmV4bU44b3AyU2d3MEhKd3Z0WUp4QUZ5NWJERjdJa2F5UmR3ZXFjZDhxUXh3aXlvSGFMMm9kTUttSlBCNWozTng2RmlXM21pWGdGcWd4dC1PVEZCYg?oc=5",
+    "source": "kalkine",
     "summary": "",
     "published": "2026-12-24T19:33:00+00:00"
    },
@@ -3776,7 +3800,7 @@
     "change": 0.21,
     "change_pct": 8.7866,
     "prev_close": 2.39,
-    "as_of": "2026-12-24T20:42:37+00:00",
+    "as_of": "2026-12-24T21:00:00+00:00",
     "consensus": {
      "period": "2026-11-01",
      "strong_buy": 2,
@@ -8280,6 +8304,27 @@
     "period": "2026-11-01",
     "strongBuy": 1,
     "buy": 7,
+    "hold": 1,
+    "sell": 0,
+    "strongSell": 0
+   }
+  },
+  "XTND": {
+   "fetched": "2026-12-24T21:31:25.952956+00:00",
+   "latest": {
+    "symbol": "XTND",
+    "period": "2026-12-01",
+    "strongBuy": 2,
+    "buy": 5,
+    "hold": 1,
+    "sell": 0,
+    "strongSell": 0
+   },
+   "previous": {
+    "symbol": "XTND",
+    "period": "2026-11-01",
+    "strongBuy": 2,
+    "buy": 5,
     "hold": 1,
     "sell": 0,
     "strongSell": 0
