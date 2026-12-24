@@ -42,9 +42,20 @@ jobs:
             echo "Nothing changed."
           else
             git commit -m "Update headlines $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git pull --rebase --quiet || true
-            git push
+            # Another run may have saved data meanwhile: keep this run's newer files.
+            for i in 1 2 3; do
+              if ! git pull --rebase -X theirs --quiet; then
+                git rebase --abort 2>/dev/null || true
+                git fetch --quiet origin main
+                git reset --quiet --mixed origin/main   # take everyone else's files...
+                git add data/                           # ...plus this run's fresh data
+                git diff --cached --quiet || git commit -qm "Update headlines $(date -u +'%Y-%m-%d %H:%M UTC')"
+              fi
+              git push && break
+              sleep 5
+            done || echo "Could not save data this time; site still deploys."
           fi
+          true
 
       - name: Package site
         run: |
