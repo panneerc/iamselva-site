@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-24T08:02:22.885651+00:00",
+ "updated": "2026-12-24T08:07:35.291323+00:00",
  "finnhub": "ok",
  "analyst_moves": [
+  {
+   "title": "Key facts: Reckitt cuts sales outlook again; Morgan Stanley downgrades, cuts target to 5,400p",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYkZySmJxWm1Gc3E0VXlrNzNneU0td0pEbG1SXzVNUzFDc1I5X2c0S0p4QmRkWE55aTIxR2llZThKaVA0dWpkQXFYXzJHRzVlVi11ckVBeGdUVUVqSXZ1bUN4UWFkdVlFaW1mMEN4UUh2T2ptZ3BSSU1Xb3RLU0VrT2laUG5RZk5fTFBid0d1N1BpQW15SFpnZHd2X05wNjM2SEp5T2VkelU4bV9MeURfcWs4cjNPd1Jjc2xtVHNObmRvTVBYNWx6X2pCakZ5SHhFMUtQU0xxaGFvSEJ3UWFsNFJiUFZGSnc?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-24T08:00:00+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
   {
    "title": "Three analysts raised their price targets for Disney shares ahead of 2027. What convinced them?",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV2g1R2hYTkxTQTJuVUExWEI5RFFPdFJpT2J2UkUxUzNodUszTWROQWRWSUNwaXY0bWdfOHFvaFB6dXhiU3FmeXlaNTR6Sl9YajlOU242djR5VGMxOXB4ckRyNmZVMkpaSmp1U3ZpdUM5YUhlS2V4SWpPRVJudTA5TjBVZzNuLUtQd084dndzSTNLWlhMNXhDYW1ld2R5MVR4RUpyWXdQcTFHLURtUUlLZ3FFYzdTNGhwRmxySXNOR3V6bG8?oc=5",
@@ -97,18 +109,6 @@
    "rating": null,
    "target": null,
    "ticker": null
-  },
-  {
-   "title": "PPL (PPL) was downgraded to a Hold Rating at ATB Cormark Capital Markets",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPczQ1M1pzaDA2X0NWbjBjMWlIdFU0TGJCMXJNRHJsMUxhQTlROFJJQVd4d3M2dzB4QTlocTdQTGluYV9tTTBHekhXUDFfbHZOd1FNWHAxLVF0UVJvdGl3N2lVR2N2TnlaTmpPRjctNjhDcTNudmVYejE2YlZMbENoRVBmY1FkVGJseVFreUZ5cXdSNGJkUGRlbXpYblM5OFhfZ21OQTdUVGpMNEh3b3RlYllJMC1QbFFMSW9uaklPSlVWNzdJNmxvQXU1SVAydFBlZ3dTeWJOelc0NjlvQ2tzZnlQbFVJZDRtV0E?oc=5",
-   "source": "The Globe and Mail",
-   "summary": "",
-   "published": "2026-12-24T02:39:16+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Hold",
-   "target": null,
-   "ticker": "PPL"
   },
   {
    "title": "Georgia Banking Shares Rise After Stephens Initiates Coverage",
@@ -300,6 +300,18 @@
    "action": "Target raised",
    "rating": "Buy",
    "target": "$52",
+   "ticker": null
+  },
+  {
+   "title": "TD Cowen maintains PayPal Holdings at Hold, lowers price target to $59 from $60",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSlBzNFdlYktOOWNKNl9pazlEY01zUlJCcjRISzRpUWs1VDdYeklqWlZUa0Jka2JpOHdUdjh6dXRmdGVxUHFQNWpzWmh2Z2Z6OVpESUxPdVctdHAyc0k2UVRxMTN0emlhd1VZSXplRHJxdDhQaXZRckRnZ1VYQ1g1aUsyTmV1ZF9pNDlablBycEdFVklXWEhSM2VtTUgtZEdJX3BkSXpoVkExM0pTMWhGUFl6N2pRRm1ZYnI1LVBPX0RMaE1HN0duWTR2WVlmSWF6RkgxNQ?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T16:59:05+00:00",
+   "firm": "TD Cowen",
+   "action": "Target cut",
+   "rating": "Hold",
+   "target": "$59",
    "ticker": null
   },
   {
@@ -507,18 +519,6 @@
    "ticker": null
   },
   {
-   "title": "B. Riley Securities maintains Aspen Aerogels at Buy, lowers price target to $8 from $9",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdWlrVjh0enZ6VmItRlZBRW40c3FCeW1tSWMzaWpiaVlyNkpXQ0NhdXBubWVVVmNfWkdVUWpGTGZveDRBWXlRQlFjT2pkcThMRm01V3FMUlBrZ2R0WmVmQ0o2ZTFkN3lYS1FoQkJERk5RdWJBTzVyZlJTeEZ2Z2RhYXo5b19lcXNfYlYwN3BiM1VWUVVnV2VDbHlQZDBkaWNmRDZiMnF5Y2FRUVA4Ri1XZUZlZFdoa3ZWS3Y1dnF3RlB2TVY0SGFOVWtUQXQ0Qm1OVGV4Y1haY0NGQ2p0?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T15:52:57+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": "Buy",
-   "target": "$8",
-   "ticker": null
-  },
-  {
    "title": "Goldman Sachs maintains YETI Holdings at Neutral, lowers price target to $36 from $41",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdU9qTW42Znc1RXhCRlR2c1FSNi0xYXJGUzBJbThwSUJjU0FHbXNibnFHUjlnWWpYV0swV2FsNnlUOEtJSWpXLUVOTkw5c0pJMG1kTHRGeDNlbWk2Mno1eXFjLVgwTGlzOF9vZWRaU0pFalRUOENLVVd5XzNLMzZMTlJxYUxwRWtpRERDWjdUQTdKZ3JoUmpmbGhmbnRGU2xOc1FxWUpDVFVUbHM0WDBKdUszRzlrdUtCc0Q5VVZ3dmNrMElRZzYwSmNhMlQtNXg0OHotc3lRc3NiY3gw?oc=5",
    "source": "TradingView",
@@ -648,18 +648,6 @@
    "action": "Downgrade",
    "rating": "Sell",
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Wells Fargo maintains Equifax at Overweight, lowers price target to $195 from $200",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWDF0UTN2cnU0elBNdmJKN19Od3JQeF94UUptNEFwR2NYbnM5cEZ0ZVZZVk9TZnVGd1RESjBrOUIyZG9IWEYxb1hBV2xTOWdiTGZFUXk5RUlYNHZDYmhvZjNRT0J4TkdXM2lQdHJ0c0hKLXZaV1VpY08xNU4zcFY4bUdEbGw5TXo2UTQ3UEVBejV3c25IekczamdrY1pzNzhCUDZZWFdJakt2RmJPblp1Mk82bEZLTmU1ZWlrbTBvRG5NTkV2S3lFOXVYSnJFVVBEZmthTmNHMFo?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T15:00:29+00:00",
-   "firm": "Wells Fargo",
-   "action": "Target cut",
-   "rating": "Overweight",
-   "target": "$195",
    "ticker": null
   },
   {
@@ -1035,6 +1023,18 @@
    "ticker": "STBA"
   },
   {
+   "title": "Chord Energy (NASDAQ:CHRD) Downgraded by Zacks Research to \"Hold\"",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZnk2NXZSeWpIY0M0NmhNYzhnaXg2aEFpWXpVd09LLWdnajFqQkk3NkZzdFRqeDlGOXoxQm84bU1JMUswZVVIZWg1U2RwSEZaeTJrRTNPM1RsQ1pwNTVvdVJfTTJWcWlwWWF1dVJfX3kzZm1mVTYtQjZmdnIzWkoyWHljVGRfWDN2QmdVSkkzWFBzelR2SGJDdWhmUlUxRkpocldsYy04WWFKd2Fwc3VUdHkxeVZEUVZZTHJ3aGRPYXQ?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-23T12:03:28+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "CHRD"
+  },
+  {
    "title": "Morgan Stanley downgrades Reckitt after profit warning",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM1VTdlRvN0lReDItTHpKcHJzYUk2ZkZhZUVFQmpvYnlsdlc4R2R4cE5hRE9FVmdPNFhRSDh0aHhSMUN3dW52Nm1nck1sM3hlQWNycXE2d1Q4RlRrTnh6N1lLSEJXU1hKWnBwQTRyN2hzUGlkWkdPVkh0anpZUTlwQ3BjNnpoVjFMTUwwWThfNk5oT2RDMlVPbHBKeldvaEN2YUhzdlJha2dsMzlESWVyeQ?oc=5",
    "source": "Investing",
@@ -1138,18 +1138,6 @@
    "published": "2026-12-23T10:49:43+00:00",
    "firm": null,
    "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Africa’s ratings upgrades face 2027 test as debt bills mount",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPak1XVkdkUjl5ZXByZU9rbVl5b2NkaVZyeU10b3NlNi1FZVZFazhVUWlhWXVvVmdQMGJuMnhUSnV2WEJyMHhicThsRUZOUm9xU0E2azdqdWdndTNBNjdycTJLSUlaeW1fUkpaMnFqZmtxaWJrRUZiekJtZVhrQ0dNRExKb0JybU90aWgtUThmcHFoZw?oc=5",
-   "source": "KELO-AM",
-   "summary": "",
-   "published": "2026-12-23T10:40:42+00:00",
-   "firm": null,
-   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -1287,6 +1275,18 @@
    "ticker": null
   },
   {
+   "title": "ATB Cormark Capital Markets Downgrades Pembina Pipeline(PBA.US) to Hold Rating, Raises Target Price to $55.07",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN20xMVZNQWlDQWs1djdVeWdNUkNPZENIQU5nOFRBSFhWZ2NhYWdZNXFDbWwxMjFka0huU21FbUQ5VndCUWk5eGxqaXgyRVVKOFZTUi1ER0E5TkFvdDYzbGczT2N3Q1R1S1FuMThJa2xyUWtFWnp4RzBSNGhaQVNBU3R5Q3FWVHFhTG45YU8wUk53WWVhdmdwOTN0aFZSMUNlN1lWUndPZl9xZkcwLVAtM3hqTQ?oc=5",
+   "source": "Moomoo",
+   "summary": "",
+   "published": "2026-12-23T06:37:52+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Hold",
+   "target": "$55.07",
+   "ticker": null
+  },
+  {
    "title": "Baird initiates Avalyn Pharma stock with Outperform, $75 target By Investing.com",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd0l1Vk5kSUxrSnNxQUI0OWZqakJGVmVVclRCRjN6VzBEd19KbEFjNFc3bVRCYlNNN0FtV0l1R0xvYkcwVV9fSlh0LTRDaTRHNWljbmVHZi1ueXBUU0g3YjNlbXBhTnlOSnRaTjFCZkRGTXpGQ21KNmZEUmcwNG9fZ0JGWUFVa2x6QUl6cEVDdjZzQ2JHMHdpdmp3MTRTTUplLWc4cGMzczBsYk8wSjFxZ0oyaVd5ZjZLNmgxM1dBMA?oc=5",
    "source": "Investing.com Canada",
@@ -1319,18 +1319,6 @@
    "firm": null,
    "action": "New coverage",
    "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Raymond James Downgrades Brown & Brown(BRO.US) to Hold Rating",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRGZtUklqTDRFNlhubzlETzJPWFRTUWNGVXhmRFpOYWtVVms0UFprYXVnWldZbGtVVC1vOHU0UFFkczhXRXp4WjRWRzgzR1RaOVhyVS05MG4yUThKZlZkRXM3SjRDaVkxRmdqWjZNSHpTNkQzQ3NPOFcwNmxRRDJOUmx3ZVZ1QjR3UlE3dEdDaHV4SUpRMnRycGxHWHRNQ3lrUEhB?oc=5",
-   "source": "Moomoo",
-   "summary": "",
-   "published": "2026-12-23T05:09:50+00:00",
-   "firm": "Raymond James",
-   "action": "Downgrade",
-   "rating": "Hold",
    "target": null,
    "ticker": null
   },
@@ -3348,13 +3336,6 @@
     "published": "2026-12-24T06:12:00+00:00"
    },
    {
-    "title": "Zoono Group (ASX:ZNO): Shelf-Life Trials Advance After Capital Raising",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGhYemVqYTFvdEN6UDc1S2V0cENHd09hX2tEUVpsMXdzT2tKUFBpTGZtdThQMmhEekRBcmRkbnpkdkF2V0pCWVB4bGotNENlbkM0Z2t5VzBtWGVfRVFQNzctcGRyWm1Icjl5RjUyQ05fbGd1RUdvUXV0UTJJZ05vWmZoV1R3cFZCa2hhTW4zYXFmMFRxNHY2YTFRRlBueV9uZlMxWG1SRkgwb1k?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-24T06:12:00+00:00"
-   },
-   {
     "title": "Neurotech (ASX:NTI): What Is Being Tested in the Beyond Harmony Trial?",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORGwzN1dSZWRhM3RlRm5UUW5tandnSTZNWkFReTc1aEFta1YyR3pqQUxlOGhsNUVkcmtuZmdZU19qNUo1dGw1cklkQ0YyQVg1eHNCQjhieUYtNkNlak1lUnlyMXE4dmxkNERXZTdMVHpGTktoX3BfeDlMNVh3eDBIdGlIUEc3YVpOSC1wOV9JMzAzR2ZsYk9CVnVjVEpZS1dZVmh0d2FnR0VZdw?oc=5",
     "source": "Kalkine",
@@ -3367,20 +3348,6 @@
     "source": "Kalkine",
     "summary": "",
     "published": "2026-12-24T06:11:00+00:00"
-   },
-   {
-    "title": "EVE Health Group (ASX:EVE): Can Reformulated Medicines Build New Revenue?",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWVJidkd2WHVBZDlXcEtSdnBrX1hQS1lBbUVPN1FLbmlSbFhoMnBMaHFlU0VuN1dqeXVHcGQ1ZzhiLWZwc0otUW1xa1VJcXVGX0lTTXV4Uk0zVUJadmwxUHU1WTVPZkFaY3JOaEN3bGp3WWJoVEJfZGczZGFpanBnQnBFVGdRSlhEbUFHc0tha0gyNFhmbVY3c1VZeXFpS0M4UmVYblk3M2ZpMU14NVE?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-24T05:52:00+00:00"
-   },
-   {
-    "title": "EVE Health Group (ASX:EVE): Can Reformulated Medicines Build New Revenue?",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWVJidkd2WHVBZDlXcEtSdnBrX1hQS1lBbUVPN1FLbmlSbFhoMnBMaHFlU0VuN1dqeXVHcGQ1ZzhiLWZwc0otUW1xa1VJcXVGX0lTTXV4Uk0zVUJadmwxUHU1WTVPZkFaY3JOaEN3bGp3WWJoVEJfZGczZGFpanBnQnBFVGdRSlhEbUFHc0tha0gyNFhmbVY3c1VZeXFpS0M4UmVYblk3M2ZpMU14NVE?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-24T05:52:00+00:00"
    },
    {
     "title": "Stock Market News for Dec 23, 2026",
@@ -3626,6 +3593,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-22T21:20:02+00:00"
+   },
+   {
+    "title": "Xerox Stock Surges On Unexpected Twist",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbjhhcnhuUzdTaXJlcWJWS0JjeG8zelZkOXRJa3p5VkJ3Z0J0UkNxbTNMWElvdEs0NlJEOGg4TVctZmw3NWRKWGtUZzhMaEdObHhzRmxGSXVycnRYN2tsd2xWMWIzMGJLZ2duNlJIMkhBQlRYWDZDaDhNMEc2c3dsYnB1MXhVMUFtcWpCM2lFLWFSaTlrOUcwN1AyTVlWbC0tY3c?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-22T18:01:43+00:00"
    }
   ],
   "stocks": [
