@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:12:00.144103+00:00",
+ "updated": "2026-12-24T10:17:28.414472+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -69,6 +69,18 @@
    "summary": "",
    "published": "2026-12-24T08:00:00+00:00",
    "firm": "Morgan Stanley",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Key facts: Nike gets target cuts and a Sell downgrade; Q2 revenue falls 11%, EPS misses",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRkVLQWdPdnA5U2VWOEYwdWdQUlBQWWJfVlhQaDdHQjZPVWxNSWI0bUNMdE5rMmVQNmFTcm9HaDFKZ2Q3NnlyYy1HVWgzaHVGVTJXN2F5MGFYYUhCdzhMcGx2MWs5cE9HZk1fU014bkE4VUVhbkdWcU5ieVZOckdYVDkxa2JCUk9Mb0ZrTEFfa1FlbFZNRlhwNnhZa0VEZlBnSnU3bEhvMm1fZXhpY3ZaeXRDckl3NjNPWTB0STQwV0ktREN3ZmhGbjM0d0VBUURRZGpEd0JZcmt3OGluRHc?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-24T08:00:00+00:00",
+   "firm": null,
    "action": "Downgrade",
    "rating": null,
    "target": null,
@@ -432,18 +444,6 @@
    "action": "Target cut",
    "rating": "Sector Perform",
    "target": "$44",
-   "ticker": null
-  },
-  {
-   "title": "Citizens maintains KB Home at Market Outperform, lowers price target to $67 from $70",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVk9QbFhCajdvbDNGMzBfd3J4SWY5Slp3dS1uTEVaZTExY29TQ1RjeDVLVHFlUXlMUUpBTmZrRkhmVGVRRmxiWTl0SmVpLWdIcDVoZTkyalkzOXVOblZBRm9La3dZYmR2MjFmV0d6amxWWGFKZ3ZNczVycnV0T1VEX01CaWRfd3ZGZ2xwMi0tcjFaRHJjUTlJYTZJZE51X2M3N2cxSnRta09Sc1A4d0dLV1JTLWlaUTJXYnpHVnRSZmYwR19hZkQ1QjQwa0xERmVkSEU2eUttT2wzdEU?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T16:28:54+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": "$67",
    "ticker": null
   },
   {
@@ -1095,42 +1095,6 @@
    "ticker": null
   },
   {
-   "title": "Erste Group downgrades eBay stock rating on restructuring and GameStop deal risk",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYlBMXzRmR05TM1g4TWVmTXExVWgta3BUWkxLZWFScG9WR3o3ejUzcHRsWXg5bzlQRmt1bWktbm9NZUw4SWFFc2tzMElNRFZRN0M5YVZLR2pMcDQ5TGhJbnZxUHRCQldBNmVkaUdCOTVmVGRPZ0wtT3BqUWFjdVQ0LUpKWGV2YVd3bnJ3a1lyQkw2YW9WaERBeTBGQm1TdzJQOXhfYmVDNkRnWkxwbExlSHoyMElTX0hxX3o2ZDRmOVczNHF5OHpqUHk5bFBBYl9YRDdMLVhHVQ?oc=5",
-   "source": "Investing",
-   "summary": "",
-   "published": "2026-12-23T11:32:29+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Sturm, Ruger & Company, Inc. (NYSE:RGR) Stock Rating Upgraded by Weiss Ratings",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS0JobXZLRXdkUXJGMGw2MGhyVkh0ZnkzbDBNR0lBYTNjWHltQVRESWRXVE5NY1oyNXg5Qkd3VW5PUDBCWlRTOHc3NW5oUHprUHR2V0I0cWQzT1VCX2t6MGdpemFJNUJPR2FRRnR4cFpqR2c5LVo1aUtvdkJiQUY3QXZDLTcyNkZiQUlOOXR0Z2NaYTE5Z2IzUXFFT3VVSkZMREJWZXpGYl9oMjFxM3lDaE1mN2tQeDMxR2wwLVRUVUJOQmU1SGwyNkE3eThkdw?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-23T11:24:51+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "RGR"
-  },
-  {
-   "title": "Sturm, Ruger & Company, Inc. (NYSE:RGR) Stock Rating Upgraded by Weiss Ratings",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS0JobXZLRXdkUXJGMGw2MGhyVkh0ZnkzbDBNR0lBYTNjWHltQVRESWRXVE5NY1oyNXg5Qkd3VW5PUDBCWlRTOHc3NW5oUHprUHR2V0I0cWQzT1VCX2t6MGdpemFJNUJPR2FRRnR4cFpqR2c5LVo1aUtvdkJiQUY3QXZDLTcyNkZiQUlOOXR0Z2NaYTE5Z2IzUXFFT3VVSkZMREJWZXpGYl9oMjFxM3lDaE1mN2tQeDMxR2wwLVRUVUJOQmU1SGwyNkE3eThkdw?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-23T11:24:51+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "RGR"
-  },
-  {
    "title": "Erste Group upgrades Broadcom stock rating on AI revenue surge",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcHlYWmRQUXVSWXEwMWxQM1NnM01lYlZ2V3NmQ1dfYTFlSGc0eEtydkNZdXNadDNzWDNNaWRMWGxLX25YN2xtbDVueGtfMUkyZjJoY1JPM0EyRTl2MktsVU5ZMXd6OVVMbGpTa0h3TEZWeGM1d0dFOHlYU3o3ejh3RkctX21ubDIxR3BPcEdZdW5NV2NKcGx2X3RzckhheDlOMXRyMi1OaWZJeE1vak9UWWVtN01oWGV3aEF0d19lSQ?oc=5",
    "source": "Investing",
@@ -1174,6 +1138,18 @@
    "published": "2026-12-23T11:11:26+00:00",
    "firm": null,
    "action": "New coverage",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Africa’s ratings upgrades face 2027 test as debt bills mount",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPak1XVkdkUjl5ZXByZU9rbVl5b2NkaVZyeU10b3NlNi1FZVZFazhVUWlhWXVvVmdQMGJuMnhUSnV2WEJyMHhicThsRUZOUm9xU0E2azdqdWdndTNBNjdycTJLSUlaeW1fUkpaMnFqZmtxaWJrRUZiekJtZVhrQ0dNRExKb0JybU90aWgtUThmcHFoZw?oc=5",
+   "source": "KELO-AM",
+   "summary": "",
+   "published": "2026-12-23T10:40:42+00:00",
+   "firm": null,
+   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -1441,6 +1417,30 @@
    "rating": "Buy",
    "target": "$10",
    "ticker": "GFUZ"
+  },
+  {
+   "title": "2026’s 5 Most Upgraded Stocks: Which Can Keep Their Momentum in 2027?",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY2pCTm53cjc3em82S0F3SU8yUThwY3dRQVY5OXRrcGNGRV85YTcxaV9sbnQxVzlVRzVsb2dKX1ZKRE9sMl9uSzhITjl1M3ppNVJfWUdES0hiWUFteUtOS1Mzam92NDdIbmhiQll1dWVRczhsZXYxMDM4dUNJaTlFTFJGMkUzSVhHZlQ4TzVNeE83VTdQR1Vv?oc=5",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "published": "2026-12-22T16:40:00+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Morgan Stanley maintains Marriott Vacations at Underweight, raises price target to $86 from $65",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMzhaSHgyUW5tTkRGWmFtbnRSWGRSQU9DM0RqUFFYdWQ5TzBVUllKMGRzMzVEVFh0OHdqUnNNMlUwOVRaOEJIOVZobW9hd2hOTDI4djJiazE1bXhNb3ZFZ19sRnhWTW1TOTJrZ1VZTzYyRzk3MURsbE9fa0JSSk1wMmhZdlFISkhIRVB4SVJhcTZfME85YXRuanJscU55S0ZmbmRDUXVNTkhiOHhtSmxoZkEyWC1mQ2EwMjVSUUNVQTJBTjFSeUNYSFJHR1JZazJ4TFkwN0l0bm1pLTJMRkFzTW5Ya2F6eG5FQlE?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-22T16:35:48+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Target raised",
+   "rating": "Underweight",
+   "target": "$86",
+   "ticker": null
   }
  ],
  "consensus": [
@@ -3600,6 +3600,13 @@
     "source": "Insider Monkey",
     "summary": "",
     "published": "2026-12-23T01:12:28+00:00"
+   },
+   {
+    "title": "5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdnZnM0U5UGlBVVRLV1JPYTZMYmY4LU96X25RLVFfMWFMelF2LTlDUzZKNWFXYk52OUtBQ2dMSmVUYzF4Rjk0U0Y3N3dwY0FMZ2RoTXcxUlZoTFZSS3R6ZWtyQWNJN3hOVVRibnNQdnNOd3oyNjRBUG9lbDBuT19NTU9vQ2hHd3RDTGxEU19R?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-23T00:39:00+00:00"
    }
   ],
   "stocks": [
