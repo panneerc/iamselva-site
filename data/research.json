@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:16:14.511474+00:00",
+ "updated": "2026-12-24T13:21:31.698410+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -217,18 +217,6 @@
    "rating": "Hold",
    "target": null,
    "ticker": "GLNG"
-  },
-  {
-   "title": "JPMorgan Upgrades Tesla 2027 Delivery and Earnings Forecasts Amid Delivery Recovery",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN2Jqa01aNHJOdE80LVhmdW1ickNheVRDYU15eFV0ZEl6NUdUeXFUa2lzTHQwU1BPTkgwekV2ZWxTcjkzX3FqVVlXNFQzbjZmWk04OXlsSHo5eTg4ZWJOYVZxYzFmWnU2U0FLQXJDNmIxei1SbWZMUnVmVW5LN01uNVdMY0h5NDRpMW5RSEZLSmZ2OVljajVWTTJ0VzZRcHBMWG5KejRGSDBKMHdyaG4wWDRwNjJRNDRF?oc=5",
-   "source": "KuCoin",
-   "summary": "",
-   "published": "2026-12-24T10:15:02+00:00",
-   "firm": "JPMorgan",
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
   },
   {
    "title": "Did Earnings Upgrades Just Shift Luckin Coffee (LKNC.Y) Investment Narrative?",
@@ -675,6 +663,18 @@
    "ticker": null
   },
   {
+   "title": "TD Cowen maintains Genpact at Buy, raises price target to $52 from $50",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX1c2TzVMSlZEQ04xd1lRZlV5eVpQRUxyTG03enJmekx0akE3amNMLWpmM2hLeF9heXlmZnRMTmNud0RKaVJ0ZW1YZGdEaWVTUUM5MUljYXFaYm1LM1F4SVNDZ2ZNY19ReUM4Ml9ZcGRqQ0dpN0JfdGYzc1VBWkF1RFI2SVpNZm10Zi1IeFVydTZ0UmJHdDBycmg0OUdZa2VWSVBEamNLUVhTSVBUc2laUmdrLXNXWWVRRTV1Q0dfNmpYSldRNTNHQg?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T17:01:17+00:00",
+   "firm": "TD Cowen",
+   "action": "Target raised",
+   "rating": "Buy",
+   "target": "$52",
+   "ticker": null
+  },
+  {
    "title": "Stephens & Co. initiates coverage of Georgia Banking Co at Overweight, sets price target at $45",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSWJVS1p6TzEwNXNIaUZFN0JnakUyS2pwVlNtRzhqVG14blVDek1GcGZodDVWMlBMc1ZGWmtsZV9yTmcwNnBjNHVkZzRpT2FlZFNrWDR0MVczejQ5d3NrTHc2MkdMZjA0cXZsTW9OZEs5NTIxZ1dwZHBvY19ROVNReE9zZGJYbk95NHhVRk83TWNMRXQydm9FSTJ3emhHSUJfNGtEd1lSVjd3cndPU3Q2MEhURENWUUV3SjhuTmRpbDdxQjlWc3prY29UUEF3RkJvamNLWmhoLVNZVkcxdEdRTmg2b1lzdWc?oc=5",
    "source": "TradingView",
@@ -912,18 +912,6 @@
    "action": "Target raised",
    "rating": "Outperform",
    "target": "$342",
-   "ticker": null
-  },
-  {
-   "title": "Evercore ISI Group maintains Norfolk Southern at In-Line, raises price target to $379 from $377",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTWJPMGJaUnZoYnV1VzNVX0NLcXNPOXFQLTVvR1FnT0k0RFpmQVF1cWlHTXlpUlQ2T0lWMVFmQWV4SDRNTXVxRDBXaW1JbWE0WUM1TnVpSmRjTy0wOTBUcjg5UHFvTzZvTElfcDRPUFZBYWZjcU5oMUdlRmp2VWg1Y3lNclRwSGVjRG9vbk85OEJjY3REenEzOWhORTlJOGpZTjdCNVF5cTNYOWs4MDNjQzBfU3NzTFVYMVpVS3ZvYTM2SWZGRmlXNFpfYmZOVUtPUVZfN1psRzJUY2lqMVpPRjcyeUtONUFjaUE?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T15:41:49+00:00",
-   "firm": "Evercore",
-   "action": "Target raised",
-   "rating": "In Line",
-   "target": "$379",
    "ticker": null
   },
   {
@@ -1359,16 +1347,16 @@
    "ticker": "SON"
   },
   {
-   "title": "Chord Energy (NASDAQ:CHRD) Downgraded by Zacks Research to \"Hold\"",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZnk2NXZSeWpIY0M0NmhNYzhnaXg2aEFpWXpVd09LLWdnajFqQkk3NkZzdFRqeDlGOXoxQm84bU1JMUswZVVIZWg1U2RwSEZaeTJrRTNPM1RsQ1pwNTVvdVJfTTJWcWlwWWF1dVJfX3kzZm1mVTYtQjZmdnIzWkoyWHljVGRfWDN2QmdVSkkzWFBzelR2SGJDdWhmUlUxRkpocldsYy04WWFKd2Fwc3VUdHkxeVZEUVZZTHJ3aGRPYXQ?oc=5",
+   "title": "S&T Bancorp (NASDAQ:STBA) Stock Rating Upgraded by Zacks Research",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdU9DNm9mYVpfZDh2ZzI2Ql9mXzRoTnVjdnFnQUpYelFBUWtFWVk5RUFvdHdaNFBiTVY5Y2RNQzlQd25FYm4xb1NuX1dsMTlDdzhVcE9VakdRaFRvMGVIaFZ2RVhZVEJBZVpEb2lwaEZUVTlGTkE3MkpjbkZsY0NvbEdjT1FQcEpPWXdqcVE3LTd6RDlaU2Y5aWY5ZXhSUEJfb0VUUnlQQ3hHdExyanJyNjVTN3FpMzU3ZlZqRlBEUkttdw?oc=5",
    "source": "MarketBeat",
    "summary": "",
    "published": "2026-12-23T12:03:28+00:00",
    "firm": null,
-   "action": "Downgrade",
+   "action": "Upgrade",
    "rating": null,
    "target": null,
-   "ticker": "CHRD"
+   "ticker": "STBA"
   },
   {
    "title": "Morgan Stanley downgrades Reckitt after profit warning",
@@ -1407,18 +1395,6 @@
    "ticker": null
   },
   {
-   "title": "Africa’s ratings upgrades face 2027 test as debt bills mount",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTWh3X3I3WlJFVmtrV2hMT19xTkZXS1hQQXJmVDdnRlo3VFRTNFZ0dFFLbEdiWEw0azhTYXVWaXQ4VEZFVzZMbkVIdGMwR2Zmc0d4WktwUkZCLTNjV0c3WHMyQzZ1Ulh5RHVyLUFHcXA3WjB5ODN3TFQ1UlBhNlNqM1NReDdtU3B3S3pLd3NLNl9uVjJv?oc=5",
-   "source": "WTVB",
-   "summary": "",
-   "published": "2026-12-23T11:31:12+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Erste Group upgrades Broadcom stock rating on AI revenue surge",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcHlYWmRQUXVSWXEwMWxQM1NnM01lYlZ2V3NmQ1dfYTFlSGc0eEtydkNZdXNadDNzWDNNaWRMWGxLX25YN2xtbDVueGtfMUkyZjJoY1JPM0EyRTl2MktsVU5ZMXd6OVVMbGpTa0h3TEZWeGM1d0dFOHlYU3o3ejh3RkctX21ubDIxR3BPcEdZdW5NV2NKcGx2X3RzckhheDlOMXRyMi1OaWZJeE1vak9UWWVtN01oWGV3aEF0d19lSQ?oc=5",
    "source": "Investing",
@@ -1439,6 +1415,18 @@
    "firm": null,
    "action": "Upgrade",
    "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Broadcom upgraded to Buy at Erste Group on ‘very positive’ momentum",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNTh6a2ZxRFJITy1oUWNBSV80Ym0xOVRKSFBmSEdTUHN3M0tVaVNoVmxmcWZHMmhhMWFfemxVYzNhbHRoMXBBMl90bGZMaEp5Qjd1NTVXem1KTTJFUXdaRml1RlNKX1d0NHFLRjRzWUdaYUJtN0lUSmhFVE5CWVN5aVlXdVJabW0tZnlWS3BwLTczbFpieUNlTlVJektQMVg2UVNEQmxwOUNPQzQ5THFOM3hsSWhrQQ?oc=5",
+   "source": "TipRanks",
+   "summary": "",
+   "published": "2026-12-23T11:11:45+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": "Buy",
    "target": null,
    "ticker": null
   }
@@ -2182,7 +2170,7 @@
   }
  },
  "earnings": {
-  "fetched": "2026-12-24T13:16:14.511474+00:00",
+  "fetched": "2026-12-24T13:21:31.698410+00:00",
   "from": "2026-12-24",
   "to": "2027-01-07",
   "days": [
@@ -3329,18 +3317,18 @@
     "published": "2026-12-24T10:03:30+00:00"
    },
    {
+    "title": "Investors eye Fed minutes to close out volatile US stocks year",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPekREQzhHbEZFZ19LRUFPWkJKcll0aFJKMWpENTNvaGkzOUVUUmNEcnpPWWh2UjFYT1hTWmhaY3hhZUM0emZtdlo5b05hX0xaNXptMGdFLXlWakYwZzNoTjNJalQtbWt0QmhBaEtiN09Id3RrY0puSjlrUkMzOFVFdHpURUF0eUVFdVlSbUEzd3dBQTJYbWhiYjRKQTg?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-24T10:03:30+00:00"
+   },
+   {
     "title": "Asia rare earth stocks fall as U.S.-China trade truce extension eases supply fears",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNF96eEN0V3N4UU5aZWJ2ZlNoZ0lGM1NTSWI4di1GekJtemJhSTNnQnNRcldxMVl1T2tpWFg1OW1WY0d6Uy1TTi1tc3ZJazV0YzlYUGpjNFFTblY4Y1BJX1hQeTRHN0luemZQclpCVFdKT0NGVWJCUnU3elliTEpRMzEwT2tvazFoUVNvYUxwQUMwdXptdmM0?oc=5",
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-24T07:56:00+00:00"
-   },
-   {
-    "title": "How Is Dazed Inc. (OTC:DAZD) Planning LazyDaze's Texas Expansion in 2027?",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLW9FZjFhMHB6cXQzY28wX0JieVBlZUxWeTlQMkpZTDRrcmI4YzJLa0dLcTZWemhqYklSWGQtUGFrX0VqUXRwZk5IR2NLb3RfbUhXeXBLU2hvY2lkdEd3Wkc1aTloNkttWDlWYTQ3NVhQdzFxdXo1RVJqQnh0ZFdZWHFSQ2tLNGdGLVFNUDlWT2Nyc1VvMDdZNFEzZHFROTdKSnRYcVh1ajdqX01Q?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-24T06:48:00+00:00"
    },
    {
     "title": "Zoono Group (ASX:ZNO): Shelf-Life Trials Advance After Capital Raising",
@@ -3364,6 +3352,13 @@
     "published": "2026-12-24T06:11:00+00:00"
    },
    {
+    "title": "Matinas BioPharma (NYSE American:MTNB) Holds the Picture",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOFY0cVlVaXZQR0ZGdU9FY0w5UE5kZDdiWXQ4MnBoa1pHVUxmRGFOOFBNYW5OZ1hkbnZEYXU1dFE1NFd2cFdlOW1GbWdueE1XUXc1RjJZTWxKQk53WmJQWjlkbGdLQ3hxY2dvM2tyX1lxWF8tN0xlZUl6cUNZVmc4Rnlma2FhNi1IdU1Nb2hKX0MzbWd6eGRKdFRn?oc=5",
+    "source": "Kalkine Media",
+    "summary": "",
+    "published": "2026-12-24T05:59:00+00:00"
+   },
+   {
     "title": "Nasdaq Composite Stock in Focus: Powell Max Brand and Nasdaq Listing Frame the Powell Max (NASDAQ:PMAX) Story",
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbzNVQm9hX0ZRTnZCeTVlZFRaaUVWSV9kWUEwNjZIbjlSdkw2QWtUM2JLb090RjVrRXB3OXJlVS1ibDA2TEx3bC1GOGJndFNkczdzQVdzWkcxclJldnhjTjdiSVp2d0FLVGM0WDVYLU53LV9tTzVYcE5jRFJaY0J5Mk5XY1NhNWZBbjc5cmhGemNiZGMwYWtqbzctX3pRWklZS3gyRWMxcGpuaDZ0NGVTOGZMOXBnVVY2TjBmR3ZaaGZpcjRNUHFCWjV5Q0dtd1JSRklqVWh1M1lCZ0syM2o4?oc=5",
     "source": "Kalkine Media",
@@ -3371,8 +3366,22 @@
     "published": "2026-12-24T05:57:00+00:00"
    },
    {
+    "title": "Amplia Therapeutics (ASX:ATX): Where Are Its Narmafotinib Cancer Trials Heading?",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXl2Y3I3a3VtX0hFRU5iNGVxeFlFUFlFbjgtMWR4eTh4SXJ1S2RDYUlHR25qZTRTTXNHWW5KMnhORnV0NTdPWFQ5WnMtMVhub0hBc0dIZ1RXZXZvTUF4TEItOFg5ckE0ZUFQU3RVTzVPYkxhNEdfOHZaVTE3aG1FSWVwdllITkZiNjR3QWRfR2tjVlhXU1BjOGw2eUZNQjJLdEdOVWNERzA5R01lZzdkMm1TblVteFk?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-24T05:57:00+00:00"
+   },
+   {
     "title": "Biotron (ASX:BIT): How Is Its Focus Shifting to SedRx and Antivirals?",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaTRxRXRoUHh4WjU3VU9qUTdkNVR0Wm1KX1VIMWhfY2xpUWozdjFiN3BRbzlzc01aaThQS19YV1QweDgyTUo5NjU2c05nV0x0YTBLdDYtZWM4TVhqOWhsRFBfclcyMm9VaVdjYWU0TkdvTXc4bTNScU1Wa3pldzMxOFhUdEJKWVg0b25qSjYyODhhaExNTHFvREJyVVVWTENua1V4aE1Bam0?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-24T05:52:00+00:00"
+   },
+   {
+    "title": "EVE Health Group (ASX:EVE): Can Reformulated Medicines Build New Revenue?",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWVJidkd2WHVBZDlXcEtSdnBrX1hQS1lBbUVPN1FLbmlSbFhoMnBMaHFlU0VuN1dqeXVHcGQ1ZzhiLWZwc0otUW1xa1VJcXVGX0lTTXV4Uk0zVUJadmwxUHU1WTVPZkFaY3JOaEN3bGp3WWJoVEJfZGczZGFpanBnQnBFVGdRSlhEbUFHc0tha0gyNFhmbVY3c1VZeXFpS0M4UmVYblk3M2ZpMU14NVE?oc=5",
     "source": "Kalkine",
     "summary": "",
     "published": "2026-12-24T05:52:00+00:00"
@@ -3579,27 +3588,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-23T00:39:00+00:00"
-   },
-   {
-    "title": "5 Stocks That Now Pay Over $1,000 a Year in Dividends on $10,000 Invested a Decade Ago",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcExuYThLZHJTREU5c2FkcDZJM01Va1F2TEducWNiLUFDaEdPRWM3Z0t3MlN6X0JzRGhlVWhTcWdaNUNIQjJBNUNtcVl0bTNRXzloX2VnUEk1TllJN3FiRlEySVg4RTRpaDNDYV9JMzVTTXF5ZFVHZVlNWU9vdG1iSUNLaVpQclI5dy0tUVM4OA?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-23T00:26:00+00:00"
-   },
-   {
-    "title": "Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQUpadEhIWF9ONElpX2VkVEtQdXRpT0VtdTdQbk5zRXRuQi15YlkzT3k5WFBkUmswZ0QwVFhoSkpTRGNJWGxicHRIVjlEeG1LN0pMYm0ydzJjYi1ycS05TWFrWktZU25RZC0taEJWRWZXU3N4NHRkVHFUNXViNEhxcnMzbHhUVHNreC1xLV9yS3BIalpR?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-22T23:14:02+00:00"
-   },
-   {
-    "title": "Is Rivian the Next Tesla -- or the Next Lucid? 1 Number Will Decide.",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaEhDNDlXeFRlcFE1anRhNU5Mcy0yckdRYWw0S2cxWFFkWTVuSVRvcU0xWlhPYWNjdHBSXzUyWUZFUlNDUmpYUnZ3X2JCNFRCUjVhUkw1aEZtNk5QU3FYSkJWZHlkeDBtRHgyNk9obmdwcHpsWHhwQW55ekFQQUNlN2FIT0xFX0NfbjZtdQ?oc=5",
-    "source": "Nasdaq",
-    "summary": "",
-    "published": "2026-12-22T21:50:00+00:00"
    }
   ],
   "stocks": [
@@ -3634,6 +3622,37 @@
        "title": "Why Is Aurora Innovation (NASDAQ:AUR) Penny Stock Trading Down 4% Today? A Truck Ramp Delay Meets a Heavy Cash Burn",
        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaHNwcTBuemlwbGJlTHNFcXB6YWZSVXBJRVgxYWVweTUtdmI3VWY0eFAwSW9QT0UzU1hFaTRuSDU3NlJqOXZMcExZT0dUN1pMeUl2NFlXZFFsTlhpdGFnbndyTjZYT3ZraG0wWkJ0UG0xMVlURzQwRGt0REh0WUlUaEk1ZlRGZHYyMm1kTXdYNEpDbTZZLWQ0WmdrZXNnMm5MZ1U3QWMtbTU4YVdZWFFDcDVQTk5Nd05oRnZpc2ZPWWllWDlMcWNBS1pJT1dzb0JQSm03cGJrUkFkOXlFQTM4?oc=5",
        "source": "kalkine"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
+    "symbol": "MTNB",
+    "price": 0.8561,
+    "change": -0.3439,
+    "change_pct": -28.6583,
+    "prev_close": 1.2,
+    "as_of": "2026-12-23T21:00:00+00:00",
+    "consensus": {
+     "period": "2025-10-01",
+     "strong_buy": 0,
+     "buy": 0,
+     "hold": 4,
+     "sell": 1,
+     "strong_sell": 2,
+     "score": -0.71,
+     "verdict": "Sell",
+     "prev_score": -0.71,
+     "trend": "flat"
+    },
+    "mentions": {
+     "count": 1,
+     "headlines": [
+      {
+       "title": "Matinas BioPharma (NYSE American:MTNB) Holds the Picture",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOFY0cVlVaXZQR0ZGdU9FY0w5UE5kZDdiWXQ4MnBoa1pHVUxmRGFOOFBNYW5OZ1hkbnZEYXU1dFE1NFd2cFdlOW1GbWdueE1XUXc1RjJZTWxKQk53WmJQWjlkbGdLQ3hxY2dvM2tyX1lxWF8tN0xlZUl6cUNZVmc4Rnlma2FhNi1IdU1Nb2hKX0MzbWd6eGRKdFRn?oc=5",
+       "source": "Kalkine Media"
       }
      ]
     },
