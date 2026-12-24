@@ -1,4 +1,4 @@
-name: Update headlines and publish site
+name: Update headlines and publish site (Azure)
 
 on:
   schedule:
@@ -9,8 +9,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: update-site
@@ -20,9 +18,6 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -64,10 +59,3 @@ jobs:
           app_location: _site
           skip_app_build: true
           skip_api_build: true
-
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-      - id: deploy
-        uses: actions/deploy-pages@v4
