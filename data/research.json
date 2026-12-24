@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:15:08.283724+00:00",
+ "updated": "2026-12-24T04:20:34.210128+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -22,18 +22,6 @@
    "published": "2026-12-24T03:38:55+00:00",
    "firm": null,
    "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Broadcom Extends Rebound as Analyst Upgrades and AI Deals Help AVGO Stock",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNDNORHN5UHBhS1RjVXd4R3pFaXRsQlZIZmJlMEl4bXF0UFctdE81dkFPaDBIZnRidmpKa3VxZlNVSWlWaVFkelVablR0RkpYbWNrOGJxLWR6ZWduZk9XdGdpT2NKdzVlQ0t1Ny1NRlNrQ1JiZ3p1RzhIdm5mQ3dPUHlxdFFJZW5Zc1NyOHU0aGRWWkJQaGlYZUZ0U25TNWtUVVFYVHJkemR3dndlOFVCZUl6ZVhGQkU?oc=5",
-   "source": "FXLeaders",
-   "summary": "",
-   "published": "2026-12-23T21:26:58+00:00",
-   "firm": null,
-   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -411,6 +399,18 @@
    "ticker": null
   },
   {
+   "title": "B. Riley Securities maintains Aspen Aerogels at Buy, lowers price target to $8 from $9",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdWlrVjh0enZ6VmItRlZBRW40c3FCeW1tSWMzaWpiaVlyNkpXQ0NhdXBubWVVVmNfWkdVUWpGTGZveDRBWXlRQlFjT2pkcThMRm01V3FMUlBrZ2R0WmVmQ0o2ZTFkN3lYS1FoQkJERk5RdWJBTzVyZlJTeEZ2Z2RhYXo5b19lcXNfYlYwN3BiM1VWUVVnV2VDbHlQZDBkaWNmRDZiMnF5Y2FRUVA4Ri1XZUZlZFdoa3ZWS3Y1dnF3RlB2TVY0SGFOVWtUQXQ0Qm1OVGV4Y1haY0NGQ2p0?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T15:52:57+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": "Buy",
+   "target": "$8",
+   "ticker": null
+  },
+  {
    "title": "Maxim Group maintains 20/20 Biolabs at Buy, lowers price target to $1 from $2",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeUJCYXJObTlRQUNUYkN3d3NpaFFoUnBsOEtDREZITHhsOWtScE1NejdWWGpTSnpjSW5zT0ZFNnU2amMtbUVDOTVtRnRUaEIxY3RNZmxuMzVGY09JRkRrS1JtTWJiZ1RIZXNzM1c0OHZEeFlLR1paWm14TjlkQkEtQkwxQ3FEWnBOMFZCM3RXLTlmLWQzSE5CRTJzeHk0SGZ2cXYyay03X1F6ZUZKRlByczNZMlhNdVJ2Nnc4OEFubFZ5YnRIOG81c3pDUFp0WE1nUkE?oc=5",
    "source": "TradingView",
@@ -676,8 +676,8 @@
   },
   {
    "title": "Dan Ives raises SpaceX price target to $250 after Starship breakthrough",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMEpibXBFMmJMODVFa1kwZS1qWkdLNndmdHI5ZDJhOXFXZWpGc2hmdXVUSXg0MG8wVGVOay13REVFdEFtcExmMVd2b3FZWHcwTl91VGJwc19qMGFoYlVKNXJHMldwN1lBV3g4TlRFa1lrX2NXUmY0bEJKbVEtLVFfX3NySDlmZnlSS2lwdFhyWlJEN3QwM0ZlYlR6ajQtNE81d0lUMEdBd0pucmpQRllaRXRScHotRGp0N1RDdzlSYUx3LUR3SVVtT1Jqc2tkT2dtV09DRk5YYm8?oc=5",
-   "source": "Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLUppQi1WSnpZaXY5LUNvN1psdkhJUGFxUV9oZHJqOGtONTZmclhVU0JnUnlUb0V5NjhpV1pVWkFTVUR2aENFamxuR3R1NDhyM3NuN1g1TVJXTS1PV0psZEpfejhYNXRVUld6LXJVcXZyc2pyR3NWeExtelhoODJvLTUwTQ?oc=5",
+   "source": "Yahoo Finance",
    "summary": "",
    "published": "2026-12-23T13:58:00+00:00",
    "firm": null,
@@ -1416,18 +1416,6 @@
    "action": "Downgrade",
    "rating": null,
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "BofA's Vivek Arya Upgraded Coherent to Buy With a $325 Target Last Week. Today It's Tumbling 12% as Chip Stocks Sell Off on China Curbs",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPVDNwSkdDVDNvaVR3dklOZWhlRjVkUmkzVEFqRDlDS0JqN2JBMXVOUFJXMEQwZzFSWFBzWmVyUlZicU90QXppdVE0enpxc1VuZm9LcTJ2SFR2X3hRazdSa1YzQWwxOEExY3BLZUFMSFdjRkVTYmxXSlBnXzJzR1dUUnNBSjROTWRKWENJWWdtS3VPVGFvUHVLQmRibkxUREhIRTVLUWNwLVAyQW5lUUNGSU1vSnVtWkZmZEI1WDNrMDNEd3kwWFhqUGl6TWd6UUpCUlExR3hSeVdZQ09DSVVFZ3lYZmcwX196c2VuajZLdjdZVXdYbEU2MWx5TG91MHhmdTZPQw?oc=5",
-   "source": "24/7 Wall St.",
-   "summary": "",
-   "published": "2026-12-22T15:03:00+00:00",
-   "firm": "Bank of America",
-   "action": "Upgrade",
-   "rating": "Buy",
-   "target": "$325",
    "ticker": null
   }
  ],
@@ -3380,6 +3368,13 @@
     "published": "2026-12-23T20:05:00+00:00"
    },
    {
+    "title": "Nuclear Bounce: newcleo (NASDAQ:NWCL) Penny Stock Trading Up 20% Today After a Sharp Two-Day Slide",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUnFDclB3eEh5Tkh0dzY2NXNxb2xyRlZJckUwdmJUenJNU3JyVXN5Q2Mzc05mRmdqX1JkY2diZXlBY09hNGRTLUVSQzRoMXZjM0hkN0FjcHFPb1U2OS0xR0s0Rk0xYzd3QlJUYnJoN0JYaEtnOWsybU9FeWVVcjlWSGpNbnFlWG9DQ0dGME1GYTUzTENtNHEwWWt6QkxzZTVwS1NlTklQY1BUQ1FYVDcxbldJS1FtZmVZU2dKS0lzb04tYVU?oc=5",
+    "source": "kalkine",
+    "summary": "",
+    "published": "2026-12-23T20:05:00+00:00"
+   },
+   {
     "title": "Americas Gold and Silver (NYSE American:USAS) Penny Stock Trading Up 6% Today as Record Silver Output Meets an Index-Exit Rebound",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSFJoMm5rMTR5OEZmbDloX0M4Rk83UWJCV2gwcUdDdU9tdThuek5IMVo5NUVrakhNM2lBdExMX3oxRkpZSkhoSmxjd2FZWG5JMlltRGpLX3FpYW5oM3Z4cWVyVXIyWTlBQlEtdmd1OTlQQXFQdENsbkxETkJobmlMRXE0UmFxVmtVY0JPNVAwOHEwZERCNTFxQWZMZm9MSnoyb3hCdjZWMmsyRFE1WDROXzFHS1docDlPSE5LOVh5aUt4NW1Xc0hKVi15WnJueFlleHZ3dHczWHpMSTJzejRmclJ3dFpQQmU1SktmM1pR?oc=5",
     "source": "kalkine",
@@ -3434,13 +3429,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-23T15:14:58+00:00"
-   },
-   {
-    "title": "Penny Stock Cellectar Jumps on One Patient’s ‘Complete Response’—but Real Test Is Repeatability",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZXNPQVU5MXFYdWlQdTJJREhhVmN1M0xqVWhhbkFBTjlmazVIOXN4T3A3ZG9tUHE4TlpFVUVlQzB1Skh4cXF2YnhOLU9EanUtblhzV0xCa0Y5emRjVnJ5UWRlOE9tS1BnVUd3TUdmRXZwUGV5cEVxbnhIVGY1UVE0aEJ0Ul9Kb1ZHeVVjNVlRQm5yd3Q0QjBWZzRXWXJUdnM3c1JxQWZHMW5aRjZmTTR4c25uR055MHFZQ2cyRmw0TWhNYkVsWDdBdkRCdUwzR3BjLWJOQnRYTkM3eUV2bndzY0VJTQ?oc=5",
-    "source": "NewsBreak: Local News & Alerts",
-    "summary": "",
-    "published": "2026-12-23T13:47:59+00:00"
    },
    {
     "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket",
@@ -3588,6 +3576,13 @@
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-22T12:30:00+00:00"
+   },
+   {
+    "title": "Why Did Six Penny Stocks Including Mynd.ai and Alpha Modus Jump Between 38% and 79% on Monday?",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVFVaV3N4T0ZvWnlkdTc4SjJaRXRYNUNOVnVTMGgxVVZiLVZGaGYxbnZuZS1xdWRSR0p3WHd5cEFoRmNSOE9sZzZXZGFaSGo4YzREN0VFVmNERV80UlZTM0hBRnhZVVRXMFVFaUJRSHVNVkhJMzBMaWpqRnpmRTdOeHJsSFNWRnU3bkRCaUR0a1B6ajVFVFFHVW1CUUE0T2luZ1F1Z3UyXzJuUHdhRWI3R1h0eVB2bnNVZ1paUVpoUWpCN29Hd3c?oc=5",
+    "source": "kalkine.ca",
+    "summary": "",
+    "published": "2026-12-22T12:29:00+00:00"
    }
   ],
   "stocks": [
@@ -3834,6 +3829,37 @@
       {
        "title": "Lucid Group (NASDAQ:LCID) Penny Stock Trading Down 5% Today as Robotaxi Hopes Meet a $1 Billion Quarterly Cash Burn",
        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLVd6LWVkc1FwWlJnVzZkTWVhTG0xN3BFcGc0dVpRMDFadHVGaHNzOVVaQ1ZLaDFMdkVaMlVndm1wZTBZelNraVZJMzh4Z0w1anlobkQ4Xzc0VHFsNE5JbTNjUmlyblNLRWpZbjJTNnJidU5XVUJiZW16d3NlazZWSzE0dm9lbTdmX1FFNlpGRE1GZFFfenhXTnQtc0NNRzF4NkMzOEppV1ZwbFljQjJlVkIxLUJlbk1ORFRrLUdOQTBYSXUwM3lYOF9pZjFRdG9uMEJ5X3J3c09jYURP?oc=5",
+       "source": "kalkine"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
+    "symbol": "NWCL",
+    "price": 3.16,
+    "change": 0.49,
+    "change_pct": 18.3521,
+    "prev_close": 2.67,
+    "as_of": "2026-12-23T21:00:00+00:00",
+    "consensus": {
+     "period": "2026-12-01",
+     "strong_buy": 0,
+     "buy": 0,
+     "hold": 3,
+     "sell": 1,
+     "strong_sell": 2,
+     "score": -0.83,
+     "verdict": "Sell",
+     "prev_score": -0.83,
+     "trend": "flat"
+    },
+    "mentions": {
+     "count": 1,
+     "headlines": [
+      {
+       "title": "Nuclear Bounce: newcleo (NASDAQ:NWCL) Penny Stock Trading Up 20% Today After a Sharp Two-Day Slide",
+       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUnFDclB3eEh5Tkh0dzY2NXNxb2xyRlZJckUwdmJUenJNU3JyVXN5Q2Mzc05mRmdqX1JkY2diZXlBY09hNGRTLUVSQzRoMXZjM0hkN0FjcHFPb1U2OS0xR0s0Rk0xYzd3QlJUYnJoN0JYaEtnOWsybU9FeWVVcjlWSGpNbnFlWG9DQ0dGME1GYTUzTENtNHEwWWt6QkxzZTVwS1NlTklQY1BUQ1FYVDcxbldJS1FtZmVZU2dKS0lzb04tYVU?oc=5",
        "source": "kalkine"
       }
      ]
