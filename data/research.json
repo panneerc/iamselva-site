@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:21:10.056016+00:00",
+ "updated": "2026-12-24T06:26:21.944653+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -375,18 +375,6 @@
    "ticker": null
   },
   {
-   "title": "Maxim Group maintains Dogwood Therapeutics at Buy, lowers price target to $2 from $15",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdmFiWWs3RzlYRWx3Mmh2WVhXMDkta1JQY1RRbkd2bmVLVjJQaEtjZi1tTmRwZFZLcDJQdTNnNXFaSHg2bll0ZGJ2Q3FpdzZwVjJweGM0dDkzdWl3Zk0wMm9JMEhXQ0EtREc3cUxBN29kRnNtMEhYSTM2dV9FU2VXVWp4R0g3MjJSMjl2Tnl0Yy0xVjA1N1dZWjdJZTV6T2lZWTlnU1VSYWVyMlFNb3QzUXZIakNGYVN6a0ZGNlNELXJJZFJJbVFqLThITUc4QTJ5T1hOR2QyOUVPaDlP?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T16:16:54+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": "Buy",
-   "target": "$2",
-   "ticker": null
-  },
-  {
    "title": "YETI (NYSE:YETI) Stock Price Target Lowered at The Goldman Sachs Group",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbzJaSmhRcmZSSm9KWklma0lKYV9qakJ4YmRDV1RFQkk4QXRsRW9YYUJ6VXRIcHZhMU92cW9UMlNUaWlYOTVQckNpRWpNVENWekhIQ2VPeWxBZWFPRTg2LUs3bVp3ZVk0aVREQnNsTGRPb0hpNURjc1RvbkJ0TnRDSkZnR0xycDhGNU5fSmJyazd4UVlCejJFdnNnVV9GR3VoMVRCTU1BU0tSaEw3aE1aSDBLb3JfUTZhUUdaZFhrZ2xyM1Q1emN1dE1B?oc=5",
    "source": "MarketBeat",
@@ -456,6 +444,18 @@
    "action": "Target cut",
    "rating": "Buy",
    "target": "$8",
+   "ticker": null
+  },
+  {
+   "title": "Maxim Group maintains 20/20 Biolabs at Buy, lowers price target to $1 from $2",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeUJCYXJObTlRQUNUYkN3d3NpaFFoUnBsOEtDREZITHhsOWtScE1NejdWWGpTSnpjSW5zT0ZFNnU2amMtbUVDOTVtRnRUaEIxY3RNZmxuMzVGY09JRkRrS1JtTWJiZ1RIZXNzM1c0OHZEeFlLR1paWm14TjlkQkEtQkwxQ3FEWnBOMFZCM3RXLTlmLWQzSE5CRTJzeHk0SGZ2cXYyay03X1F6ZUZKRlByczNZMlhNdVJ2Nnc4OEFubFZ5YnRIOG81c3pDUFp0WE1nUkE?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T15:52:01+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": "Buy",
+   "target": "$1",
    "ticker": null
   },
   {
@@ -724,8 +724,8 @@
   },
   {
    "title": "Dan Ives raises SpaceX price target to $250 after Starship breakthrough",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLUppQi1WSnpZaXY5LUNvN1psdkhJUGFxUV9oZHJqOGtONTZmclhVU0JnUnlUb0V5NjhpV1pVWkFTVUR2aENFamxuR3R1NDhyM3NuN1g1TVJXTS1PV0psZEpfejhYNXRVUld6LXJVcXZyc2pyR3NWeExtelhoODJvLTUwTQ?oc=5",
-   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMEpibXBFMmJMODVFa1kwZS1qWkdLNndmdHI5ZDJhOXFXZWpGc2hmdXVUSXg0MG8wVGVOay13REVFdEFtcExmMVd2b3FZWHcwTl91VGJwc19qMGFoYlVKNXJHMldwN1lBV3g4TlRFa1lrX2NXUmY0bEJKbVEtLVFfX3NySDlmZnlSS2lwdFhyWlJEN3QwM0ZlYlR6ajQtNE81d0lUMEdBd0pucmpQRllaRXRScHotRGp0N1RDdzlSYUx3LUR3SVVtT1Jqc2tkT2dtV09DRk5YYm8?oc=5",
+   "source": "Proactive financial news",
    "summary": "",
    "published": "2026-12-23T13:58:00+00:00",
    "firm": null,
@@ -1059,13 +1059,13 @@
    "ticker": null
   },
   {
-   "title": "Erste Group downgrades eBay stock rating on restructuring and GameStop deal risk",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYlBMXzRmR05TM1g4TWVmTXExVWgta3BUWkxLZWFScG9WR3o3ejUzcHRsWXg5bzlQRmt1bWktbm9NZUw4SWFFc2tzMElNRFZRN0M5YVZLR2pMcDQ5TGhJbnZxUHRCQldBNmVkaUdCOTVmVGRPZ0wtT3BqUWFjdVQ0LUpKWGV2YVd3bnJ3a1lyQkw2YW9WaERBeTBGQm1TdzJQOXhfYmVDNkRnWkxwbExlSHoyMElTX0hxX3o2ZDRmOVczNHF5OHpqUHk5bFBBYl9YRDdMLVhHVQ?oc=5",
-   "source": "Investing",
+   "title": "Africa’s ratings upgrades face 2027 test as debt bills mount",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTWh3X3I3WlJFVmtrV2hMT19xTkZXS1hQQXJmVDdnRlo3VFRTNFZ0dFFLbEdiWEw0azhTYXVWaXQ4VEZFVzZMbkVIdGMwR2Zmc0d4WktwUkZCLTNjV0c3WHMyQzZ1Ulh5RHVyLUFHcXA3WjB5ODN3TFQ1UlBhNlNqM1NReDdtU3B3S3pLd3NLNl9uVjJv?oc=5",
+   "source": "WTVB",
    "summary": "",
-   "published": "2026-12-23T11:32:29+00:00",
+   "published": "2026-12-23T11:31:12+00:00",
    "firm": null,
-   "action": "Downgrade",
+   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -1126,18 +1126,6 @@
    "published": "2026-12-23T11:11:26+00:00",
    "firm": null,
    "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Africa’s ratings upgrades face 2027 test as debt bills mount",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPak1XVkdkUjl5ZXByZU9rbVl5b2NkaVZyeU10b3NlNi1FZVZFazhVUWlhWXVvVmdQMGJuMnhUSnV2WEJyMHhicThsRUZOUm9xU0E2azdqdWdndTNBNjdycTJLSUlaeW1fUkpaMnFqZmtxaWJrRUZiekJtZVhrQ0dNRExKb0JybU90aWgtUThmcHFoZw?oc=5",
-   "source": "KELO-AM",
-   "summary": "",
-   "published": "2026-12-23T10:40:42+00:00",
-   "firm": null,
-   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -1239,18 +1227,6 @@
    "ticker": null
   },
   {
-   "title": "This Nebius Group Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Monday",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb1dQbVc2LVhoTC1YbWQ5QnV4Z0FkYWF6OGhSNW0wNGRRQkVxM3pUNTg2Y0Z6TnR2V0xuSXlDZ1E3SE9rMExIRUpPTWFrSWk5WXp4TW9ua3BSR0NtM0ppWE5iM1czQ1phakxvWGR5VV9ncm8wYnhOdC1uLXQxMTlwVk9rUEVwMU1sWTd3NnRpSENJODlKdml3NmE0ejhpZjdjOXB0aHhON1BJcGY1aXhoaUlkSFZaNGJ0Zzd6REM2YkwtVEZfSDcwVWI3a3hyVGlHNkZVRGhB?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "summary": "",
-   "published": "2026-12-23T08:16:54+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Barclays initiates Innovage stock coverage with Equalweight rating By Investing.com",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWXhnRU0yVV9PUGZxTDNvUTVfLTNUZFktbmlVR3lTcnNfSWtQb3lYbHNkSjFQeGtydjFUTGdKcFdWdXZPVkp5bE9PUk1DZmlsaXdSUHc1T295eUpzX05LSW4wbW92dklKbTExX0hTYVRIUlVJVjJNdHQ0bUNsU1lzQXBtb0lyODRhMVQxSTNFblBwODh1dFpJTlBmUGEwX2N3VmxjNFRrVWNqR3J3eU9aWkVwSUEwdDRidjZSQkdhdkdBcW9NbFE?oc=5",
    "source": "Investing.com Nigeria",
@@ -1258,6 +1234,18 @@
    "published": "2026-12-23T08:02:58+00:00",
    "firm": "Barclays",
    "action": "New coverage",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Key facts: COHR Q1 revenue up 50%, guides Q2; BofA upgrades, Piper starts coverage",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZ3ZCM1VVZEdkX3YxS1l3bFBZNlZkQmFEbWMwVmF0OFJtRlp3d3lPSzNrZGpMR3JGZEx4NjRXRHNzSHA4QUhCRGlTcV91TE9CdGlnZ3BRMTdPUGxVZ1VWbDZzZDNSeEo3NVJNbS1VY3QxZXp4UkFlV19NUjRUemZJT2g3d3JIR3NlRHotaDExUmltNEZ4MnJEM2U0LWp2SW5LN01WM3RpR2t1M2VqdzdSYWNsNGJiUlZHbUd0NENMZm1PNVdYdWlSaEttRThDUjJhcEMtQjRB?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T08:00:00+00:00",
+   "firm": "Bank of America",
+   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -3345,6 +3333,13 @@
  },
  "penny": {
   "news": [
+   {
+    "title": "Neurotech (ASX:NTI): What Is Being Tested in the Beyond Harmony Trial?",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORGwzN1dSZWRhM3RlRm5UUW5tandnSTZNWkFReTc1aEFta1YyR3pqQUxlOGhsNUVkcmtuZmdZU19qNUo1dGw1cklkQ0YyQVg1eHNCQjhieUYtNkNlak1lUnlyMXE4dmxkNERXZTdMVHpGTktoX3BfeDlMNVh3eDBIdGlIUEc3YVpOSC1wOV9JMzAzR2ZsYk9CVnVjVEpZS1dZVmh0d2FnR0VZdw?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-24T06:11:00+00:00"
+   },
    {
     "title": "Invex Therapeutics (ASX:IXC): What Does the Rekover Acquisition Add?",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbHRHVDNTNHk0TGQ5SGdZc3NvRmViaVlxVGhJbExKSmQxVVVnc2xjRVJDcVU0N0tURFJ1V25rMGhsaDV2bnd5dGlXZmEzcF9RLXRxWEtZTTJLTGZoeUNqQWdGLXUxRG1LQzZqNEs0d3pZdVlSYmV4SUoyY0YwdC15QXNVOW9MX0RiemNNZ3l3MDI4RkdNMVJBZ21kSGNoeXBtRWNMRkltSQ?oc=5",
