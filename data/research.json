@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:49:41.116454+00:00",
+ "updated": "2026-12-24T22:55:19.258245+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -636,6 +636,18 @@
    "action": "Upgrade",
    "rating": "Overweight",
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "KBW Cuts Circle Price Target to $50 From $90, Keeps Rating",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13UExCbnloeE85TzlVLS1oMk0zazVVRzRzVkw4ZlY3T1JER0tiRFVJbkh2SkVGRHhjYjUzMnNQMER6NnlGT0dDMU93SWdJSTdjSWFWbk5LaUd1Zw?oc=5",
+   "source": "TOKENPOST",
+   "summary": "",
+   "published": "2026-12-24T08:42:33+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": null,
+   "target": "$50",
    "ticker": null
   },
   {
@@ -3340,15 +3352,15 @@
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
-    "title": "Eos Energy (NASDAQ:EOSE) Penny Stock Surges 17% on Christmas Eve After $150 Million Tax Credit Deal",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGdISGZDMUQ3QnUxV3lBRXdCLWdBWWpSQ3ZrQU5LM0FpSXpFQzJWWmM4dmhSaF9HWndfejQ4TU1VUkVaT1M3ZkZZbENPb1MxNGJMUllZLTVnUGpjbk04MFJMbGJVc3Rna200b0x0UVN6S1JBOWQxdDlLUGhpeFZEenV3cDdoUk85VU9pQk5sNXJmOU9mVXdfbUFySzczUlcwLWVKdUI0YV9MbE9pRFFmUjJYY0ZpbG5neWZCd3hLaS1tSjFIWEpfSjVR?oc=5",
+    "title": "Icahn Enterprises (NASDAQ:IEP) Penny Stock Surges 9% as Energy Shares Advance During Christmas Eve Trading",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQll2OG5oRlZ5SjN2YldTa3M5T0VpVFdGMDNrLUVqWFNUVi0tWkZrU3RDZFZQMGo1OVQwdWxORlVPUERtN1ZSN3FOdXlRY1E0WVZEbHMzWFQ1WmJYNVRSSWFKU2lsTFN4RzJPLWM0ZlhmeUhsQ0xsbTd1Zi1CX3NJSldtWlA4NGFQVDl4YUtLTlV1LVo0RnBGcm9LeDRuWTNEMWtOMVYtM0RKdnlqNUd2TUQ2TTl1TktXZHpDc0dOelk3T3hrOGszN2lZY2k4QQ?oc=5",
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
-    "title": "Icahn Enterprises (NASDAQ:IEP) Penny Stock Surges 9% as Energy Shares Advance During Christmas Eve Trading",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQll2OG5oRlZ5SjN2YldTa3M5T0VpVFdGMDNrLUVqWFNUVi0tWkZrU3RDZFZQMGo1OVQwdWxORlVPUERtN1ZSN3FOdXlRY1E0WVZEbHMzWFQ1WmJYNVRSSWFKU2lsTFN4RzJPLWM0ZlhmeUhsQ0xsbTd1Zi1CX3NJSldtWlA4NGFQVDl4YUtLTlV1LVo0RnBGcm9LeDRuWTNEMWtOMVYtM0RKdnlqNUd2TUQ2TTl1TktXZHpDc0dOelk3T3hrOGszN2lZY2k4QQ?oc=5",
+    "title": "Eos Energy (NASDAQ:EOSE) Penny Stock Surges 17% on Christmas Eve After $150 Million Tax Credit Deal",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGdISGZDMUQ3QnUxV3lBRXdCLWdBWWpSQ3ZrQU5LM0FpSXpFQzJWWmM4dmhSaF9HWndfejQ4TU1VUkVaT1M3ZkZZbENPb1MxNGJMUllZLTVnUGpjbk04MFJMbGJVc3Rna200b0x0UVN6S1JBOWQxdDlLUGhpeFZEenV3cDdoUk85VU9pQk5sNXJmOU9mVXdfbUFySzczUlcwLWVKdUI0YV9MbE9pRFFmUjJYY0ZpbG5neWZCd3hLaS1tSjFIWEpfSjVR?oc=5",
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-24T20:07:00+00:00"
@@ -3406,6 +3418,13 @@
     "title": "Xtend AI Robotics (NYSE:XTND) Penny Stock Jumps 11% Following $100.7 Million Backlog Milestone",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWHhqVDlVXzV4LVl1a1E3V1g5OEdfUDRDRGJFU1pVSDFnZVlsWUR4aTFLZ3p1TXAwNWd1MmlHNWg3aElDZWU4U0ROSURFMzNTV05yem9LLVpjRTZpcm9yVVVqOWZPWUc4Z2xXLU04RXFMeTVKSG1vLUpybnp2dU50WGxLNkpNaFZ4LTBLMFQzVU5kUUphZXg1MTZfSC1jOUpGMzd4cDhrVzFsMGJGREhZcVdtU3RCUkdsRG9YMXVwRW9SOHkxVlprR0h5TTdhRWQ1b2c?oc=5",
     "source": "kalkine.ca",
+    "summary": "",
+    "published": "2026-12-24T20:07:00+00:00"
+   },
+   {
+    "title": "Eos Energy (NASDAQ:EOSE) Penny Stock Shares Close 17% Higher as $150 Million Tax Credit Sale Adds Cash",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYi1YSVJfckJ4Y1Q0VS15VHZGaXdPVVRHRjBLaXF1MjVnSWtWLUpZdlFLcVpmSThyLXdTNE5mUTFoejNISVJGbVdOS09qa2dEMG5QSDhKZzVlTjVISDJXTTYzT2lWdFNVZFcyc2RBQnhxMko2MzZVWmtfb3JrM0lLbng3NlBLcWI2V2xQWjh4ZXdob1lFTXl1OWQ1eFQtMTVZQTNpZkVQOUNSdVlzelYxZlBuZXlGZ2VvLXVtWGcyT245dGJnbnJVRHdXU0x3ajg?oc=5",
+    "source": "kalkine",
     "summary": "",
     "published": "2026-12-24T20:07:00+00:00"
    },
@@ -3566,20 +3585,6 @@
    {
     "title": "Why Is UWM Holdings (NYSE:UWMC) Penny Stock Trading Down 5% Today? Mortgage Names Slip as Housing Builders Rise",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUUFsV2Fac1FCWXZwSFB3QUhobUx0cWJZbENDdWVYWHpZRUg0cUh4YWt0Q2ZINXZLc044OHFxc2tOcVNtVG05SHhoQWVzRWZwZ3cxeFdhLUlYUnp5amlnZmdTY1lsT3J2TFhSdGN2RWEwV1VESDBNSXVqb1pRLW9Rd0tWelNUdDNERGEtTkg2M1R1c0VzX0JaOTBoOTlRaDFjV3g5RE5aRVlnNWplZloyMlBKUGVacnFHUzNwRGJVODJUSXVNbHVxZm9jRVpPSFMtVVZZNlBUTWc?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-23T20:05:00+00:00"
-   },
-   {
-    "title": "Lucid Group (NASDAQ:LCID) Penny Stock Trading Down 5% Today as Robotaxi Hopes Meet a $1 Billion Quarterly Cash Burn",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLVd6LWVkc1FwWlJnVzZkTWVhTG0xN3BFcGc0dVpRMDFadHVGaHNzOVVaQ1ZLaDFMdkVaMlVndm1wZTBZelNraVZJMzh4Z0w1anlobkQ4Xzc0VHFsNE5JbTNjUmlyblNLRWpZbjJTNnJidU5XVUJiZW16d3NlazZWSzE0dm9lbTdmX1FFNlpGRE1GZFFfenhXTnQtc0NNRzF4NkMzOEppV1ZwbFljQjJlVkIxLUJlbk1ORFRrLUdOQTBYSXUwM3lYOF9pZjFRdG9uMEJ5X3J3c09jYURP?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-23T20:05:00+00:00"
-   },
-   {
-    "title": "Nuclear Bounce: newcleo (NASDAQ:NWCL) Penny Stock Trading Up 20% Today After a Sharp Two-Day Slide",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUnFDclB3eEh5Tkh0dzY2NXNxb2xyRlZJckUwdmJUenJNU3JyVXN5Q2Mzc05mRmdqX1JkY2diZXlBY09hNGRTLUVSQzRoMXZjM0hkN0FjcHFPb1U2OS0xR0s0Rk0xYzd3QlJUYnJoN0JYaEtnOWsybU9FeWVVcjlWSGpNbnFlWG9DQ0dGME1GYTUzTENtNHEwWWt6QkxzZTVwS1NlTklQY1BUQ1FYVDcxbldJS1FtZmVZU2dKS0lzb04tYVU?oc=5",
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-23T20:05:00+00:00"
