@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:43:25.304359+00:00",
+ "updated": "2026-12-24T23:49:26.836112+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -48,6 +48,18 @@
    "action": "New coverage",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Deutsche Bank cuts Alexandria Real Estate PT to $44; maintains Hold",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGs3ckpzb1pzODlQbTdMcVVtRjBmdXJEb3l3ODRMQWU2MkxHT0stXzhKVW1LckZiNnpPdHpEeFJqbnpIZ2I0SjJVSlFtMHlGdUVfMVVIT1F5WVFkX19fTU5FODdsb2xzZGlrUm1lNE1Hc1FqdkNQM0ZXTmU1ZExmSk9qc1BOb3NYNGxjbVhKVG9mMmlnTV9kN0NQdVZWYkVXTVR1VFJ4azl3R1M0SzlxNGYyc24?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T16:28:38+00:00",
+   "firm": "Deutsche Bank",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$44",
    "ticker": null
   },
   {
@@ -396,18 +408,6 @@
    "action": "New coverage",
    "rating": null,
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Daiwa Initiates Coverage on Anthropic With Buy Rating, $160 Target Price, Betting Cheaper AI Will Spur New Demand",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tTllyYjE1VUp0WVRyMlZKY242aHU0cm8yR3YzcEFqNUxVSGtEaDY4b2tMUmR6MzA0WGFSR0VDVVl4TFJIb08wMGZmVm5meDBhUDhUcXNEQi1IM0NBdHRmaHYyODN0aGczdWpRXzhJNDlqMUtJdEE?oc=5",
-   "source": "BigGo Finance",
-   "summary": "",
-   "published": "2026-12-24T12:22:09+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": "Buy",
-   "target": "$160",
    "ticker": null
   },
   {
@@ -1119,6 +1119,18 @@
    "ticker": "TTE"
   },
   {
+   "title": "Carpenter (CRS) Upgraded to Buy: What Does It Mean for the Stock?",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSk0wOHFWZ2tZUWlhbE1fZHZkcVNnRVg1dFZoMk0yMDcxczNVbFBUR0c4M0ZFRXlFdVFRVUtCUHc5RzZYOENYNnVhQ2hXeEs0aC1qT3RaSkZFcWRLTWxfM2NobE80VmtYNmRXVDY4bUVuNXhCdjVFdDVkeEpYQzk2OXRGVVM2U2M?oc=5",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "published": "2026-12-23T16:00:03+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": "Buy",
+   "target": null,
+   "ticker": "CRS"
+  },
+  {
    "title": "BlackLine (BL) Upgraded to Buy: Here's Why",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80Y1NIVmRXWV8tOFVJS3d0LWtPUk1RZjQ2VEhxNVYzUzA1UC1PY1FfbVVHdk9vRzB3MkZwU3RQMm9nc0V2c1hDS0RTdVhqcGFaSnN2eUFLRnRZTUJzcHU1SEQ0N3lMNjJaX3pYTEJwR0RiaGtHenc?oc=5",
    "source": "Nasdaq",
@@ -1335,6 +1347,18 @@
    "ticker": "SPCX"
   },
   {
+   "title": "Baird initiates coverage of Avalyn Pharma at Outperform, sets price target at $75",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLXNhSlNjWEpNZ2UwNkJwOXJNMDhvZ0FGV1hrMTRNbEptSUdOdHpJQk12WGg3MWFmZ1lvUmEwaU9QRGplSUdZNWd2SW05b3RnazBWdEpJVFFaMmJETkY3bFlUOFF4MTBrZW9oX1FpbWtKSnhvbjFmMkthS3FEXzdqY3lIRzM3WmVqZ0FsbkR3dkFFOVB0Zkk2Y1J3YXQ4ZHRQOXJreEVOYWV2cXpwQmQ0MGUzRE43cFZfWXNxOU56ZTVpYXRUQURZdi1SeXRoMHJKQ2xKZWtkQ2s?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T13:05:57+00:00",
+   "firm": "Baird",
+   "action": "New coverage",
+   "rating": "Outperform",
+   "target": "$75",
+   "ticker": null
+  },
+  {
    "title": "Why 1 Veteran Analyst Downgraded Nebius Stock and Slashed Its Price Target for 2027",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZzZFeTZYSWlqN251cVJHR1hVZ1N6S2otSDZoZDdmYmJiY1pMM3ZaWkdNNW1kRkc4dHJGVkZESjR5YWZ6NnBPWVhuMFRzbmhJUVh0NkF5a2pUUWxkZHV2OE5lZnNXR2NOYXY2R2Jfa1BlTVRWaU83ZmhtZWdZMTFQbTlPRE1QRTJpOGlIUVRJTUttem4yU29NTi1BX2NHZw?oc=5",
    "source": "Yahoo Finance",
@@ -1383,6 +1407,18 @@
    "ticker": null
   },
   {
+   "title": "Robert W. Baird initiated coverage on Avalyn Pharma with a new price target",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORHFNUU5rQmRZelNhU1VJZ1lVam1PUi1DMlBqN0I0QlNackJiSEoxYU80R0tjZTV6U2MxXy1MeHhENlhPcGtLQU82R3I2ci16aFh4SVI1WUxGSmZsMExTNk42WGxKakc4Nk44ZzloRmM0dWtVTXQtUHZsS184cDVKZlh1enE1TW0teDJWT0NDanIwQnlwclVvYUo2M1VBVlNNZ1E?oc=5",
+   "source": "Quantisnow",
+   "summary": "",
+   "published": "2026-12-23T12:36:21+00:00",
+   "firm": "Baird",
+   "action": "New coverage",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Barclays initiated coverage on InnovAge with a new price target",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcVJ5cmdNT0RzOUUyVVRORFoyVlFrOV9SYmZPb1JqQVY0T2RucC1kWm10d09NTjEwLXRBZy11V1FDVUtvZHJEeTNwQWdhTjJ5a29yeG42aWhvTUZtMklwZ1R0MHBLa25nTld5QUdjdWNfeGl4eDkyWEpsdldmM2Y3M3BmVXh0djkyNWZZaGNJSWp6US1lRzBuZ2tSUWdXbVZtem9nd2FoRUwwZw?oc=5",
    "source": "Quantisnow",
@@ -1401,18 +1437,6 @@
    "summary": "",
    "published": "2026-12-23T12:36:21+00:00",
    "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Robert W. Baird initiated coverage on Avalyn Pharma with a new price target",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORHFNUU5rQmRZelNhU1VJZ1lVam1PUi1DMlBqN0I0QlNackJiSEoxYU80R0tjZTV6U2MxXy1MeHhENlhPcGtLQU82R3I2ci16aFh4SVI1WUxGSmZsMExTNk42WGxKakc4Nk44ZzloRmM0dWtVTXQtUHZsS184cDVKZlh1enE1TW0teDJWT0NDanIwQnlwclVvYUo2M1VBVlNNZ1E?oc=5",
-   "source": "Quantisnow",
-   "summary": "",
-   "published": "2026-12-23T12:36:21+00:00",
-   "firm": "Baird",
    "action": "New coverage",
    "rating": null,
    "target": null,
@@ -1933,7 +1957,7 @@
     "yearToDatePriceReturnDaily": 25.8037
    },
    "name": "Apple Inc.",
-   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
+   "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "MSFT": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -1952,7 +1976,7 @@
     "yearToDatePriceReturnDaily": -5.1094
    },
    "name": "Microsoft Corporation",
-   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
+   "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "NVDA": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -1971,7 +1995,7 @@
     "yearToDatePriceReturnDaily": -27.6515
    },
    "name": "Nvidia Corp",
-   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
+   "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "AMZN": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -1990,7 +2014,7 @@
     "yearToDatePriceReturnDaily": 18.2003
    },
    "name": "Amazon.com Inc",
-   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
+   "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "GOOGL": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -2009,7 +2033,7 @@
     "yearToDatePriceReturnDaily": -7.3738
    },
    "name": "Alphabet Inc.",
-   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
+   "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "META": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -2028,7 +2052,7 @@
     "yearToDatePriceReturnDaily": 10.9
    },
    "name": "Meta Platforms, Inc.",
-   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
+   "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "TSLA": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -2047,7 +2071,7 @@
     "yearToDatePriceReturnDaily": -12.7991
    },
    "name": "Tesla Inc",
-   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
+   "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "AVGO": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -2066,7 +2090,7 @@
     "yearToDatePriceReturnDaily": 12.3779
    },
    "name": "Broadcom Inc",
-   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
+   "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "AMD": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -2085,7 +2109,7 @@
     "yearToDatePriceReturnDaily": 135.777
    },
    "name": "Advanced Micro Devices, Inc.",
-   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
+   "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "JPM": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -2104,7 +2128,7 @@
     "yearToDatePriceReturnDaily": -4.5683
    },
    "name": "JPMorgan Chase & Co.",
-   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
+   "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "NFLX": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -2123,7 +2147,7 @@
     "yearToDatePriceReturnDaily": -32.5939
    },
    "name": "Netflix, Inc.",
-   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
+   "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "PLTR": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -2142,7 +2166,7 @@
     "yearToDatePriceReturnDaily": 15.7525
    },
    "name": "Palantir Technologies Inc.",
-   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
+   "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "SPY": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -2160,7 +2184,7 @@
     "yearToDatePriceReturnDaily": 6.86
    },
    "name": null,
-   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
+   "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "QQQ": {
    "fetched": "2026-12-24T22:00:54.240291+00:00",
@@ -2178,7 +2202,7 @@
     "yearToDatePriceReturnDaily": 8.9336
    },
    "name": null,
-   "name_fetched": "2026-12-24T23:43:25.304359+00:00"
+   "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   }
  },
  "earnings": {
@@ -3429,13 +3453,6 @@
    {
     "title": "Kosmos Energy (NYSE:KOS) Slides 4% in Penny Stock Session as Net Debt Sits Near $2.47 Billion",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWUpHQzFiMTE1amk3NGdUT21jTHFCMXQxbGpKTG5kaWhPcVFuaV8tSjJodV9ZT3lwSmw4a2pIdldjWkkwWFZhNUhGYUlLVzhHZElpcWJHMm5IZEo5TG1xS1R5ajl0M0lkX3BIMjZULUFQVHFsOU5XdDVLOHlxTzVDU3RjNUFaM3hlazJYUl9xT3dZSkN4azduN09zaEtGSjFYMUJreFpnbkZ2NnVRMFoza0JTOEtqT0h2Q2c?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "ExxonMobil (NYSE:XOM) Stock Ticks Up 0.62% in Christmas Eve Session With $20 Billion 2027 Repurchase Plan in Focus",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUh0dXZTYzZhSjcwQXQ5Y0xlVkVaTFY3MHE3UnQ2aFhWNkdHd0NwSjZkY09OOTlnT2otMzhucGtPU1FYU3BXYkEyaU5RMkt4LUE4NmNha0hSU19qT083MHJoemVLaVpJUWNKREFiOE5OZm9LVEtrS096b3d5UUZjWWlVcEE4MTJKam9iOHFvbEtTb2FJRTc1R0xwdVczNDN0ZklNS01BYnZuOURtMDdFOVhnQ3lGS3FETlJNTnY4NEM5ZmlEMVlDS2ZpRXRqMXI4MmI5WVh3?oc=5",
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-24T20:07:00+00:00"
