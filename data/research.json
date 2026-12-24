@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:18:21.726997+00:00",
+ "updated": "2026-12-24T08:23:34.174443+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -133,6 +133,18 @@
    "rating": null,
    "target": null,
    "ticker": null
+  },
+  {
+   "title": "PPL (PPL) was downgraded to a Hold Rating at ATB Cormark Capital Markets",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPczQ1M1pzaDA2X0NWbjBjMWlIdFU0TGJCMXJNRHJsMUxhQTlROFJJQVd4d3M2dzB4QTlocTdQTGluYV9tTTBHekhXUDFfbHZOd1FNWHAxLVF0UVJvdGl3N2lVR2N2TnlaTmpPRjctNjhDcTNudmVYejE2YlZMbENoRVBmY1FkVGJseVFreUZ5cXdSNGJkUGRlbXpYblM5OFhfZ21OQTdUVGpMNEh3b3RlYllJMC1QbFFMSW9uaklPSlVWNzdJNmxvQXU1SVAydFBlZ3dTeWJOelc0NjlvQ2tzZnlQbFVJZDRtV0E?oc=5",
+   "source": "The Globe and Mail",
+   "summary": "",
+   "published": "2026-12-24T02:39:16+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Hold",
+   "target": null,
+   "ticker": "PPL"
   },
   {
    "title": "Georgia Banking Shares Rise After Stephens Initiates Coverage",
@@ -975,6 +987,18 @@
    "ticker": null
   },
   {
+   "title": "Barclays initiates coverage of InnovAge Holding at Equal-Weight, sets price target at $11",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTGEwMXMwMjM2LTgxNzRKMWdvRElYVXVoWXdrWE5yUTdvc3VGdmhvaFZhc0xlMTkwU0VjX09hb0xPOXRfVlZ0dEJjTW54bUdSX3E1VF9VdTJHaGdrSVA0UkRiMVBzLURQeTlaOWt5S3M3eU1ucDVTZGNpbS14aVRURFNPUGF5cmFoOVA0Ql9nM2xnb19kOXFTVktzSGNMMGJVX1hmem9HRUNVNGxXUXYwS3BPNkgyam53UUVDdmNFdzBZNS10S3pGREU4RGh6NDNsSXFOUktfWTRoaFVzNGdmd28xOA?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T12:33:47+00:00",
+   "firm": "Barclays",
+   "action": "New coverage",
+   "rating": "Equal-weight",
+   "target": "$11",
+   "ticker": null
+  },
+  {
    "title": "SpaceX upgraded by Erste Group",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11YkRXX3N1VGE0Um5XSm9XOWZuRklyS1h0cnZkQnc3MUFEVGY5ZGtJYmtpUFBuRHpDdmR3MDZTejl1Skp0NXBsZmVYWlVYbE5fNE44a1VrVFlValY0R3VGMVBjU2ZTaTRIenB1eXZRd1JveExiOGloNDQ4NV9Jdw?oc=5",
    "source": "Quantisnow",
@@ -1047,16 +1071,16 @@
    "ticker": "STBA"
   },
   {
-   "title": "Pembina Pipeline (NYSE:PBA) Downgraded by ATB Cormark Capital Markets to Hold",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUlEwaDZ5cDhJaFhpTUpNYlVFNUFiZy13ZTNMZXFfSjFxak5sdXNiV2hBRUNnTWxwWWlZbnVYeHZEVXQzdlQ2Q283bnlSaVBTaTdqYVdvQWpsc1ZabHV5aEJ3dkt3ZkZaLW9Ic0VYSndDQnE2ZThiNXpoQXFIbVVyM3pER0NRRjVQLVVuMVczX2lBcW1QeWpFR282aXdjbGlrcnVxM0g5Sy01UHRQcm9fbmM0X1VUZEJ0b3FKbmdPdzU0ZDBiaEZpLVBlTEF2U0hRU1hz?oc=5",
+   "title": "Chord Energy (NASDAQ:CHRD) Downgraded by Zacks Research to \"Hold\"",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZnk2NXZSeWpIY0M0NmhNYzhnaXg2aEFpWXpVd09LLWdnajFqQkk3NkZzdFRqeDlGOXoxQm84bU1JMUswZVVIZWg1U2RwSEZaeTJrRTNPM1RsQ1pwNTVvdVJfTTJWcWlwWWF1dVJfX3kzZm1mVTYtQjZmdnIzWkoyWHljVGRfWDN2QmdVSkkzWFBzelR2SGJDdWhmUlUxRkpocldsYy04WWFKd2Fwc3VUdHkxeVZEUVZZTHJ3aGRPYXQ?oc=5",
    "source": "MarketBeat",
    "summary": "",
    "published": "2026-12-23T12:03:28+00:00",
    "firm": null,
    "action": "Downgrade",
-   "rating": "Hold",
+   "rating": null,
    "target": null,
-   "ticker": "PBA"
+   "ticker": "CHRD"
   },
   {
    "title": "Pembina Pipeline (NYSE:PBA) Downgraded by ATB Cormark Capital Markets to Hold",
@@ -1102,6 +1126,18 @@
    "published": "2026-12-23T11:41:24+00:00",
    "firm": null,
    "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Erste Group downgrades eBay stock rating on restructuring and GameStop deal risk",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYlBMXzRmR05TM1g4TWVmTXExVWgta3BUWkxLZWFScG9WR3o3ejUzcHRsWXg5bzlQRmt1bWktbm9NZUw4SWFFc2tzMElNRFZRN0M5YVZLR2pMcDQ5TGhJbnZxUHRCQldBNmVkaUdCOTVmVGRPZ0wtT3BqUWFjdVQ0LUpKWGV2YVd3bnJ3a1lyQkw2YW9WaERBeTBGQm1TdzJQOXhfYmVDNkRnWkxwbExlSHoyMElTX0hxX3o2ZDRmOVczNHF5OHpqUHk5bFBBYl9YRDdMLVhHVQ?oc=5",
+   "source": "Investing",
+   "summary": "",
+   "published": "2026-12-23T11:32:29+00:00",
+   "firm": null,
+   "action": "Downgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -1188,6 +1224,18 @@
    "action": "Target raised",
    "rating": null,
    "target": "$155",
+   "ticker": null
+  },
+  {
+   "title": "Elara initiates ‘Buy’ on this digital-first beauty and personal care play, sees 22% upside",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObHV4Wk5sVzZBVXJwWS1aQ3g3Q25zQVZ2LVRfWTNvbmJ0Sko2V0NLRFMwY19Nd20wOG1HbEhCRlJlWVhGNnU4RDAzVEFicjRzd05lNzUyTEpqNDlmc0kxbVBETkdhcVNnNmxnc2lKM1o3U3hwdUNlaU1QVVZfSnhNRFlOWXhwcWlHeTRpeFhjYnNTT0lZbUhpTWp0MnZmaHFjZU5Daldhd2U3Ym1pYlZuN0pyYjRkdE9JcWp5RVE5d19tMlBrZlpwWUN2b3Zhd2hY0gHXAUFVX3lxTE9YX01RUmZiZkxRYzFBSVJ3VzMwZVFWUk0xVGpNdFBIVXphS0thMXd5bFV5ekVFaVVKYThoVGdxOGtZUzVRR0xZXzc4MTNwcVZPOWd6Z1hSS1FXRTluUHpUOTYtSFJGMlhMUm16aHhRZ1lXRzRXT1VZaUF3cWtsUnFZMTg5UE43VnNERHRWYkJRTVhxSXBuWWJpWlU1N3FUalZ3QzR4Rmg2UlgtZVZkLXZVNE9lMkRHWTlpV3pMbV9RTlBBbWlHcGU3TlRpMlNpMU1pWU9HWVQw?oc=5",
+   "source": "The Financial Express",
+   "summary": "",
+   "published": "2026-12-23T10:34:34+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": null,
+   "target": null,
    "ticker": null
   },
   {
@@ -1282,18 +1330,6 @@
    "published": "2026-12-23T08:02:58+00:00",
    "firm": "Barclays",
    "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Key facts: COHR Q1 revenue up 50%, guides Q2; BofA upgrades, Piper starts coverage",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZ3ZCM1VVZEdkX3YxS1l3bFBZNlZkQmFEbWMwVmF0OFJtRlp3d3lPSzNrZGpMR3JGZEx4NjRXRHNzSHA4QUhCRGlTcV91TE9CdGlnZ3BRMTdPUGxVZ1VWbDZzZDNSeEo3NVJNbS1VY3QxZXp4UkFlV19NUjRUemZJT2g3d3JIR3NlRHotaDExUmltNEZ4MnJEM2U0LWp2SW5LN01WM3RpR2t1M2VqdzdSYWNsNGJiUlZHbUd0NENMZm1PNVdYdWlSaEttRThDUjJhcEMtQjRB?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T08:00:00+00:00",
-   "firm": "Bank of America",
-   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -1414,30 +1450,6 @@
    "published": "2026-12-22T19:17:53+00:00",
    "firm": null,
    "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Why Is General Fusion (GFUZ) Stock Up Today? H.C. Wainwright Initiates at Buy, $10 Target",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX1lxVDZ6cUJjOFJYZkdGU3I1cUtsVHMtR1h5Y0tlRWZ3SXZmRlA3UmxLMmV2TEtsVTBvN0F3Nm9OMUVaM1R5N0Fpc09VRWFuOWhLdURPQkx6RmtKbXhkbW01VjBfVFp2Q1RDeHlHUVRjOVhWeHA1VlppSG1FbkZJN1lFT192bkF1YzhacmhpWDk5SWV5dkEzcWdkZTREdXEzdk9RSlRhZ1ZSU19ubmV2V3EzUi13N3E3QTdFRmtn?oc=5",
-   "source": "GuruFocus",
-   "summary": "",
-   "published": "2026-12-22T16:55:03+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": "Buy",
-   "target": "$10",
-   "ticker": "GFUZ"
-  },
-  {
-   "title": "2026’s 5 Most Upgraded Stocks: Which Can Keep Their Momentum in 2027?",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY2pCTm53cjc3em82S0F3SU8yUThwY3dRQVY5OXRrcGNGRV85YTcxaV9sbnQxVzlVRzVsb2dKX1ZKRE9sMl9uSzhITjl1M3ppNVJfWUdES0hiWUFteUtOS1Mzam92NDdIbmhiQll1dWVRczhsZXYxMDM4dUNJaTlFTFJGMkUzSVhHZlQ4TzVNeE83VTdQR1Vv?oc=5",
-   "source": "Yahoo Finance",
-   "summary": "",
-   "published": "2026-12-22T16:40:00+00:00",
-   "firm": null,
-   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -3322,13 +3334,6 @@
  "penny": {
   "news": [
    {
-    "title": "Zoono Group (ASX:ZNO): Shelf-Life Trials Advance After Capital Raising",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGhYemVqYTFvdEN6UDc1S2V0cENHd09hX2tEUVpsMXdzT2tKUFBpTGZtdThQMmhEekRBcmRkbnpkdkF2V0pCWVB4bGotNENlbkM0Z2t5VzBtWGVfRVFQNzctcGRyWm1Icjl5RjUyQ05fbGd1RUdvUXV0UTJJZ05vWmZoV1R3cFZCa2hhTW4zYXFmMFRxNHY2YTFRRlBueV9uZlMxWG1SRkgwb1k?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-24T06:12:00+00:00"
-   },
-   {
     "title": "Neurotech (ASX:NTI): What Is Being Tested in the Beyond Harmony Trial?",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORGwzN1dSZWRhM3RlRm5UUW5tandnSTZNWkFReTc1aEFta1YyR3pqQUxlOGhsNUVkcmtuZmdZU19qNUo1dGw1cklkQ0YyQVg1eHNCQjhieUYtNkNlak1lUnlyMXE4dmxkNERXZTdMVHpGTktoX3BfeDlMNVh3eDBIdGlIUEc3YVpOSC1wOV9JMzAzR2ZsYk9CVnVjVEpZS1dZVmh0d2FnR0VZdw?oc=5",
     "source": "Kalkine",
@@ -3345,13 +3350,6 @@
    {
     "title": "Biotron (ASX:BIT): How Is Its Focus Shifting to SedRx and Antivirals?",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaTRxRXRoUHh4WjU3VU9qUTdkNVR0Wm1KX1VIMWhfY2xpUWozdjFiN3BRbzlzc01aaThQS19YV1QweDgyTUo5NjU2c05nV0x0YTBLdDYtZWM4TVhqOWhsRFBfclcyMm9VaVdjYWU0TkdvTXc4bTNScU1Wa3pldzMxOFhUdEJKWVg0b25qSjYyODhhaExNTHFvREJyVVVWTENua1V4aE1Bam0?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-24T05:52:00+00:00"
-   },
-   {
-    "title": "EVE Health Group (ASX:EVE): Can Reformulated Medicines Build New Revenue?",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWVJidkd2WHVBZDlXcEtSdnBrX1hQS1lBbUVPN1FLbmlSbFhoMnBMaHFlU0VuN1dqeXVHcGQ1ZzhiLWZwc0otUW1xa1VJcXVGX0lTTXV4Uk0zVUJadmwxUHU1WTVPZkFaY3JOaEN3bGp3WWJoVEJfZGczZGFpanBnQnBFVGdRSlhEbUFHc0tha0gyNFhmbVY3c1VZeXFpS0M4UmVYblk3M2ZpMU14NVE?oc=5",
     "source": "Kalkine",
     "summary": "",
     "published": "2026-12-24T05:52:00+00:00"
@@ -3602,18 +3600,18 @@
     "published": "2026-12-22T21:20:02+00:00"
    },
    {
-    "title": "4 Dividend Stocks Yielding Over 6% That Every Roth Should Hold in 2027",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaHpqYWwwVi0wcXd1bmo4Z2t0NDNTZGxuWXR1dUVMZ3A4NHBXNFlqSngwbEgyY0wwNG43QWpFZndGY0VybTYxQlRHUmVYUXlrNWVBLTBvYlJrTUQ1bWdLRHFKVnhVNS1rc3VBdlpqRG1LaHA1SzBSUnZIb2pPNTQ3cnBQeXhKQWY2VDNQRVNmMW1GTTNEVGRFRFVKMXc?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-22T20:34:29+00:00"
-   },
-   {
     "title": "Xerox Stock Surges On Unexpected Twist",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbjhhcnhuUzdTaXJlcWJWS0JjeG8zelZkOXRJa3p5VkJ3Z0J0UkNxbTNMWElvdEs0NlJEOGg4TVctZmw3NWRKWGtUZzhMaEdObHhzRmxGSXVycnRYN2tsd2xWMWIzMGJLZ2duNlJIMkhBQlRYWDZDaDhNMEc2c3dsYnB1MXhVMUFtcWpCM2lFLWFSaTlrOUcwN1AyTVlWbC0tY3c?oc=5",
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-22T18:01:43+00:00"
+   },
+   {
+    "title": "What Sparked Monday's Rally in Six Penny Stocks Such as Mynd.ai and Alpha Modus?",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPamtaQWdkdmlqOEl6MjhzMndvLWR0bmpKWXM1a2diTDgzX3FiRkF0QXc4b0ZfTjliT0ZWQlRLU3VIR2oxaUg0dHowalpHR3lDWmJmb2JLRUFOY3hFaW9kZ1ZCb1RYcmxxVnJzUklXWmdYS0VqQlBZREZZVEltOVg5dkdUYW9ySzBZNTdmblRrNXpkRjhhMEVWb0pEMUUwSE5tdVJ4emNKQ01RZ0VsTU5IZTFhT2ZmaDNjWGc?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-22T13:42:31+00:00"
    }
   ],
   "stocks": [
