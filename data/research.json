@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:04:44.795147+00:00",
+ "updated": "2026-12-24T18:10:21.363802+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -1450,7 +1450,7 @@
    "change": 3.28,
    "change_pct": 0.9579,
    "prev_close": 342.43,
-   "as_of": "2026-12-24T18:04:45+00:00",
+   "as_of": "2026-12-24T18:10:16+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 12,
@@ -1470,7 +1470,7 @@
    "change": 6.46,
    "change_pct": 1.4037,
    "prev_close": 460.21,
-   "as_of": "2026-12-24T18:04:42+00:00",
+   "as_of": "2026-12-24T18:09:58+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 22,
@@ -1490,7 +1490,7 @@
    "change": 1.05,
    "change_pct": 0.7457,
    "prev_close": 140.81,
-   "as_of": "2026-12-24T18:04:47+00:00",
+   "as_of": "2026-12-24T18:10:25+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 21,
@@ -1510,7 +1510,7 @@
    "change": 1.01,
    "change_pct": 0.3696,
    "prev_close": 273.24,
-   "as_of": "2026-12-24T18:04:47+00:00",
+   "as_of": "2026-12-24T18:10:16+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 19,
@@ -1530,7 +1530,7 @@
    "change": 3.53,
    "change_pct": 1.2197,
    "prev_close": 289.42,
-   "as_of": "2026-12-24T18:04:45+00:00",
+   "as_of": "2026-12-24T18:10:10+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 20,
@@ -1550,7 +1550,7 @@
    "change": 6.71,
    "change_pct": 0.9189,
    "prev_close": 730.22,
-   "as_of": "2026-12-24T18:05:02+00:00",
+   "as_of": "2026-12-24T18:10:44+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 20,
@@ -1570,7 +1570,7 @@
    "change": -0.46,
    "change_pct": -0.1167,
    "prev_close": 394.02,
-   "as_of": "2026-12-24T18:05:04+00:00",
+   "as_of": "2026-12-24T18:10:39+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 9,
@@ -1590,7 +1590,7 @@
    "change": -1.23,
    "change_pct": -0.3078,
    "prev_close": 399.65,
-   "as_of": "2026-12-24T18:04:49+00:00",
+   "as_of": "2026-12-24T18:10:28+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 17,
@@ -1610,7 +1610,7 @@
    "change": -6.48,
    "change_pct": -1.3289,
    "prev_close": 487.62,
-   "as_of": "2026-12-24T18:05:05+00:00",
+   "as_of": "2026-12-24T18:10:48+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 17,
@@ -1630,7 +1630,7 @@
    "change": 2.55,
    "change_pct": 0.8253,
    "prev_close": 308.99,
-   "as_of": "2026-12-24T18:03:39+00:00",
+   "as_of": "2026-12-24T18:10:00+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 3,
@@ -1650,7 +1650,7 @@
    "change": 0.86,
    "change_pct": 1.3282,
    "prev_close": 64.75,
-   "as_of": "2026-12-24T18:04:59+00:00",
+   "as_of": "2026-12-24T18:10:39+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 13,
@@ -1670,7 +1670,7 @@
    "change": 0.37,
    "change_pct": 0.178,
    "prev_close": 207.83,
-   "as_of": "2026-12-24T18:04:34+00:00",
+   "as_of": "2026-12-24T18:10:10+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 12,
@@ -3609,7 +3609,7 @@
     "change": 0.06,
     "change_pct": 1.7341,
     "prev_close": 3.46,
-    "as_of": "2026-12-24T18:00:49+00:00",
+    "as_of": "2026-12-24T18:08:08+00:00",
     "consensus": {
      "period": "2026-12-01",
      "strong_buy": 2,
@@ -3640,12 +3640,31 @@
     "watch": false
    },
    {
+    "symbol": "PMAX",
+    "price": 0.8219,
+    "change": 0.0262,
+    "change_pct": 3.2927,
+    "prev_close": 0.7957,
+    "as_of": "2026-12-24T18:10:13+00:00",
+    "mentions": {
+     "count": 1,
+     "headlines": [
+      {
+       "title": "Nasdaq Composite Stock in Focus: Powell Max Brand and Nasdaq Listing Frame the Powell Max (NASDAQ:PMAX) Story",
+       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbzNVQm9hX0ZRTnZCeTVlZFRaaUVWSV9kWUEwNjZIbjlSdkw2QWtUM2JLb090RjVrRXB3OXJlVS1ibDA2TEx3bC1GOGJndFNkczdzQVdzWkcxclJldnhjTjdiSVp2d0FLVGM0WDVYLU53LV9tTzVYcE5jRFJaY0J5Mk5XY1NhNWZBbjc5cmhGemNiZGMwYWtqbzctX3pRWklZS3gyRWMxcGpuaDZ0NGVTOGZMOXBnVVY2TjBmR3ZaaGZpcjRNUHFCWjV5Q0dtd1JSRklqVWh1M1lCZ0syM2o4?oc=5",
+       "source": "Kalkine Media"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
     "symbol": "XXI",
     "price": 4.48,
     "change": 0.15,
     "change_pct": 3.4642,
     "prev_close": 4.33,
-    "as_of": "2026-12-24T18:00:02+00:00",
+    "as_of": "2026-12-24T18:10:00+00:00",
     "consensus": {
      "period": "2026-12-01",
      "strong_buy": 0,
@@ -3676,7 +3695,7 @@
     "change": 0.0297,
     "change_pct": 3.0297,
     "prev_close": 0.9803,
-    "as_of": "2026-12-24T18:03:13+00:00",
+    "as_of": "2026-12-24T18:10:00+00:00",
     "consensus": {
      "period": "2026-12-01",
      "strong_buy": 2,
@@ -3707,7 +3726,7 @@
     "change": 0.02,
     "change_pct": 0.6993,
     "prev_close": 2.86,
-    "as_of": "2026-12-24T18:04:09+00:00",
+    "as_of": "2026-12-24T18:11:03+00:00",
     "consensus": {
      "period": "2026-12-01",
      "strong_buy": 2,
@@ -3769,7 +3788,7 @@
     "change": -0.01,
     "change_pct": -0.4566,
     "prev_close": 2.19,
-    "as_of": "2026-12-24T18:02:52+00:00",
+    "as_of": "2026-12-24T18:10:00+00:00",
     "consensus": {
      "period": "2026-12-01",
      "strong_buy": 1,
@@ -3800,7 +3819,7 @@
     "change": 0.09,
     "change_pct": 4.2857,
     "prev_close": 2.1,
-    "as_of": "2026-12-24T18:05:17+00:00",
+    "as_of": "2026-12-24T18:10:10+00:00",
     "consensus": {
      "period": "2026-12-01",
      "strong_buy": 3,
@@ -3831,7 +3850,7 @@
     "change": -0.05,
     "change_pct": -2.9762,
     "prev_close": 1.68,
-    "as_of": "2026-12-24T18:03:35+00:00",
+    "as_of": "2026-12-24T18:10:00+00:00",
     "consensus": {
      "period": "2026-12-01",
      "strong_buy": 3,
@@ -3858,9 +3877,9 @@
    },
    {
     "symbol": "MDXG",
-    "price": 3.4,
-    "change": -0.1,
-    "change_pct": -2.8571,
+    "price": 3.39,
+    "change": -0.11,
+    "change_pct": -3.1429,
     "prev_close": 3.5,
     "as_of": "2026-12-24T18:01:20+00:00",
     "consensus": {
@@ -3893,7 +3912,7 @@
     "change": 0.08,
     "change_pct": 2.7778,
     "prev_close": 2.88,
-    "as_of": "2026-12-24T18:05:33+00:00",
+    "as_of": "2026-12-24T18:11:11+00:00",
     "consensus": {
      "period": "2026-12-01",
      "strong_buy": 2,
