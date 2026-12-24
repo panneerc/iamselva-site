@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:49:11.434220+00:00",
+ "updated": "2026-12-24T18:54:53.871298+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -277,6 +277,18 @@
    "rating": null,
    "target": null,
    "ticker": "THRM"
+  },
+  {
+   "title": "Zacks Research Upgrades Valvoline (NYSE:VVV) to \"Hold\"",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdDVJQWhiWHotb1l4WnBXMFJjZXQ0UWxDRWt6ZVp6VXViR0dhWHpIQ3lRalhWTEdCRGpnSDd4RGR2ZU9vdlhOWkItSE4wQjlPQVc4RUJ0UEZnRVFGdmV0eXpvQWJxVEJNQ3J2aTZFVlB5YXJGQ2NWb3pnU2VuSUk0dnNXS3lWZllUMXR0UEJNcWpJWFNMdGN1Ylk5SmczYUpWclI1UDJfOGtmVld0NEhnZ2RB?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-24T13:06:22+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "VVV"
   },
   {
    "title": "B. Riley Lowers Price Target on Pagaya Technologies to $36 From $38, Keeps Buy Rating",
@@ -804,6 +816,18 @@
    "action": "Target cut",
    "rating": null,
    "target": "$27",
+   "ticker": null
+  },
+  {
+   "title": "Goldman Sachs lowers Par Pacific price target to $71, maintains neutral",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQTR2SGJXSi14UTI4ZjhWbGJJU2cxay1HOVYwTTF2VjZUOTkxME8yQjRnYnVNZlBya1lNY2pPTHpWRnhZN2VPemZ1Z2o1Um5ka1dDSUM3UW5sZjhDLWl6cW5XRjJyYmhCR29Va29YOHVkNkdCdmJsZjNhUTZ5RnZkQ3ZCNmNlenNMSUVCRF95clVJV00waGJ0WkxoX0RBT1V5ZUJ0SFhxNlluZEJTcTQ2V3NwN2RuNEg1UnVmUnFXenM?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T00:45:42+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$71",
    "ticker": null
   },
   {
@@ -1417,30 +1441,6 @@
    "rating": null,
    "target": null,
    "ticker": null
-  },
-  {
-   "title": "Erste Group downgrades eBay stock rating on restructuring and GameStop deal risk",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYlBMXzRmR05TM1g4TWVmTXExVWgta3BUWkxLZWFScG9WR3o3ejUzcHRsWXg5bzlQRmt1bWktbm9NZUw4SWFFc2tzMElNRFZRN0M5YVZLR2pMcDQ5TGhJbnZxUHRCQldBNmVkaUdCOTVmVGRPZ0wtT3BqUWFjdVQ0LUpKWGV2YVd3bnJ3a1lyQkw2YW9WaERBeTBGQm1TdzJQOXhfYmVDNkRnWkxwbExlSHoyMElTX0hxX3o2ZDRmOVczNHF5OHpqUHk5bFBBYl9YRDdMLVhHVQ?oc=5",
-   "source": "Investing",
-   "summary": "",
-   "published": "2026-12-23T11:32:29+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Africa’s ratings upgrades face 2027 test as debt bills mount",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTWh3X3I3WlJFVmtrV2hMT19xTkZXS1hQQXJmVDdnRlo3VFRTNFZ0dFFLbEdiWEw0azhTYXVWaXQ4VEZFVzZMbkVIdGMwR2Zmc0d4WktwUkZCLTNjV0c3WHMyQzZ1Ulh5RHVyLUFHcXA3WjB5ODN3TFQ1UlBhNlNqM1NReDdtU3B3S3pLd3NLNl9uVjJv?oc=5",
-   "source": "WTVB",
-   "summary": "",
-   "published": "2026-12-23T11:31:12+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
   }
  ],
  "consensus": [
@@ -1450,7 +1450,7 @@
    "change": 3.28,
    "change_pct": 0.9579,
    "prev_close": 342.43,
-   "as_of": "2026-12-24T18:49:11+00:00",
+   "as_of": "2026-12-24T18:55:12+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 12,
@@ -1470,7 +1470,7 @@
    "change": 6.46,
    "change_pct": 1.4037,
    "prev_close": 460.21,
-   "as_of": "2026-12-24T18:49:02+00:00",
+   "as_of": "2026-12-24T18:55:04+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 22,
@@ -1490,7 +1490,7 @@
    "change": 1.05,
    "change_pct": 0.7457,
    "prev_close": 140.81,
-   "as_of": "2026-12-24T18:49:33+00:00",
+   "as_of": "2026-12-24T18:55:13+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 21,
@@ -1510,7 +1510,7 @@
    "change": 1.01,
    "change_pct": 0.3696,
    "prev_close": 273.24,
-   "as_of": "2026-12-24T18:49:31+00:00",
+   "as_of": "2026-12-24T18:55:10+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 19,
@@ -1530,7 +1530,7 @@
    "change": 3.53,
    "change_pct": 1.2197,
    "prev_close": 289.42,
-   "as_of": "2026-12-24T18:49:24+00:00",
+   "as_of": "2026-12-24T18:54:47+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 20,
@@ -1550,7 +1550,7 @@
    "change": 6.71,
    "change_pct": 0.9189,
    "prev_close": 730.22,
-   "as_of": "2026-12-24T18:49:18+00:00",
+   "as_of": "2026-12-24T18:54:39+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 20,
@@ -1570,7 +1570,7 @@
    "change": -0.46,
    "change_pct": -0.1167,
    "prev_close": 394.02,
-   "as_of": "2026-12-24T18:49:26+00:00",
+   "as_of": "2026-12-24T18:54:56+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 9,
@@ -1590,7 +1590,7 @@
    "change": -1.23,
    "change_pct": -0.3078,
    "prev_close": 399.65,
-   "as_of": "2026-12-24T18:49:05+00:00",
+   "as_of": "2026-12-24T18:54:38+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 17,
@@ -1610,7 +1610,7 @@
    "change": -6.48,
    "change_pct": -1.3289,
    "prev_close": 487.62,
-   "as_of": "2026-12-24T18:48:24+00:00",
+   "as_of": "2026-12-24T18:54:58+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 17,
@@ -1630,7 +1630,7 @@
    "change": 2.55,
    "change_pct": 0.8253,
    "prev_close": 308.99,
-   "as_of": "2026-12-24T18:48:20+00:00",
+   "as_of": "2026-12-24T18:54:35+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 3,
@@ -1650,7 +1650,7 @@
    "change": 0.86,
    "change_pct": 1.3282,
    "prev_close": 64.75,
-   "as_of": "2026-12-24T18:49:00+00:00",
+   "as_of": "2026-12-24T18:55:10+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 13,
@@ -1670,7 +1670,7 @@
    "change": 0.37,
    "change_pct": 0.178,
    "prev_close": 207.83,
-   "as_of": "2026-12-24T18:49:30+00:00",
+   "as_of": "2026-12-24T18:52:41+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 12,
@@ -3357,27 +3357,6 @@
     "published": "2026-12-24T13:05:00+00:00"
    },
    {
-    "title": "Investors eye Fed minutes to close out volatile US stocks year",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPekREQzhHbEZFZ19LRUFPWkJKcll0aFJKMWpENTNvaGkzOUVUUmNEcnpPWWh2UjFYT1hTWmhaY3hhZUM0emZtdlo5b05hX0xaNXptMGdFLXlWakYwZzNoTjNJalQtbWt0QmhBaEtiN09Id3RrY0puSjlrUkMzOFVFdHpURUF0eUVFdVlSbUEzd3dBQTJYbWhiYjRKQTg?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-24T10:03:30+00:00"
-   },
-   {
-    "title": "Asia rare earth stocks fall as U.S.-China trade truce extension eases supply fears",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNF96eEN0V3N4UU5aZWJ2ZlNoZ0lGM1NTSWI4di1GekJtemJhSTNnQnNRcldxMVl1T2tpWFg1OW1WY0d6Uy1TTi1tc3ZJazV0YzlYUGpjNFFTblY4Y1BJX1hQeTRHN0luemZQclpCVFdKT0NGVWJCUnU3elliTEpRMzEwT2tvazFoUVNvYUxwQUMwdXptdmM0?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-24T07:56:00+00:00"
-   },
-   {
-    "title": "Stock Market News for Dec 24, 2026",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpUS1lem1BdEllVUVXcVU2YlU2T1pnXzNkSmNuRndtRjBTSWdXdkMxaEViWmhweXRRLXNybUpRMk5jSnVUemQ0RlBMa1hYMzhvODdzVWlR?oc=5",
-    "source": "StockTitan",
-    "summary": "",
-    "published": "2026-12-24T07:43:06+00:00"
-   },
-   {
     "title": "How Is Dazed Inc. (OTC:DAZD) Planning LazyDaze's Texas Expansion in 2027?",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLW9FZjFhMHB6cXQzY28wX0JieVBlZUxWeTlQMkpZTDRrcmI4YzJLa0dLcTZWemhqYklSWGQtUGFrX0VqUXRwZk5IR2NLb3RfbUhXeXBLU2hvY2lkdEd3Wkc1aTloNkttWDlWYTQ3NVhQdzFxdXo1RVJqQnh0ZFdZWHFSQ2tLNGdGLVFNUDlWT2Nyc1VvMDdZNFEzZHFROTdKSnRYcVh1ajdqX01Q?oc=5",
     "source": "Kalkine",
@@ -3439,13 +3418,6 @@
     "source": "Nasdaq",
     "summary": "",
     "published": "2026-12-24T02:35:00+00:00"
-   },
-   {
-    "title": "MP, USAR, CRML, UAMY Stocks Tumble Overnight: Critical Metals CEO Says China Truce Won’t Fix Supply Chains – Retail Calls It ‘An Empty Box’",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdEIwQzRrWm5nbmNfU2JyMVRrRFNyWnQyc1l6RkMtWHloTDhmb3ZFUEhqT2VvNTNETlloa3VuRDVSUV9aOFllakZJTm1GUDB6MFVoWlhxQlc3NE41V2NjcFg2X05fOUxVcGhOZlVDNDMzcE0wcGh1ejFJMTRaYlllNjlPQW81MGhtNXZ1NGYzTU93YkU?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-24T02:20:00+00:00"
    },
    {
     "title": "Explore Penny Stocks: Aurora (NASDAQ:AUR) Bets on Driverless Trucks Beyond Its Low Price",
@@ -3607,6 +3579,27 @@
     "source": "TipRanks",
     "summary": "",
     "published": "2026-12-23T10:12:00+00:00"
+   },
+   {
+    "title": "3 penny stocks crash, Bursa issues UMA queries",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjdlbnp2a1FDbE02VmlDMDhacnlQOHhNa21yTm9fQW1yOFczZDRsWVpQdTVxSlhPOUNoQngxTmxkSGg4ME9qdkpRV3NEQmRMdTBDYjJtaWtoMDVZWFhjNnF6alMzYVNvaGVSZmVORUZGSHJjZjM5enRaaXlWLWt1WFhDZUlsNEktNlBIdndYTmxqQUh5ZEZrYkZzUjRTb2cyVkRTMHVUcWZOanV6T0E?oc=5",
+    "source": "Free Malaysia Today",
+    "summary": "",
+    "published": "2026-12-23T10:03:00+00:00"
+   },
+   {
+    "title": "3 Cybersecurity Stocks To Watch As AI Threats Put Financial Security In Focus",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMzh3Z0s2N01iVUpzbHVqdEFXeGt4TDhMS0NhTFoybFpKdkxsR3QtLTEwOVpkbU9fYzJWeC1hWTF0NDhUQzM3RDFhYjdaZHNCa0laUXNGT3FWVDBILUdZZDFlRm9SRmxYMkJTbWxhV29FQlZ1Yjg2LXIwa2JRd1pYLXRqX2w1OXlod05mU0tmZnZSTzZyakhQUmlYNA?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-23T06:10:00+00:00"
+   },
+   {
+    "title": "Nasdaq Composite Stock in Focus: Knightscope (NASDAQ:KSCP) Unveils a Security Services Menu",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObDRsN0ZsY1pLc1NGbUJUQmh5a0JyRE1MUE9KNDdvTkEwMkZ6RnVUcWlEaV82c29IbFpBa205OTRuZmMzaU1QMEJteEhWRTFFVkYtZDIxQm82RFEwZlM4UjViNUdDTzNjWmI0U281ajY4akRYbGh1cE1ndGpWd3JmdzBoay1aYWpWemdBYXNGdFkwWUM1dVRGNTNwS1hDX1lIT2t5aHFPTnpwSElmMDg2eWlYYWt4WjRZeXFBX05mS1JMOVVicWgw?oc=5",
+    "source": "Kalkine Media",
+    "summary": "",
+    "published": "2026-12-23T05:28:00+00:00"
    }
   ],
   "stocks": [
@@ -3652,7 +3645,7 @@
     "change": 0.15,
     "change_pct": 3.4642,
     "prev_close": 4.33,
-    "as_of": "2026-12-24T18:49:43+00:00",
+    "as_of": "2026-12-24T18:53:30+00:00",
     "consensus": {
      "period": "2026-12-01",
      "strong_buy": 0,
@@ -3683,7 +3676,7 @@
     "change": 0.0297,
     "change_pct": 3.0297,
     "prev_close": 0.9803,
-    "as_of": "2026-12-24T18:49:11+00:00",
+    "as_of": "2026-12-24T18:50:32+00:00",
     "consensus": {
      "period": "2026-12-01",
      "strong_buy": 2,
@@ -3714,7 +3707,7 @@
     "change": 0.02,
     "change_pct": 0.6993,
     "prev_close": 2.86,
-    "as_of": "2026-12-24T18:41:42+00:00",
+    "as_of": "2026-12-24T18:53:31+00:00",
     "consensus": {
      "period": "2026-12-01",
      "strong_buy": 2,
@@ -3776,7 +3769,7 @@
     "change": -0.01,
     "change_pct": -0.4566,
     "prev_close": 2.19,
-    "as_of": "2026-12-24T18:49:15+00:00",
+    "as_of": "2026-12-24T18:54:07+00:00",
     "consensus": {
      "period": "2026-12-01",
      "strong_buy": 1,
@@ -3807,7 +3800,7 @@
     "change": 0.09,
     "change_pct": 4.2857,
     "prev_close": 2.1,
-    "as_of": "2026-12-24T18:49:24+00:00",
+    "as_of": "2026-12-24T18:55:25+00:00",
     "consensus": {
      "period": "2026-12-01",
      "strong_buy": 3,
@@ -3900,7 +3893,7 @@
     "change": 0.08,
     "change_pct": 2.7778,
     "prev_close": 2.88,
-    "as_of": "2026-12-24T18:49:56+00:00",
+    "as_of": "2026-12-24T18:55:33+00:00",
     "consensus": {
      "period": "2026-12-01",
      "strong_buy": 2,
@@ -3920,6 +3913,37 @@
        "title": "Critical Metals (NASDAQ:CRML) Penny Stock Trading Up 37% Today on Report of China Rare Earth Export Curbs",
        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOUNnWVJ4S1NzN01VMDczZ0pBb0dfT2duWkFVTUlzNE4zS3Z3UTRKdmhQN1liallTb3NWRDFHZlRTYXhNUURlMWg4V2w2d2dNdVBUQldKd3ozUldHNkJobUZoU2NjQ21aMUZXbG9neExfYjJJOUpjQnQ1Q25RWjVCTUd1OHJEZ0VRR2RQM3NfZC1ZMmdEUi1FbEoxbXJza0haYTJrN3EtSk9VaTVVOWZEc0F0aHFrVEdGdDhjRzdlSjZQYlZfR01tS0tjTkhrQQ?oc=5",
        "source": "kalkine"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
+    "symbol": "KSCP",
+    "price": 0.4194,
+    "change": 0.0044,
+    "change_pct": 1.0602,
+    "prev_close": 0.415,
+    "as_of": "2026-12-24T18:54:33+00:00",
+    "consensus": {
+     "period": "2026-12-01",
+     "strong_buy": 2,
+     "buy": 5,
+     "hold": 1,
+     "sell": 0,
+     "strong_sell": 0,
+     "score": 1.12,
+     "verdict": "Buy",
+     "prev_score": 1.11,
+     "trend": "flat"
+    },
+    "mentions": {
+     "count": 1,
+     "headlines": [
+      {
+       "title": "Nasdaq Composite Stock in Focus: Knightscope (NASDAQ:KSCP) Unveils a Security Services Menu",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObDRsN0ZsY1pLc1NGbUJUQmh5a0JyRE1MUE9KNDdvTkEwMkZ6RnVUcWlEaV82c29IbFpBa205OTRuZmMzaU1QMEJteEhWRTFFVkYtZDIxQm82RFEwZlM4UjViNUdDTzNjWmI0U281ajY4akRYbGh1cE1ndGpWd3JmdzBoay1aYWpWemdBYXNGdFkwWUM1dVRGNTNwS1hDX1lIT2t5aHFPTnpwSElmMDg2eWlYYWt4WjRZeXFBX05mS1JMOVVicWgw?oc=5",
+       "source": "Kalkine Media"
       }
      ]
     },
