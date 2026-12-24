@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:00:54.240291+00:00",
+ "updated": "2026-12-24T22:08:06.682961+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -469,18 +469,6 @@
    "rating": "Buy",
    "target": null,
    "ticker": "WWW"
-  },
-  {
-   "title": "Movado Group (NYSE:MOV) Downgraded by Weiss Ratings to \"Hold (C+)\"",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNamNIRzFGT3pMTFcxa21FWnNPTmZUS0F0V1YtcG9ReWFwUXVWUmRUelFOaTJTN3BsWEQ3TGpRaGEybVVHRWRnV1A5RnZielExcnV4R1V3ekdDeFMzcUFNMlVIb29nSlVaUElUUWJoamM2RF9iVjl1MFpQTEJQaE1iM0xzS3RScS1fWDVseE9nOTFLLTZrYjJCR24ySHpweFpxT2E1WnRnVVBWeW1USEJYMks1cDdWSjlHb0VxZkhB?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-24T11:18:03+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "MOV"
   },
   {
    "title": "JPMorgan Chase & Co. (NYSE:JPM) Downgraded by Weiss Ratings to \"Buy (B)\"",
@@ -1236,6 +1224,18 @@
    "action": "Downgrade",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Freedom Capital Markets Downgrades Canadian Solar(CSIQ.US) to Hold Rating, Cuts Target Price to $5.5",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdHdCdkd0ZVFwdjJfemN4cUhCRmJBMnFIeXFXcnlBRFdxS3RCQmY2Nm01ZFZqdjRiV1J5SGk1azlHYlRaMEVKNWJtZkR3NTlyRUFteVp2NVdxNWpsYzNONXo3SXhkd05wdE12SEVXS0dwZjYzTW5OSDYxdEY3T3dMTVhMTGFBQ25tN3RIZkdsZTdBcDJGUU5nYWFOQnJrdnJXVUY5eGlYTWNSeVROZ0NuTVpMeUJUUQ?oc=5",
+   "source": "Moomoo",
+   "summary": "",
+   "published": "2026-12-23T13:23:15+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Hold",
+   "target": "$5.5",
    "ticker": null
   },
   {
@@ -3420,9 +3420,16 @@
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
-    "title": "Xtend AI Robotics (NYSE:XTND) Penny Stock Jumps 11% Following $100.7 Million Backlog Milestone",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWHhqVDlVXzV4LVl1a1E3V1g5OEdfUDRDRGJFU1pVSDFnZVlsWUR4aTFLZ3p1TXAwNWd1MmlHNWg3aElDZWU4U0ROSURFMzNTV05yem9LLVpjRTZpcm9yVVVqOWZPWUc4Z2xXLU04RXFMeTVKSG1vLUpybnp2dU50WGxLNkpNaFZ4LTBLMFQzVU5kUUphZXg1MTZfSC1jOUpGMzd4cDhrVzFsMGJGREhZcVdtU3RCUkdsRG9YMXVwRW9SOHkxVlprR0h5TTdhRWQ1b2c?oc=5",
+    "title": "ExxonMobil (NYSE:XOM) Stock Ticks Up 0.62% in Christmas Eve Session With $20 Billion 2027 Repurchase Plan in Focus",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUh0dXZTYzZhSjcwQXQ5Y0xlVkVaTFY3MHE3UnQ2aFhWNkdHd0NwSjZkY09OOTlnT2otMzhucGtPU1FYU3BXYkEyaU5RMkt4LUE4NmNha0hSU19qT083MHJoemVLaVpJUWNKREFiOE5OZm9LVEtrS096b3d5UUZjWWlVcEE4MTJKam9iOHFvbEtTb2FJRTc1R0xwdVczNDN0ZklNS01BYnZuOURtMDdFOVhnQ3lGS3FETlJNTnY4NEM5ZmlEMVlDS2ZpRXRqMXI4MmI5WVh3?oc=5",
     "source": "kalkine.ca",
+    "summary": "",
+    "published": "2026-12-24T20:07:00+00:00"
+   },
+   {
+    "title": "Eos Energy (NASDAQ:EOSE) Penny Stock Shares Close 17% Higher as $150 Million Tax Credit Sale Adds Cash",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYi1YSVJfckJ4Y1Q0VS15VHZGaXdPVVRHRjBLaXF1MjVnSWtWLUpZdlFLcVpmSThyLXdTNE5mUTFoejNISVJGbVdOS09qa2dEMG5QSDhKZzVlTjVISDJXTTYzT2lWdFNVZFcyc2RBQnhxMko2MzZVWmtfb3JrM0lLbng3NlBLcWI2V2xQWjh4ZXdob1lFTXl1OWQ1eFQtMTVZQTNpZkVQOUNSdVlzelYxZlBuZXlGZ2VvLXVtWGcyT245dGJnbnJVRHdXU0x3ajg?oc=5",
+    "source": "kalkine",
     "summary": "",
     "published": "2026-12-24T20:07:00+00:00"
    },
@@ -3583,20 +3590,6 @@
    {
     "title": "Nuclear Bounce: newcleo (NASDAQ:NWCL) Penny Stock Trading Up 20% Today After a Sharp Two-Day Slide",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUnFDclB3eEh5Tkh0dzY2NXNxb2xyRlZJckUwdmJUenJNU3JyVXN5Q2Mzc05mRmdqX1JkY2diZXlBY09hNGRTLUVSQzRoMXZjM0hkN0FjcHFPb1U2OS0xR0s0Rk0xYzd3QlJUYnJoN0JYaEtnOWsybU9FeWVVcjlWSGpNbnFlWG9DQ0dGME1GYTUzTENtNHEwWWt6QkxzZTVwS1NlTklQY1BUQ1FYVDcxbldJS1FtZmVZU2dKS0lzb04tYVU?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-23T20:05:00+00:00"
-   },
-   {
-    "title": "Americas Gold and Silver (NYSE American:USAS) Penny Stock Trading Up 6% Today as Record Silver Output Meets an Index-Exit Rebound",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSFJoMm5rMTR5OEZmbDloX0M4Rk83UWJCV2gwcUdDdU9tdThuek5IMVo5NUVrakhNM2lBdExMX3oxRkpZSkhoSmxjd2FZWG5JMlltRGpLX3FpYW5oM3Z4cWVyVXIyWTlBQlEtdmd1OTlQQXFQdENsbkxETkJobmlMRXE0UmFxVmtVY0JPNVAwOHEwZERCNTFxQWZMZm9MSnoyb3hCdjZWMmsyRFE1WDROXzFHS1docDlPSE5LOVh5aUt4NW1Xc0hKVi15WnJueFlleHZ3dHczWHpMSTJzejRmclJ3dFpQQmU1SktmM1pR?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-23T20:05:00+00:00"
-   },
-   {
-    "title": "Why Is TMC the metals company (NASDAQ:TMC) Penny Stock Trading Up 7% Today? Critical Minerals Rally Lifts the Seabed Miner",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTFExZXQ4c3FIdHlOaU9VX2JPR1pISUR1N3BOZlY0Mms3SHAyTUowVDdvUkJ5d3pQcWxOM241TE1xd2ZyZVE0SU5HenZRWXVnY25KN3lGOVZoX0NkWjU0YmVZeDdoV1FQTjVLek1YWmE2dnJTcF9nclJNaGJ4RUs5YkJucXE4ZlJyME5pSU95dEFUeTQwXzBldzd4OEdRYXFrVTV4T1JSYXNJZi1XYXdpSUU4ZXRuTXg1NXdzb1FNanBtTUJfLUM2Um9ZTFk3WFlFM2Y3THppM1cyQWVodmZGT2tvbw?oc=5",
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-23T20:05:00+00:00"
