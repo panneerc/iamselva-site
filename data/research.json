@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:31:25.952956+00:00",
+ "updated": "2026-12-24T21:37:41.487977+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -903,18 +903,6 @@
    "ticker": null
   },
   {
-   "title": "Barclays raises Fidelity National Financial price target to $49",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcG1BckRzZWVRUG1zZnRqcnc2Q0F3aTc1cVlubnpsTzlTMk1vVEYyTmE2U1pOQzB0UXYwMXhfLWRGU3FJZ1VaUE1RNXFiNGRGVnNIdVdtbExkX1NXS2V0WnZCQWdHV3NYaXM4UHpyWTZPQzFyZzRsUl9aWk15cWRrVzJWZ1ZRM0I3UVRiWWhIWDg5a0hMZl8wNHl6LUs0V1lBNS1XdFMxTWNQeV9BVDJKME1keTJ4bFE?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-23T21:33:10+00:00",
-   "firm": "Barclays",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$49",
-   "ticker": null
-  },
-  {
    "title": "Georgia Banking Shares Rise After Stephens Initiates Coverage",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOU5HNC1kQmNWNVQyd1NtZEx2VkU0V05PdS1FSzZxUkdIS05QMElSOGI0VHBMZHI2SmRXYTZybW5VOExWUDJ2X1lCVDdJOWhMOEJDT0E5d0JvZWItd2JvbnlmUmtGWnpWRmhCcmdvYnZwQW5MN0ExckJPNng1MkZzWWRzcUxrWUNlSlRkbk1ZcUxPNVlmVHJ2cFAyN2VES2tOTDZabEJ4NE02TzNBTjFjSTJBSHQ?oc=5",
    "source": "marketscreener",
@@ -1287,6 +1275,18 @@
    "ticker": "SPCX"
   },
   {
+   "title": "Baird initiates coverage of Avalyn Pharma at Outperform, sets price target at $75",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLXNhSlNjWEpNZ2UwNkJwOXJNMDhvZ0FGV1hrMTRNbEptSUdOdHpJQk12WGg3MWFmZ1lvUmEwaU9QRGplSUdZNWd2SW05b3RnazBWdEpJVFFaMmJETkY3bFlUOFF4MTBrZW9oX1FpbWtKSnhvbjFmMkthS3FEXzdqY3lIRzM3WmVqZ0FsbkR3dkFFOVB0Zkk2Y1J3YXQ4ZHRQOXJreEVOYWV2cXpwQmQ0MGUzRE43cFZfWXNxOU56ZTVpYXRUQURZdi1SeXRoMHJKQ2xKZWtkQ2s?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T13:05:57+00:00",
+   "firm": "Baird",
+   "action": "New coverage",
+   "rating": "Outperform",
+   "target": "$75",
+   "ticker": null
+  },
+  {
    "title": "Why 1 Veteran Analyst Downgraded Nebius Stock and Slashed Its Price Target for 2027",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZzZFeTZYSWlqN251cVJHR1hVZ1N6S2otSDZoZDdmYmJiY1pMM3ZaWkdNNW1kRkc4dHJGVkZESjR5YWZ6NnBPWVhuMFRzbmhJUVh0NkF5a2pUUWxkZHV2OE5lZnNXR2NOYXY2R2Jfa1BlTVRWaU83ZmhtZWdZMTFQbTlPRE1QRTJpOGlIUVRJTUttem4yU29NTi1BX2NHZw?oc=5",
    "source": "Yahoo Finance",
@@ -1417,18 +1417,6 @@
    "rating": "Hold",
    "target": null,
    "ticker": null
-  },
-  {
-   "title": "Stonex Financial Upgrades First Hawaiian (NASDAQ:FHB) to Strong-Buy",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS3NINFRIczlGWWVCUTdKMjd3QlltSnZTTFJvVnVPc2o3LVJWaFphQ1lCN0pKSkhBeGxYdEQ5ZVk3UmVDMlNGX3VKMWMyS19ubUhER3dUZGlvcUFzTHJCeEU4VVo0d3NCNTc1SEE1Z1RlZFRaRHQ1RF9TT2piRk1jTnY5bHZ4b3oyQzFXWmRDM3NfLU9kc1ZOTHJ6MFBaUDdEUGNaYURhaUZHa3pVelNoQnhwaUN5bW1ic3BsTWUtMmhlT3NialE?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-23T12:03:29+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "FHB"
   },
   {
    "title": "Sonoco Products (NYSE:SON) Upgraded to \"Hold\" at Zacks Research",
@@ -2194,7 +2182,7 @@
   }
  },
  "earnings": {
-  "fetched": "2026-12-24T21:31:25.952956+00:00",
+  "fetched": "2026-12-24T21:37:41.487977+00:00",
   "from": "2026-12-24",
   "to": "2027-01-07",
   "days": [
@@ -3411,13 +3399,6 @@
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
-    "title": "Xtend AI Robotics (NYSE:XTND) Penny Stock Jumps 11% Following $100.7 Million Backlog Milestone",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWHhqVDlVXzV4LVl1a1E3V1g5OEdfUDRDRGJFU1pVSDFnZVlsWUR4aTFLZ3p1TXAwNWd1MmlHNWg3aElDZWU4U0ROSURFMzNTV05yem9LLVpjRTZpcm9yVVVqOWZPWUc4Z2xXLU04RXFMeTVKSG1vLUpybnp2dU50WGxLNkpNaFZ4LTBLMFQzVU5kUUphZXg1MTZfSC1jOUpGMzd4cDhrVzFsMGJGREhZcVdtU3RCUkdsRG9YMXVwRW9SOHkxVlprR0h5TTdhRWQ1b2c?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
     "title": "Jin Medical International (NASDAQ:ZJYL) Penny Stock Slides 6% After First-Half Wheelchair Revenue Declines",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQemNrOUg5YXY3cVZ5MmxTM0hxZk9iT2FPX3l1Q2xVenVlOFc0eVJqM1pmSTJtWnAyMmQxV2FwMXhBeGhTeFlmejBmTGtTbXFKQ01CTVJ2UUhKa3RCdHVBNW1qeXczcDg0ZnlXZW9KTzAtZDBTZTJMdWtrYjExUVpqSXh1OFRjcTMxZ0RDOXlJVGlhNHBtV2UzN1hkazJfbHdJSHowV3dHWGtRb3BNQW9jMUxPWW5YejhTYmROaW1lVlIwaWdsVF9kR1N1VjFMWGpIZU9r?oc=5",
     "source": "kalkine.ca",
@@ -3612,6 +3593,13 @@
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-23T20:05:00+00:00"
+   },
+   {
+    "title": "‘Higher for Longer’: Goldman Sachs Says Buy These 2 Steel Stocks for the Year Ahead",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSlRkVF9wdjhlcm5MTkJ4VzZKenVsMW04ME9rcmJULW9qSEExU29HWS14R0NHY2g4MV9jSWZDQU5FVWpJeU1udHBINHhFY3pXakFUZDF4QkVZRndpdnIyV3puWEZsZjgzVk9QaE90TG1YWklIZ3JsZnBQMFFzcFg3dXphendNNmVXMXhiZGNucWI4S0piN2JvelQyQm9xQQ?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-23T18:59:30+00:00"
    }
   ],
   "stocks": [
@@ -3974,37 +3962,6 @@
       {
        "title": "Goodyear (NASDAQ:GT) Penny Stock Rallies 7% as a New Transformation Office and $90 Million Forward Gain Draw Focus",
        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeFhLVEN0Qldpd014YlpTMDhWaHBFZFlxVkJCVlNsQ0FWU1VEQUhSSjIyN2RxYUswTmtLTDBpY1NwUHhYQUYtTklhcG82TWZxWEdNMGMySmQzZzRWYmpxZDFnUHpBanltZEl5bW9RWVQ2Qkl4MDdpUjlyX3piWGo1eVZYQk9IcTRTUUF1OUctVURRSUtPNGZlY2tJcmtweEV2UFRBWVp5T0VhUnZMSmtwT2hETHhZeVA5bVAyUXRlWkF1eGRSTXVxSklsVGxGN0sxMTBRUFdrNEswdw?oc=5",
-       "source": "kalkine.ca"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "XTND",
-    "price": 2.89,
-    "change": 0.29,
-    "change_pct": 11.1538,
-    "prev_close": 2.6,
-    "as_of": "2026-12-24T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 2,
-     "buy": 5,
-     "hold": 1,
-     "sell": 0,
-     "strong_sell": 0,
-     "score": 1.12,
-     "verdict": "Buy",
-     "prev_score": 1.12,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "Xtend AI Robotics (NYSE:XTND) Penny Stock Jumps 11% Following $100.7 Million Backlog Milestone",
-       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWHhqVDlVXzV4LVl1a1E3V1g5OEdfUDRDRGJFU1pVSDFnZVlsWUR4aTFLZ3p1TXAwNWd1MmlHNWg3aElDZWU4U0ROSURFMzNTV05yem9LLVpjRTZpcm9yVVVqOWZPWUc4Z2xXLU04RXFMeTVKSG1vLUpybnp2dU50WGxLNkpNaFZ4LTBLMFQzVU5kUUphZXg1MTZfSC1jOUpGMzd4cDhrVzFsMGJGREhZcVdtU3RCUkdsRG9YMXVwRW9SOHkxVlprR0h5TTdhRWQ1b2c?oc=5",
        "source": "kalkine.ca"
       }
      ]
