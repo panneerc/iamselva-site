@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:17:35.559338+00:00",
+ "updated": "2026-12-25T09:22:43.910635+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -24,6 +24,18 @@
    "action": "Reiterated",
    "rating": "Buy",
    "target": "$245",
+   "ticker": null
+  },
+  {
+   "title": "Wells Fargo maintains Overweight on Tradeweb Markets, raises target to $125",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOUtpdTJfTnNINk5uMzlGeG5iV091SnNwOUItdXo5bXJTRUdkeEwxLThYbXdQdEhMNE5GdEgydWZCd2FUM0VGT2JfaUM0T3lBU1dINXNjdW9xaWxkaXFVdi1sRU5vZ2V3Z21DR1A2U1htLWtCd1pMa0ZLRjJyZHROeTdLZTZRMGtrT1B4bm5Dbk4zSmJuV2pCWXNtemVyaU1hWmJReDkteWxYQmViNU1pVnJmT2tfTEo3dmJzSg?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-25T04:41:57+00:00",
+   "firm": "Wells Fargo",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$125",
    "ticker": null
   },
   {
@@ -87,15 +99,27 @@
    "ticker": null
   },
   {
-   "title": "Stephens & Co. cuts Regions Financial price target to $30, keeps equal-weight",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWG43ZVloSEFUa2tDWVFOTldNSGF0RGQ5VVFNdVc3dVFHU1E0YjVJVllob09JV1hQYXBVVzBGMHZkcXZlNkEzQmdldDAzbmUzaXFHRk5aQWtLem9BdnpzUXhCcGFHTFV1aXRHb1JmRUFycHVXRU5YbHI3S3lla2tyQ2lVT0ZCXzZGU2daejNMUkJ4T0dza3pzY3BLcFU5Sy04UktWZ0lwZDNHZ2owYndmVGFlTGtRMGtaQ3h0Y0JKWWlFOHpk?oc=5",
+   "title": "JP Morgan lowers Camden Property Trust price target to $111",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdmp2U2JCSmNjSm5faXVYUURMNlJpQS12T3ZKRlkySU5FX3VOMkc1Qi1pX2ctZ1MwUzI4TXhodHNCT25HeVQ3Z2JaRkg4RTJxVVJ3ZURSeFRuMEJYTHFUWkdWNzBWNVR4MU1UcUE0QkNYRmplT3puWnhRRFJoODBwWHFnT1VGMnhQd1FLeTVKck11b3RyUEFScTQtbXc4SGUyQ3Y2UDk3ajdkWDdYTFhUX0V4V1BMY1djUjc0?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-24T20:38:09+00:00",
+   "published": "2026-12-24T21:32:03+00:00",
+   "firm": "JPMorgan",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$111",
+   "ticker": null
+  },
+  {
+   "title": "Cantor Fitzgerald lowers Camden Property Trust price target to $101",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0FkdHRtVzU1MlRJdlVDT3hVUjF3eXNrenpoX0F3NDJMTHctbTl4UGxNVmZGUE5iOGFic2ozRGpnUk1ydmtqazVueWRwWmU4MGs3Z1pmdkZFaDlsYTd1V21JNjFsN0paUjRPZE1kbFF0ajh0MnUwckxXTERGcHFpRDBHU1pOazlweWhaN2RBV2J6bzQzX3gwaGZMLWVLR09aZURFbGhwV3VWWW1fUkR1LUNfVTVVWHlQRndWQQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T21:03:07+00:00",
    "firm": null,
    "action": "Target cut",
    "rating": null,
-   "target": "$30",
+   "target": "$101",
    "ticker": null
   },
   {
@@ -132,6 +156,18 @@
    "action": "New coverage",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Deutsche Bank cuts Alexandria Real Estate PT to $44; maintains Hold",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGs3ckpzb1pzODlQbTdMcVVtRjBmdXJEb3l3ODRMQWU2MkxHT0stXzhKVW1LckZiNnpPdHpEeFJqbnpIZ2I0SjJVSlFtMHlGdUVfMVVIT1F5WVFkX19fTU5FODdsb2xzZGlrUm1lNE1Hc1FqdkNQM0ZXTmU1ZExmSk9qc1BOb3NYNGxjbVhKVG9mMmlnTV9kN0NQdVZWYkVXTVR1VFJ4azl3R1M0SzlxNGYyc24?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T16:28:38+00:00",
+   "firm": "Deutsche Bank",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$44",
    "ticker": null
   },
   {
@@ -423,18 +459,6 @@
    "ticker": "YETI"
   },
   {
-   "title": "Gentherm (NASDAQ:THRM) Stock Rating Upgraded by Zacks Research",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWGktWGJxTTIySHZfcmJuVkFMelgwRVpfRHZZYXU1d2t6b3pDR3JIMlRYVDBuYmRiVkFjLTVSdlEtX01wTFNaMnlVc3ZLQUp1VUJGUjJiQVhXZU1DRGowenpMRDNmX2lPWlg0ZG5wZFAweFl4Q3FZZEFPQkI0ZVoxUjdYN010V1NuWG50ZDJJeDFpMy1WQV8wSFMxdFF5VW9UalhwajVrM0liXzZhNEVrVVR3MXBiT3otYXJyZTNWTQ?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-24T13:06:22+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "THRM"
-  },
-  {
    "title": "Zacks Research Upgrades Valvoline (NYSE:VVV) to \"Hold\"",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdDVJQWhiWHotb1l4WnBXMFJjZXQ0UWxDRWt6ZVp6VXViR0dhWHpIQ3lRalhWTEdCRGpnSDd4RGR2ZU9vdlhOWkItSE4wQjlPQVc4RUJ0UEZnRVFGdmV0eXpvQWJxVEJNQ3J2aTZFVlB5YXJGQ2NWb3pnU2VuSUk0dnNXS3lWZllUMXR0UEJNcWpJWFNMdGN1Ylk5SmczYUpWclI1UDJfOGtmVld0NEhnZ2RB?oc=5",
    "source": "MarketBeat",
@@ -445,6 +469,18 @@
    "rating": null,
    "target": null,
    "ticker": "VVV"
+  },
+  {
+   "title": "Gentherm (NASDAQ:THRM) Stock Rating Upgraded by Zacks Research",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWGktWGJxTTIySHZfcmJuVkFMelgwRVpfRHZZYXU1d2t6b3pDR3JIMlRYVDBuYmRiVkFjLTVSdlEtX01wTFNaMnlVc3ZLQUp1VUJGUjJiQVhXZU1DRGowenpMRDNmX2lPWlg0ZG5wZFAweFl4Q3FZZEFPQkI0ZVoxUjdYN010V1NuWG50ZDJJeDFpMy1WQV8wSFMxdFF5VW9UalhwajVrM0liXzZhNEVrVVR3MXBiT3otYXJyZTNWTQ?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-24T13:06:22+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "THRM"
   },
   {
    "title": "B. Riley Lowers Price Target on Pagaya Technologies to $36 From $38, Keeps Buy Rating",
@@ -723,18 +759,6 @@
    "ticker": null
   },
   {
-   "title": "LONDON BROKER RATINGS: Bernstein raises Diageo price target slightly",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcjBJLTliTmgtckN1Nkp2WWVoOHlSeGxPRHJiTWVIQWl0QnlEUEowUDdxTnAwSDFEbG5aUC1OUlp2N3pHV3I0aHdKbjhnN3pYbmtJRTV1U25BaVU2Umt0aTh2V01FaUhRVEMzcWlwS0hIaUZySEMyeE92X0pWZlFCZXctcWJIWHJub2tBQWxzSmRsejZXZVhTTWR5QkhEeUg1X2tlUm9LRVFmRWRDQVJzSEVId0hfdw?oc=5",
-   "source": "London South East",
-   "summary": "",
-   "published": "2026-12-24T09:20:00+00:00",
-   "firm": "Bernstein",
-   "action": "Target raised",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Analyst Upgrades Might Change The Case For Investing In Unity Stock (U)",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdnB2S08zMG96RXNaTHlRUkxOUmdhaGRTZ1BvcXNzNF9HaW1tM19IUlR4WERUdFBSdXZ5aXhlOHdxOUk5bGRjcGprMWNiZGowRWVSbzlEOHpocDNEamNLdW04RVhIQUtUTWQ1OW9BeTIyN2h5NjRBSzM1TXNjV0Nob2l6OU54NEtpOXJmNWhScmkwVEdWeXhjV19oTjNDWEZVS0dUa2tPalEyVlBpNXY3OTNvWmFXMDhWREhKRTY5NTNJYk91Yzkw0gHMAUFVX3lxTE5CTVVybmhZaTBaUUt4SjJnWkprNVBGV0o3WUZkcHo5OHVCX2loMnN4bmxOMkV1LWN2OU92aVhjejA4YVE5a0JvTlJqaW5sVkgzTHRzUGlwc1pINWRHdy1hbk45V1JSemt5OTJsdnY1WHpVbVltTmJxcHFxVlBvR1FReXl6cmt3RGdZa1FQTDRfdUxBbUZfWElFa2dPbVdScFQwcmFRcjVNQ09LUURMcEtFLVpteFFSU1NLMnBMYUpaZGNxWDlranh2eG8wMA?oc=5",
    "source": "Simply Wall St",
@@ -948,18 +972,6 @@
    "action": "Target cut",
    "rating": null,
    "target": "$71",
-   "ticker": null
-  },
-  {
-   "title": "7 Cruise Ship Upgrades That Just Aren’t Worth the Money",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4THIzYzZHdEpBcVVPYXI4WFRHc3ZUNmYtQzdxTTJ6OFJreHI1SER3aDV6TmFackNLMU4yaFNDMEY4dm1ITTMwczRidEp2MWZ3bFZKeU1yTVd5WHRKcDl4UWJFWTRta0lpWFF1SVZVaUFzekV2?oc=5",
-   "source": "FinanceBuzz",
-   "summary": "",
-   "published": "2026-12-23T23:16:32+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
    "ticker": null
   },
   {
@@ -1395,6 +1407,18 @@
    "ticker": null
   },
   {
+   "title": "Hub Group stock rating downgraded by Raymond James on accounting uncertainty",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNlpwV01KRmhmTzhkckQwT0pRT0RobDBjM2RwT2pUdHNESURVWVN3N29PSDZyUmU5UWxUZFlFb29YaFFjbTJWZ3VBYUZxLTdDdHhJWGQ4X053LXpwYmM3UDhLYUQxczFDZEpIakpmQnQ4cE9xbG5zR2J0clV2ejRmMEFLQTJiRXpTWUJhX19QTVhZVXJiWWllemN2TFVNRThlNm9GSUpIekRDUE9CT2xVVnYzRm9NTG1TZUdQd1R1SDdXbl9PQUJ0QmhEbVhQRmdGQkZ3?oc=5",
+   "source": "Investing.com South Africa",
+   "summary": "",
+   "published": "2026-12-23T12:49:38+00:00",
+   "firm": "Raymond James",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Why 1 Veteran Analyst Downgraded Nebius Stock and Slashed Its Price Target for 2027",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZzZFeTZYSWlqN251cVJHR1hVZ1N6S2otSDZoZDdmYmJiY1pMM3ZaWkdNNW1kRkc4dHJGVkZESjR5YWZ6NnBPWVhuMFRzbmhJUVh0NkF5a2pUUWxkZHV2OE5lZnNXR2NOYXY2R2Jfa1BlTVRWaU83ZmhtZWdZMTFQbTlPRE1QRTJpOGlIUVRJTUttem4yU29NTi1BX2NHZw?oc=5",
    "source": "Yahoo Finance",
@@ -1415,30 +1439,6 @@
    "firm": null,
    "action": "New coverage",
    "rating": "Outperform",
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Hub Group downgraded by Raymond James",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUEEwRWpmZzduWWlMWVNNYURQVVlMTmdGUllyVV9GQ0Q5WHBoTjQxU3M5RWNUd0t1ZDFwRDYwNVR1REg2WWZXTEFiZHdYNWZ1NGFmbkpzWk5QTk1vc1FiNTVtZHVqRkhiTW5qYjg3dURVTVhydFdDSmlzWWlqeXV0ZUgtM1ZXZ2c?oc=5",
-   "source": "Quantisnow",
-   "summary": "",
-   "published": "2026-12-23T12:36:21+00:00",
-   "firm": "Raymond James",
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Innovative Aerosystems downgraded by Freedom Broker with a new price target",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPakFBYklaLW40Zkc5Y0FGRndicHBSY2xpY0pIb1FMLXFaeS1oSDJJOEVydzFncG9wUTRlb1lKeTV0SVVhVXdYUklXU09VWVk1Z1RHYWNuRjlJOTQ1c09tYnpsUExNbWh0Ym5MMmlHX0tLTTBDQmhOQWJ5NGtQb3pSN1FfdkF3Z1NhUmdKVFRMNldjWTZSVDFFWHZLVDBnei1RSml5cUR5Yktua1NzWV9BWA?oc=5",
-   "source": "Quantisnow",
-   "summary": "",
-   "published": "2026-12-23T12:36:21+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
    "target": null,
    "ticker": null
   }
@@ -3493,13 +3493,6 @@
     "published": "2026-12-24T19:33:00+00:00"
    },
    {
-    "title": "Goodyear (NASDAQ:GT) Penny Stock Gains 7% on $90 Million Goodyear Forward Benefit and Transformation Office",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZXNzSWpBNHFiOGJLWDVxSjJ0SXMzSjZ6NGY0WmxZWk1TZF9aUi1UYXI5M3RmRS1tM3ExcDdYNV84NE5DNk9JTU44cEZqQ3BpSEppNmNiMGVVVTBBNllxOVBDTG1zWDV5NThjbVNIWjc5b244ZkxxZFNicU1TR1Q4TTRqaHNvRUxqUXhNeE1QTFdkTy1WaFEwQmJVR2tGanp3TWVaOXhpeml1MS01ZFpTWm5nVWJSeEdJVFJSZ3VTTi1tLWV4TVNzODNpTzJULTc2blE?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-24T19:33:00+00:00"
-   },
-   {
     "title": "Icahn Enterprises (NASDAQ:IEP) Penny Stock Jumps 9% as Energy Shares Gain in Shortened Christmas Eve Session",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTXh3NGlSQ3M5TGZzUUpEdmZSUTdQNlZGUEN3eWtKWTY5RVZpTTBYZlo5R2M2YUxjVHRTaG1PNHBZUXhvZjZfS042WGNUMi1kckxuTmktWGRTQ0F6TzR6Tk1kVVZYTXZoeElEVUtPSnpaTkdIbDBHckJpdHNEUTMzS2FJSEFrUThKOURnNXFlY19qRzhTSVBBcWRSd05WZ0xwaWxBMURFTXdqaHhzdm5jRjRJcmNuUFEyRmt0eXRzTkdoU2U1TURMazZvdHBDWVJrb3c?oc=5",
     "source": "kalkine",
@@ -3825,42 +3818,6 @@
     "watch": false
    },
    {
-    "symbol": "GT",
-    "price": 3.12,
-    "change": 0.21,
-    "change_pct": 7.2165,
-    "prev_close": 2.91,
-    "as_of": "2026-12-24T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 4,
-     "buy": 5,
-     "hold": 9,
-     "sell": 1,
-     "strong_sell": 0,
-     "score": 0.63,
-     "verdict": "Buy",
-     "prev_score": 0.68,
-     "trend": "down"
-    },
-    "mentions": {
-     "count": 2,
-     "headlines": [
-      {
-       "title": "Goodyear (NASDAQ:GT) Penny Stock Rallies 7% as a New Transformation Office and $90 Million Forward Gain Draw Focus",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeFhLVEN0Qldpd014YlpTMDhWaHBFZFlxVkJCVlNsQ0FWU1VEQUhSSjIyN2RxYUswTmtLTDBpY1NwUHhYQUYtTklhcG82TWZxWEdNMGMySmQzZzRWYmpxZDFnUHpBanltZEl5bW9RWVQ2Qkl4MDdpUjlyX3piWGo1eVZYQk9IcTRTUUF1OUctVURRSUtPNGZlY2tJcmtweEV2UFRBWVp5T0VhUnZMSmtwT2hETHhZeVA5bVAyUXRlWkF1eGRSTXVxSklsVGxGN0sxMTBRUFdrNEswdw?oc=5",
-       "source": "kalkine.ca"
-      },
-      {
-       "title": "Goodyear (NASDAQ:GT) Penny Stock Gains 7% on $90 Million Goodyear Forward Benefit and Transformation Office",
-       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZXNzSWpBNHFiOGJLWDVxSjJ0SXMzSjZ6NGY0WmxZWk1TZF9aUi1UYXI5M3RmRS1tM3ExcDdYNV84NE5DNk9JTU44cEZqQ3BpSEppNmNiMGVVVTBBNllxOVBDTG1zWDV5NThjbVNIWjc5b244ZkxxZFNicU1TR1Q4TTRqaHNvRUxqUXhNeE1QTFdkTy1WaFEwQmJVR2tGanp3TWVaOXhpeml1MS01ZFpTWm5nVWJSeEdJVFJSZ3VTTi1tLWV4TVNzODNpTzJULTc2blE?oc=5",
-       "source": "kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
     "symbol": "ATER",
     "price": 2.29,
     "change": -1.07,
@@ -3978,6 +3935,37 @@
       {
        "title": "Bitdeer (NASDAQ:BTDR) Leaps 12% as Penny Stock Closes on a 620 MW Texas Site That Lifts U.S. Power to 2.5 GW",
        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZm9SZEVuajNsLWdodjFPN1JQeHlqYlBwalBLdURFdHBOV2ZKeVBMX2xHWUR5WHFKak9tR2JXc2R2X0U1eDE4bEF0VHFpVVZ2ZHg3SWhkUy0xakpiNmpickFJa0V1S2g5bVhnOFdCcW10amlidmtnSmdEc1hZSEdzSVVGYVF2UndQLTZQdk81OXdfZWl6Q3R5OWlZNXFYczIwSU11RXU5YlZ6OUNBTWZia3ZjcHhZWklQM3pKcGk3RTR1N3UxbnpJeE41a29YVDlFNGc?oc=5",
+       "source": "kalkine.ca"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
+    "symbol": "GT",
+    "price": 3.12,
+    "change": 0.21,
+    "change_pct": 7.2165,
+    "prev_close": 2.91,
+    "as_of": "2026-12-24T21:00:00+00:00",
+    "consensus": {
+     "period": "2026-12-01",
+     "strong_buy": 4,
+     "buy": 5,
+     "hold": 9,
+     "sell": 1,
+     "strong_sell": 0,
+     "score": 0.63,
+     "verdict": "Buy",
+     "prev_score": 0.68,
+     "trend": "down"
+    },
+    "mentions": {
+     "count": 1,
+     "headlines": [
+      {
+       "title": "Goodyear (NASDAQ:GT) Penny Stock Rallies 7% as a New Transformation Office and $90 Million Forward Gain Draw Focus",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeFhLVEN0Qldpd014YlpTMDhWaHBFZFlxVkJCVlNsQ0FWU1VEQUhSSjIyN2RxYUswTmtLTDBpY1NwUHhYQUYtTklhcG82TWZxWEdNMGMySmQzZzRWYmpxZDFnUHpBanltZEl5bW9RWVQ2Qkl4MDdpUjlyX3piWGo1eVZYQk9IcTRTUUF1OUctVURRSUtPNGZlY2tJcmtweEV2UFRBWVp5T0VhUnZMSmtwT2hETHhZeVA5bVAyUXRlWkF1eGRSTXVxSklsVGxGN0sxMTBRUFdrNEswdw?oc=5",
        "source": "kalkine.ca"
       }
      ]
