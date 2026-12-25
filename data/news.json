@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:29:15.732939+00:00",
+ "updated": "2026-12-25T08:34:23.626417+00:00",
  "order": [
   "markets",
   "sports",
@@ -53,13 +53,6 @@
      "source": "Moomoo",
      "summary": "",
      "published": "2026-12-25T00:50:06+00:00"
-    },
-    {
-     "title": "META_TITLE_QUOTE",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
-     "source": "Yahoo Finance",
-     "summary": "",
-     "published": "2026-12-25T00:17:26+00:00"
     },
     {
      "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
@@ -291,6 +284,13 @@
      "source": "Yahoo Finance",
      "summary": "",
      "published": "2026-12-24T18:39:02+00:00"
+    },
+    {
+     "title": "Wall Street Holds Out Hope For Q4 Earnings Season Catalyst",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYm4xSnEwc1dmbVZnOW1GMmF1d3FsQlk5SnJ6YmIySTNIbXkybEZpbWQzTXRLbmpTX0t4VmZIandtM05MYnhuVEItSGNWRTNpVkt6cm9pc2VZdGgySmN2MUFxNmFwbkFoTGJsZHgtY0pqblZnVjBfdkRrWEpqYWgzNFloMDBXZkZJWl90UVR5ckZfb0lOSFlNc0dnTlUzR1U?oc=5",
+     "source": "Investor's Business Daily",
+     "summary": "",
+     "published": "2026-12-24T18:38:00+00:00"
     }
    ],
    "feeds_ok": 4,
@@ -299,6 +299,13 @@
   "sports": {
    "title": "Sports",
    "items": [
+    {
+     "title": "BBC Sport's big cricket quiz of the year",
+     "link": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "summary": "Test your knowledge with BBC Sport's big cricket quiz of 2026.",
+     "published": "2026-12-25T08:25:35+00:00"
+    },
     {
      "title": "Cricket quiz: Test your 2026 cricket knowledge",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wbEtnX2FBLU1MVFoxSmRFOGROSm5sQ2h3YWxuT1N1OVE5WHA0VDU1R1kzb3RPUHhtZjFMeWUwemFpdnBwUHNFS3FoTkdib3RLSUR3YVhmNjdfdkRueHN6bWpRQ0NOWTA?oc=5",
@@ -335,18 +342,11 @@
      "published": "2026-12-25T07:43:00+00:00"
     },
     {
-     "title": "NFL Playoff Picture: How the Giants can clinch the NFC East",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSVVXdURuNUVjSjNaNVBXUTVBblFVdTBFbW8xbkdvV2dFdVREdkxXUTdKZnZKSlRHYnZ3OFVwVUhBdnR5NE01RDVYazd4OEktNXFUc0JpdlZaeV9lMGtkQTc4VW1rbnVqSWlLMV90ZVlMVXFfT3BiS3ViWTlYZjFlVWFmQ1JxbU9GOUl1Q2taZjRycVYtXzk5Q3dTZ0w5RGNZWDR1YmJrN3N6aDJ6MWdNOUhoQUdxblVuYUUzcTIxczNQMlFJVFg4?oc=5",
-     "source": "Giants",
+     "title": "Denver Nuggets vs Golden State Warriors Dec 25, 2026 Game Summary",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DdWNPbER0QjBTUWVCX3Bna19KYjg2LV9pUS1UYVVDcmJaQlVJVFJYdGZMUzJiYVRIbXU0RUk0UjhtbHRwUENhX3JMZU05Sy1Galk1c2RNYW8xdw?oc=5",
+     "source": "NBA",
      "summary": "",
-     "published": "2026-12-25T07:26:24+00:00"
-    },
-    {
-     "title": "Elderly man objects to cricket at Greater Noida park after ball hits him, thrashed",
-     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPN0hpNVZjaUNRR2RPXzFXR1oxWmRPMjlNNmVvd2hSZnFYUE90SG5RNTlUY2lvMkNjaWFlTkpHc2paTUY3UzgtUEJHdjhZckV6Y1VUNzAwbGtvNDh1dUFzS0xUNmpZb3ZrcEpDT2V6TXgycW0tWi1ONXk4VkFaRWZVNEtMWEdtOURXWlNpLUZ0VGdiMDBsWU1TTXVNOVJZSTRWWXV2LURyaGREbUprRVFHdW1xVmNIblJBWDBtNHl6Q0dLa194eGJOZHRvYUtPZWd6WnU3MUFJenhybEExdU5DTHp3ZnFsNUNONUU1ZUxhVTB0ZzdJUXR4Y0xIWHpZRGo0V3ZYWkQzcTdqQ25KanfSAZMCQVVfeXFMTTRXYzJpLXpZVUNtTnowNGtreHJaNDhOaGVFM1R0Zm1tTHZvVHo1dWdmc2xLYnhPdnhLN3ZZaDVDLXBVY29pZGZhNTBsUDNkVWpDMVZ5X2MtZXhNVkJxYk1HbkUwamVJTHU2QU51Sk9yNHNyanBrV21JbjM5YnpkZXV0QUxUZzBhekN3bGFUR2VqVWxlblloc3pNMEtQVUxzSkdRd2NGQzlqclRxbUdDYjd3dzVYN2l1Ul9QSzFFenF6bWFiU0RrUUdfMjVMNU9JdVJUREdGRjNhS3dkeGc0dllJR0RJWThjSWNKYTVYYkstZGxOeU1oTTNIS0RMaDVKODczYmJCRXNIWHdMUDZhMkxIVXc?oc=5",
-     "source": "India Today",
-     "summary": "",
-     "published": "2026-12-25T07:25:21+00:00"
+     "published": "2026-12-25T07:29:55+00:00"
     },
     {
      "title": "TVS Motor Invests Rs 500 Cr In Times Cricket LLP For RCB Stake",
@@ -354,6 +354,13 @@
      "source": "TradingView",
      "summary": "",
      "published": "2026-12-25T07:25:00+00:00"
+    },
+    {
+     "title": "Multiple Players Facing Punishment From NFL After Texans’ Win Over Eagles",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS1REazJodEt1NFVKcUlFVkgtcHpZdGxfNTRIaHhRTGFoNmhUYXY4REJqMExTY2xUTlpIUU5Kc0xzbDZCaG9lN3hNZjh1cjZOZXNqcjhMSHhLeFpNcGVGaW1iTkttQVZ6VWRUeGRMc0p1LWdQNHd2Vm15TUxPSUNMZjBaQzE1Nm9xUFlwdkJ4ei14S3NWNUE?oc=5",
+     "source": "Yahoo Finance",
+     "summary": "",
+     "published": "2026-12-25T07:20:00+00:00"
     },
     {
      "title": "2nd Test South Africa vs England – Cricket Match Predictions: 26th-30th December",
@@ -368,6 +375,13 @@
      "source": "Sky Sports",
      "summary": "",
      "published": "2026-12-25T07:01:35+00:00"
+    },
+    {
+     "title": "NFL Playoff Picture: How the Giants can clinch the NFC East",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSVVXdURuNUVjSjNaNVBXUTVBblFVdTBFbW8xbkdvV2dFdVREdkxXUTdKZnZKSlRHYnZ3OFVwVUhBdnR5NE01RDVYazd4OEktNXFUc0JpdlZaeV9lMGtkQTc4VW1rbnVqSWlLMV90ZVlMVXFfT3BiS3ViWTlYZjFlVWFmQ1JxbU9GOUl1Q2taZjRycVYtXzk5Q3dTZ0w5RGNZWDR1YmJrN3N6aDJ6MWdNOUhoQUdxblVuYUUzcTIxczNQMlFJVFg4?oc=5",
+     "source": "Giants",
+     "summary": "",
+     "published": "2026-12-25T06:32:26+00:00"
     },
     {
      "title": "\"Extremely proud\": Tom Latham reflects on journey ahead of 100th Test appearance",
@@ -440,13 +454,6 @@
      "published": "2026-12-25T05:25:42+00:00"
     },
     {
-     "title": "Denver Nuggets vs Golden State Warriors Dec 25, 2026 Game Summary",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DdWNPbER0QjBTUWVCX3Bna19KYjg2LV9pUS1UYVVDcmJaQlVJVFJYdGZMUzJiYVRIbXU0RUk0UjhtbHRwUENhX3JMZU05Sy1Galk1c2RNYW8xdw?oc=5",
-     "source": "NBA",
-     "summary": "",
-     "published": "2026-12-25T05:23:31+00:00"
-    },
-    {
      "title": "Tony Gonzalez Rips Sirianni's Eagles Over Ertz's 0 Targets With Chance to Set Record in Home Finale",
      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU1NwRld6a05kQ2daRVFnaGE5clRYZ3JTT21wdExBMm93RWJWRUdpbnJSbnFXX2F5TVdOcXplTXctV2VLNzhnaHBJT0pxSm5vVGxkU1BnZVJBWjloek9DRTVSMmgwaUhqQWJIQTJISWtTTzBEd1F3QWdWeklscUZNN3l1X3FJS0dsTDRxOXpBWWVHdjNjak9oNlVWcUs1b3BZREE2N2haWGh0MlJud3FfQzRGaUlHZ1lkQzJfbXJkWlBrZTE3cFZyZDZkZw?oc=5",
      "source": "Bleacher Report",
@@ -473,13 +480,6 @@
      "source": "The Indian Express",
      "summary": "",
      "published": "2026-12-25T05:01:16+00:00"
-    },
-    {
-     "title": "NFL on Christmas streaming, channels and start-times: Packers-Bears, Bills-Broncos and Rams-Seahawks",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVlJvdmY4Ymo2RDdNVktMY0N5elBBWmZIaEtqTFVOYTVVQl9mODVCSng1dUVVdllFRTNCdFhsUlFDakNaLUtkRlVvLWYxVXRPM1JjY1pMV3ZVU1lES21HZ1A4S1ZGUWlxQ2poZ1V4c1Npb282c2ZaalVXdmxEU1NiWVM1N1VKc0h1THhpTktvN2FnN1VsSGNqSklWcVBHUUpDUU5EclhtWmItNExO?oc=5",
-     "source": "The New York Times",
-     "summary": "",
-     "published": "2026-12-25T05:00:06+00:00"
     },
     {
      "title": "NBA Christmas Day watch guide: Records, odds for every holiday matchup",
@@ -601,6 +601,13 @@
      "published": "2026-12-25T08:00:17+00:00"
     },
     {
+     "title": "Arsene Wenger pulled the plug on my dream move to Arsenal - so I joined Man City",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbVpQYWFSeEE1Q3g0SUhfQ1ZwSHgzaWFFeEx2amxZSzZCLUVyWHprVURvLUNBTWExMEV3amlVTFdXRGRBNDRNQy15cnk4dkZtd2E0blFpQV9vT09OLWZUcjN2bWJXckxVVDZwQW5URi1BRTFua2VNMTdtSWpRR0s0c2hTeTJyZlNWN0M0SXJXeWJ3YUpsOGEyRmtjalVzQ2I0M2lj0gGoAUFVX3lxTFBPWEpjaTh2M1ctUUh5aHN4X2tMcm5xS3lZNlg3UXo0MHQxZDA2ZXBEVFY1ckF2eTNjSnRoNjIxSzZHaDZGZFR4aG9SZ2J5YmxZOVE3VW5GZDJuc1BSR1FqMHhidWFKZXF3RjRmSlhIVVp6V1VOSDl3N0F5ZF9kb3Rob1VMYjhJYW5GN0Z1djFqYVdlQm5XVkdabnc3V3ZoNmhLRUt5eGZfVQ?oc=5",
+     "source": "Metro",
+     "summary": "",
+     "published": "2026-12-25T07:00:00+00:00"
+    },
+    {
      "title": "4 Net Bowlers Who Became IPL Stars: No. 1 Followed the CSK Bus",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZXNEVWxOQ1FiQlBBSkNQMTh5OVlwWGE4cm53Q1Juckl3bEx2bTdXUWFJbVZBcEhoOTh2Z1BXMzY0VUE1dUxBc2JyQ3d2Q2xKRjBDbnZEd2hGeU12czc0alA2Z0FNVkNrRnZNV3dkaHVVOXp0T2dGeGt0VnhvNjNoTUh3WGxYR0xJTjl1M0lYZ1p0bzg2THVkTXV5a3dGOWE2eGFWVkI4cw?oc=5",
      "source": "CricTracker",
@@ -615,6 +622,13 @@
      "published": "2026-12-25T06:10:48+00:00"
     },
     {
+     "title": "Jack Edwards Auction Price & Team - IPL 2027",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JdGVXRDhVZFVraGtXNlctVXQxU3FYQnJnekVMS2pQalZ6ckstVF9YOFl1anFkSkRxdzBUN1RmaWNjTGlOTHFMUjZJNE1VRWxEcjdBbkdTcFpVVmpoRVZVSTY3RG9RU3F1VlFPWmM2SEZJQlVab3FPME13?oc=5",
+     "source": "Cricbuzz",
+     "summary": "",
+     "published": "2026-12-25T05:51:30+00:00"
+    },
+    {
      "title": "Premier League predictions: Man United vs Forest, Palace vs Arsenal and rest of GW17 - The Athletic",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcjNOUTlqX3BoZXladi1ZTGIybTFvODhPZld1NEVUWUpoOEhKUjVLeUIxVnR6S0ZLSlNNWEpWU1pJVTh6cDd0NDFMNi04b2xXNHFsdDVSV1NJRFdqc19iSGZoLXV2dmREeENWaXZPVkU2VVFROHlQWUJDWGJ1dUlheFFpVGVDeGxTMHc0ZQ?oc=5",
      "source": "The New York Times",
@@ -626,7 +640,7 @@
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZclppQ2w3aG9nWTl5VGhmaHBrbmkwdFN3RlpvUUJiVURUQVFpWDRUUTNudVRmOS03T0RmeXlCV0R4MU50OWpQS2QwUlhDcUoydDhNckJFLUM3aGRYRmZ6UWxEdm5XdnJIUWp5RkJwYk1xV1k?oc=5",
      "source": "Cricbuzz",
      "summary": "",
-     "published": "2026-12-25T03:14:15+00:00"
+     "published": "2026-12-25T03:14:19+00:00"
     },
     {
      "title": "Bottom at Christmas, but did Manchester United show they are capable of a great escape against relegation?",
@@ -699,13 +713,6 @@
      "published": "2026-12-24T16:30:00+00:00"
     },
     {
-     "title": "Jack Edwards Auction Price & Team - IPL 2027",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JdGVXRDhVZFVraGtXNlctVXQxU3FYQnJnekVMS2pQalZ6ckstVF9YOFl1anFkSkRxdzBUN1RmaWNjTGlOTHFMUjZJNE1VRWxEcjdBbkdTcFpVVmpoRVZVSTY3RG9RU3F1VlFPWmM2SEZJQlVab3FPME13?oc=5",
-     "source": "Cricbuzz",
-     "summary": "",
-     "published": "2026-12-24T16:06:04+00:00"
-    },
-    {
      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU29RS2gtRGp1QUxWRXNHRTdUcDhFaWhyNnNtdVV1NWt2eFk4SFpyU3JscjZWR0pmRF92elgzQ0xIY0NNbFlvSTJNa1NlUFpwN0czM3k5RGtJck02YVc0Wl8tak9tbUc1bjZvcXB3M21SWHNZMTVpeVVtTEtkUlF5cWRqd0FQQkwxMXNDNjdyUTJ4X0p3ZXJJYzQxREgyQ0U?oc=5",
      "source": "The Guardian",
@@ -724,7 +731,7 @@
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUXo5NlZ2Nzg3bHpWb2tVaGUtY18yRjd1ajhEQlNKMTFHVC0yY0N2aGNpWDA0cTdPQk93bHFTSmUzT0tGS1I4cWxraDdBTTJ1amtwZm10VVc0TXFHYXlCZzRRTXFuQUlsWkJkTFU0Y2RFZ19WMWIwT0tCR3lWU3lLUUVXemd1NUllQ3N2N0FCN0tEdkk0dzBaQkhPeGxFQQ?oc=5",
      "source": "London Evening Standard",
      "summary": "",
-     "published": "2026-12-24T15:05:01+00:00"
+     "published": "2026-12-24T15:33:17+00:00"
     },
     {
      "title": "Three Arsenal youngsters who can save club millions in transfer market",
@@ -858,13 +865,6 @@
      "source": "London Evening Standard",
      "summary": "",
      "published": "2026-12-23T15:54:01+00:00"
-    },
-    {
-     "title": "Mikel Arteta confirms Arsenal transfer decision and hints at January move",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSnM1R0sxX1JzWWNBM2JKWXEyZUNIdk5JZkFBdk9ySmZYU3dTZ2ZpWG9lZUh6X1dzUVgzMFdtcGg5OUUzcHlSLUxkc3BzTUNwMnB4bzZyRldzdnM5QXBudXBOMy1XYVFhZjVsbk5sZ1Jkd3RDX1hSd3pnTHR0aUxVeTk3ZC1xdHZPVWN4ZVl0UnFuQ2pSbDVpUlM4SVpFQQ?oc=5",
-     "source": "London Evening Standard",
-     "summary": "",
-     "published": "2026-12-23T15:46:01+00:00"
     }
    ],
    "feeds_ok": 3,
@@ -1125,6 +1125,20 @@
   "india": {
    "title": "India",
    "items": [
+    {
+     "title": "Tamil Nadu: Man Arrested In Land Dispute Case Escapes From Police Station",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM1J1Ui1tdVRWV1lYRVVlbkJyRXRCSHpGZUowRUlhLWFFczF4NllIdXZablI0NFRCZVlucDZXM2hwQlI1cEUtZjBhSEJXQUV5NmFXTHhJMVpPQjA0b3V4N1BZYmdEanlUd25FZndENjloYUtlc0s3VXR2S00yMTdxZnhRR01RY3RiUC1OSG5IVnB4NVUydGE3TFptRlFteXZnYW9sb01FVl8zNTJ3ME43ekx2YTQ4Nk9RZXo2MlRNeV9DcExCUllnSnFwVEY1ZkRaQnNWaERB0gHbAUFVX3lxTFBmSlN3dzFUSk9KajgzRWltcnZVa1VXRTl1MU5YcEFRdjVXc2hKZ1A4ZFllN28zYnVBMTZoYmZHZmRIOFdzQm50MG0yVVpiZUllS19iVFdtZWdvdV9VQm1fckJJQXN6WkxBUjNkTTN6c0hxRGVKUUwyQXJzX1puOThoMVd0aHowNkxrbVZUV1RqblF3T05pcXp0VzJ0ZEtYMndWS3hKUVk5RG82S29ETlRFQXRtSjREcFRPZm9QNkxrXy1jNklQM2lDRy1ZTWJaTHRXWC1mWnZLcDJ2bw?oc=5",
+     "source": "Deccan Chronicle",
+     "summary": "",
+     "published": "2026-12-25T08:28:51+00:00"
+    },
+    {
+     "title": "Former Uttar Pradesh RLD chief Ramashish Rai joins Congress",
+     "link": "https://www.thehindu.com/news/national/uttar-pradesh/former-uttar-pradesh-rld-chief-ramashish-rai-joins-congress/article71855916.ece",
+     "source": "India Latest News",
+     "summary": "Ramashish Rai was inducted into the party at its 24, Akbar Road office here in the presence of Congress' Uttar Pradesh in-charge Rajendra Pal Gautam and co-in-charge Abhishek Dutt",
+     "published": "2026-12-25T08:26:27+00:00"
+    },
     {
      "title": "Vice President C P Radhakrishnan to visit Karnataka, Keralam, Tamil Nadu, Andaman and Nicobar Islands from Dec 25-27",
      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMHRrMndTNUQ5RkxSMHg5NVlkUEMwck5xeWU3WXRweUx6UlpHZHlqUE1qV2pGcTRPT1FEdHFBWjdySHNZR05VWV9YcEZQeUNITi1SbmlDNkh0Rjc3LW1FUkp5LUl6dHJnX2JKaVJBMFdGWTUwVDl6cGE3OVpmUzFJa2tkcWNRRGdqUkNkMkdfRGRBVGlQQlZiMkRLQmlrZ0N2cGhTSFNWQTZZRjYtaTdBR1pNU3JQTXd1eDRid1M3UktLOEo0UUNHZ0huUC1XUEpfYjVkZ1ZPeU9haTJk?oc=5",
@@ -1390,20 +1404,6 @@
      "source": "India Latest News",
      "summary": "Justice Abhay Ahuja says requests to defer matters disrupt court proceedings and prejudice litigants and lawyers waiting for their turn",
      "published": "2026-12-25T06:30:31+00:00"
-    },
-    {
-     "title": "CERT-In Warns iPhone Users in India: iOS 27.3.1 Is the Safer Update",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsbll5WWZ3SFNWYTdFYzNPS0lxeFZqZFM1anVQRHZEakNNbF8wYWdWY1liQTlmd2ZtX2hDcjhuejVMTzlHXzVFbGtSMDBENW5paVpFYWpxZllfTURWVFBnNVV1MFFMODZPOG5zeFV1bmluUV9RV2c?oc=5",
-     "source": "Beebom Gadgets",
-     "summary": "",
-     "published": "2026-12-25T06:30:00+00:00"
-    },
-    {
-     "title": "Sashastra Seema Bal played major role in ending Maoism, tackling terrorism in Kashmir: Shah",
-     "link": "https://www.thehindu.com/news/national/madhya-pradesh/63rd-raising-day-ceremony-amit-shah-sashastra-seema-bal/article71855752.ece",
-     "source": "India Latest News",
-     "summary": "Madhya Pradesh Chief Minister Mohan Yadav and SSB Director General Sanjay Singhal were among the other dignitaries present on the occasion",
-     "published": "2026-12-25T06:25:31+00:00"
     }
    ],
    "feeds_ok": 3,
@@ -1428,7 +1428,7 @@
     },
     {
      "title": "Metro Richmond Zoo welcomes baby Pygmy Hippo",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNenA3UFBjcl8zWUhiZmRreFpENm1YWGNYQlQyNmpWWWF0TkszTDM5b0M5RTFFeW1zWWNaRm5TdDVYc015bU05aWt4TTlicTh3ZTZvdGJxazl3cnlkcGhuZUo2MUdReWNYYmkzRDVQaFNmTDVjY1hvMDJjMFlpUUF0WmpETW9wQQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUjhYQjVwX2hza29qTlpDc2VscXdZaC0ycWVSRV9zZWhqSWR2ZktLQXkyaXRySDNGNkdPOUI3cTlta3VybTdmUTVsWkl4OGg2R0dCVkk0SFI5cmZCQ0Y0VFo4Z2hqUDFJNW5jSzFEWUhmU2M2V21oMXliSEJQMXY5Q21wc3BldjR4dG1aTzQ4WnB0dlluLS1SSm1EbXN4cjJtN2Yw?oc=5",
      "source": "WRLH",
      "summary": "",
      "published": "2026-12-25T06:03:16+00:00"
@@ -1474,13 +1474,6 @@
      "source": "Legacy",
      "summary": "",
      "published": "2026-12-24T22:00:59+00:00"
-    },
-    {
-     "title": "Wrestling Live and Upcoming Games - Henrico High School - Richmond, VA",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb3YtVjFkQW1QalliRjZ5SGdtTE52ZzBHS2xQcm5NYk9rZDBpTDd0RjVBd2ZwSk43NnBVdFVVcWhQRGV0bTkwUVpQRHEyMTk1dE1SWGJ2RVF6bG1tamQ1cDc4XzZWTjVoaFhaUWU4UmJhdFFVZTZQdXoyZmRQaGpHaGU3QTZabEU?oc=5",
-     "source": "NFHS Network",
-     "summary": "",
-     "published": "2026-12-24T21:35:14+00:00"
     },
     {
      "title": "Virginia Economic Developers Association honors Staunton’s Jessica Blythe with Rising Star Award",
@@ -1621,6 +1614,13 @@
      "source": "Echovita",
      "summary": "",
      "published": "2026-12-24T01:59:44+00:00"
+    },
+    {
+     "title": "Top stories in Richmond, Virginia on Dec. 23, 2026",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGxEbHFpSVVBRmlmOUdjSk1jaWpBWXlTMVhEcUJvcm10YXFZMV9QRVdhWEhWdm1tMnE0dGUxRURwSlByZzhOeDVwZE9XV2JaeWdoNGRGTlRtLTRidk9pbG4xaktoc084TGZ6Z3RKVklhOVJoYk1TbHU2cWptaHE0UHI5U3ItQkx0ZjNWUlktN1lpTEdIMUc1YXlBSUdYRnZMMUZhNEJLcTMyZw?oc=5",
+     "source": "WTVR",
+     "summary": "",
+     "published": "2026-12-24T00:25:35+00:00"
     }
    ],
    "feeds_ok": 2,
