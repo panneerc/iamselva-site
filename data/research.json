@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:31:31.131502+00:00",
+ "updated": "2026-12-25T03:37:06.611692+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -349,18 +349,6 @@
    "rating": null,
    "target": null,
    "ticker": "THRM"
-  },
-  {
-   "title": "Zacks Research Upgrades Valvoline (NYSE:VVV) to \"Hold\"",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdDVJQWhiWHotb1l4WnBXMFJjZXQ0UWxDRWt6ZVp6VXViR0dhWHpIQ3lRalhWTEdCRGpnSDd4RGR2ZU9vdlhOWkItSE4wQjlPQVc4RUJ0UEZnRVFGdmV0eXpvQWJxVEJNQ3J2aTZFVlB5YXJGQ2NWb3pnU2VuSUk0dnNXS3lWZllUMXR0UEJNcWpJWFNMdGN1Ylk5SmczYUpWclI1UDJfOGtmVld0NEhnZ2RB?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-24T13:06:22+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "VVV"
   },
   {
    "title": "B. Riley Lowers Price Target on Pagaya Technologies to $36 From $38, Keeps Buy Rating",
@@ -900,6 +888,18 @@
    "action": "New coverage",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Goldman Sachs lowers Par Pacific price target to $71, maintains neutral",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQTR2SGJXSi14UTI4ZjhWbGJJU2cxay1HOVYwTTF2VjZUOTkxME8yQjRnYnVNZlBya1lNY2pPTHpWRnhZN2VPemZ1Z2o1Um5ka1dDSUM3UW5sZjhDLWl6cW5XRjJyYmhCR29Va29YOHVkNkdCdmJsZjNhUTZ5RnZkQ3ZCNmNlenNMSUVCRF95clVJV00waGJ0WkxoX0RBT1V5ZUJ0SFhxNlluZEJTcTQ2V3NwN2RuNEg1UnVmUnFXenM?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T00:45:42+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$71",
    "ticker": null
   },
   {
@@ -3458,8 +3458,15 @@
     "published": "2026-12-24T19:33:00+00:00"
    },
    {
-    "title": "York Space Systems (NYSE:YSS) Penny Stock Slips 4% With $581 Million Backlog and $14.9 Billion Pipeline in Focus",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSVB4VzFXTlRVRzBnajBpR1ZNbW1pbW9LUV9lRWZTM2N0YlpKekliVXlIaC16bm02Y2lMM3ozNXRpeDZQTURCTnV0VFJ4eERxUUVCMWc2Mkg3bXZRWDN6c0xWOTEwbG1sbzloVmVMb2hYRnpQV1JkN1dNRjdKd1REUkl6aWFLOVEyd21uaXJOcXZZRUMwejlCTVVuYmdwR1ZZUVBFV3VUMFV3eGIwMUF1WEtOaW1YcVQ5X29PZXdiLTNUSVowZlU2LVdBeW9JUWF1THVvVzNndFM?oc=5",
+    "title": "NuScale Power (NYSE:SMR) Penny Stock Shares Close 6% Higher as $1.9 Billion Cash Pile Stays in Focus",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY09qMGo3S0hHcVhjZ1ZkUVZVRzFTQkJMWnRhcG1zWHVncmRta1lZWWVrTVVKbWFCbkZTTTlxVl9aTlNyeG9NOGQ5VEJRaE1NNUlZbmxBdlAxV1d1QUpwcDdqUms5U0VPOXZwM3hCSnVYNmhUTmU1bTdiWDhDVXlVRE43Vm1jYlJiUm4tZWpyZ0RfdjM1YlVjSXJuU0x3bVIxNTdRTkp5dkk2TklueXR1UFJXMTFrZzduckJCdUZvNmJvZFRi?oc=5",
+    "source": "kalkine",
+    "summary": "",
+    "published": "2026-12-24T19:33:00+00:00"
+   },
+   {
+    "title": "What Indaptus Therapeutics (NASDAQ:INDP) Investors Should Know as Penny Stock Gains 5% After $24 Million Placement",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNazQ5RHJfdXhUaEhoSnlDaTZGVWlseFd5SE52NmdFcDYzUEdLVG9Jc0NPNDBCZTF4dDVYY084d2gzNENTNzFJYWZKZE9YVjlRVWxMdUFfLTZDbzJEU1VHR2lDX1BzTFY0RGo4cWZJNVJ0WHZxbUFVSnZReGdFdC1yOU0teThoRUZfbm9yMWRDTlNiOS16MlhaNjZSNUlTcE9WWkpCa2FSbGVwdmdRNUdnTGJ4bHpXa2Z1MHVfdG54R2RwNXdYdXB1T2NVdm5fMmZ1X0VKN2JOeHNXODJ5NFE?oc=5",
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-24T19:33:00+00:00"
@@ -3603,13 +3610,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-23T23:18:38+00:00"
-   },
-   {
-    "title": "What Makes Medical Properties Trust (MPT) a Compelling Idea for Hedge Funds?",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOckI4akpsR19PNThWNW5CYXJ0QU1CWEFuQmxvcmlraExyWWtnLTFRelFSeTl4aDc3YThkUEJUbVR2dmpyMWV1c1d1aEJlWS1uaUZ0bEVpd1d3eFRWU19pckZGb0NkNVBzUFRrWVBuUnJJbko5eXZpaHMwT0FpamgzX3N4QmZKbkFIWXZlYTJWWlNFS1h6R1Q4ZnpfM2g?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-23T23:16:55+00:00"
    }
   ],
   "stocks": [
@@ -3638,35 +3638,35 @@
     "watch": false
    },
    {
-    "symbol": "YSS",
-    "price": 4.14,
-    "change": -0.18,
-    "change_pct": -4.1667,
-    "prev_close": 4.32,
+    "symbol": "INDP",
+    "price": 3.45,
+    "change": 0.175,
+    "change_pct": 5.3435,
+    "prev_close": 3.275,
     "as_of": "2026-12-24T21:00:00+00:00",
     "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 3,
-     "buy": 5,
-     "hold": 10,
+     "period": "2026-08-01",
+     "strong_buy": 2,
+     "buy": 4,
+     "hold": 1,
      "sell": 0,
      "strong_sell": 0,
-     "score": 0.61,
+     "score": 1.14,
      "verdict": "Buy",
-     "prev_score": 0.67,
-     "trend": "down"
+     "prev_score": 1.14,
+     "trend": "flat"
     },
     "mentions": {
      "count": 2,
      "headlines": [
       {
-       "title": "York Space Systems (NYSE:YSS) Penny Stock Falls 4% With $581 Million Backlog and $14.9 Billion Pipeline Watched",
-       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUk9hNW1Rb0NZNFVCZXh6Ul9MLUFoTko2NGNpWktCZXJvb1pROVVXRXlVQ3FXRjhpNHk2Wk9YNlVEUjZRbEkzaGdjSlBBWmwzbS04UmtTc2p4ZWFabDFZNkRsREt2TF9vQlhweXdHbzNFR0txZjZYSVd2RTZaOHBVc1dzTXZPZ1M0Vnl6eWR4Z3U2NEk3ZEVXN3RJUE90N2ExR1oxN3VOQmR0ay12cm1ibkY1UXMwUmhpUHZwb2NYSTJiV21BOUtEZzdKMjRXVFFsaEFJQ3JR?oc=5",
+       "title": "Indaptus Therapeutics (NASDAQ:INDP) Penny Stock Gains 5% After Closing $24 Million Placement With Quarterly Loss Narrowing",
+       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWlNPSy11SnhXNE96S2RDbTVZUGlUdzJhbkhtWGVBblN3RWhqU2RPU05FNG9pTTFudGFCYU1iR202Sk9nYzBiRlFxdXpSbG92NUxXdTJsWmNIRUM2dGk3OWV3LUlXdWxwX0p2VVktLW9teTZZZFdDbTdtaG1ZSzdCQUhYc0RUQVJnZ3ZGbE1QUlk3VWZPUzBsaFFFa0FrUW5sOTd2VGxWQmV0VXliRHd1TmNzY2tLMGtGbFZWN2xfdXJUU3lkRjNMME5GZ1pjYnl5aU9NTTFkLVlXUlVyb1MyWURxNXNNXzQ?oc=5",
        "source": "kalkine.ca"
       },
       {
-       "title": "York Space Systems (NYSE:YSS) Penny Stock Slips 4% With $581 Million Backlog and $14.9 Billion Pipeline in Focus",
-       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSVB4VzFXTlRVRzBnajBpR1ZNbW1pbW9LUV9lRWZTM2N0YlpKekliVXlIaC16bm02Y2lMM3ozNXRpeDZQTURCTnV0VFJ4eERxUUVCMWc2Mkg3bXZRWDN6c0xWOTEwbG1sbzloVmVMb2hYRnpQV1JkN1dNRjdKd1REUkl6aWFLOVEyd21uaXJOcXZZRUMwejlCTVVuYmdwR1ZZUVBFV3VUMFV3eGIwMUF1WEtOaW1YcVQ5X29PZXdiLTNUSVowZlU2LVdBeW9JUWF1THVvVzNndFM?oc=5",
+       "title": "What Indaptus Therapeutics (NASDAQ:INDP) Investors Should Know as Penny Stock Gains 5% After $24 Million Placement",
+       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNazQ5RHJfdXhUaEhoSnlDaTZGVWlseFd5SE52NmdFcDYzUEdLVG9Jc0NPNDBCZTF4dDVYY084d2gzNENTNzFJYWZKZE9YVjlRVWxMdUFfLTZDbzJEU1VHR2lDX1BzTFY0RGo4cWZJNVJ0WHZxbUFVSnZReGdFdC1yOU0teThoRUZfbm9yMWRDTlNiOS16MlhaNjZSNUlTcE9WWkpCa2FSbGVwdmdRNUdnTGJ4bHpXa2Z1MHVfdG54R2RwNXdYdXB1T2NVdm5fMmZ1X0VKN2JOeHNXODJ5NFE?oc=5",
        "source": "kalkine"
       }
      ]
@@ -3710,23 +3710,35 @@
     "watch": false
    },
    {
-    "symbol": "ZJYL",
-    "price": 3.75,
-    "change": -0.26,
-    "change_pct": -6.4838,
-    "prev_close": 4.01,
-    "as_of": "2026-12-24T20:36:12+00:00",
+    "symbol": "SMR",
+    "price": 3.03,
+    "change": 0.17,
+    "change_pct": 5.9441,
+    "prev_close": 2.86,
+    "as_of": "2026-12-24T21:00:00+00:00",
+    "consensus": {
+     "period": "2026-12-01",
+     "strong_buy": 1,
+     "buy": 8,
+     "hold": 9,
+     "sell": 3,
+     "strong_sell": 2,
+     "score": 0.13,
+     "verdict": "Hold",
+     "prev_score": 0.26,
+     "trend": "down"
+    },
     "mentions": {
      "count": 2,
      "headlines": [
       {
-       "title": "Jin Medical International (NASDAQ:ZJYL) Penny Stock Slides 6% After First-Half Wheelchair Revenue Declines",
-       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQemNrOUg5YXY3cVZ5MmxTM0hxZk9iT2FPX3l1Q2xVenVlOFc0eVJqM1pmSTJtWnAyMmQxV2FwMXhBeGhTeFlmejBmTGtTbXFKQ01CTVJ2UUhKa3RCdHVBNW1qeXczcDg0ZnlXZW9KTzAtZDBTZTJMdWtrYjExUVpqSXh1OFRjcTMxZ0RDOXlJVGlhNHBtV2UzN1hkazJfbHdJSHowV3dHWGtRb3BNQW9jMUxPWW5YejhTYmROaW1lVlIwaWdsVF9kR1N1VjFMWGpIZU9r?oc=5",
+       "title": "NuScale Power (NYSE:SMR) Penny Stock Ends 6% Higher on Christmas Eve With $1.9 Billion Held in Cash and Investments",
+       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOVFrWXZKZF94MGFMN0tQanlfam5qelZWWlZ2Zm5mNS0wVTdnTHI4UFFsajJGVld6V012ZzlDU3kxdWRVVWxkak9COVBZS3c0aHhfem1KUE8yLXhSZDQ2cmFvVUpUVjNqZVpoZ3JINVZBeERQaXJtaWtyRTZGZVc2Vi1RTEY0cE5WSHhXdC05TFVNa0J4YTJkMXF6YUd1bjRiVVdTTTlnQjZnR2tTNkNlQWtBSzdwTGZXVXFBMUQ3RjI0c3dnT29lMHVjSkM2TDlDTnRlX3hGcw?oc=5",
        "source": "kalkine.ca"
       },
       {
-       "title": "What Jin Medical International (NASDAQ:ZJYL) Investors Should Know as Penny Stock Falls 6% With Wheelchair Sales Lower",
-       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZklsczZncHNEU3BLZ1E2LWNPYlNfYmkyNEhleUxqaTdXQmhCM2N0UlNvd3h1VExDbmJOaS1EbnVXUFNiR1pHcXFlVE11Qno3XzBwc2F0S0JPNkNQWm1LVG9MbkU4UW0tUnFFampkZzg4bW5nTEVkZ3BwX2tpaTRiXzhvanEwVjQ3eE1DNEU0aFN2OVpyeDFuaFNLQkptU3lOeGx2QU1kay1GY2p5OWVlWGduQ3J2akVYcHpUa3FGZWk4TkFjSGlXUXByUEh4RkpuSUwzeENEQXhyT0FKSTIzOGdweV8?oc=5",
+       "title": "NuScale Power (NYSE:SMR) Penny Stock Shares Close 6% Higher as $1.9 Billion Cash Pile Stays in Focus",
+       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY09qMGo3S0hHcVhjZ1ZkUVZVRzFTQkJMWnRhcG1zWHVncmRta1lZWWVrTVVKbWFCbkZTTTlxVl9aTlNyeG9NOGQ5VEJRaE1NNUlZbmxBdlAxV1d1QUpwcDdqUms5U0VPOXZwM3hCSnVYNmhUTmU1bTdiWDhDVXlVRE43Vm1jYlJiUm4tZWpyZ0RfdjM1YlVjSXJuU0x3bVIxNTdRTkp5dkk2TklueXR1UFJXMTFrZzduckJCdUZvNmJvZFRi?oc=5",
        "source": "kalkine"
       }
      ]
@@ -3765,30 +3777,30 @@
     "watch": false
    },
    {
-    "symbol": "INDP",
-    "price": 3.45,
-    "change": 0.175,
-    "change_pct": 5.3435,
-    "prev_close": 3.275,
+    "symbol": "YSS",
+    "price": 4.14,
+    "change": -0.18,
+    "change_pct": -4.1667,
+    "prev_close": 4.32,
     "as_of": "2026-12-24T21:00:00+00:00",
     "consensus": {
-     "period": "2026-08-01",
-     "strong_buy": 2,
-     "buy": 4,
-     "hold": 1,
+     "period": "2026-12-01",
+     "strong_buy": 3,
+     "buy": 5,
+     "hold": 10,
      "sell": 0,
      "strong_sell": 0,
-     "score": 1.14,
+     "score": 0.61,
      "verdict": "Buy",
-     "prev_score": 1.14,
-     "trend": "flat"
+     "prev_score": 0.67,
+     "trend": "down"
     },
     "mentions": {
      "count": 1,
      "headlines": [
       {
-       "title": "Indaptus Therapeutics (NASDAQ:INDP) Penny Stock Gains 5% After Closing $24 Million Placement With Quarterly Loss Narrowing",
-       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWlNPSy11SnhXNE96S2RDbTVZUGlUdzJhbkhtWGVBblN3RWhqU2RPU05FNG9pTTFudGFCYU1iR202Sk9nYzBiRlFxdXpSbG92NUxXdTJsWmNIRUM2dGk3OWV3LUlXdWxwX0p2VVktLW9teTZZZFdDbTdtaG1ZSzdCQUhYc0RUQVJnZ3ZGbE1QUlk3VWZPUzBsaFFFa0FrUW5sOTd2VGxWQmV0VXliRHd1TmNzY2tLMGtGbFZWN2xfdXJUU3lkRjNMME5GZ1pjYnl5aU9NTTFkLVlXUlVyb1MyWURxNXNNXzQ?oc=5",
+       "title": "York Space Systems (NYSE:YSS) Penny Stock Falls 4% With $581 Million Backlog and $14.9 Billion Pipeline Watched",
+       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUk9hNW1Rb0NZNFVCZXh6Ul9MLUFoTko2NGNpWktCZXJvb1pROVVXRXlVQ3FXRjhpNHk2Wk9YNlVEUjZRbEkzaGdjSlBBWmwzbS04UmtTc2p4ZWFabDFZNkRsREt2TF9vQlhweXdHbzNFR0txZjZYSVd2RTZaOHBVc1dzTXZPZ1M0Vnl6eWR4Z3U2NEk3ZEVXN3RJUE90N2ExR1oxN3VOQmR0ay12cm1ibkY1UXMwUmhpUHZwb2NYSTJiV21BOUtEZzdKMjRXVFFsaEFJQ3JR?oc=5",
        "source": "kalkine.ca"
       }
      ]
@@ -3913,37 +3925,6 @@
       {
        "title": "Bitdeer (NASDAQ:BTDR) Leaps 12% as Penny Stock Closes on a 620 MW Texas Site That Lifts U.S. Power to 2.5 GW",
        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZm9SZEVuajNsLWdodjFPN1JQeHlqYlBwalBLdURFdHBOV2ZKeVBMX2xHWUR5WHFKak9tR2JXc2R2X0U1eDE4bEF0VHFpVVZ2ZHg3SWhkUy0xakpiNmpickFJa0V1S2g5bVhnOFdCcW10amlidmtnSmdEc1hZSEdzSVVGYVF2UndQLTZQdk81OXdfZWl6Q3R5OWlZNXFYczIwSU11RXU5YlZ6OUNBTWZia3ZjcHhZWklQM3pKcGk3RTR1N3UxbnpJeE41a29YVDlFNGc?oc=5",
-       "source": "kalkine.ca"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "SMR",
-    "price": 3.03,
-    "change": 0.17,
-    "change_pct": 5.9441,
-    "prev_close": 2.86,
-    "as_of": "2026-12-24T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 1,
-     "buy": 8,
-     "hold": 9,
-     "sell": 3,
-     "strong_sell": 2,
-     "score": 0.13,
-     "verdict": "Hold",
-     "prev_score": 0.26,
-     "trend": "down"
-    },
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "NuScale Power (NYSE:SMR) Penny Stock Ends 6% Higher on Christmas Eve With $1.9 Billion Held in Cash and Investments",
-       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOVFrWXZKZF94MGFMN0tQanlfam5qelZWWlZ2Zm5mNS0wVTdnTHI4UFFsajJGVld6V012ZzlDU3kxdWRVVWxkak9COVBZS3c0aHhfem1KUE8yLXhSZDQ2cmFvVUpUVjNqZVpoZ3JINVZBeERQaXJtaWtyRTZGZVc2Vi1RTEY0cE5WSHhXdC05TFVNa0J4YTJkMXF6YUd1bjRiVVdTTTlnQjZnR2tTNkNlQWtBSzdwTGZXVXFBMUQ3RjI0c3dnT29lMHVjSkM2TDlDTnRlX3hGcw?oc=5",
        "source": "kalkine.ca"
       }
      ]
