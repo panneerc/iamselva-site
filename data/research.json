@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:10:41.123619+00:00",
+ "updated": "2026-12-25T23:16:26.825464+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -403,11 +403,11 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUUZkTjFSZ3REQkpBSW43NlJyUXpoeF8zRFR1b3V1VTE3eDFuRjl6LXdvejAzbEc0NGVnbkJLRjVYT2lyVkRpWjJPQklfRjROQWhVdVNKUXpYcWp5Nks0NnRRT0ZJVEN0Y1BqQXVQVVdpSWxQQTEzZzJHeXJ2dzdOYVpLdnVVdU1pMnVhUzZYZHEwMWFWcVhsWUFXLWNsWnkzdXVVdGgwdGRTSW5tMmtKZ0Y3RDMtZGxJTTRySGgySQ?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-25T02:41:11+00:00",
-   "firm": null,
-   "action": "Downgrade",
+   "published": "2026-12-25T00:37:51+00:00",
+   "firm": "HSBC",
+   "action": "Target raised",
    "rating": null,
-   "target": null,
+   "target": "$200",
    "ticker": null
   },
   {
@@ -1335,6 +1335,18 @@
    "ticker": null
   },
   {
+   "title": "Morgan Stanley Says Bitcoin's Post-Quantum Upgrade Faces Governance Hurdle",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZemZpM05fbUsySmxWaExZTzJTOUxOUDFESUxtRlNYeGNnNHNoS0UxazR3S3VQS1RzcFAyVkZPXzFETVRqbGhEUkM0V0lRcnRuWGZJUkhBZWUwWDVkV1BpbU5Za3hLZzAwaXpzeUZ3R1dqa1c5UFE?oc=5",
+   "source": "BigGo Finance",
+   "summary": "",
+   "published": "2026-12-23T19:05:00+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Morgan Stanley Keeps Their Hold Rating on VICI Properties (VICI)",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaFZXd2k5TEtwNEQ1dC1sd1Qza0RmZWhrUjVTbDJ2ay1uTFY2MEdhWFA1UDluNlJzUUN3OTlFTjl6c1l5RW5RVnJwQnBHYV8xTkh6eVNXLS1wRnNDYURBeGhfcXhiNkhyTElTR0kwYk44emx6N2h1QXk2WFpsWTdkRXRJT040eFBhMWNfaGFiNE45SkFTM2NkaWsyQWdhOElxaXl0YWljOGJrakxTMGZ2MVlQd1lMbDBLby1NWXhxMjBaOVA4WnhCTVIwREdIeDYwcXBlaW5vZ1pUbHduMlhRMQ?oc=5",
    "source": "The Globe and Mail",
@@ -1354,18 +1366,6 @@
    "published": "2026-12-23T18:25:09+00:00",
    "firm": "Morgan Stanley",
    "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "This Hub Group Analyst Is No Longer Bullish; Here Are Top Downgrades For Wednesday",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOEljd2pWNHlSOU1wM0g0c1NkVVFoYmRJNWpOOGJPUzBZc2hRMDZuOTc1Y1FON3RldUZXNDF4dndtYnY2OGUyMDRaMmJ1dGltUThzQ0RLSE12UjUyd0NqTnJCU1dFUE56RDMtZG1SVWVKZmNoQnVEcVo1U0sxVXc4YW9QeDR0ZFJUR3V4MU94YmswMGlvR09ZLVZNZGRIdGtPc05SUy1QeERiZklwaUdHakM2UWJBNGRvZlBKRThyOFZ3QXJSWlBMUHVSS0hOMF94a2pJ?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "summary": "",
-   "published": "2026-12-23T18:14:35+00:00",
-   "firm": null,
-   "action": "Downgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -1438,6 +1438,18 @@
    "published": "2026-12-23T12:01:42+00:00",
    "firm": "Morgan Stanley",
    "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "JPMorgan Reduces Its Gold Price Target for Q4 by 25%",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rcWNELUNBb3VNUnNLNUtiNEVIYTZPN045OFRwdk50b3I1Q251WnZBaFZXLVZaYXJ6Z2prVEJoMnBXeUJkUEZ2R2JJRDktV25NZXE1YlpvUzlKMlFSb1ZPRnR5cmJ0V0Z2SS1oY29XN3ZzbnhHRkE?oc=5",
+   "source": "BeInCrypto",
+   "summary": "",
+   "published": "2026-12-23T12:00:00+00:00",
+   "firm": "JPMorgan",
+   "action": "Target cut",
    "rating": null,
    "target": null,
    "ticker": null
@@ -1694,7 +1706,7 @@
     "today": 0.9462,
     "high52": 360.83,
     "low52": 243.42,
-    "as_of_close": "2026-12-25T23:10:41.123619+00:00",
+    "as_of_close": "2026-12-25T23:16:26.825464+00:00",
     "week": 4.584,
     "month": -2.787,
     "mtd": -3.5198,
@@ -1710,7 +1722,7 @@
     "today": 1.395,
     "high52": 559.15,
     "low52": 349.2,
-    "as_of_close": "2026-12-25T23:10:41.123619+00:00",
+    "as_of_close": "2026-12-25T23:16:26.825464+00:00",
     "week": 4.7837,
     "month": -4.7558,
     "mtd": -5.5398,
@@ -1726,7 +1738,7 @@
     "today": 0.7244,
     "high52": 243.37,
     "low52": 118.25,
-    "as_of_close": "2026-12-25T23:10:41.123619+00:00",
+    "as_of_close": "2026-12-25T23:16:26.825464+00:00",
     "week": 2.2066,
     "month": -5.0033,
     "mtd": -7.6958,
@@ -1742,7 +1754,7 @@
     "today": 0.355,
     "high52": 287.2,
     "low52": 196,
-    "as_of_close": "2026-12-25T23:10:41.123619+00:00",
+    "as_of_close": "2026-12-25T23:16:26.825464+00:00",
     "week": 5.3232,
     "month": 12.1834,
     "mtd": 5.6041,
@@ -1758,7 +1770,7 @@
     "today": 1.2059,
     "high52": 408.61,
     "low52": 259,
-    "as_of_close": "2026-12-25T23:10:41.123619+00:00",
+    "as_of_close": "2026-12-25T23:16:26.825464+00:00",
     "week": 3.3938,
     "month": 7.2538,
     "mtd": -1.9447,
@@ -1774,7 +1786,7 @@
     "today": 0.9134,
     "high52": 779.8192,
     "low52": 520.26,
-    "as_of_close": "2026-12-25T23:10:41.123619+00:00",
+    "as_of_close": "2026-12-25T23:16:26.825464+00:00",
     "week": 3.7539,
     "month": 20.8234,
     "mtd": 15.273,
@@ -1790,7 +1802,7 @@
     "today": -0.1269,
     "high52": 491.97,
     "low52": 297.38,
-    "as_of_close": "2026-12-25T23:10:41.123619+00:00",
+    "as_of_close": "2026-12-25T23:16:26.825464+00:00",
     "week": 4.7842,
     "month": 3.5198,
     "mtd": -4.764,
@@ -1806,7 +1818,7 @@
     "today": -0.3178,
     "high52": 495,
     "low52": 278,
-    "as_of_close": "2026-12-25T23:10:41.123619+00:00",
+    "as_of_close": "2026-12-25T23:16:26.825464+00:00",
     "week": 2.7246,
     "month": 32.4137,
     "mtd": 23.2347,
@@ -1822,7 +1834,7 @@
     "today": -1.3371,
     "high52": 658.52,
     "low52": 188.22,
-    "as_of_close": "2026-12-25T23:10:41.123619+00:00",
+    "as_of_close": "2026-12-25T23:16:26.825464+00:00",
     "week": -3.8566,
     "month": 18.4888,
     "mtd": 13.9885,
@@ -1838,7 +1850,7 @@
     "today": 0.8123,
     "high52": 366.5,
     "low52": 279.1,
-    "as_of_close": "2026-12-25T23:10:41.123619+00:00",
+    "as_of_close": "2026-12-25T23:16:26.825464+00:00",
     "week": 2.6886,
     "month": -1.6544,
     "mtd": -4.1327,
@@ -1854,7 +1866,7 @@
     "today": 1.2973,
     "high52": 108.95,
     "low52": 56.56,
-    "as_of_close": "2026-12-25T23:10:41.123619+00:00",
+    "as_of_close": "2026-12-25T23:16:26.825464+00:00",
     "week": 7.0602,
     "month": 10.4023,
     "mtd": 5.1478,
@@ -1870,7 +1882,7 @@
     "today": 0.1588,
     "high52": 212.9399,
     "low52": 106.37,
-    "as_of_close": "2026-12-25T23:10:41.123619+00:00",
+    "as_of_close": "2026-12-25T23:16:26.825464+00:00",
     "week": 6.6889,
     "month": 27.2449,
     "mtd": 23.4218,
@@ -1888,7 +1900,7 @@
     "today": 0.7884,
     "high52": 781.62,
     "low52": 629.28,
-    "as_of_close": "2026-12-25T23:10:41.123619+00:00",
+    "as_of_close": "2026-12-25T23:16:26.825464+00:00",
     "week": 2.1275,
     "month": 3.2831,
     "mtd": 0.2074,
@@ -1904,7 +1916,7 @@
     "today": 0.5286,
     "high52": 762.86,
     "low52": 555.6,
-    "as_of_close": "2026-12-25T23:10:41.123619+00:00",
+    "as_of_close": "2026-12-25T23:16:26.825464+00:00",
     "week": 1.4789,
     "month": 7.3999,
     "mtd": 2.9036,
@@ -1917,7 +1929,7 @@
  },
  "_metric_cache": {
   "AAPL": {
-   "fetched": "2026-12-25T23:10:41.123619+00:00",
+   "fetched": "2026-12-25T23:16:26.825464+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 0.5269,
     "26WeekPriceReturnDaily": 14.6069,
@@ -1936,7 +1948,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "MSFT": {
-   "fetched": "2026-12-25T23:10:41.123619+00:00",
+   "fetched": "2026-12-25T23:16:26.825464+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -8.0665,
     "26WeekPriceReturnDaily": 25.2818,
@@ -1955,7 +1967,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "NVDA": {
-   "fetched": "2026-12-25T23:10:41.123619+00:00",
+   "fetched": "2026-12-25T23:16:26.825464+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -37.5593,
     "26WeekPriceReturnDaily": -32.5138,
@@ -1974,7 +1986,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "AMZN": {
-   "fetched": "2026-12-25T23:10:41.123619+00:00",
+   "fetched": "2026-12-25T23:16:26.825464+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 9.6161,
     "26WeekPriceReturnDaily": 17.3762,
@@ -1993,7 +2005,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "GOOGL": {
-   "fetched": "2026-12-25T23:10:41.123619+00:00",
+   "fetched": "2026-12-25T23:16:26.825464+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -14.3297,
     "26WeekPriceReturnDaily": -17.2329,
@@ -2012,7 +2024,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "META": {
-   "fetched": "2026-12-25T23:10:41.123619+00:00",
+   "fetched": "2026-12-25T23:16:26.825464+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -1.8653,
     "26WeekPriceReturnDaily": 29.5061,
@@ -2031,7 +2043,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "TSLA": {
-   "fetched": "2026-12-25T23:10:41.123619+00:00",
+   "fetched": "2026-12-25T23:16:26.825464+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 3.6567,
     "26WeekPriceReturnDaily": -2.7231,
@@ -2050,7 +2062,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "AVGO": {
-   "fetched": "2026-12-25T23:10:41.123619+00:00",
+   "fetched": "2026-12-25T23:16:26.825464+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 12.5806,
     "26WeekPriceReturnDaily": 1.9177,
@@ -2069,7 +2081,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "AMD": {
-   "fetched": "2026-12-25T23:10:41.123619+00:00",
+   "fetched": "2026-12-25T23:16:26.825464+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -20.6619,
     "26WeekPriceReturnDaily": -11.6038,
@@ -2088,7 +2100,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "JPM": {
-   "fetched": "2026-12-25T23:10:41.123619+00:00",
+   "fetched": "2026-12-25T23:16:26.825464+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -8.4555,
     "26WeekPriceReturnDaily": -6.7847,
@@ -2107,7 +2119,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "NFLX": {
-   "fetched": "2026-12-25T23:10:41.123619+00:00",
+   "fetched": "2026-12-25T23:16:26.825464+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -9.2629,
     "26WeekPriceReturnDaily": -11.1553,
@@ -2126,7 +2138,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "PLTR": {
-   "fetched": "2026-12-25T23:10:41.123619+00:00",
+   "fetched": "2026-12-25T23:16:26.825464+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 8.3633,
     "26WeekPriceReturnDaily": 73.9163,
@@ -2145,7 +2157,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "SPY": {
-   "fetched": "2026-12-25T23:10:41.123619+00:00",
+   "fetched": "2026-12-25T23:16:26.825464+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -4.3461,
     "26WeekPriceReturnDaily": -1.3367,
@@ -2163,7 +2175,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "QQQ": {
-   "fetched": "2026-12-25T23:10:41.123619+00:00",
+   "fetched": "2026-12-25T23:16:26.825464+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -8.6278,
     "26WeekPriceReturnDaily": -8.2241,
@@ -3416,15 +3428,15 @@
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
-    "title": "York Space Systems (NYSE:YSS) Penny Stock Falls 4% With $581 Million Backlog and $14.9 Billion Pipeline Watched",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUk9hNW1Rb0NZNFVCZXh6Ul9MLUFoTko2NGNpWktCZXJvb1pROVVXRXlVQ3FXRjhpNHk2Wk9YNlVEUjZRbEkzaGdjSlBBWmwzbS04UmtTc2p4ZWFabDFZNkRsREt2TF9vQlhweXdHbzNFR0txZjZYSVd2RTZaOHBVc1dzTXZPZ1M0Vnl6eWR4Z3U2NEk3ZEVXN3RJUE90N2ExR1oxN3VOQmR0ay12cm1ibkY1UXMwUmhpUHZwb2NYSTJiV21BOUtEZzdKMjRXVFFsaEFJQ3JR?oc=5",
+    "title": "Indaptus Therapeutics (NASDAQ:INDP) Penny Stock Gains 5% After Closing $24 Million Placement With Quarterly Loss Narrowing",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWlNPSy11SnhXNE96S2RDbTVZUGlUdzJhbkhtWGVBblN3RWhqU2RPU05FNG9pTTFudGFCYU1iR202Sk9nYzBiRlFxdXpSbG92NUxXdTJsWmNIRUM2dGk3OWV3LUlXdWxwX0p2VVktLW9teTZZZFdDbTdtaG1ZSzdCQUhYc0RUQVJnZ3ZGbE1QUlk3VWZPUzBsaFFFa0FrUW5sOTd2VGxWQmV0VXliRHd1TmNzY2tLMGtGbFZWN2xfdXJUU3lkRjNMME5GZ1pjYnl5aU9NTTFkLVlXUlVyb1MyWURxNXNNXzQ?oc=5",
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
-    "title": "Indaptus Therapeutics (NASDAQ:INDP) Penny Stock Gains 5% After Closing $24 Million Placement With Quarterly Loss Narrowing",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWlNPSy11SnhXNE96S2RDbTVZUGlUdzJhbkhtWGVBblN3RWhqU2RPU05FNG9pTTFudGFCYU1iR202Sk9nYzBiRlFxdXpSbG92NUxXdTJsWmNIRUM2dGk3OWV3LUlXdWxwX0p2VVktLW9teTZZZFdDbTdtaG1ZSzdCQUhYc0RUQVJnZ3ZGbE1QUlk3VWZPUzBsaFFFa0FrUW5sOTd2VGxWQmV0VXliRHd1TmNzY2tLMGtGbFZWN2xfdXJUU3lkRjNMME5GZ1pjYnl5aU9NTTFkLVlXUlVyb1MyWURxNXNNXzQ?oc=5",
+    "title": "York Space Systems (NYSE:YSS) Penny Stock Falls 4% With $581 Million Backlog and $14.9 Billion Pipeline Watched",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUk9hNW1Rb0NZNFVCZXh6Ul9MLUFoTko2NGNpWktCZXJvb1pROVVXRXlVQ3FXRjhpNHk2Wk9YNlVEUjZRbEkzaGdjSlBBWmwzbS04UmtTc2p4ZWFabDFZNkRsREt2TF9vQlhweXdHbzNFR0txZjZYSVd2RTZaOHBVc1dzTXZPZ1M0Vnl6eWR4Z3U2NEk3ZEVXN3RJUE90N2ExR1oxN3VOQmR0ay12cm1ibkY1UXMwUmhpUHZwb2NYSTJiV21BOUtEZzdKMjRXVFFsaEFJQ3JR?oc=5",
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-24T20:07:00+00:00"
@@ -3486,15 +3498,15 @@
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
-    "title": "Jin Medical International (NASDAQ:ZJYL) Penny Stock Slides 6% After First-Half Wheelchair Revenue Declines",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQemNrOUg5YXY3cVZ5MmxTM0hxZk9iT2FPX3l1Q2xVenVlOFc0eVJqM1pmSTJtWnAyMmQxV2FwMXhBeGhTeFlmejBmTGtTbXFKQ01CTVJ2UUhKa3RCdHVBNW1qeXczcDg0ZnlXZW9KTzAtZDBTZTJMdWtrYjExUVpqSXh1OFRjcTMxZ0RDOXlJVGlhNHBtV2UzN1hkazJfbHdJSHowV3dHWGtRb3BNQW9jMUxPWW5YejhTYmROaW1lVlIwaWdsVF9kR1N1VjFMWGpIZU9r?oc=5",
+    "title": "Kosmos Energy (NYSE:KOS) Slides 4% in Penny Stock Session as Net Debt Sits Near $2.47 Billion",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWUpHQzFiMTE1amk3NGdUT21jTHFCMXQxbGpKTG5kaWhPcVFuaV8tSjJodV9ZT3lwSmw4a2pIdldjWkkwWFZhNUhGYUlLVzhHZElpcWJHMm5IZEo5TG1xS1R5ajl0M0lkX3BIMjZULUFQVHFsOU5XdDVLOHlxTzVDU3RjNUFaM3hlazJYUl9xT3dZSkN4azduN09zaEtGSjFYMUJreFpnbkZ2NnVRMFoza0JTOEtqT0h2Q2c?oc=5",
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
-    "title": "Kosmos Energy (NYSE:KOS) Slides 4% in Penny Stock Session as Net Debt Sits Near $2.47 Billion",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWUpHQzFiMTE1amk3NGdUT21jTHFCMXQxbGpKTG5kaWhPcVFuaV8tSjJodV9ZT3lwSmw4a2pIdldjWkkwWFZhNUhGYUlLVzhHZElpcWJHMm5IZEo5TG1xS1R5ajl0M0lkX3BIMjZULUFQVHFsOU5XdDVLOHlxTzVDU3RjNUFaM3hlazJYUl9xT3dZSkN4azduN09zaEtGSjFYMUJreFpnbkZ2NnVRMFoza0JTOEtqT0h2Q2c?oc=5",
+    "title": "Jin Medical International (NASDAQ:ZJYL) Penny Stock Slides 6% After First-Half Wheelchair Revenue Declines",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQemNrOUg5YXY3cVZ5MmxTM0hxZk9iT2FPX3l1Q2xVenVlOFc0eVJqM1pmSTJtWnAyMmQxV2FwMXhBeGhTeFlmejBmTGtTbXFKQ01CTVJ2UUhKa3RCdHVBNW1qeXczcDg0ZnlXZW9KTzAtZDBTZTJMdWtrYjExUVpqSXh1OFRjcTMxZ0RDOXlJVGlhNHBtV2UzN1hkazJfbHdJSHowV3dHWGtRb3BNQW9jMUxPWW5YejhTYmROaW1lVlIwaWdsVF9kR1N1VjFMWGpIZU9r?oc=5",
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-24T20:07:00+00:00"
@@ -3521,15 +3533,15 @@
     "published": "2026-12-24T19:33:00+00:00"
    },
    {
-    "title": "MiMedx (NASDAQ:MDXG) Penny Stock Slides 4% With FTC-Cleared Sanara MedTech Acquisition in Focus",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObm9qRFY2Y1RDLTlNRC1nTTlUYXUxSU9kY0poN1N0VnZUUGZfREp5LWFCSlNvRG1kWDA3aG4zR2lQd0Q3TmRqN3BpYTBDT0kxUWZjYl9xQ3V6ZUpBWF94TWNMMXltZVJRMl8yNTRvOGV1LWdDZHkteloxM2JRNFBfci01WFE4cHlDcnBHNDhTUnFpR2xkY01uMThFUllPbzlLTDV3MkQ0VHpDQjNWTm42QTNzZHp6MllTLVZTeGZoekxKZFJEU0E?oc=5",
+    "title": "What Indaptus Therapeutics (NASDAQ:INDP) Investors Should Know as Penny Stock Gains 5% After $24 Million Placement",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNazQ5RHJfdXhUaEhoSnlDaTZGVWlseFd5SE52NmdFcDYzUEdLVG9Jc0NPNDBCZTF4dDVYY084d2gzNENTNzFJYWZKZE9YVjlRVWxMdUFfLTZDbzJEU1VHR2lDX1BzTFY0RGo4cWZJNVJ0WHZxbUFVSnZReGdFdC1yOU0teThoRUZfbm9yMWRDTlNiOS16MlhaNjZSNUlTcE9WWkpCa2FSbGVwdmdRNUdnTGJ4bHpXa2Z1MHVfdG54R2RwNXdYdXB1T2NVdm5fMmZ1X0VKN2JOeHNXODJ5NFE?oc=5",
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-24T19:33:00+00:00"
    },
    {
-    "title": "What Indaptus Therapeutics (NASDAQ:INDP) Investors Should Know as Penny Stock Gains 5% After $24 Million Placement",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNazQ5RHJfdXhUaEhoSnlDaTZGVWlseFd5SE52NmdFcDYzUEdLVG9Jc0NPNDBCZTF4dDVYY084d2gzNENTNzFJYWZKZE9YVjlRVWxMdUFfLTZDbzJEU1VHR2lDX1BzTFY0RGo4cWZJNVJ0WHZxbUFVSnZReGdFdC1yOU0teThoRUZfbm9yMWRDTlNiOS16MlhaNjZSNUlTcE9WWkpCa2FSbGVwdmdRNUdnTGJ4bHpXa2Z1MHVfdG54R2RwNXdYdXB1T2NVdm5fMmZ1X0VKN2JOeHNXODJ5NFE?oc=5",
+    "title": "MiMedx (NASDAQ:MDXG) Penny Stock Slides 4% With FTC-Cleared Sanara MedTech Acquisition in Focus",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObm9qRFY2Y1RDLTlNRC1nTTlUYXUxSU9kY0poN1N0VnZUUGZfREp5LWFCSlNvRG1kWDA3aG4zR2lQd0Q3TmRqN3BpYTBDT0kxUWZjYl9xQ3V6ZUpBWF94TWNMMXltZVJRMl8yNTRvOGV1LWdDZHkteloxM2JRNFBfci01WFE4cHlDcnBHNDhTUnFpR2xkY01uMThFUllPbzlLTDV3MkQ0VHpDQjNWTm42QTNzZHp6MllTLVZTeGZoekxKZFJEU0E?oc=5",
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-24T19:33:00+00:00"
@@ -3561,13 +3573,6 @@
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-24T19:33:00+00:00"
-   },
-   {
-    "title": "Cable giant serving nearly 1M customers across 24 states delisted from NYSE as possible bankruptcy looms",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbGhGRjYzenU3RWFZYmdfOXBDNjBrLWs4UmFkTXRJS0pUMkRReDJmUExqTFVFTy05UU1QUEVmTXE0QWRvQnZka2ROWUhUMWJpZ3gtSjBRRnZ2Qi1PQ1R3SVhoWjZXTWNOMkVrM0RMYzFsaHFUQm9OcmEtZ0FJWnEyV25yUlRaOGFULVhYNEZ6UVJBODNMZ0oyV2diX0RtVjZ3Zm1KSnoySl92Vl9LdUFBdVVCN19icDBCdGNFZnNpQ3hXOTlhVmw3RA?oc=5",
-    "source": "New York Post",
-    "summary": "",
-    "published": "2026-12-24T18:20:00+00:00"
    },
    {
     "title": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply",
@@ -3645,42 +3650,6 @@
     "watch": false
    },
    {
-    "symbol": "YSS",
-    "price": 4.14,
-    "change": -0.18,
-    "change_pct": -4.1667,
-    "prev_close": 4.32,
-    "as_of": "2026-12-24T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 3,
-     "buy": 5,
-     "hold": 10,
-     "sell": 0,
-     "strong_sell": 0,
-     "score": 0.61,
-     "verdict": "Buy",
-     "prev_score": 0.67,
-     "trend": "down"
-    },
-    "mentions": {
-     "count": 2,
-     "headlines": [
-      {
-       "title": "York Space Systems (NYSE:YSS) Penny Stock Falls 4% With $581 Million Backlog and $14.9 Billion Pipeline Watched",
-       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUk9hNW1Rb0NZNFVCZXh6Ul9MLUFoTko2NGNpWktCZXJvb1pROVVXRXlVQ3FXRjhpNHk2Wk9YNlVEUjZRbEkzaGdjSlBBWmwzbS04UmtTc2p4ZWFabDFZNkRsREt2TF9vQlhweXdHbzNFR0txZjZYSVd2RTZaOHBVc1dzTXZPZ1M0Vnl6eWR4Z3U2NEk3ZEVXN3RJUE90N2ExR1oxN3VOQmR0ay12cm1ibkY1UXMwUmhpUHZwb2NYSTJiV21BOUtEZzdKMjRXVFFsaEFJQ3JR?oc=5",
-       "source": "kalkine.ca"
-      },
-      {
-       "title": "York Space Systems (NYSE:YSS) Penny Stock Slips 4% With $581 Million Backlog and $14.9 Billion Pipeline in Focus",
-       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSVB4VzFXTlRVRzBnajBpR1ZNbW1pbW9LUV9lRWZTM2N0YlpKekliVXlIaC16bm02Y2lMM3ozNXRpeDZQTURCTnV0VFJ4eERxUUVCMWc2Mkg3bXZRWDN6c0xWOTEwbG1sbzloVmVMb2hYRnpQV1JkN1dNRjdKd1REUkl6aWFLOVEyd21uaXJOcXZZRUMwejlCTVVuYmdwR1ZZUVBFV3VUMFV3eGIwMUF1WEtOaW1YcVQ5X29PZXdiLTNUSVowZlU2LVdBeW9JUWF1THVvVzNndFM?oc=5",
-       "source": "kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
     "symbol": "INDP",
     "price": 3.45,
     "change": 0.175,
@@ -3710,6 +3679,42 @@
       {
        "title": "What Indaptus Therapeutics (NASDAQ:INDP) Investors Should Know as Penny Stock Gains 5% After $24 Million Placement",
        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNazQ5RHJfdXhUaEhoSnlDaTZGVWlseFd5SE52NmdFcDYzUEdLVG9Jc0NPNDBCZTF4dDVYY084d2gzNENTNzFJYWZKZE9YVjlRVWxMdUFfLTZDbzJEU1VHR2lDX1BzTFY0RGo4cWZJNVJ0WHZxbUFVSnZReGdFdC1yOU0teThoRUZfbm9yMWRDTlNiOS16MlhaNjZSNUlTcE9WWkpCa2FSbGVwdmdRNUdnTGJ4bHpXa2Z1MHVfdG54R2RwNXdYdXB1T2NVdm5fMmZ1X0VKN2JOeHNXODJ5NFE?oc=5",
+       "source": "kalkine"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
+    "symbol": "YSS",
+    "price": 4.14,
+    "change": -0.18,
+    "change_pct": -4.1667,
+    "prev_close": 4.32,
+    "as_of": "2026-12-24T21:00:00+00:00",
+    "consensus": {
+     "period": "2026-12-01",
+     "strong_buy": 3,
+     "buy": 5,
+     "hold": 10,
+     "sell": 0,
+     "strong_sell": 0,
+     "score": 0.61,
+     "verdict": "Buy",
+     "prev_score": 0.67,
+     "trend": "down"
+    },
+    "mentions": {
+     "count": 2,
+     "headlines": [
+      {
+       "title": "York Space Systems (NYSE:YSS) Penny Stock Falls 4% With $581 Million Backlog and $14.9 Billion Pipeline Watched",
+       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUk9hNW1Rb0NZNFVCZXh6Ul9MLUFoTko2NGNpWktCZXJvb1pROVVXRXlVQ3FXRjhpNHk2Wk9YNlVEUjZRbEkzaGdjSlBBWmwzbS04UmtTc2p4ZWFabDFZNkRsREt2TF9vQlhweXdHbzNFR0txZjZYSVd2RTZaOHBVc1dzTXZPZ1M0Vnl6eWR4Z3U2NEk3ZEVXN3RJUE90N2ExR1oxN3VOQmR0ay12cm1ibkY1UXMwUmhpUHZwb2NYSTJiV21BOUtEZzdKMjRXVFFsaEFJQ3JR?oc=5",
+       "source": "kalkine.ca"
+      },
+      {
+       "title": "York Space Systems (NYSE:YSS) Penny Stock Slips 4% With $581 Million Backlog and $14.9 Billion Pipeline in Focus",
+       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSVB4VzFXTlRVRzBnajBpR1ZNbW1pbW9LUV9lRWZTM2N0YlpKekliVXlIaC16bm02Y2lMM3ozNXRpeDZQTURCTnV0VFJ4eERxUUVCMWc2Mkg3bXZRWDN6c0xWOTEwbG1sbzloVmVMb2hYRnpQV1JkN1dNRjdKd1REUkl6aWFLOVEyd21uaXJOcXZZRUMwejlCTVVuYmdwR1ZZUVBFV3VUMFV3eGIwMUF1WEtOaW1YcVQ5X29PZXdiLTNUSVowZlU2LVdBeW9JUWF1THVvVzNndFM?oc=5",
        "source": "kalkine"
       }
      ]
