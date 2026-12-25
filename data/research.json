@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:02:52.508697+00:00",
+ "updated": "2026-12-25T08:08:26.027986+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -84,6 +84,18 @@
    "action": "Target raised",
    "rating": null,
    "target": "$48",
+   "ticker": null
+  },
+  {
+   "title": "Wells Fargo downgrades Gilead Sciences to Equal-Weight, keeps $190 target",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORll4eEJabFRGU2tGc1drNkpod3JlUk0yYXpoSkNqRTZ2am9jWG8wVWs5R2VLWEJaT3RGb1V2OHhWbDhKc2dPM3FScGhqOFZRTmI4cDVCSFp1Z2lnb2ZGTnlWV3Bvbi1JTDlreGszMDAxUHBUdmlrYjFReXduVEF5YXhNV1VCbU9maEp5VnZoWnRXcURmSGY1Rm4tZGFaVEhpanMySUhXZGlxSmJhRXNuX0xnaERoS21zYnN4Vm9STnRJR3M?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T22:07:48+00:00",
+   "firm": "Wells Fargo",
+   "action": "Downgrade",
+   "rating": "Equal-weight",
+   "target": "$190",
    "ticker": null
   },
   {
@@ -795,18 +807,6 @@
    "ticker": null
   },
   {
-   "title": "KeyBanc Cuts Meta Price Target to $880 as Muse AI Token Costs Jump Sevenfold",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95Nm5xYzRfMV9Fbk1qLXpwMDc5X3JzNjJTSXoySGo5bmxmUy1ySDNhOEx1VnMzVWVfTFZzdEFENm9TY2hnZW1rU2QxN2lMZEZMZVNPdXlSYlN2Nkt0cFN5Rk45U1BHSUVsc2ZwekFJaEZycThuZVE?oc=5",
-   "source": "BigGo Finance",
-   "summary": "",
-   "published": "2026-12-24T08:04:41+00:00",
-   "firm": "KeyBanc",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$880",
-   "ticker": null
-  },
-  {
    "title": "Key facts: Ondas revenue up 16-fold; Dzyne wins $500M IDIQ; Yorkville Ives starts coverage",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcVh1ZW1ocDQ5TjB5dUtaR3gyZkpvTXFibTY1V2VfUGVDVWRzYW9EaFlxYTBsMWx4QWJWdHloZ1ZlRktsRDdqQkFoNHVlcWlDbTRWSUtpanl5aThVM29ZS25lZklBOVRHdVd2WW1xeFhhNGJmdGpDV1hucWViQ3VjMVNQTjhPNUJsSWM2bmYxMDRIU1l2UW5wVW5neU16MjdvOEV6MkthdkIyZ0VYS1N3MFBRZ1lsSXpIdEFkekNPTWRtNVVCcWxWY3h4OEVYVW9LTjhHYlhLODJZSUpWc0ZLZkJB?oc=5",
    "source": "TradingView",
@@ -1443,12 +1443,24 @@
    "ticker": null
   },
   {
-   "title": "Barclays initiated coverage on InnovAge with a new price target",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcVJ5cmdNT0RzOUUyVVRORFoyVlFrOV9SYmZPb1JqQVY0T2RucC1kWm10d09NTjEwLXRBZy11V1FDVUtvZHJEeTNwQWdhTjJ5a29yeG42aWhvTUZtMklwZ1R0MHBLa25nTld5QUdjdWNfeGl4eDkyWEpsdldmM2Y3M3BmVXh0djkyNWZZaGNJSWp6US1lRzBuZ2tSUWdXbVZtem9nd2FoRUwwZw?oc=5",
+   "title": "William Blair initiated coverage on Whitehawk Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaHZ3WV83UTJtSnZXSGlVUTktVVloVmVXNFdWZ2Z0Q3BjZkdXS1MyM2JoRVJVSkRmT2lKUkZmdUFkTXJpRXdsUmhjSHhJVkdZdFFPWkRsdVF6Y1k3Z3o0bHhOd0JaMzM2dW5XUjlUSEZoQjdVbkNEblFZRks5RWY4QVYxb3V2YVB4eWdfZ0xXX1JqSHVaRW0tNG5mbFBEMGNCaUM4?oc=5",
    "source": "Quantisnow",
    "summary": "",
    "published": "2026-12-23T12:36:21+00:00",
-   "firm": "Barclays",
+   "firm": null,
+   "action": "New coverage",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Robert W. Baird initiated coverage on Avalyn Pharma with a new price target",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORHFNUU5rQmRZelNhU1VJZ1lVam1PUi1DMlBqN0I0QlNackJiSEoxYU80R0tjZTV6U2MxXy1MeHhENlhPcGtLQU82R3I2ci16aFh4SVI1WUxGSmZsMExTNk42WGxKakc4Nk44ZzloRmM0dWtVTXQtUHZsS184cDVKZlh1enE1TW0teDJWT0NDanIwQnlwclVvYUo2M1VBVlNNZ1E?oc=5",
+   "source": "Quantisnow",
+   "summary": "",
+   "published": "2026-12-23T12:36:21+00:00",
+   "firm": "Baird",
    "action": "New coverage",
    "rating": null,
    "target": null,
