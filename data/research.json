@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:34:23.626417+00:00",
+ "updated": "2026-12-25T08:39:36.994520+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -24,6 +24,18 @@
    "action": "Reiterated",
    "rating": "Buy",
    "target": "$245",
+   "ticker": null
+  },
+  {
+   "title": "Wells Fargo maintains Overweight on Tradeweb Markets, raises target to $125",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOUtpdTJfTnNINk5uMzlGeG5iV091SnNwOUItdXo5bXJTRUdkeEwxLThYbXdQdEhMNE5GdEgydWZCd2FUM0VGT2JfaUM0T3lBU1dINXNjdW9xaWxkaXFVdi1sRU5vZ2V3Z21DR1A2U1htLWtCd1pMa0ZLRjJyZHROeTdLZTZRMGtrT1B4bm5Dbk4zSmJuV2pCWXNtemVyaU1hWmJReDkteWxYQmViNU1pVnJmT2tfTEo3dmJzSg?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-25T04:41:57+00:00",
+   "firm": "Wells Fargo",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$125",
    "ticker": null
   },
   {
@@ -87,15 +99,27 @@
    "ticker": null
   },
   {
-   "title": "Stephens & Co. cuts Regions Financial price target to $30, keeps equal-weight",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWG43ZVloSEFUa2tDWVFOTldNSGF0RGQ5VVFNdVc3dVFHU1E0YjVJVllob09JV1hQYXBVVzBGMHZkcXZlNkEzQmdldDAzbmUzaXFHRk5aQWtLem9BdnpzUXhCcGFHTFV1aXRHb1JmRUFycHVXRU5YbHI3S3lla2tyQ2lVT0ZCXzZGU2daejNMUkJ4T0dza3pzY3BLcFU5Sy04UktWZ0lwZDNHZ2owYndmVGFlTGtRMGtaQ3h0Y0JKWWlFOHpk?oc=5",
+   "title": "JP Morgan lowers Camden Property Trust price target to $111",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdmp2U2JCSmNjSm5faXVYUURMNlJpQS12T3ZKRlkySU5FX3VOMkc1Qi1pX2ctZ1MwUzI4TXhodHNCT25HeVQ3Z2JaRkg4RTJxVVJ3ZURSeFRuMEJYTHFUWkdWNzBWNVR4MU1UcUE0QkNYRmplT3puWnhRRFJoODBwWHFnT1VGMnhQd1FLeTVKck11b3RyUEFScTQtbXc4SGUyQ3Y2UDk3ajdkWDdYTFhUX0V4V1BMY1djUjc0?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-24T20:38:09+00:00",
+   "published": "2026-12-24T21:32:03+00:00",
+   "firm": "JPMorgan",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$111",
+   "ticker": null
+  },
+  {
+   "title": "Cantor Fitzgerald lowers Camden Property Trust price target to $101",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0FkdHRtVzU1MlRJdlVDT3hVUjF3eXNrenpoX0F3NDJMTHctbTl4UGxNVmZGUE5iOGFic2ozRGpnUk1ydmtqazVueWRwWmU4MGs3Z1pmdkZFaDlsYTd1V21JNjFsN0paUjRPZE1kbFF0ajh0MnUwckxXTERGcHFpRDBHU1pOazlweWhaN2RBV2J6bzQzX3gwaGZMLWVLR09aZURFbGhwV3VWWW1fUkR1LUNfVTVVWHlQRndWQQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T21:03:07+00:00",
    "firm": null,
    "action": "Target cut",
    "rating": null,
-   "target": "$30",
+   "target": "$101",
    "ticker": null
   },
   {
@@ -999,18 +1023,6 @@
    "ticker": null
   },
   {
-   "title": "Morgan Stanley Names Quantinuum Top Pick in Quantum Computing, Upgrades to Overweight",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40aVhFYlpHdTNvcGROemdhdnlSam84WEE5enVSTnR4Z2p6YUpDbW1xNDVtSmVhdFl0dy16X0Y5LTBiSTVyLXZTOFBQU3JFMmZ6WG9WLU1OckQxUzJidFgtOHdxT3c2SEdhRGU2RjJpRUd3dHdjWUE?oc=5",
-   "source": "BigGo Finance",
-   "summary": "",
-   "published": "2026-12-23T20:39:54+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Upgrade",
-   "rating": "Overweight",
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Anthropic Rebounds More Than 10% After Two-Day Slide; Citi Initiates Coverage With Buy Rating and $185 Target, Sees Revenue Topping $1 Trillion by 2031",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UV2ktZFU3elJKR3czdVA0bXRtNlQzMjhVSHRRaEpGX0lBZGlnNGJlbEVFbzBQNVlBSkVabVBjOTYxbGVMemdqQ3RMUXlvZ0ItU0N0SDNpMjBDb2FiaUpqYlJ2VldmNW5aWGU1Q1M0dEt2SmYtTEE?oc=5",
    "source": "BigGo Finance",
@@ -1068,30 +1080,6 @@
    "action": "New coverage",
    "rating": "Buy",
    "target": "$28",
-   "ticker": null
-  },
-  {
-   "title": "Broadcom stock rises as this analyst upgrades AVGO to Buy",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWnlBcW9DTzdGSHAyUzNDdkYtQTE2Rjdlb3dVRWZUV3VvQmFXQi1BWTRzOVJ3bHBDTHpUQ3RIMnQ4X0pVNGRGM19aV1JwZklTX25ERTIwWTAwV3pqamZXSGpxQXVMRlFFVDZNcVVNVlEyelc4MmZPVTNRRExjdExINWYwbzQ0OUxmUmtjaDNyOGxiNEFLc2tEekh4U3Q5Z29h?oc=5",
-   "source": "Invezz",
-   "summary": "",
-   "published": "2026-12-23T17:34:07+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": "Buy",
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Stephens initiates coverage of Georgia Banking Company with 'overweight' rating",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZDIxMGowQk1tUVF6aEtCamhmc1hBS29EQjkyd2I3NXRiSC1fUV9SU2pUVm4zNUQwS3hnRnlVdTRMbmlpQUhzOWRFZGVMdmpKSE91RW9NVkduSGkybVpObk1jUFh1VUJqWkRWWlJPaEUwNkZUVHo1aHBkWThaT3FzYTVSM3VrSU9Zb2xLSEZPMVJtazFKdFhuM21Mclg5bUIyc0xhM29hYngxZ2dIVFRqR2JDVHJnRkVoQXF2bUpJaVJxOVNpQ1hvMkVueFBlSmM0dDhiN2lyLVRud01VWGxlNQ?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T17:31:35+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
    "ticker": null
   },
   {
@@ -1441,6 +1429,42 @@
    "rating": null,
    "target": null,
    "ticker": "WHWK"
+  },
+  {
+   "title": "SpaceX (NASDAQ:SPCX) Upgraded at Erste Group Bank",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT3FjT1pzeTVrYkVFSzBUVnNaVC1jZi14ZWo2MU5ReTBvNW1yamoxTHpTdjVuQlJhQ3N5dUt4LW92TXAyN0pwM1Zsc2RVaVBiUFRaVi12UjNtdnBWcXlPVWpibWt1UlJFSExZVjZMNGpxWl9VbGxfcExJaTRYYzZKdjZFY3BnVkVYWF8tc2s5eGZsYzlVYTJRc3V0Z1dFdndLSlNPZGoxUWZ4dXRQMkE?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-23T13:21:44+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "SPCX"
+  },
+  {
+   "title": "Baird initiates coverage of Avalyn Pharma at Outperform, sets price target at $75",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLXNhSlNjWEpNZ2UwNkJwOXJNMDhvZ0FGV1hrMTRNbEptSUdOdHpJQk12WGg3MWFmZ1lvUmEwaU9QRGplSUdZNWd2SW05b3RnazBWdEpJVFFaMmJETkY3bFlUOFF4MTBrZW9oX1FpbWtKSnhvbjFmMkthS3FEXzdqY3lIRzM3WmVqZ0FsbkR3dkFFOVB0Zkk2Y1J3YXQ4ZHRQOXJreEVOYWV2cXpwQmQ0MGUzRE43cFZfWXNxOU56ZTVpYXRUQURZdi1SeXRoMHJKQ2xKZWtkQ2s?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T13:05:57+00:00",
+   "firm": "Baird",
+   "action": "New coverage",
+   "rating": "Outperform",
+   "target": "$75",
+   "ticker": null
+  },
+  {
+   "title": "Why 1 Veteran Analyst Downgraded Nebius Stock and Slashed Its Price Target for 2027",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZzZFeTZYSWlqN251cVJHR1hVZ1N6S2otSDZoZDdmYmJiY1pMM3ZaWkdNNW1kRkc4dHJGVkZESjR5YWZ6NnBPWVhuMFRzbmhJUVh0NkF5a2pUUWxkZHV2OE5lZnNXR2NOYXY2R2Jfa1BlTVRWaU83ZmhtZWdZMTFQbTlPRE1QRTJpOGlIUVRJTUttem4yU29NTi1BX2NHZw?oc=5",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "published": "2026-12-23T12:46:48+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
   }
  ],
  "consensus": [
@@ -3610,6 +3634,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-23T23:18:38+00:00"
+   },
+   {
+    "title": "What Makes Medical Properties Trust (MPT) a Compelling Idea for Hedge Funds?",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOckI4akpsR19PNThWNW5CYXJ0QU1CWEFuQmxvcmlraExyWWtnLTFRelFSeTl4aDc3YThkUEJUbVR2dmpyMWV1c1d1aEJlWS1uaUZ0bEVpd1d3eFRWU19pckZGb0NkNVBzUFRrWVBuUnJJbko5eXZpaHMwT0FpamgzX3N4QmZKbkFIWXZlYTJWWlNFS1h6R1Q4ZnpfM2g?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-23T23:16:55+00:00"
    }
   ],
   "stocks": [
