@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:43:01.387840+00:00",
+ "updated": "2026-12-25T23:48:25.771191+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -85,6 +85,18 @@
    "rating": "Buy",
    "target": null,
    "ticker": "CNQ"
+  },
+  {
+   "title": "JP Morgan raises Morgan Stanley price target to $198, keeps Neutral",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVXZWUFp5MEdBX2pvRW1UeHJVSlNIREp3SERwa0xTLTNZeEJIUndYMlhVMjNuV1dWR0ZjajhjbFNpdEJ0T3hzOGVFQ2tubHlXcERxd1oyZzdpODJHSlAwU0h1aGdFVzROTEJlOFZuQnlvQWlSLXR0bF9tRVgwN21pQVc2TXlLTHBuYWs4VzNMUmx4eWNqeWRwM19OZ2Z2X2dvRUNFUVd2N2VNZDQtcE1jZDdCbUZfMHFYdTRyeXRB?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-25T13:36:40+00:00",
+   "firm": "JPMorgan",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$198",
+   "ticker": null
   },
   {
    "title": "Virtu Financial (NYSE:VIRT) Upgraded to \"Strong-Buy\" at Zacks Research",
@@ -415,11 +427,11 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMEFQVmJMNld4bm5MSnRtQUY2cG5BQUN6ODF5Q0EzSmllVm5JSHhwZUlBM1NWOHF5dzMzVE9MSGprRHg3ZGpwNDFoZmRkVml2c28xQnV3cjNLS1BOV1VCNTFqbWxRN2VBZkgtVmVpSHo5UGMwZFlGdW5pdnJxb2hWelgxamF5OTlVUTV0WC1TRUhlRF81T1F1YWVFUE53UWVEMUxmQ3hYSHNHNFMwazRoSkpNYTF6NkhRcjFCcHBQMA?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-25T04:41:57+00:00",
-   "firm": "Wells Fargo",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$125",
+   "published": "2026-12-25T04:40:38+00:00",
+   "firm": "UBS",
+   "action": "Target raised",
+   "rating": "Neutral",
+   "target": "$430",
    "ticker": null
   },
   {
@@ -528,42 +540,6 @@
    "action": "Downgrade",
    "rating": "Equal-weight",
    "target": "$190",
-   "ticker": null
-  },
-  {
-   "title": "Jefferies initiates JBT Marel with Hold rating and $142 target",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMkdBNHd2ai1fYzNWeDRyYzd6cDd4UTRnTFE5TFBUN3pCcGF2cWJhSFVKNHdDbXNOb0JlNElMcUFMZEhkak1VWlhsWUZsQWo2WG1CYjFaeGVmRlc2YWhZMWRVTWxrbTV4WXVROGktdkFSbFdWT0sxM0N5M0FEMVlfZi02M1diTmZFV3gxZkEtX3RodWlGSzBJVHJoTDBTMzhIVVFRX3V5aU9Ednp1ZDJXd1p0a2NHN1k?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-24T21:38:15+00:00",
-   "firm": "Jefferies",
-   "action": "New coverage",
-   "rating": "Hold",
-   "target": "$142",
-   "ticker": null
-  },
-  {
-   "title": "Jefferies lowers Hims & Hers price target to $24, keeps hold",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2JyMFlPVVJidnhmMVIyTUJMVlNrcVNnZDV6X21sZjVyUXBuTFFmUFlJa1Jnc0VFeWMzYnJYNmpjUGx2aGpyRklidDdHemJ4cUF5TzZidzdUeW82RDFhbzBuU2VPWElQUkVlcGZvQlRGcXB4NlZ2M2JEMi02WW1SNGJaZkpSSThBTENiVnQ0WXd6aUxCOW9CSE1fSk1sYUtQdGgzdkdseXhBT0hvRnVHLUhPQU1tM1U?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-24T21:38:15+00:00",
-   "firm": "Jefferies",
-   "action": "New coverage",
-   "rating": "Hold",
-   "target": "$142",
-   "ticker": null
-  },
-  {
-   "title": "JP Morgan lowers Camden Property Trust price target to $111",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdmp2U2JCSmNjSm5faXVYUURMNlJpQS12T3ZKRlkySU5FX3VOMkc1Qi1pX2ctZ1MwUzI4TXhodHNCT25HeVQ3Z2JaRkg4RTJxVVJ3ZURSeFRuMEJYTHFUWkdWNzBWNVR4MU1UcUE0QkNYRmplT3puWnhRRFJoODBwWHFnT1VGMnhQd1FLeTVKck11b3RyUEFScTQtbXc4SGUyQ3Y2UDk3ajdkWDdYTFhUX0V4V1BMY1djUjc0?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-24T21:32:03+00:00",
-   "firm": "JPMorgan",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$111",
    "ticker": null
   },
   {
@@ -1407,18 +1383,6 @@
    "ticker": null
   },
   {
-   "title": "This Hub Group Analyst Is No Longer Bullish; Here Are Top Downgrades For Wednesday",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOEljd2pWNHlSOU1wM0g0c1NkVVFoYmRJNWpOOGJPUzBZc2hRMDZuOTc1Y1FON3RldUZXNDF4dndtYnY2OGUyMDRaMmJ1dGltUThzQ0RLSE12UjUyd0NqTnJCU1dFUE56RDMtZG1SVWVKZmNoQnVEcVo1U0sxVXc4YW9QeDR0ZFJUR3V4MU94YmswMGlvR09ZLVZNZGRIdGtPc05SUy1QeERiZklwaUdHakM2UWJBNGRvZlBKRThyOFZ3QXJSWlBMUHVSS0hOMF94a2pJ?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "summary": "",
-   "published": "2026-12-23T18:14:35+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Stifel Lifts SpaceX Price Target to $225, Says Starship Double Catch Retires a Major Business Risk",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ubDdDNWFJXzl6UUlzWGtHaGI5RFFYLWNmU1lFT05WNUwtdEROUEhTanJiQjJicXpFd3hXYy1ycDI1M3dWcDQzRzJ3Y2hNNmRSU281ajg0b2JQS1A3aVJuMXNaUnVYY2FfNDlyaFhZWVVxbVBkNXc?oc=5",
    "source": "BigGo Finance",
@@ -1464,6 +1428,66 @@
    "action": "Upgrade",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Morgan Stanley Downgrades Reckitt Benckiser to Equalweight",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcjk4U1Y1YXF4dHFMMFpSSUNTMFhCMFZTeUotLW9RbkNkZFR2SlRFMjN4QmF6bVpxdm9GS2RSOHpZR25mcXJqanRrR29QeURzemJqcTcySWl5M0xiME9nQmJLSkE0TlBILVNuSG93VVdBTHFUUkFNWkVMb0ItMHRIM1E1ZWFVZEQxRUNQaDRER2VNN0h3ck80bmY5a2V3djNIZFczbEp2QXNleVFLTVVBag?oc=5",
+   "source": "www.marketscreener",
+   "summary": "",
+   "published": "2026-12-23T13:42:17+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Morgan Stanley downgrades Reckitt after profit warning",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM1VTdlRvN0lReDItTHpKcHJzYUk2ZkZhZUVFQmpvYnlsdlc4R2R4cE5hRE9FVmdPNFhRSDh0aHhSMUN3dW52Nm1nck1sM3hlQWNycXE2d1Q4RlRrTnh6N1lLSEJXU1hKWnBwQTRyN2hzUGlkWkdPVkh0anpZUTlwQ3BjNnpoVjFMTUwwWThfNk5oT2RDMlVPbHBKeldvaEN2YUhzdlJha2dsMzlESWVyeQ?oc=5",
+   "source": "Investing",
+   "summary": "",
+   "published": "2026-12-23T12:01:42+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "JPMorgan Reduces Its Gold Price Target for Q4 by 25%",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rcWNELUNBb3VNUnNLNUtiNEVIYTZPN045OFRwdk50b3I1Q251WnZBaFZXLVZaYXJ6Z2prVEJoMnBXeUJkUEZ2R2JJRDktV25NZXE1YlpvUzlKMlFSb1ZPRnR5cmJ0V0Z2SS1oY29XN3ZzbnhHRkE?oc=5",
+   "source": "BeInCrypto",
+   "summary": "",
+   "published": "2026-12-23T12:00:00+00:00",
+   "firm": "JPMorgan",
+   "action": "Target cut",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Africa’s ratings upgrades face 2027 test as debt bills mount",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObF9nWlhPTzA2OVpSM3hOYjg1bWpGMlZScmh4R0hDWkw2T0ZEbUtJYkN3dF9QTzZNblloZGdvVnZ5TlVwcU9pdkl5TVVSRURZN0pLR21QQUh5aGNKNTU4UjIxS2NRMnh3dUVOd210cm12c01vZ1FyZXVGWFpvUW5FWDdib2h1U0R4bm1wUXRkNVZBQQ?oc=5",
+   "source": "The Mighty 790 KFGO",
+   "summary": "",
+   "published": "2026-12-23T11:06:52+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Disney price target raised to $155 from $143 at Goldman Sachs",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVFlEc0FoaWpqUU5HcFRYWm1XLWVIRl80VzdSa19uUF84a2NJUFZYR1FJcHhkd0N6WllMZno1TGQzLW1JY2lQU1d5THdaVjRiVGo2ZEpmQW9IdC1MWGV1N2VyRWZVMmwyMHNyQlhONkppbmZ1LXhjM2hfNEY5a1BkRVFFS0ZiQzFBQXUxUHFrZm5zVWR0Z1VIcTNDeWFWcUd2LXZUTUhQSzFzS0JfMHc?oc=5",
+   "source": "TipRanks",
+   "summary": "",
+   "published": "2026-12-23T10:35:10+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$155",
    "ticker": null
   }
  ],
@@ -3594,6 +3618,13 @@
     "published": "2026-12-24T18:20:00+00:00"
    },
    {
+    "title": "S&P 500 Extends Winning Streak as Tech Stocks Fuel Year-End Rally",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTFRKazI3NzYwSHF0LXZEQ1FEVnB5SkFuR2NzUXdneDhFUDRJYzJfcVNZWjRWTWRjRkxTY3dJaVlteGZET1pBRUhEajgxTklsSGk4bzhZTWFjNEt3TGVSTExkTGkxVnFTVUloSFhFc1hQejh3TjBldnBvS19pY2t2ZjQtdFJQWXBJUThROHNfU08tY2ZGNUhEcw?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-24T17:37:59+00:00"
+   },
+   {
     "title": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazN3RHowSUtGbWExUGRiX3ZBMTFQNFFraU8yUmNOd3ZEQUpfdXE1Y3Q1UFk3UVZuVVBDSmdYRi03TVA1N2ktXzZMSkNXZ0ZWQS04aFBBTXluclFYUlpUaldFdGJvZUx2bW93NHozUUcyQ1lBYUdRRndYbmxWaHVFTXF3U0pBSFdJODFRQUVweEpsY05iMjBnZkV1WjRZZlJuczZJR1pMdUdGNnRBdGxjZGNzRXNIMU1NREtINA?oc=5",
     "source": "Yahoo Finance",
@@ -3606,13 +3637,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-24T14:57:02+00:00"
-   },
-   {
-    "title": "What Is Behind Christmas Eve's Wild Penny-Stock Swings, From Triple-Digit Jumps to Reverse-Split Slides",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORTVHRlV6RVp6aHdBWElkWGFma2VKSEhHUTB0LU9USDU5NU5PRXhzMXc2cWdxaXBiemtBaXpKaGpJa3BQSklJcFY0TVdGVDczMXVxcjhkVjhKaV81blV6bXYwVWtlUW85NkEyUDBieTh5WlR6a1Y0VDVad1hmenE4TnpOd1NDbVhSUGhpSmFrVTFaMnRhR190azFINUhxb0xCODRTbjBadWZ1MXlSQU0wdW94WE03OXhtVk5zbzExaGhRZjZTeFQ2bklyRTZNYV9XYVpnbDh3?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-24T13:56:00+00:00"
    },
    {
     "title": "Top Robotics Stocks to Add to Your Portfolio for 2027",
