@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:37:36.641490+00:00",
+ "updated": "2026-12-25T10:43:23.994164+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -24,6 +24,18 @@
    "action": "Reiterated",
    "rating": "Buy",
    "target": "$245",
+   "ticker": null
+  },
+  {
+   "title": "Wells Fargo maintains Overweight on Tradeweb Markets, raises target to $125",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOUtpdTJfTnNINk5uMzlGeG5iV091SnNwOUItdXo5bXJTRUdkeEwxLThYbXdQdEhMNE5GdEgydWZCd2FUM0VGT2JfaUM0T3lBU1dINXNjdW9xaWxkaXFVdi1sRU5vZ2V3Z21DR1A2U1htLWtCd1pMa0ZLRjJyZHROeTdLZTZRMGtrT1B4bm5Dbk4zSmJuV2pCWXNtemVyaU1hWmJReDkteWxYQmViNU1pVnJmT2tfTEo3dmJzSg?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-25T04:41:57+00:00",
+   "firm": "Wells Fargo",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$125",
    "ticker": null
   },
   {
@@ -63,18 +75,6 @@
    "ticker": null
   },
   {
-   "title": "Fermium Research raises DuPont de Nemours price target to $160",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSmpHazJvdlROMWNodmZSeE1haTI2WUJVdjFHa1VWSmwtVnlwUjBJTzBoXzV6cVVmakFqQ1QtZk45dUZVcXNral9aV0JMLWlNWDB3bTNxUGlqRjB2a3FIejNOWlJkQl9oOGt4aW5GMDJTT0NJVmR6OW1SNXk3YXFqNVh3R1ZPNzJONXhPWnl0SWkwVTFFT0M5Z3Rhcjg5MHJiU2JQVGUxUVdwanNNMTVLejR5SlpXUDVKdUpnYUZTQQ?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-24T23:27:49+00:00",
-   "firm": null,
-   "action": "Target raised",
-   "rating": null,
-   "target": "$160",
-   "ticker": null
-  },
-  {
    "title": "Citi raises Celsius price target to $48 and names it top beverage pick for 2027",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQjdRbjBqck1yLVZQSlVWNWNWQ1hBYnhVQjJJWXlzN0k0N1ZTUVUyTkdQLXFqVUVxVjhoaDhEYjZsNGgtODcyTEVZcUI0X0pVQUFPOUk3bXNObGJxU1JjaS1xTXljbjJSMF91N0lDN1JuMURvLTJwWWtYOEtDWGZiaHBCcTJNd3RmdXBhbE9jWlB5TUdub084dDJUQVhwT1hTaUN3Mk1KS1c?oc=5",
    "source": "PrimeXBT",
@@ -111,8 +111,20 @@
    "ticker": null
   },
   {
-   "title": "Stephens & Co. cuts Regions Financial price target to $30, keeps equal-weight",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWG43ZVloSEFUa2tDWVFOTldNSGF0RGQ5VVFNdVc3dVFHU1E0YjVJVllob09JV1hQYXBVVzBGMHZkcXZlNkEzQmdldDAzbmUzaXFHRk5aQWtLem9BdnpzUXhCcGFHTFV1aXRHb1JmRUFycHVXRU5YbHI3S3lla2tyQ2lVT0ZCXzZGU2daejNMUkJ4T0dza3pzY3BLcFU5Sy04UktWZ0lwZDNHZ2owYndmVGFlTGtRMGtaQ3h0Y0JKWWlFOHpk?oc=5",
+   "title": "Jefferies lowers Hims & Hers price target to $24, keeps hold",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2JyMFlPVVJidnhmMVIyTUJMVlNrcVNnZDV6X21sZjVyUXBuTFFmUFlJa1Jnc0VFeWMzYnJYNmpjUGx2aGpyRklidDdHemJ4cUF5TzZidzdUeW82RDFhbzBuU2VPWElQUkVlcGZvQlRGcXB4NlZ2M2JEMi02WW1SNGJaZkpSSThBTENiVnQ0WXd6aUxCOW9CSE1fSk1sYUtQdGgzdkdseXhBT0hvRnVHLUhPQU1tM1U?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T21:35:03+00:00",
+   "firm": "Jefferies",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$24",
+   "ticker": null
+  },
+  {
+   "title": "JP Morgan lowers Camden Property Trust price target to $111",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdmp2U2JCSmNjSm5faXVYUURMNlJpQS12T3ZKRlkySU5FX3VOMkc1Qi1pX2ctZ1MwUzI4TXhodHNCT25HeVQ3Z2JaRkg4RTJxVVJ3ZURSeFRuMEJYTHFUWkdWNzBWNVR4MU1UcUE0QkNYRmplT3puWnhRRFJoODBwWHFnT1VGMnhQd1FLeTVKck11b3RyUEFScTQtbXc4SGUyQ3Y2UDk3ajdkWDdYTFhUX0V4V1BMY1djUjc0?oc=5",
    "source": "scanx.trade",
    "summary": "",
    "published": "2026-12-24T21:32:03+00:00",
@@ -123,15 +135,15 @@
    "ticker": null
   },
   {
-   "title": "Stephens & Co. cuts Regions Financial price target to $30, keeps equal-weight",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWG43ZVloSEFUa2tDWVFOTldNSGF0RGQ5VVFNdVc3dVFHU1E0YjVJVllob09JV1hQYXBVVzBGMHZkcXZlNkEzQmdldDAzbmUzaXFHRk5aQWtLem9BdnpzUXhCcGFHTFV1aXRHb1JmRUFycHVXRU5YbHI3S3lla2tyQ2lVT0ZCXzZGU2daejNMUkJ4T0dza3pzY3BLcFU5Sy04UktWZ0lwZDNHZ2owYndmVGFlTGtRMGtaQ3h0Y0JKWWlFOHpk?oc=5",
+   "title": "Cantor Fitzgerald lowers Camden Property Trust price target to $101",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0FkdHRtVzU1MlRJdlVDT3hVUjF3eXNrenpoX0F3NDJMTHctbTl4UGxNVmZGUE5iOGFic2ozRGpnUk1ydmtqazVueWRwWmU4MGs3Z1pmdkZFaDlsYTd1V21JNjFsN0paUjRPZE1kbFF0ajh0MnUwckxXTERGcHFpRDBHU1pOazlweWhaN2RBV2J6bzQzX3gwaGZMLWVLR09aZURFbGhwV3VWWW1fUkR1LUNfVTVVWHlQRndWQQ?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-24T20:38:09+00:00",
+   "published": "2026-12-24T21:03:07+00:00",
    "firm": null,
    "action": "Target cut",
    "rating": null,
-   "target": "$30",
+   "target": "$101",
    "ticker": null
   },
   {
@@ -168,6 +180,18 @@
    "action": "New coverage",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Deutsche Bank cuts Alexandria Real Estate PT to $44; maintains Hold",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGs3ckpzb1pzODlQbTdMcVVtRjBmdXJEb3l3ODRMQWU2MkxHT0stXzhKVW1LckZiNnpPdHpEeFJqbnpIZ2I0SjJVSlFtMHlGdUVfMVVIT1F5WVFkX19fTU5FODdsb2xzZGlrUm1lNE1Hc1FqdkNQM0ZXTmU1ZExmSk9qc1BOb3NYNGxjbVhKVG9mMmlnTV9kN0NQdVZWYkVXTVR1VFJ4azl3R1M0SzlxNGYyc24?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T16:28:38+00:00",
+   "firm": "Deutsche Bank",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$44",
    "ticker": null
   },
   {
@@ -459,18 +483,6 @@
    "ticker": null
   },
   {
-   "title": "Betterware de Mexico SAPI de C (NYSE:BWMX) Stock Rating Upgraded by Zacks Research",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSXNHejhSMVZudGJvZ3dTOWJIbkVyTHo3UEtnMUJPTWFya0VGZGJTRW83Qm9wUUcyRmlpeVZRMVpia1d4UGE1YmYzY244Y1NRT3YtSW9NSlNTNjRod0ZZSzVUMjl2SjNDN0o1c19kc2tEYUxTdGZPUGJKT1l0bjFnMWV6MlhMelZKTVRXRnFmekFxVm9lWFl4ZDFXeEJaSXVmdHlUVFhnaDJVd2M5MThFOEpOTWlXc2xycUxkWldteU04c3QtQkhJbEI3VWNNNmJyZHQwdXIyc21PQQ?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-24T13:06:24+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "BWMX"
-  },
-  {
    "title": "YETI (NYSE:YETI) Upgraded to Hold at Zacks Research",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUUI0QzlHanRqWk5SbGx6bUdneEJYeGluN3REZ3gwYkJMS3lCNHk1SlpXSUJTdVBWbTdPTVBLaHlicGktMUszYUNhcWZlUk0yY084ZERxcjFoTF9UdmlXazd1SkFfMThiYnBIU3hFdU1tNE51aDMwSmNQSS1KSzZIUW1JaVYybGFvUmd0WnZrVzVXdWdBRy1yc1BJcXR5QTEwM1hRcDFHOXRsRkhaSmFCRg?oc=5",
    "source": "MarketBeat",
@@ -481,6 +493,18 @@
    "rating": "Hold",
    "target": null,
    "ticker": "YETI"
+  },
+  {
+   "title": "Betterware de Mexico SAPI de C (NYSE:BWMX) Stock Rating Upgraded by Zacks Research",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSXNHejhSMVZudGJvZ3dTOWJIbkVyTHo3UEtnMUJPTWFya0VGZGJTRW83Qm9wUUcyRmlpeVZRMVpia1d4UGE1YmYzY244Y1NRT3YtSW9NSlNTNjRod0ZZSzVUMjl2SjNDN0o1c19kc2tEYUxTdGZPUGJKT1l0bjFnMWV6MlhMelZKTVRXRnFmekFxVm9lWFl4ZDFXeEJaSXVmdHlUVFhnaDJVd2M5MThFOEpOTWlXc2xycUxkWldteU04c3QtQkhJbEI3VWNNNmJyZHQwdXIyc21PQQ?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-24T13:06:24+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "BWMX"
   },
   {
    "title": "Gentherm (NASDAQ:THRM) Stock Rating Upgraded by Zacks Research",
@@ -879,6 +903,18 @@
    "ticker": null
   },
   {
+   "title": "Carlsberg India: HDFC Securities initiates coverage, sets ₹600 target on 44% capacity push",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRjV3cHFRRVV6djJTU0ZrS3dacVloZjI1VWdUcjlKd1ZyYmI4V2pxYXBOT2ZHNEFQMGxDTnI4SWlWbFFKLVJqTzlsTWFRZWVUeDFFRldqRnVELVlRcDZWeGkzWmtZRGhOSUFScXdWb2pZekdsWUVQUHdYS3dmMjBYOTIwOTFURlVDcVczbndsSEJFUldac3V5WlZtdF8yLUZvcGlNQzBYT3VYVXBVSXRQVEJ2N3BramZvLUxtRUVwaHpNYkJUMzM0c3ozQWNidk5w0gHXAUFVX3lxTE9USkxjOGh2bHBtNFZET1ZacVBzR19vOG1lR3AzOGNlMW45TWVucHJ4ZkpkMGVURERWdnJKVGJaNnpBSEVZXzN6VHhlN2I2ZjdLajI1WFduLWxBdjBYdy1wYTFDN2lONjExbGZ2RUxuU3ZOWVVKRHhkMW9neTktTllSRm81U000clN4aHNtZGdqb3JZZHlsN3RsUjBxaWFXSTQwa3gwZ0FoTkRuVkF1Vmd6VVEyNTJUOXd3TFlZZ01XWVpUNkNHMVczdXNmNXZ0VGdtdjNubURZ?oc=5",
+   "source": "The Financial Express",
+   "summary": "",
+   "published": "2026-12-24T04:34:13+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Adani Power: Up 50% from 52-week low, Nuvama initiates coverage; says this",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa0YxVDhHWTllNDN5dU10SGxzWUc1MVpaTURNZndhM1VORlZHLUFRSUZXdGM4SG9PNll3N1dhS0g1WUlnblNrXzdCeTdtX1k3WWtiZFZRalhuUTdXUFJQX2JkTUtSUzBtOVcydDU1b202VFdlcU5KckNFQzJuODFhS2NTeGxSUTNVc2x3a3dxY3ZWZlh6MS1reW9oeVRoRVRFSTZtclJfREh5by1lcVRFdWZkT1ZjVmRSYjROZ05LVDQ5dl9OVWNCeFljTEo3dzZX0gHWAUFVX3lxTE50NG54c25MdC16bUtFZjNsOThYNWlHMnpRTVhTRGVzaHJSQnU3NjlEUG55UTVZUmc4V3Zud1k0aDkyT3pzcVhaNEhtby1BTkx1MWdWbDAtanBvYUEwOEZrdWU3S1NsQ3Z0bHoza0tyQTh3TlFmSl9JdmdWbEduR3hhTTlVVHRGRmlteXJBNFpGcy0zckl5M25QX2lMMVU3UTRIVnNfVkZqWHVSSnVHMFd2R2lfTnRBdnlJTHF5NjlwX01qaXQ0SmVhUUJxRGZacGx0SkdTb2c?oc=5",
    "source": "Business Today",
@@ -1007,6 +1043,18 @@
    "firm": null,
    "action": "Downgrade",
    "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Morgan Stanley Names Quantinuum Top Pick in Quantum Computing, Upgrades to Overweight",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40aVhFYlpHdTNvcGROemdhdnlSam84WEE5enVSTnR4Z2p6YUpDbW1xNDVtSmVhdFl0dy16X0Y5LTBiSTVyLXZTOFBQU3JFMmZ6WG9WLU1OckQxUzJidFgtOHdxT3c2SEdhRGU2RjJpRUd3dHdjWUE?oc=5",
+   "source": "BigGo Finance",
+   "summary": "",
+   "published": "2026-12-23T20:39:54+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Upgrade",
+   "rating": "Overweight",
    "target": null,
    "ticker": null
   },
@@ -1275,6 +1323,18 @@
    "ticker": null
   },
   {
+   "title": "AVLN Coverage Initiated by Baird at Outperform, PT $75",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON2pRQTFOTlhYNVJ5aFZkQm94RTJwNWNmUVlidmw0ZUVyUnAtek8tSjlOX2dObTVZMlkyOEYtR3lLbld0LU9CWmdYSzZ6NVJiRHNWN3RGNlN6UW5yNHlhRGFfVkp6SUVKYVV6Y2NQeG11R0kyTUdzRUp3Sm83NEdYZUdyTWRCMm5NWXVnb3NFR1ZPRTkwSWc?oc=5",
+   "source": "GuruFocus",
+   "summary": "",
+   "published": "2026-12-23T14:24:33+00:00",
+   "firm": "Baird",
+   "action": "New coverage",
+   "rating": "Outperform",
+   "target": "$75",
+   "ticker": null
+  },
+  {
    "title": "SPCX vs. AVGO: Erste Group Upgrades SpaceX and Broadcom to Buy. Which AI Stock Has More Upside?",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUHFoNFlwOWxLaFdJLUJPMVg1ZENZM3Y2aXFlel9aSUt3YXFoY2pXRVJLcWIzYkEzVWtjdG5kanVlRzc5TkozXzlMZFVtOHVETTBpME0yWUNsM050NGJJeTJkZk9KRS1KZUk1VkpMbjF5eFQ4QnZIZGl6N2xoajQ3MU5nblh4bmhkT1NKWlFuSVpXZ3pqZmtob1p5NjdWWmcwYnNlSDRYd3RHNHFFY1pZZkMzWUJjXzlkNC0wOVFB?oc=5",
    "source": "TipRanks",
@@ -1380,66 +1440,6 @@
    "action": "Downgrade",
    "rating": "Hold",
    "target": "$32",
-   "ticker": null
-  },
-  {
-   "title": "William Blair Initiates Coverage on Whitehawk Therapeutics (NASDAQ:WHWK)",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSzg2b2k0cmhpX21qTEJVLTMtWjFKS1NlUndlQnJYcklYMWxSNTh0Y25HTHdPMjF1Mmh1SUo5NTZqSkxUalZLQ2lIbi1rZHFXd1lGeTRycUU3LTlpdkduc1lCOVBBeFF5VFpDQ0pUeUFxT1JRWmdhLWdTa245Ym1uY3EtdDhUOFZfMFRwODE1NmpmdUhzNUwybWZoUzZqZTJIVGEzTVlyUU9NTFYwOXcwdGZhOVJjbmxIRkZZenZtRGdIOU8xa295QlJtdEo?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-23T13:21:45+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": "WHWK"
-  },
-  {
-   "title": "SpaceX (NASDAQ:SPCX) Upgraded at Erste Group Bank",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT3FjT1pzeTVrYkVFSzBUVnNaVC1jZi14ZWo2MU5ReTBvNW1yamoxTHpTdjVuQlJhQ3N5dUt4LW92TXAyN0pwM1Zsc2RVaVBiUFRaVi12UjNtdnBWcXlPVWpibWt1UlJFSExZVjZMNGpxWl9VbGxfcExJaTRYYzZKdjZFY3BnVkVYWF8tc2s5eGZsYzlVYTJRc3V0Z1dFdndLSlNPZGoxUWZ4dXRQMkE?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-23T13:21:44+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "SPCX"
-  },
-  {
-   "title": "Baird initiates coverage of Avalyn Pharma at Outperform, sets price target at $75",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLXNhSlNjWEpNZ2UwNkJwOXJNMDhvZ0FGV1hrMTRNbEptSUdOdHpJQk12WGg3MWFmZ1lvUmEwaU9QRGplSUdZNWd2SW05b3RnazBWdEpJVFFaMmJETkY3bFlUOFF4MTBrZW9oX1FpbWtKSnhvbjFmMkthS3FEXzdqY3lIRzM3WmVqZ0FsbkR3dkFFOVB0Zkk2Y1J3YXQ4ZHRQOXJreEVOYWV2cXpwQmQ0MGUzRE43cFZfWXNxOU56ZTVpYXRUQURZdi1SeXRoMHJKQ2xKZWtkQ2s?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T13:05:57+00:00",
-   "firm": "Baird",
-   "action": "New coverage",
-   "rating": "Outperform",
-   "target": "$75",
-   "ticker": null
-  },
-  {
-   "title": "Hub Group stock rating downgraded by Raymond James on accounting uncertainty",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNlpwV01KRmhmTzhkckQwT0pRT0RobDBjM2RwT2pUdHNESURVWVN3N29PSDZyUmU5UWxUZFlFb29YaFFjbTJWZ3VBYUZxLTdDdHhJWGQ4X053LXpwYmM3UDhLYUQxczFDZEpIakpmQnQ4cE9xbG5zR2J0clV2ejRmMEFLQTJiRXpTWUJhX19QTVhZVXJiWWllemN2TFVNRThlNm9GSUpIekRDUE9CT2xVVnYzRm9NTG1TZUdQd1R1SDdXbl9PQUJ0QmhEbVhQRmdGQkZ3?oc=5",
-   "source": "Investing.com South Africa",
-   "summary": "",
-   "published": "2026-12-23T12:49:38+00:00",
-   "firm": "Raymond James",
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Why 1 Veteran Analyst Downgraded Nebius Stock and Slashed Its Price Target for 2027",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZzZFeTZYSWlqN251cVJHR1hVZ1N6S2otSDZoZDdmYmJiY1pMM3ZaWkdNNW1kRkc4dHJGVkZESjR5YWZ6NnBPWVhuMFRzbmhJUVh0NkF5a2pUUWxkZHV2OE5lZnNXR2NOYXY2R2Jfa1BlTVRWaU83ZmhtZWdZMTFQbTlPRE1QRTJpOGlIUVRJTUttem4yU29NTi1BX2NHZw?oc=5",
-   "source": "Yahoo Finance",
-   "summary": "",
-   "published": "2026-12-23T12:46:48+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
    "ticker": null
   }
  ],
@@ -1694,7 +1694,7 @@
     "today": 0.9462,
     "high52": 360.83,
     "low52": 243.42,
-    "as_of_close": "2026-12-25T10:37:36.641490+00:00",
+    "as_of_close": "2026-12-25T10:43:23.994164+00:00",
     "week": 4.584,
     "month": -2.787,
     "mtd": -3.5198,
@@ -1710,7 +1710,7 @@
     "today": 1.395,
     "high52": 559.15,
     "low52": 349.2,
-    "as_of_close": "2026-12-25T10:37:36.641490+00:00",
+    "as_of_close": "2026-12-25T10:43:23.994164+00:00",
     "week": 4.7837,
     "month": -4.7558,
     "mtd": -5.5398,
@@ -1726,7 +1726,7 @@
     "today": 0.7244,
     "high52": 243.37,
     "low52": 118.25,
-    "as_of_close": "2026-12-25T10:37:36.641490+00:00",
+    "as_of_close": "2026-12-25T10:43:23.994164+00:00",
     "week": 2.2066,
     "month": -5.0033,
     "mtd": -7.6958,
@@ -1742,7 +1742,7 @@
     "today": 0.355,
     "high52": 287.2,
     "low52": 196,
-    "as_of_close": "2026-12-25T10:37:36.641490+00:00",
+    "as_of_close": "2026-12-25T10:43:23.994164+00:00",
     "week": 5.3232,
     "month": 12.1834,
     "mtd": 5.6041,
@@ -1758,7 +1758,7 @@
     "today": 1.2059,
     "high52": 408.61,
     "low52": 259,
-    "as_of_close": "2026-12-25T10:37:36.641490+00:00",
+    "as_of_close": "2026-12-25T10:43:23.994164+00:00",
     "week": 3.3938,
     "month": 7.2538,
     "mtd": -1.9447,
@@ -1774,7 +1774,7 @@
     "today": 0.9134,
     "high52": 779.8192,
     "low52": 520.26,
-    "as_of_close": "2026-12-25T10:37:36.641490+00:00",
+    "as_of_close": "2026-12-25T10:43:23.994164+00:00",
     "week": 3.7539,
     "month": 20.8234,
     "mtd": 15.273,
@@ -1790,7 +1790,7 @@
     "today": -0.1269,
     "high52": 491.97,
     "low52": 297.38,
-    "as_of_close": "2026-12-25T10:37:36.641490+00:00",
+    "as_of_close": "2026-12-25T10:43:23.994164+00:00",
     "week": 4.7842,
     "month": 3.5198,
     "mtd": -4.764,
@@ -1806,7 +1806,7 @@
     "today": -0.3178,
     "high52": 495,
     "low52": 278,
-    "as_of_close": "2026-12-25T10:37:36.641490+00:00",
+    "as_of_close": "2026-12-25T10:43:23.994164+00:00",
     "week": 2.7246,
     "month": 32.4137,
     "mtd": 23.2347,
@@ -1822,7 +1822,7 @@
     "today": -1.3371,
     "high52": 658.52,
     "low52": 188.22,
-    "as_of_close": "2026-12-25T10:37:36.641490+00:00",
+    "as_of_close": "2026-12-25T10:43:23.994164+00:00",
     "week": -3.8566,
     "month": 18.4888,
     "mtd": 13.9885,
@@ -1838,7 +1838,7 @@
     "today": 0.8123,
     "high52": 366.5,
     "low52": 279.1,
-    "as_of_close": "2026-12-25T10:37:36.641490+00:00",
+    "as_of_close": "2026-12-25T10:43:23.994164+00:00",
     "week": 2.6886,
     "month": -1.6544,
     "mtd": -4.1327,
@@ -1854,7 +1854,7 @@
     "today": 1.2973,
     "high52": 108.95,
     "low52": 56.56,
-    "as_of_close": "2026-12-25T10:37:36.641490+00:00",
+    "as_of_close": "2026-12-25T10:43:23.994164+00:00",
     "week": 7.0602,
     "month": 10.4023,
     "mtd": 5.1478,
@@ -1870,7 +1870,7 @@
     "today": 0.1588,
     "high52": 212.9399,
     "low52": 106.37,
-    "as_of_close": "2026-12-25T10:37:36.641490+00:00",
+    "as_of_close": "2026-12-25T10:43:23.994164+00:00",
     "week": 6.6889,
     "month": 27.2449,
     "mtd": 23.4218,
@@ -1888,7 +1888,7 @@
     "today": 0.7884,
     "high52": 781.62,
     "low52": 629.28,
-    "as_of_close": "2026-12-25T10:37:36.641490+00:00",
+    "as_of_close": "2026-12-25T10:43:23.994164+00:00",
     "week": 2.1275,
     "month": 3.2831,
     "mtd": 0.2074,
@@ -1904,7 +1904,7 @@
     "today": 0.5286,
     "high52": 762.86,
     "low52": 555.6,
-    "as_of_close": "2026-12-25T10:37:36.641490+00:00",
+    "as_of_close": "2026-12-25T10:43:23.994164+00:00",
     "week": 1.4789,
     "month": 7.3999,
     "mtd": 2.9036,
@@ -1917,7 +1917,7 @@
  },
  "_metric_cache": {
   "AAPL": {
-   "fetched": "2026-12-25T10:37:36.641490+00:00",
+   "fetched": "2026-12-25T10:43:23.994164+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 0.5269,
     "26WeekPriceReturnDaily": 14.6069,
@@ -1936,7 +1936,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "MSFT": {
-   "fetched": "2026-12-25T10:37:36.641490+00:00",
+   "fetched": "2026-12-25T10:43:23.994164+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -8.0665,
     "26WeekPriceReturnDaily": 25.2818,
@@ -1955,7 +1955,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "NVDA": {
-   "fetched": "2026-12-25T10:37:36.641490+00:00",
+   "fetched": "2026-12-25T10:43:23.994164+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -37.5593,
     "26WeekPriceReturnDaily": -32.5138,
@@ -1974,7 +1974,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "AMZN": {
-   "fetched": "2026-12-25T10:37:36.641490+00:00",
+   "fetched": "2026-12-25T10:43:23.994164+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 9.6161,
     "26WeekPriceReturnDaily": 17.3762,
@@ -1993,7 +1993,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "GOOGL": {
-   "fetched": "2026-12-25T10:37:36.641490+00:00",
+   "fetched": "2026-12-25T10:43:23.994164+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -14.3297,
     "26WeekPriceReturnDaily": -17.2329,
@@ -2012,7 +2012,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "META": {
-   "fetched": "2026-12-25T10:37:36.641490+00:00",
+   "fetched": "2026-12-25T10:43:23.994164+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -1.8653,
     "26WeekPriceReturnDaily": 29.5061,
@@ -2031,7 +2031,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "TSLA": {
-   "fetched": "2026-12-25T10:37:36.641490+00:00",
+   "fetched": "2026-12-25T10:43:23.994164+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 3.6567,
     "26WeekPriceReturnDaily": -2.7231,
@@ -2050,7 +2050,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "AVGO": {
-   "fetched": "2026-12-25T10:37:36.641490+00:00",
+   "fetched": "2026-12-25T10:43:23.994164+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 12.5806,
     "26WeekPriceReturnDaily": 1.9177,
@@ -2069,7 +2069,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "AMD": {
-   "fetched": "2026-12-25T10:37:36.641490+00:00",
+   "fetched": "2026-12-25T10:43:23.994164+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -20.6619,
     "26WeekPriceReturnDaily": -11.6038,
@@ -2088,7 +2088,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "JPM": {
-   "fetched": "2026-12-25T10:37:36.641490+00:00",
+   "fetched": "2026-12-25T10:43:23.994164+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -8.4555,
     "26WeekPriceReturnDaily": -6.7847,
@@ -2107,7 +2107,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "NFLX": {
-   "fetched": "2026-12-25T10:37:36.641490+00:00",
+   "fetched": "2026-12-25T10:43:23.994164+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -9.2629,
     "26WeekPriceReturnDaily": -11.1553,
@@ -2126,7 +2126,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "PLTR": {
-   "fetched": "2026-12-25T10:37:36.641490+00:00",
+   "fetched": "2026-12-25T10:43:23.994164+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 8.3633,
     "26WeekPriceReturnDaily": 73.9163,
@@ -2145,7 +2145,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "SPY": {
-   "fetched": "2026-12-25T10:37:36.641490+00:00",
+   "fetched": "2026-12-25T10:43:23.994164+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -4.3461,
     "26WeekPriceReturnDaily": -1.3367,
@@ -2163,7 +2163,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "QQQ": {
-   "fetched": "2026-12-25T10:37:36.641490+00:00",
+   "fetched": "2026-12-25T10:43:23.994164+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -8.6278,
     "26WeekPriceReturnDaily": -8.2241,
@@ -3610,6 +3610,13 @@
     "source": "Nasdaq",
     "summary": "",
     "published": "2026-12-24T02:35:00+00:00"
+   },
+   {
+    "title": "5 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRm01aGhkT0RrMU5UY0ZNVlpTekxWRmF3c0xoVE03TEVwYlgtM19sTXpYaFgydEhBN2tKTXd1M1lLMHJDY2FUZy1WZ1ZtNi1VeW5oMTFqajRObGlyNVZjUExmdVpGcVBXTG9ydzZsMWY1TTRGRk9tRzBGWFJGVFg2b3FRbm5OQnU3XzBYSy0zZDZ3NWZWVjdVTUhCd3FidmJrTmFF?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-23T23:35:27+00:00"
    }
   ],
   "stocks": [
