@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:45:05.849220+00:00",
+ "updated": "2026-12-25T08:50:27.668898+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -156,6 +156,18 @@
    "action": "New coverage",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Deutsche Bank cuts Alexandria Real Estate PT to $44; maintains Hold",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGs3ckpzb1pzODlQbTdMcVVtRjBmdXJEb3l3ODRMQWU2MkxHT0stXzhKVW1LckZiNnpPdHpEeFJqbnpIZ2I0SjJVSlFtMHlGdUVfMVVIT1F5WVFkX19fTU5FODdsb2xzZGlrUm1lNE1Hc1FqdkNQM0ZXTmU1ZExmSk9qc1BOb3NYNGxjbVhKVG9mMmlnTV9kN0NQdVZWYkVXTVR1VFJ4azl3R1M0SzlxNGYyc24?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T16:28:38+00:00",
+   "firm": "Deutsche Bank",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$44",
    "ticker": null
   },
   {
@@ -663,18 +675,6 @@
    "ticker": "SATL"
   },
   {
-   "title": "Weiss Ratings Upgrades EverQuote (NASDAQ:EVER) to \"Buy (B)\"",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHlxR1k4VHZyZngtUEh4T1RLeU85clh1OXNzb1hES0dkV0IwLWV2SGRYYjFwWE94bmJ5YVdNeE1xT0tiLUozVUI5Y0l5NEpzcS14MUJXaUNhekdqSjU2ejA0RkUwWGQzY19aSTN6Q3dzaFlZUlZ4QkhJQzJHWXpSYV9ZMm5IUVlxS0tsWGpLX3l5UGJ3V2pvNjhMV3g0cW1ycjN5NnhvT09NTXRQSDZJVmlxRmxUUQ?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-24T11:08:00+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "EVER"
-  },
-  {
    "title": "PDD (NASDAQ:PDD) Stock Rating Upgraded by Weiss Ratings",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMFQ2N3hOUlJuMy15ZUQ0X29DU1JRV3FVSWI1clhpaExxcFhRbGI0OEZhTWNhdk5VcEFJakhPYjhtZFhGZTNmQTVKVXJ4T1ROejRQTnlnSFQ4NWxtVDFoWWVCNU5ETF9KM1NCYVdjaXFLSVZ1STVWVElQbWhLRUN2cV9OTTgwbnU4QzVxSm9SaTZPamNNcUZOOHNtQ0o5RFNkMDYwWVNpRF9JV2JEbTJDOGo4SDhRdw?oc=5",
    "source": "MarketBeat",
@@ -685,6 +685,18 @@
    "rating": null,
    "target": null,
    "ticker": "PDD"
+  },
+  {
+   "title": "Weiss Ratings Upgrades EverQuote (NASDAQ:EVER) to \"Buy (B)\"",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHlxR1k4VHZyZngtUEh4T1RLeU85clh1OXNzb1hES0dkV0IwLWV2SGRYYjFwWE94bmJ5YVdNeE1xT0tiLUozVUI5Y0l5NEpzcS14MUJXaUNhekdqSjU2ejA0RkUwWGQzY19aSTN6Q3dzaFlZUlZ4QkhJQzJHWXpSYV9ZMm5IUVlxS0tsWGpLX3l5UGJ3V2pvNjhMV3g0cW1ycjN5NnhvT09NTXRQSDZJVmlxRmxUUQ?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-24T11:08:00+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "EVER"
   },
   {
    "title": "JPMorgan Upgrades Tesla 2027 Delivery and Earnings Forecasts Amid Delivery Recovery",
@@ -1180,15 +1192,27 @@
   },
   {
    "title": "BlackLine (BL) Upgraded to Buy: Here's Why",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80Y1NIVmRXWV8tOFVJS3d0LWtPUk1RZjQ2VEhxNVYzUzA1UC1PY1FfbVVHdk9vRzB3MkZwU3RQMm9nc0V2c1hDS0RTdVhqcGFaSnN2eUFLRnRZTUJzcHU1SEQ0N3lMNjJaX3pYTEJwR0RiaGtHenc?oc=5",
-   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZGFQZ0JqRWcxaFhaRTVxVDVNVEM5VE5pMG56LTlZZzhiZm1lb3dic0UtVkNZdTJ2ZTdRQk1lSm90UFpqaENfTHBaSURyOFRVUGlJbFBlZFY2Q3hiR08tSEVhUmM4dU84MjFyUU92LUEyUi1WaVl1Wlo4bzBXbGFyUGJ5RzcxZ2l6b0R4ZVhyTEZWRUxUWTUyUkUxUUE?oc=5",
+   "source": "Yahoo Finance",
    "summary": "",
-   "published": "2026-12-23T16:00:00+00:00",
+   "published": "2026-12-23T16:00:02+00:00",
    "firm": null,
    "action": "Upgrade",
    "rating": "Buy",
    "target": null,
    "ticker": "BL"
+  },
+  {
+   "title": "EastGroup Properties (EGP) Upgraded to Buy: What Does It Mean for the Stock?",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM0ExVUstdHBRb0tWU1NtRGZZdk05VHlLTXlSTTNoZFBGMkRuSjdSUm1aYUJndjJaVEdiVkl4d2hEcm1QUTN4OFlkTThrM3JDZUpfZGRtdklUMlJRWUJEMGJXMFJpdkl5b1pnc1c2UlNUMjJrX1RPbVQzaFJNZFlXSkNacFhOTTVXanhHOGtIdw?oc=5",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "published": "2026-12-23T16:00:02+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": "Buy",
+   "target": null,
+   "ticker": "EGP"
   },
   {
    "title": "Goldman Sachs maintains YETI Holdings at Neutral, lowers price target to $36 from $41",
