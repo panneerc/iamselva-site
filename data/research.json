@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:45:31.913226+00:00",
+ "updated": "2026-12-25T05:51:06.010806+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -1011,6 +1011,18 @@
    "ticker": null
   },
   {
+   "title": "Stephens initiates coverage of Georgia Banking Company with 'overweight' rating",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZDIxMGowQk1tUVF6aEtCamhmc1hBS29EQjkyd2I3NXRiSC1fUV9SU2pUVm4zNUQwS3hnRnlVdTRMbmlpQUhzOWRFZGVMdmpKSE91RW9NVkduSGkybVpObk1jUFh1VUJqWkRWWlJPaEUwNkZUVHo1aHBkWThaT3FzYTVSM3VrSU9Zb2xLSEZPMVJtazFKdFhuM21Mclg5bUIyc0xhM29hYngxZ2dIVFRqR2JDVHJnRkVoQXF2bUpJaVJxOVNpQ1hvMkVueFBlSmM0dDhiN2lyLVRud01VWGxlNQ?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T17:47:59+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Buy",
+   "target": "$28",
+   "ticker": null
+  },
+  {
    "title": "This Hub Group Analyst Is No Longer Bullish; Here Are Top Downgrades For Wednesday",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOV1l1WHdHa3R0Ry13RmNndzh1cUhKSXRNN2pmM29ORzhRRGhGNU8yWVJlRnhxWlJ5b1ZWRkFXMlY2SmdSdDlEUHUtUWpxS2hwd2p2OVpPQnlEanRTMmZlLWo1Z29ZY0xmc01lYUVxTlJEdTd5Rm9ZRWM4OEk2X1hZQnJxWGFWTHNtME5iYlBOOXd2SUVPT3dKWmVUbUJwV251alVEZG9obXVZZGljVC04bzJTeGRYOUJtazczcDlMbjB3LWNlZjZxRUNxRnNsbm0xdnF3YzhkTDJSVzJLSjFQemRaN3NWRXhMSlE?oc=5",
    "source": "Benzinga",
@@ -1438,6 +1450,30 @@
    "published": "2026-12-23T12:36:21+00:00",
    "firm": null,
    "action": "New coverage",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Barclays initiates coverage of InnovAge Holding at Equal-Weight, sets price target at $11",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTGEwMXMwMjM2LTgxNzRKMWdvRElYVXVoWXdrWE5yUTdvc3VGdmhvaFZhc0xlMTkwU0VjX09hb0xPOXRfVlZ0dEJjTW54bUdSX3E1VF9VdTJHaGdrSVA0UkRiMVBzLURQeTlaOWt5S3M3eU1ucDVTZGNpbS14aVRURFNPUGF5cmFoOVA0Ql9nM2xnb19kOXFTVktzSGNMMGJVX1hmem9HRUNVNGxXUXYwS3BPNkgyam53UUVDdmNFdzBZNS10S3pGREU4RGh6NDNsSXFOUktfWTRoaFVzNGdmd28xOA?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T12:33:47+00:00",
+   "firm": "Barclays",
+   "action": "New coverage",
+   "rating": "Equal-weight",
+   "target": "$11",
+   "ticker": null
+  },
+  {
+   "title": "SpaceX upgraded by Erste Group",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11YkRXX3N1VGE0Um5XSm9XOWZuRklyS1h0cnZkQnc3MUFEVGY5ZGtJYmtpUFBuRHpDdmR3MDZTejl1Skp0NXBsZmVYWlVYbE5fNE44a1VrVFlValY0R3VGMVBjU2ZTaTRIenB1eXZRd1JveExiOGloNDQ4NV9Jdw?oc=5",
+   "source": "Quantisnow",
+   "summary": "",
+   "published": "2026-12-23T12:31:21+00:00",
+   "firm": null,
+   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -2182,7 +2218,7 @@
   }
  },
  "earnings": {
-  "fetched": "2026-12-25T05:45:31.913226+00:00",
+  "fetched": "2026-12-25T05:51:06.010806+00:00",
   "from": "2026-12-25",
   "to": "2027-01-08",
   "days": [
@@ -3486,6 +3522,13 @@
     "published": "2026-12-24T19:33:00+00:00"
    },
    {
+    "title": "Goodyear (NASDAQ:GT) Penny Stock Gains 7% on $90 Million Goodyear Forward Benefit and Transformation Office",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZXNzSWpBNHFiOGJLWDVxSjJ0SXMzSjZ6NGY0WmxZWk1TZF9aUi1UYXI5M3RmRS1tM3ExcDdYNV84NE5DNk9JTU44cEZqQ3BpSEppNmNiMGVVVTBBNllxOVBDTG1zWDV5NThjbVNIWjc5b244ZkxxZFNicU1TR1Q4TTRqaHNvRUxqUXhNeE1QTFdkTy1WaFEwQmJVR2tGanp3TWVaOXhpeml1MS01ZFpTWm5nVWJSeEdJVFJSZ3VTTi1tLWV4TVNzODNpTzJULTc2blE?oc=5",
+    "source": "kalkine",
+    "summary": "",
+    "published": "2026-12-24T19:33:00+00:00"
+   },
+   {
     "title": "Icahn Enterprises (NASDAQ:IEP) Penny Stock Jumps 9% as Energy Shares Gain in Shortened Christmas Eve Session",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTXh3NGlSQ3M5TGZzUUpEdmZSUTdQNlZGUEN3eWtKWTY5RVZpTTBYZlo5R2M2YUxjVHRTaG1PNHBZUXhvZjZfS042WGNUMi1kckxuTmktWGRTQ0F6TzR6Tk1kVVZYTXZoeElEVUtPSnpaTkdIbDBHckJpdHNEUTMzS2FJSEFrUThKOURnNXFlY19qRzhTSVBBcWRSd05WZ0xwaWxBMURFTXdqaHhzdm5jRjRJcmNuUFEyRmt0eXRzTkdoU2U1TURMazZvdHBDWVJrb3c?oc=5",
     "source": "kalkine",
@@ -3512,13 +3555,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-24T14:57:02+00:00"
-   },
-   {
-    "title": "5 Big Pharma Stocks Poised to Sustain Their Momentum in 2027",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSlVsMUlvRDJ0dDYtTi10WGhZZ25IcW94MkdHMlVLWTQyMUVXN05sOHFTbHgtV0VTaDVUQ1hBVndmWV9CQTc4a19aZmczN3M1ai1MMloyQUFDa2RybUFCQi1YZTBhZHJPY3NySXplanQ3RTF6Y0ZXUE1uUEdqQjdoWDNZeFcwMW50VDlLMVZrUm8?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-24T13:05:00+00:00"
    },
    {
     "title": "5 Big Pharma Stocks Poised to Sustain Their Momentum in 2027",
@@ -3610,13 +3646,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-23T23:18:38+00:00"
-   },
-   {
-    "title": "What Makes Medical Properties Trust (MPT) a Compelling Idea for Hedge Funds?",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOckI4akpsR19PNThWNW5CYXJ0QU1CWEFuQmxvcmlraExyWWtnLTFRelFSeTl4aDc3YThkUEJUbVR2dmpyMWV1c1d1aEJlWS1uaUZ0bEVpd1d3eFRWU19pckZGb0NkNVBzUFRrWVBuUnJJbko5eXZpaHMwT0FpamgzX3N4QmZKbkFIWXZlYTJWWlNFS1h6R1Q4ZnpfM2g?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-23T23:16:55+00:00"
    }
   ],
   "stocks": [
@@ -3825,6 +3854,42 @@
     "watch": false
    },
    {
+    "symbol": "GT",
+    "price": 3.12,
+    "change": 0.21,
+    "change_pct": 7.2165,
+    "prev_close": 2.91,
+    "as_of": "2026-12-24T21:00:00+00:00",
+    "consensus": {
+     "period": "2026-12-01",
+     "strong_buy": 4,
+     "buy": 5,
+     "hold": 9,
+     "sell": 1,
+     "strong_sell": 0,
+     "score": 0.63,
+     "verdict": "Buy",
+     "prev_score": 0.68,
+     "trend": "down"
+    },
+    "mentions": {
+     "count": 2,
+     "headlines": [
+      {
+       "title": "Goodyear (NASDAQ:GT) Penny Stock Rallies 7% as a New Transformation Office and $90 Million Forward Gain Draw Focus",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeFhLVEN0Qldpd014YlpTMDhWaHBFZFlxVkJCVlNsQ0FWU1VEQUhSSjIyN2RxYUswTmtLTDBpY1NwUHhYQUYtTklhcG82TWZxWEdNMGMySmQzZzRWYmpxZDFnUHpBanltZEl5bW9RWVQ2Qkl4MDdpUjlyX3piWGo1eVZYQk9IcTRTUUF1OUctVURRSUtPNGZlY2tJcmtweEV2UFRBWVp5T0VhUnZMSmtwT2hETHhZeVA5bVAyUXRlWkF1eGRSTXVxSklsVGxGN0sxMTBRUFdrNEswdw?oc=5",
+       "source": "kalkine.ca"
+      },
+      {
+       "title": "Goodyear (NASDAQ:GT) Penny Stock Gains 7% on $90 Million Goodyear Forward Benefit and Transformation Office",
+       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZXNzSWpBNHFiOGJLWDVxSjJ0SXMzSjZ6NGY0WmxZWk1TZF9aUi1UYXI5M3RmRS1tM3ExcDdYNV84NE5DNk9JTU44cEZqQ3BpSEppNmNiMGVVVTBBNllxOVBDTG1zWDV5NThjbVNIWjc5b244ZkxxZFNicU1TR1Q4TTRqaHNvRUxqUXhNeE1QTFdkTy1WaFEwQmJVR2tGanp3TWVaOXhpeml1MS01ZFpTWm5nVWJSeEdJVFJSZ3VTTi1tLWV4TVNzODNpTzJULTc2blE?oc=5",
+       "source": "kalkine"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
     "symbol": "ATER",
     "price": 2.29,
     "change": -1.07,
@@ -3942,37 +4007,6 @@
       {
        "title": "Bitdeer (NASDAQ:BTDR) Leaps 12% as Penny Stock Closes on a 620 MW Texas Site That Lifts U.S. Power to 2.5 GW",
        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZm9SZEVuajNsLWdodjFPN1JQeHlqYlBwalBLdURFdHBOV2ZKeVBMX2xHWUR5WHFKak9tR2JXc2R2X0U1eDE4bEF0VHFpVVZ2ZHg3SWhkUy0xakpiNmpickFJa0V1S2g5bVhnOFdCcW10amlidmtnSmdEc1hZSEdzSVVGYVF2UndQLTZQdk81OXdfZWl6Q3R5OWlZNXFYczIwSU11RXU5YlZ6OUNBTWZia3ZjcHhZWklQM3pKcGk3RTR1N3UxbnpJeE41a29YVDlFNGc?oc=5",
-       "source": "kalkine.ca"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "GT",
-    "price": 3.12,
-    "change": 0.21,
-    "change_pct": 7.2165,
-    "prev_close": 2.91,
-    "as_of": "2026-12-24T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 4,
-     "buy": 5,
-     "hold": 9,
-     "sell": 1,
-     "strong_sell": 0,
-     "score": 0.63,
-     "verdict": "Buy",
-     "prev_score": 0.68,
-     "trend": "down"
-    },
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "Goodyear (NASDAQ:GT) Penny Stock Rallies 7% as a New Transformation Office and $90 Million Forward Gain Draw Focus",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeFhLVEN0Qldpd014YlpTMDhWaHBFZFlxVkJCVlNsQ0FWU1VEQUhSSjIyN2RxYUswTmtLTDBpY1NwUHhYQUYtTklhcG82TWZxWEdNMGMySmQzZzRWYmpxZDFnUHpBanltZEl5bW9RWVQ2Qkl4MDdpUjlyX3piWGo1eVZYQk9IcTRTUUF1OUctVURRSUtPNGZlY2tJcmtweEV2UFRBWVp5T0VhUnZMSmtwT2hETHhZeVA5bVAyUXRlWkF1eGRSTXVxSklsVGxGN0sxMTBRUFdrNEswdw?oc=5",
        "source": "kalkine.ca"
       }
      ]
