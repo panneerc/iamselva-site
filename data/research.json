@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:38:50.691495+00:00",
+ "updated": "2026-12-25T01:44:17.458867+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -1131,6 +1131,18 @@
    "ticker": null
   },
   {
+   "title": "Rocket Launch Capacity Shortage Boosts Pricing Power, BofA Upgrades Space Stocks",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRlRJaFAxTlZuQlI4eXB5bk5NRUswelNOcTdPeHYtY2FBZExrbnA4ZWlnSDdtcmMxWnlDQmdjc0tmT3JnaWJtalVQU2NhNE5DNXdYNVN5VlZBNDdTVW9nUGY0UWQ2LU5uTGhqSUg3eTRuWW9zX2ZhV01RMzhfMGc4SUQ5ZzE3Njg5Z3pGRjM2cFBwMnl4bmJDc3VWNlZHTmtsVEtkYmR2bjJpeWtfbU9IMm5ibw?oc=5",
+   "source": "KuCoin",
+   "summary": "",
+   "published": "2026-12-23T15:10:30+00:00",
+   "firm": "Bank of America",
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Huatai downgrades GE Vernova to Sell on AI power order peak risk",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3BwLXFIN1RWS2Ftd2otMW15RDlpN1R0V0pBZVUwdWo5UXU2bTdrQXV3c2hmVVhqVEs1QXVSa013NGk0WXRMX2ZlM2s0Qjl5VUJ2Y0RrUFlRYkVhcDRpRmRtaFFJVkdVRmJueFV0b2VTb2NMZXJrQ05RNU5mWnNvNF9vYWpralRQMjJRMmRNNUtYTjA4ZnJnSVVkRXIxeTlyZVNxZ0ZpcGxvdzNCMEZSdlJuNEc3Zw?oc=5",
    "source": "scanx.trade",
@@ -1261,18 +1273,6 @@
    "rating": "Hold",
    "target": "$32",
    "ticker": null
-  },
-  {
-   "title": "Erste Group Bank Upgrades Broadcom (NASDAQ:AVGO) to \"Buy\"",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLWFEa3Jhel9TeVUtZWZic0FBNjAtM0FnOXUwdm5VTTFnSVl5QVAyVUl0QUhwbFowWGlPSUk5V29fdFJ1SHlkMUM5aVhmaWJUUXBBUlR4cUgzcFhvUUk2TXUzaEl3V2VJcTdrSXFJRVhvaXhPZW9ZTklGYV9acUpzY3FMMXZKcGgzMlVlOFVwOUQtSjJxVmY3WE95a01Va01GZFFwV3Z1N29JN2t4TEUtc3h4OU4wQQ?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-23T13:21:45+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "AVGO"
   },
   {
    "title": "William Blair Initiates Coverage on Whitehawk Therapeutics (NASDAQ:WHWK)",
@@ -2170,7 +2170,7 @@
   }
  },
  "earnings": {
-  "fetched": "2026-12-25T01:38:50.691495+00:00",
+  "fetched": "2026-12-25T01:44:17.458867+00:00",
   "from": "2026-12-25",
   "to": "2027-01-08",
   "days": [
@@ -3453,6 +3453,13 @@
     "published": "2026-12-24T19:33:00+00:00"
    },
    {
+    "title": "UBS Names 5 Top Pharma and Biotech Stocks for 2027",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbEdub2tGWGlDb01JbGZFZXNSYVZ1WFJHX2ZKSGZOREE2ZVhGYk9Majl4QWlRZXJQd005OVZFLUFnWXB5eHJYS0VYNXlab3p6RjgtWjloekp4Q1VuQUlXVjFldHUtTDlTR0ozWGFpZVNwdGZqOGZHMEpXeUdyTHg5NEZLSlNaN3h6M0pZ?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-24T17:38:18+00:00"
+   },
+   {
     "title": "Prediction: Defense Stocks Like Lockheed Martin, RTX, and Boeing Are Set to Soar in 2027",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQVRtSm5DZlAyeVNsdU9acGtFbnladDdHSVpRZG1RRVhHSXFwVEkybmkzbEVOcDZrenZ5MFFES3E1Z2FaR1hWYVBoTzRqdk9aSV9PSjZZWGdSczZHanhfVTVZYjVBRXpRMHdjSWJlQUhHbEdZb21RZWJIbUJMM210dTRyUXR6TlBOWDl1bExuYWFCaDFsV2dYTVY5MkV5bW0xUlBicWxuZzJEZw?oc=5",
     "source": "Yahoo Finance",
@@ -3591,40 +3598,9 @@
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-23T20:35:00+00:00"
-   },
-   {
-    "title": "Twenty One Capital (NYSE:XXI) Penny Stock Trading Down 4% Today as Its Tether-Backed Bitcoin Treasury Faces a Discount Debate",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcW9heUJ2d2JISHVEU1d6MGlISWRIQ3Zaa2xLN19nOXNQMGdGcnFaOExJcnFBclBFZzAwY0pZLVROMnBQV0U1WFpHYkNYbnVWTjZFS19BUzJTdmFSaVNHUzEzZTRkclFvRms3XzYwVWU4RU1kSWFTa1BpdkZFQ3Vua1FXZTVKc1hpNWdTNlNQbEhXclJCNFpudlA4YzVseGN3c0dYaDZfaGY0V3lLd2dENkZHUXhOdWFfdy00cDdqTnk2OFRRY3RGTVZpMG5WRmFuWnd1SlQxN2l1RndMVVZ3aWlHbnM3MC1VNDc4Tw?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-23T20:35:00+00:00"
    }
   ],
   "stocks": [
-   {
-    "symbol": "SWRD",
-    "price": 2.84,
-    "change": 0.36,
-    "change_pct": 14.5161,
-    "prev_close": 2.48,
-    "as_of": "2026-12-24T18:01:38+00:00",
-    "mentions": {
-     "count": 2,
-     "headlines": [
-      {
-       "title": "Stewards (NASDAQ:SWRD) Penny Stock Surges 15% Weeks After Dropping the PIXL at Plantation Purchase",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVEpCbVB1N0o2R3RGZUlEak5sWkdPcktBbEhlREl5enZIUnIwelVYSldVXzRGNm43RXZWbVRBTzVHdDRXQVVrbHVQTE5YbGFGOVczQk1FVmV0YjZWWmlTZmZGY0Y2NU9nU3FlSHNZRzJ1WXA0WVE1LXplcng2U3NTMFhfa0FMT3RoelItNzlhSjZlb3pzdl93d3N0elJzNGpMM2FoS0o0dFUtbXFoaFZhWEVuenBLTXQySFRrZVNkWnJZUlZkaVZR?oc=5",
-       "source": "kalkine.ca"
-      },
-      {
-       "title": "Stewards (NASDAQ:SWRD) Penny Stock Jumps 15% After Passing on PIXL at Plantation Acquisition",
-       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmRRbXQ4blBMMkFvbEpDQlpta1RFM1dzQ2N3d2NhLXhjU2tocFNLb2EyZm5WWXFzY05LNGxSMlU5NE9yUXpqenhVQjVEWmxHMTRSWTlUMHdyTzY2VUpRSVJ0RkNxLXg1ZDVCU1RlSm1ZOFJkSF9kS2lMR01RVGVUR25ORDBnXzFWLVgyZFRHeHNoSXgzZHVWZzBfMUdqM19WdUZTWFVPV0hwbDBpUXZ4V2NJajJZemdRUjJEV2J2OEw?oc=5",
-       "source": "kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
    {
     "symbol": "EOSE",
     "price": 1.72,
@@ -3722,6 +3698,25 @@
       {
        "title": "Aterian (NASDAQ:ATER) Sheds 32% as This Penny Stock's $18.0 Million Brand Sale and Reverse Split Plan Stay on the Books",
        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdG5PNTRjS09Xa1FDWkNrc1VXQ2NnQjd5N2tjVF85aGE1dDhiVDhEdnpCX3dVVUZoU201WWtZYjNCVklzYjd0UTRRQjNVcEJJMGt2SmtVT01VbDdQTERlUzRCMFpnZVRMbUpGMjNBZDhkeFRsSFdOUmlaSHZZRkxmeGt0bFdfYnJmVGY2eklPTkpqYnFkTUVqdm8wM05tOEN6XzdiaUNybUc3aUcyY3lKT2pEdkZneTh2WmpMT3hRMFlLZWdxQVJMczJ4Q0FIOHJ2U2hMN0p3Sy1vdFE?oc=5",
+       "source": "kalkine.ca"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
+    "symbol": "SWRD",
+    "price": 2.84,
+    "change": 0.36,
+    "change_pct": 14.5161,
+    "prev_close": 2.48,
+    "as_of": "2026-12-24T18:01:38+00:00",
+    "mentions": {
+     "count": 1,
+     "headlines": [
+      {
+       "title": "Stewards (NASDAQ:SWRD) Penny Stock Surges 15% Weeks After Dropping the PIXL at Plantation Purchase",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVEpCbVB1N0o2R3RGZUlEak5sWkdPcktBbEhlREl5enZIUnIwelVYSldVXzRGNm43RXZWbVRBTzVHdDRXQVVrbHVQTE5YbGFGOVczQk1FVmV0YjZWWmlTZmZGY0Y2NU9nU3FlSHNZRzJ1WXA0WVE1LXplcng2U3NTMFhfa0FMT3RoelItNzlhSjZlb3pzdl93d3N0elJzNGpMM2FoS0o0dFUtbXFoaFZhWEVuenBLTXQySFRrZVNkWnJZUlZkaVZR?oc=5",
        "source": "kalkine.ca"
       }
      ]
