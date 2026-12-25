@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:48:13.992303+00:00",
+ "updated": "2026-12-25T11:53:34.455476+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -159,14 +159,14 @@
    "ticker": null
   },
   {
-   "title": "Key facts: Target lifts outlook; Goldman downgrades, Stifel lifts, Jefferies keeps Top Pick",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOFhKd0otLXRldlpjTU5VNEp2MzRPUnJpZkIxb2pSLWtSZ1FkblZyZ3QtX0d1SkozT1ZxbHNqMVRSZ1ZhRk5NdzlxVDYydkJ3RzZUWXRncFRrcXdlLUU5V05rSDNqcUhWcUV6RFdyZEw5TlhzXzQ2Z2hPaFpxOXEzbGw5SEIybUdFTUIzakhMYnFlUzJEa3VLVF9DZGNvcnM5UFFYUjZoM3lObjVpOFlPeUQ5Q1Nmci0wTGVGajdVUk5DUS1FY3RCanlhTGZaTW93UmtGY25ld1JMYV9qcWx0dExNdw?oc=5",
+   "title": "Key facts: IRT merger expected near Jan. 4, 2027; Raymond James initiates at Outperform",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMGlIQVNPclpxRVFDRUZLcW41S0xFdXB3Qm14cmxGSWFZVy13YnVGSzluc0Q3MjZ3bEJXNzVNdEtQNXN2NzFKZWw5WHVwWlJJNVhPV01hd1g4dG90OWVqeE1BdzRSeWoxQVc3RVRMOUZfc2hTcHJyS3NjV01kR19heDQxMS1HMnBuTmEyNGFxd25DMEtEdFB6a0NrVWZFRWgxd1JESFpqTWJ5RXBMMVlQdmVaWHJ3anJtUE10VTE1ZXVaTVVtaGptNndXZGp5UzNyOExLYXZHMy05aWhQZ2c?oc=5",
    "source": "TradingView",
    "summary": "",
    "published": "2026-12-25T08:00:00+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Downgrade",
-   "rating": null,
+   "firm": "Raymond James",
+   "action": "New coverage",
+   "rating": "Outperform",
    "target": null,
    "ticker": null
   },
@@ -219,6 +219,18 @@
    "ticker": null
   },
   {
+   "title": "HSBC raises Gilead Sciences price target to $200, maintains Buy",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUUZkTjFSZ3REQkpBSW43NlJyUXpoeF8zRFR1b3V1VTE3eDFuRjl6LXdvejAzbEc0NGVnbkJLRjVYT2lyVkRpWjJPQklfRjROQWhVdVNKUXpYcWp5Nks0NnRRT0ZJVEN0Y1BqQXVQVVdpSWxQQTEzZzJHeXJ2dzdOYVpLdnVVdU1pMnVhUzZYZHEwMWFWcVhsWUFXLWNsWnkzdXVVdGgwdGRTSW5tMmtKZ0Y3RDMtZGxJTTRySGgySQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-25T00:37:51+00:00",
+   "firm": "HSBC",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$200",
+   "ticker": null
+  },
+  {
    "title": "UBS raises Conagra Brands price target to $15, maintains neutral",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN1d3Y1l4WWhVNHpvamdNcFVDNUNMVklfRy1LQTlPc2dnNWlYZW1LRTBFOGN1VmFyNndZblhjM25kbkNLM1lCNnBhbTZsb3EtcHdvcE5GWEJkbUhvXzVhdldnNUdBcmF5eFl0eU9pOWJFMVhVaGJ3SmdWWjZvSDk4MmQwYXFaUUJBdXVORjVHcVhnaDhKN0VkRmx3Z0xpZFdva25xTFdXeVVFbEx0RWppWmw3VU5iV0U?oc=5",
    "source": "scanx.trade",
@@ -240,6 +252,18 @@
    "action": "Target raised",
    "rating": null,
    "target": "$48",
+   "ticker": null
+  },
+  {
+   "title": "Truist Securities reiterates Buy on Palantir, raises price target to $250",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbHZiY2trSXdLcVdvMjg5dnh2bERLeFBrNEtDbUc3WnpZNF9vbElOdnBKcTNLTG5ZdnVUd0ZhWWlZRmxCX3g0MFdCcERxb1I0elVINmJDeDVWSEJfYklhcC15ZjBYQUJWMjEyQy1oRERFcHFBQ3hFdlVtenVHX2pMZk54a3lDbGFxZWNXOGI4cERYVEhrTnUyNGxVQ3BvUFVCejlhN1FZUXRhVTJQZzhYbjNNTXdJalUwelNicE0xMA?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T22:27:55+00:00",
+   "firm": "Truist",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$250",
    "ticker": null
   },
   {
@@ -721,18 +745,6 @@
    "rating": null,
    "target": null,
    "ticker": "THRM"
-  },
-  {
-   "title": "Nebius shares slide on downgrade and Microsoft delay risks",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQakJTVE5uYmR1NklTdnk2TVhMam10b01PSFUxVGthWjdQNllOV2ZtTXNhdnphNGtMb0pEenpGTHk3a2FTcHlFQ2RWOGR2ZlNNc25sczhlT1doV1VJb1NfcWppNWdicFNOcG4zYlhVVnZFR3V1TWFHS2p5OWhta3ZFdEpJTDNFYjRlUGlkT1g4Nm0xQzVZbXlSc3lNelFlQlNVU1VtZFREcHhQNGNTaXg4ZDhQZ3gwamM?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-24T12:58:06+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
   },
   {
    "title": "B. Riley Lowers Price Target on Pagaya Technologies to $36 From $38, Keeps Buy Rating",
