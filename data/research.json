@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:20:20.621599+00:00",
+ "updated": "2026-12-25T17:26:06.700911+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -25,18 +25,6 @@
    "rating": null,
    "target": null,
    "ticker": "VIRT"
-  },
-  {
-   "title": "Zacks Research Upgrades Zillow Group (NASDAQ:Z) to \"Hold\"",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX0xjd212ZkprdV90NWQ3bGl2Xzgwd2lrVTBmYU1mNEg1VDd4VmhDNVE1cEFacUh6LS1ZUWdybGJXT3JrUDZUd1VCeWp5SkJXU2RBM0NjaVBWWk03bVVDUldOTjlBMHdDVkYyWFJrTTltMHE3dWZhajB5eF94ckZOZ2puZmEyNjVwYThzRHVTcjlVNWpOY3hmLWJGcmZUbkxBSXNNc3pTQ3dnNnNCWnBad2c1N2d1dw?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-25T11:37:50+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "Z"
   },
   {
    "title": "Keros Therapeutics (NASDAQ:KROS) Downgraded by Weiss Ratings to \"Sell (D-)\"",
@@ -267,6 +255,18 @@
    "ticker": null
   },
   {
+   "title": "UBS raises Tesla price target to $430, maintains Neutral rating",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMEFQVmJMNld4bm5MSnRtQUY2cG5BQUN6ODF5Q0EzSmllVm5JSHhwZUlBM1NWOHF5dzMzVE9MSGprRHg3ZGpwNDFoZmRkVml2c28xQnV3cjNLS1BOV1VCNTFqbWxRN2VBZkgtVmVpSHo5UGMwZFlGdW5pdnJxb2hWelgxamF5OTlVUTV0WC1TRUhlRF81T1F1YWVFUE53UWVEMUxmQ3hYSHNHNFMwazRoSkpNYTF6NkhRcjFCcHBQMA?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-25T04:40:38+00:00",
+   "firm": "UBS",
+   "action": "Target raised",
+   "rating": "Neutral",
+   "target": "$430",
+   "ticker": null
+  },
+  {
    "title": "Samsara (IOT) Could Be 17% Below Fair Value As Analyst Upgrades Lift Interest",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdFhSX2toNU9sZU1Rb2wxQ1FseG1nbmpXdjRNNGI4TmJ5TXUybTZCYjl6STJRWjV2aFpkT2JyczRBdnl5V2otSU9hQ2RmSEJsNWJsRUZXY01iTGxvQXBZOTdNODVvbkdvS0RzVWl6dWl3a3NvbE1lOU5GQzE0UEtzUkk4UTBfZ19pLWRlSHhFQk13bE5pbzF0UGM0NUY1VWM2d0FGR3cxYkZHX3RYNk04MkxQNnBINUhLUVEtTTNlbkrSAcYBQVVfeXFMTVJBMnVVVWJKZ3lmdHFwNEhVNWpNMi1aOUhrVktFM2F5bWc5N0tUQ1BKQkUxNkVpTzBDSkFvMEg0OEJnbTBTcE45UVZ5ak9PdTV3ZWV2eWg0M0lSSzJaaEpac0V6XzIxZW1saDA3ZHVWcjZGTllyYk9IWUhtanJ5NV8xTllZUEd5bTJqT2dvclMtZ2dOWGoyT0dDVExNTzA2d3cxOW04U3F2MlRQMFRJNkhiWjhGQ0kwRS1za0Y0cXFkOXo2TWlB?oc=5",
    "source": "Simply Wall St",
@@ -288,6 +288,18 @@
    "action": "Target cut",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "HSBC raises Gilead Sciences price target to $200, maintains Buy",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUUZkTjFSZ3REQkpBSW43NlJyUXpoeF8zRFR1b3V1VTE3eDFuRjl6LXdvejAzbEc0NGVnbkJLRjVYT2lyVkRpWjJPQklfRjROQWhVdVNKUXpYcWp5Nks0NnRRT0ZJVEN0Y1BqQXVQVVdpSWxQQTEzZzJHeXJ2dzdOYVpLdnVVdU1pMnVhUzZYZHEwMWFWcVhsWUFXLWNsWnkzdXVVdGgwdGRTSW5tMmtKZ0Y3RDMtZGxJTTRySGgySQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-25T00:37:51+00:00",
+   "firm": "HSBC",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$200",
    "ticker": null
   },
   {
@@ -363,6 +375,18 @@
    "ticker": null
   },
   {
+   "title": "Truist Securities reiterates Buy on Palantir, raises price target to $250",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbHZiY2trSXdLcVdvMjg5dnh2bERLeFBrNEtDbUc3WnpZNF9vbElOdnBKcTNLTG5ZdnVUd0ZhWWlZRmxCX3g0MFdCcERxb1I0elVINmJDeDVWSEJfYklhcC15ZjBYQUJWMjEyQy1oRERFcHFBQ3hFdlVtenVHX2pMZk54a3lDbGFxZWNXOGI4cERYVEhrTnUyNGxVQ3BvUFVCejlhN1FZUXRhVTJQZzhYbjNNTXdJalUwelNicE0xMA?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T22:27:55+00:00",
+   "firm": "Truist",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$250",
+   "ticker": null
+  },
+  {
    "title": "Citi raises Celsius price target to $48, sees brand recovery and Alani Nu growth",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdEFxNm1Ebnc2WUlkZjlyTkNwMnFWSmluYXNzSlJ3Y2VjWFpBLXR3SGVMeHdWWHFXMWUxbHJuVF96RU8wdk9WSWtsWE5iWlVlRWpXb1BNbGRQR2N3Tmoyb1Y1bmlJbUhHTVZBTGwtZ09LeGl3VVJaN1FqUHZxRDUwT1h5aUJHSG41cUlsbkhKM1gwZV9adHJHN0JzeFBEaEVkX2h2eTJ4MnA1UWk0OHZ6UDBtUVNZVWluZWRfRGRIQ2EtRU5kR216V0FMelNaSk1s?oc=5",
    "source": "Investing",
@@ -399,18 +423,6 @@
    "ticker": null
   },
   {
-   "title": "Stephens & Co. cuts Regions Financial price target to $30, keeps equal-weight",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWG43ZVloSEFUa2tDWVFOTldNSGF0RGQ5VVFNdVc3dVFHU1E0YjVJVllob09JV1hQYXBVVzBGMHZkcXZlNkEzQmdldDAzbmUzaXFHRk5aQWtLem9BdnpzUXhCcGFHTFV1aXRHb1JmRUFycHVXRU5YbHI3S3lla2tyQ2lVT0ZCXzZGU2daejNMUkJ4T0dza3pzY3BLcFU5Sy04UktWZ0lwZDNHZ2owYndmVGFlTGtRMGtaQ3h0Y0JKWWlFOHpk?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-24T20:38:09+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": "$30",
-   "ticker": null
-  },
-  {
    "title": "Stifel initiates Palantir Technologies coverage with Buy rating",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMnlSblk4SGwwMUlWX0xFckpla0VkUUVSZ0lPZGVLamxvcXk1R3hjMjBReE9iVUJfcXFvZk93UE8xYjVmNXRpc1ZBZkc0ekdueDVPam1wWFBHS0JkeDBQck5hSTJFWUhUdE9kcWpKSHVuZ3dCNzhJMU5LVVFNM05UbERPeEZIcGFIZVZ1OXROYzQ1QVlvZVpVYTQtNVo3a2FucUh4bXZ0U0RqSEQyME5ZQ1JvYzFndw?oc=5",
    "source": "scanx.trade",
@@ -419,6 +431,18 @@
    "firm": "Stifel",
    "action": "New coverage",
    "rating": "Buy",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Solana's Alpenglow Upgrade Cuts Transaction Finality to 150ms",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY2ZmLU1pMkRQdjJwU3pfS0h4M0Uydk9VX3ZXUDViSjY1bjlPN1ZWWmpEeC00VDBYRXZYWU42VHJMRXMxcnBjQlpjWWU0VnFUSkVUUWp3MDZqUktrSXVPdGRsU0wycGxSd0FtZGFQZWYtNnZXZmNIT0g3LS1nQ3ZZN0dXWGEzRlNzdVRuVHRpRFphZFVnaXo0ai0xVQ?oc=5",
+   "source": "KuCoin",
+   "summary": "",
+   "published": "2026-12-24T18:27:01+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
    "target": null,
    "ticker": null
   },
@@ -627,6 +651,18 @@
    "ticker": null
   },
   {
+   "title": "YETI (NYSE:YETI) Upgraded to Hold at Zacks Research",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUUI0QzlHanRqWk5SbGx6bUdneEJYeGluN3REZ3gwYkJMS3lCNHk1SlpXSUJTdVBWbTdPTVBLaHlicGktMUszYUNhcWZlUk0yY084ZERxcjFoTF9UdmlXazd1SkFfMThiYnBIU3hFdU1tNE51aDMwSmNQSS1KSzZIUW1JaVYybGFvUmd0WnZrVzVXdWdBRy1yc1BJcXR5QTEwM1hRcDFHOXRsRkhaSmFCRg?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-24T13:06:24+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": "Hold",
+   "target": null,
+   "ticker": "YETI"
+  },
+  {
    "title": "Betterware de Mexico SAPI de C (NYSE:BWMX) Stock Rating Upgraded by Zacks Research",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSXNHejhSMVZudGJvZ3dTOWJIbkVyTHo3UEtnMUJPTWFya0VGZGJTRW83Qm9wUUcyRmlpeVZRMVpia1d4UGE1YmYzY244Y1NRT3YtSW9NSlNTNjRod0ZZSzVUMjl2SjNDN0o1c19kc2tEYUxTdGZPUGJKT1l0bjFnMWV6MlhMelZKTVRXRnFmekFxVm9lWFl4ZDFXeEJaSXVmdHlUVFhnaDJVd2M5MThFOEpOTWlXc2xycUxkWldteU04c3QtQkhJbEI3VWNNNmJyZHQwdXIyc21PQQ?oc=5",
    "source": "MarketBeat",
@@ -664,8 +700,8 @@
   },
   {
    "title": "3 Stocks With Broker Rating Upgrades to Add to Your Portfolio for 2027",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWVB1cW56ZWFya1JWd0hpS3dNUDdheHlaS3pKdGtCTEhLa2Fqa1d6TUtmT2RUckhYTUZ5V0V4UGp0dGduT1drVVdIQTFMRGdHamJGSzhqUGRJQkxwZ2k1dlhFZmQxdEF6cDNmVDlFNU54bG42TTRhTUtXRlpvNThvd0QybmhPV0tYYXVTX2xrWDJpYlNlb0hjaXFyLVE?oc=5",
-   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQblptV2VXdDExWDluc05UTTZXRFAyNE9LWDc3dVpJbUprOVE5RUZGYUZzOFlhU0ZacmJQVjQ1UmhqbHc0VWJLb0ZrQUVmZ09mald5aWhZMVVCeFUtQUV3TXN0V1I3b2pJTVltOS1VYkEtNEpLYndwQTRMQTdjM3RTZDRCeU1qZndwN3ZCVVNBaUQ?oc=5",
+   "source": "Nasdaq",
    "summary": "",
    "published": "2026-12-24T12:37:00+00:00",
    "firm": null,
@@ -853,18 +889,6 @@
    "rating": "Hold",
    "target": null,
    "ticker": "GLNG"
-  },
-  {
-   "title": "BofA Securities Initiates Cloudflare(NET.US) With Buy Rating, Announces Target Price $450",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZkw1bmdWZEpoWUNWWWxZZm9xRC02M0xKT3U1QTg0eE01cW1WVUs1aHlJbGV0dWFkRVZnNXh1TzRhNEJTbXVIRWdobHdWS01raG9vVFVsZmlFNTdiS0UwdjhNOUNLQUxiT2t3Y0VMVWRJb2R6TTZxdkZHeEYzejRaTktBODFzOWFidS1sR2JHUDJ0Ul9VUGQteGI0OGRYM19CT2ZtQm1hZzBnSVRUdXM3LVRfYmpZX185T0Yw?oc=5",
-   "source": "Moomoo",
-   "summary": "",
-   "published": "2026-12-24T10:37:50+00:00",
-   "firm": "Bank of America",
-   "action": "New coverage",
-   "rating": "Buy",
-   "target": "$450",
-   "ticker": null
   },
   {
    "title": "JPMorgan Upgrades Tesla 2027 Delivery and Earnings Forecasts Amid Delivery Recovery",
@@ -1179,6 +1203,18 @@
    "ticker": null
   },
   {
+   "title": "D.A. Davidson Keeps Their Buy Rating on Amplitude (AMPL)",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdVNzLUVydXVFb0ZlY3kxcm1LSGc4THFYWXZ4ZDc5MTdYV243OGJ5S0hNcEVlRGRmcG85N3hmSlM5b2JCN1ZiRlVTOGpTUzZOLVl1V2JxUWRzTUpRTUVqanlvd3VyQWhzRTh0a1ROaFBSSDV6TnZaZVFyTmF4Y2k2SUd1eFhVelFtMGZhSXcwNU1hQ0JrMXBsVk9SQ0w0TWJ4T0hrYTBSZnBLVVhyaGxtNXlCbUdIdlNKMWVRZFFhOXZtU0d6YUxhT0NFX2tQSjlrVEVj?oc=5",
+   "source": "The Globe and Mail",
+   "summary": "",
+   "published": "2026-12-24T01:15:03+00:00",
+   "firm": null,
+   "action": "Reiterated",
+   "rating": "Buy",
+   "target": null,
+   "ticker": "AMPL"
+  },
+  {
    "title": "Goldman Sachs lowers Par Pacific price target to $71, maintains neutral",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQTR2SGJXSi14UTI4ZjhWbGJJU2cxay1HOVYwTTF2VjZUOTkxME8yQjRnYnVNZlBya1lNY2pPTHpWRnhZN2VPemZ1Z2o1Um5ka1dDSUM3UW5sZjhDLWl6cW5XRjJyYmhCR29Va29YOHVkNkdCdmJsZjNhUTZ5RnZkQ3ZCNmNlenNMSUVCRF95clVJV00waGJ0WkxoX0RBT1V5ZUJ0SFhxNlluZEJTcTQ2V3NwN2RuNEg1UnVmUnFXenM?oc=5",
    "source": "scanx.trade",
@@ -1440,18 +1476,6 @@
    "action": "Upgrade",
    "rating": null,
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Stifel Lifts SpaceX Price Target to $225, Says Starship Double Catch Retires a Major Business Risk",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ubDdDNWFJXzl6UUlzWGtHaGI5RFFYLWNmU1lFT05WNUwtdEROUEhTanJiQjJicXpFd3hXYy1ycDI1M3dWcDQzRzJ3Y2hNNmRSU281ajg0b2JQS1A3aVJuMXNaUnVYY2FfNDlyaFhZWVVxbVBkNXc?oc=5",
-   "source": "BigGo Finance",
-   "summary": "",
-   "published": "2026-12-23T17:05:00+00:00",
-   "firm": "Stifel",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$225",
    "ticker": null
   }
  ],
@@ -3596,16 +3620,9 @@
     "published": "2026-12-23T23:16:55+00:00"
    },
    {
-    "title": "Smart Money Managers Are Finding NuScale Power (SMR) an Attractive Pick",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb0RIc1BwbjBaM1dTeTN3bjB4MWM2TjEtRl9PR1VldnVrRlVpNmtqUjJsWi0xT2xsa21JVVpSY0ZiOUtZZTBET0t3Unl0UENUMFdoM3psWGEzYUhEeW9QTEw3UEJaNHo2ekQwNUROQ2c4Ukx2RzctalRzVnJVMHBuOHRqSWNSNFZaWXg4clE2bHdZY3JoRHNiYVZINFpZMk91T2JZ?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-23T23:15:23+00:00"
-   },
-   {
-    "title": "The 3 Best Comeback Stocks to Buy for 2027",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0xOMTh2XzEwZU1rZDFNNGlOa25STVFkWjRqS3VzeDVySkdOT2lKQXVON19yRmo0NUFOX2pMcVlkM1cwZktJU0NfUjlXLV9ZdVlmNWdNVHhzYWwyQjVaQ2x6dlV0aEFDWXRFemtFTDhNQmtoWWNqNElwbTJNVHFsemJmRFVDS1M4Qi0tVW9qNVhhdzIwekE?oc=5",
-    "source": "Yahoo Finance",
+    "title": "Amplia Therapeutics (ASX:ATX): Where Are Its Narmafotinib Cancer Trials Heading?",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXl2Y3I3a3VtX0hFRU5iNGVxeFlFUFlFbjgtMWR4eTh4SXJ1S2RDYUlHR25qZTRTTXNHWW5KMnhORnV0NTdPWFQ5WnMtMVhub0hBc0dIZ1RXZXZvTUF4TEItOFg5ckE0ZUFQU3RVTzVPYkxhNEdfOHZaVTE3aG1FSWVwdllITkZiNjR3QWRfR2tjVlhXU1BjOGw2eUZNQjJLdEdOVWNERzA5R01lZzdkMm1TblVteFk?oc=5",
+    "source": "Kalkine",
     "summary": "",
     "published": "2026-12-23T22:32:01+00:00"
    },
@@ -3614,21 +3631,14 @@
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16TER3QkhNbGwxUGZMYW9qNHZzM2I0WnlOLVJXOUpvMUstZEt3VHdQVDRqUXg4Q3FGTFNleFluRFp1NERZODVwUHpWN0VTejB0d1QtWjhWcGNadw?oc=5",
     "source": "Benzinga",
     "summary": "",
-    "published": "2026-12-23T21:00:00+00:00"
+    "published": "2026-12-24T05:52:00+00:00"
    },
    {
-    "title": "Best Penny Stocks for Today (Charts Updated Daily)",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNLW1sdldSNFMycDkzTFYwQUpNWElvT1FlYnBpTkFFY2V6d2pfRkM2ZnF3U1FIdXNieDFCSjhSVXJyOG9EYkd3RXVjM1BRb0p2YWVtcmpkQWFjTk9x?oc=5",
-    "source": "Benzinga",
+    "title": "EVE Health Group (ASX:EVE): Can Reformulated Medicines Build New Revenue?",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWVJidkd2WHVBZDlXcEtSdnBrX1hQS1lBbUVPN1FLbmlSbFhoMnBMaHFlU0VuN1dqeXVHcGQ1ZzhiLWZwc0otUW1xa1VJcXVGX0lTTXV4Uk0zVUJadmwxUHU1WTVPZkFaY3JOaEN3bGp3WWJoVEJfZGczZGFpanBnQnBFVGdRSlhEbUFHc0tha0gyNFhmbVY3c1VZeXFpS0M4UmVYblk3M2ZpMU14NVE?oc=5",
+    "source": "Kalkine",
     "summary": "",
-    "published": "2026-12-23T21:00:00+00:00"
-   },
-   {
-    "title": "Why Is Aurora Innovation (NASDAQ:AUR) Penny Stock Trading Down 4% Today? A Truck Ramp Delay Meets a Heavy Cash Burn",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaHNwcTBuemlwbGJlTHNFcXB6YWZSVXBJRVgxYWVweTUtdmI3VWY0eFAwSW9QT0UzU1hFaTRuSDU3NlJqOXZMcExZT0dUN1pMeUl2NFlXZFFsTlhpdGFnbndyTjZYT3ZraG0wWkJ0UG0xMVlURzQwRGt0REh0WUlUaEk1ZlRGZHYyMm1kTXdYNEpDbTZZLWQ0WmdrZXNnMm5MZ1U3QWMtbTU4YVdZWFFDcDVQTk5Nd05oRnZpc2ZPWWllWDlMcWNBS1pJT1dzb0JQSm03cGJrUkFkOXlFQTM4?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-23T20:35:00+00:00"
+    "published": "2026-12-24T05:52:00+00:00"
    }
   ],
   "stocks": [
@@ -4058,37 +4068,6 @@
        "title": "Kosmos Energy (NYSE:KOS) Slides 4% in Penny Stock Session as Net Debt Sits Near $2.47 Billion",
        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWUpHQzFiMTE1amk3NGdUT21jTHFCMXQxbGpKTG5kaWhPcVFuaV8tSjJodV9ZT3lwSmw4a2pIdldjWkkwWFZhNUhGYUlLVzhHZElpcWJHMm5IZEo5TG1xS1R5ajl0M0lkX3BIMjZULUFQVHFsOU5XdDVLOHlxTzVDU3RjNUFaM3hlazJYUl9xT3dZSkN4azduN09zaEtGSjFYMUJreFpnbkZ2NnVRMFoza0JTOEtqT0h2Q2c?oc=5",
        "source": "kalkine.ca"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "AUR",
-    "price": 3.52,
-    "change": 0.06,
-    "change_pct": 1.7341,
-    "prev_close": 3.46,
-    "as_of": "2026-12-24T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 2,
-     "buy": 8,
-     "hold": 6,
-     "sell": 0,
-     "strong_sell": 0,
-     "score": 0.75,
-     "verdict": "Buy",
-     "prev_score": 0.75,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "Why Is Aurora Innovation (NASDAQ:AUR) Penny Stock Trading Down 4% Today? A Truck Ramp Delay Meets a Heavy Cash Burn",
-       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaHNwcTBuemlwbGJlTHNFcXB6YWZSVXBJRVgxYWVweTUtdmI3VWY0eFAwSW9QT0UzU1hFaTRuSDU3NlJqOXZMcExZT0dUN1pMeUl2NFlXZFFsTlhpdGFnbndyTjZYT3ZraG0wWkJ0UG0xMVlURzQwRGt0REh0WUlUaEk1ZlRGZHYyMm1kTXdYNEpDbTZZLWQ0WmdrZXNnMm5MZ1U3QWMtbTU4YVdZWFFDcDVQTk5Nd05oRnZpc2ZPWWllWDlMcWNBS1pJT1dzb0JQSm03cGJrUkFkOXlFQTM4?oc=5",
-       "source": "kalkine"
       }
      ]
     },
