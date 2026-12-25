@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:56:18.597620+00:00",
+ "updated": "2026-12-25T06:01:54.183751+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -36,6 +36,18 @@
    "action": "Target raised",
    "rating": null,
    "target": "$48",
+   "ticker": null
+  },
+  {
+   "title": "Stifel initiates Palantir Technologies coverage with Buy rating",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMnlSblk4SGwwMUlWX0xFckpla0VkUUVSZ0lPZGVLamxvcXk1R3hjMjBReE9iVUJfcXFvZk93UE8xYjVmNXRpc1ZBZkc0ekdueDVPam1wWFBHS0JkeDBQck5hSTJFWUhUdE9kcWpKSHVuZ3dCNzhJMU5LVVFNM05UbERPeEZIcGFIZVZ1OXROYzQ1QVlvZVpVYTQtNVo3a2FucUh4bXZ0U0RqSEQyME5ZQ1JvYzFndw?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T20:37:49+00:00",
+   "firm": "Stifel",
+   "action": "New coverage",
+   "rating": "Buy",
+   "target": null,
    "ticker": null
   },
   {
@@ -505,30 +517,6 @@
    "rating": "Buy",
    "target": null,
    "ticker": "WWW"
-  },
-  {
-   "title": "Movado Group (NYSE:MOV) Downgraded by Weiss Ratings to \"Hold (C+)\"",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNamNIRzFGT3pMTFcxa21FWnNPTmZUS0F0V1YtcG9ReWFwUXVWUmRUelFOaTJTN3BsWEQ3TGpRaGEybVVHRWRnV1A5RnZielExcnV4R1V3ekdDeFMzcUFNMlVIb29nSlVaUElUUWJoamM2RF9iVjl1MFpQTEJQaE1iM0xzS3RScS1fWDVseE9nOTFLLTZrYjJCR24ySHpweFpxT2E1WnRnVVBWeW1USEJYMks1cDdWSjlHb0VxZkhB?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-24T11:18:03+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "MOV"
-  },
-  {
-   "title": "Summit Midstream Partners (NYSE:SMC) Downgraded by Weiss Ratings to \"Hold (C-)\"",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdFVlUWk5cmtTd2lBS1FLVGFqMDNwUjVKYy1DUmlXaWk0b2VUUjlkbm5hVmtBdGZJamxLTHgxczc3WjUxS3pPQnhGNTRGTEZWQWtuMEFvMEdocnQ3TkJsUUJvT2xWa01FV0RxeUxHc1p4OGtaQ0hOUUNaU1B3dk96emxiazA2cFViNFNuVlJ5bGE0dDRtbkUwN3AtUGRqQ2JZVnNBYkhYTmx6Q1hkQ1NiQ1RiMVA0R3lWMXplQ0IxUnVvWEVsX2p3aFloWmtYN3M?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-24T11:18:03+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "SMC"
   },
   {
    "title": "JPMorgan Chase & Co. (NYSE:JPM) Downgraded by Weiss Ratings to \"Buy (B)\"",
@@ -1011,30 +999,6 @@
    "ticker": null
   },
   {
-   "title": "StoneX initiates coverage of MVB Financial at Buy, sets price target at $28",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcGRsZ0xlS21XZEJJenB2Uy1CTWtiSlpyWTAzbGdMeUNwdHpIbDEtZU1fbEJTYXBIQWdBdGlxbHpSYl9KUVBQY1o0eG5zR0toTXVjUnVSal85N01lSV9HN09XUEdoS1VZb2FORnZGV2R0dHFHVkZaRFBfbWZKTnY0NmlPbXljMVdlZ3k2THZ5dFFYanlhbXI1ZHgwd1JTY3BwM1BXdHVrNlJjaGZDcnlfcGJIUUF1RlROMmJVMEVNRC1na0lYMFVBaGZ6aTEwTjA5?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T17:47:59+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": "Buy",
-   "target": "$28",
-   "ticker": null
-  },
-  {
-   "title": "Stephens initiates coverage of Georgia Banking Company with 'overweight' rating",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZDIxMGowQk1tUVF6aEtCamhmc1hBS29EQjkyd2I3NXRiSC1fUV9SU2pUVm4zNUQwS3hnRnlVdTRMbmlpQUhzOWRFZGVMdmpKSE91RW9NVkduSGkybVpObk1jUFh1VUJqWkRWWlJPaEUwNkZUVHo1aHBkWThaT3FzYTVSM3VrSU9Zb2xLSEZPMVJtazFKdFhuM21Mclg5bUIyc0xhM29hYngxZ2dIVFRqR2JDVHJnRkVoQXF2bUpJaVJxOVNpQ1hvMkVueFBlSmM0dDhiN2lyLVRud01VWGxlNQ?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-23T17:31:35+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "This Hub Group Analyst Is No Longer Bullish; Here Are Top Downgrades For Wednesday",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOV1l1WHdHa3R0Ry13RmNndzh1cUhKSXRNN2pmM29ORzhRRGhGNU8yWVJlRnhxWlJ5b1ZWRkFXMlY2SmdSdDlEUHUtUWpxS2hwd2p2OVpPQnlEanRTMmZlLWo1Z29ZY0xmc01lYUVxTlJEdTd5Rm9ZRWM4OEk2X1hZQnJxWGFWTHNtME5iYlBOOXd2SUVPT3dKWmVUbUJwV251alVEZG9obXVZZGljVC04bzJTeGRYOUJtazczcDlMbjB3LWNlZjZxRUNxRnNsbm0xdnF3YzhkTDJSVzJLSjFQemRaN3NWRXhMSlE?oc=5",
    "source": "Benzinga",
@@ -1299,6 +1263,18 @@
    "ticker": null
   },
   {
+   "title": "Freedom Capital Markets Downgrades Canadian Solar(CSIQ.US) to Hold Rating, Cuts Target Price to $5.5",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdHdCdkd0ZVFwdjJfemN4cUhCRmJBMnFIeXFXcnlBRFdxS3RCQmY2Nm01ZFZqdjRiV1J5SGk1azlHYlRaMEVKNWJtZkR3NTlyRUFteVp2NVdxNWpsYzNONXo3SXhkd05wdE12SEVXS0dwZjYzTW5OSDYxdEY3T3dMTVhMTGFBQ25tN3RIZkdsZTdBcDJGUU5nYWFOQnJrdnJXVUY5eGlYTWNSeVROZ0NuTVpMeUJUUQ?oc=5",
+   "source": "Moomoo",
+   "summary": "",
+   "published": "2026-12-23T13:23:15+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Hold",
+   "target": "$5.5",
+   "ticker": null
+  },
+  {
    "title": "IA Downgraded by Freedom Broker to Hold, PT $32",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcUVDX1g2TU5vcHZHTGJDeVlVNVRxbmE2NVRHSEhjWm0ycFRaRVUzaVFOTzVKaEhoUEo3YjNQRjZ2VWEwLXQ0bVAxMmtMZ29UUE84cGZ5UmwwVXlOejRjUlhTbzBkSThLWUxFV2tuZHd1ZDRBbzhhYlpGTlBXTFo0SFY4dm9VWGRLdU1yYw?oc=5",
    "source": "GuruFocus",
@@ -1309,18 +1285,6 @@
    "rating": "Hold",
    "target": "$32",
    "ticker": null
-  },
-  {
-   "title": "Erste Group Bank Upgrades Broadcom (NASDAQ:AVGO) to \"Buy\"",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLWFEa3Jhel9TeVUtZWZic0FBNjAtM0FnOXUwdm5VTTFnSVl5QVAyVUl0QUhwbFowWGlPSUk5V29fdFJ1SHlkMUM5aVhmaWJUUXBBUlR4cUgzcFhvUUk2TXUzaEl3V2VJcTdrSXFJRVhvaXhPZW9ZTklGYV9acUpzY3FMMXZKcGgzMlVlOFVwOUQtSjJxVmY3WE95a01Va01GZFFwV3Z1N29JN2t4TEUtc3h4OU4wQQ?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-23T13:21:45+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "AVGO"
   },
   {
    "title": "William Blair Initiates Coverage on Whitehawk Therapeutics (NASDAQ:WHWK)",
@@ -1463,6 +1427,30 @@
    "firm": null,
    "action": "Upgrade",
    "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Broadcom upgraded by Erste Group",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOazBGdXNGTkdPWkt5VkZELVhJM3FBUXlTdmh5RGh4NXdVTy1jdkVwTVNKN25hOE80VWNfZXV1bk5RdFFVSHpxZm8zSWNieXM2akdMM2dqbFktN3BHM2hDOTZhUTV2UDRuZndMeWlqOFFlczY3dFlFYUZvdUphSXVaNQ?oc=5",
+   "source": "Quantisnow",
+   "summary": "",
+   "published": "2026-12-23T12:31:21+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Innovative Aerosystems shares downgraded by Freedom Broker to Hold after rally",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaFBqT1c1cWRyVEFab0pfQ21kMFNvSVR6bjdOS1pBZ0FTNEpNRUcxTU5UaTVOdXFlM2tkTUQyUGU4bUVCRDNkX0F4LThId0laZzlRQTNiSDZWVVJYQktSUGFRTVFCMFlvVDJJdEVaclJJOVFhSXZaUnF3RVFrYTJEVWppUUhuUTlLU2MyRC13X0lWYXBTbVFKNlBkbnVZZlhyWXg2dkVfNVpOQjhaNWFiN29KeUs2WWxvUkVKQVlnRkNaa1BtMWYzYVB2NGJnTmdQM19HTA?oc=5",
+   "source": "Investing",
+   "summary": "",
+   "published": "2026-12-23T12:18:35+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Hold",
    "target": null,
    "ticker": null
   }
@@ -3510,13 +3498,6 @@
     "published": "2026-12-24T19:33:00+00:00"
    },
    {
-    "title": "Goodyear (NASDAQ:GT) Penny Stock Gains 7% on $90 Million Goodyear Forward Benefit and Transformation Office",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZXNzSWpBNHFiOGJLWDVxSjJ0SXMzSjZ6NGY0WmxZWk1TZF9aUi1UYXI5M3RmRS1tM3ExcDdYNV84NE5DNk9JTU44cEZqQ3BpSEppNmNiMGVVVTBBNllxOVBDTG1zWDV5NThjbVNIWjc5b244ZkxxZFNicU1TR1Q4TTRqaHNvRUxqUXhNeE1QTFdkTy1WaFEwQmJVR2tGanp3TWVaOXhpeml1MS01ZFpTWm5nVWJSeEdJVFJSZ3VTTi1tLWV4TVNzODNpTzJULTc2blE?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-24T19:33:00+00:00"
-   },
-   {
     "title": "Icahn Enterprises (NASDAQ:IEP) Penny Stock Jumps 9% as Energy Shares Gain in Shortened Christmas Eve Session",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTXh3NGlSQ3M5TGZzUUpEdmZSUTdQNlZGUEN3eWtKWTY5RVZpTTBYZlo5R2M2YUxjVHRTaG1PNHBZUXhvZjZfS042WGNUMi1kckxuTmktWGRTQ0F6TzR6Tk1kVVZYTXZoeElEVUtPSnpaTkdIbDBHckJpdHNEUTMzS2FJSEFrUThKOURnNXFlY19qRzhTSVBBcWRSd05WZ0xwaWxBMURFTXdqaHhzdm5jRjRJcmNuUFEyRmt0eXRzTkdoU2U1TURMazZvdHBDWVJrb3c?oc=5",
     "source": "kalkine",
@@ -3634,6 +3615,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-23T23:18:38+00:00"
+   },
+   {
+    "title": "What Makes Medical Properties Trust (MPT) a Compelling Idea for Hedge Funds?",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOckI4akpsR19PNThWNW5CYXJ0QU1CWEFuQmxvcmlraExyWWtnLTFRelFSeTl4aDc3YThkUEJUbVR2dmpyMWV1c1d1aEJlWS1uaUZ0bEVpd1d3eFRWU19pckZGb0NkNVBzUFRrWVBuUnJJbko5eXZpaHMwT0FpamgzX3N4QmZKbkFIWXZlYTJWWlNFS1h6R1Q4ZnpfM2g?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-23T23:16:55+00:00"
    }
   ],
   "stocks": [
@@ -3842,42 +3830,6 @@
     "watch": false
    },
    {
-    "symbol": "GT",
-    "price": 3.12,
-    "change": 0.21,
-    "change_pct": 7.2165,
-    "prev_close": 2.91,
-    "as_of": "2026-12-24T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 4,
-     "buy": 5,
-     "hold": 9,
-     "sell": 1,
-     "strong_sell": 0,
-     "score": 0.63,
-     "verdict": "Buy",
-     "prev_score": 0.68,
-     "trend": "down"
-    },
-    "mentions": {
-     "count": 2,
-     "headlines": [
-      {
-       "title": "Goodyear (NASDAQ:GT) Penny Stock Rallies 7% as a New Transformation Office and $90 Million Forward Gain Draw Focus",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeFhLVEN0Qldpd014YlpTMDhWaHBFZFlxVkJCVlNsQ0FWU1VEQUhSSjIyN2RxYUswTmtLTDBpY1NwUHhYQUYtTklhcG82TWZxWEdNMGMySmQzZzRWYmpxZDFnUHpBanltZEl5bW9RWVQ2Qkl4MDdpUjlyX3piWGo1eVZYQk9IcTRTUUF1OUctVURRSUtPNGZlY2tJcmtweEV2UFRBWVp5T0VhUnZMSmtwT2hETHhZeVA5bVAyUXRlWkF1eGRSTXVxSklsVGxGN0sxMTBRUFdrNEswdw?oc=5",
-       "source": "kalkine.ca"
-      },
-      {
-       "title": "Goodyear (NASDAQ:GT) Penny Stock Gains 7% on $90 Million Goodyear Forward Benefit and Transformation Office",
-       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZXNzSWpBNHFiOGJLWDVxSjJ0SXMzSjZ6NGY0WmxZWk1TZF9aUi1UYXI5M3RmRS1tM3ExcDdYNV84NE5DNk9JTU44cEZqQ3BpSEppNmNiMGVVVTBBNllxOVBDTG1zWDV5NThjbVNIWjc5b244ZkxxZFNicU1TR1Q4TTRqaHNvRUxqUXhNeE1QTFdkTy1WaFEwQmJVR2tGanp3TWVaOXhpeml1MS01ZFpTWm5nVWJSeEdJVFJSZ3VTTi1tLWV4TVNzODNpTzJULTc2blE?oc=5",
-       "source": "kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
     "symbol": "ATER",
     "price": 2.29,
     "change": -1.07,
@@ -3995,6 +3947,37 @@
       {
        "title": "Bitdeer (NASDAQ:BTDR) Leaps 12% as Penny Stock Closes on a 620 MW Texas Site That Lifts U.S. Power to 2.5 GW",
        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZm9SZEVuajNsLWdodjFPN1JQeHlqYlBwalBLdURFdHBOV2ZKeVBMX2xHWUR5WHFKak9tR2JXc2R2X0U1eDE4bEF0VHFpVVZ2ZHg3SWhkUy0xakpiNmpickFJa0V1S2g5bVhnOFdCcW10amlidmtnSmdEc1hZSEdzSVVGYVF2UndQLTZQdk81OXdfZWl6Q3R5OWlZNXFYczIwSU11RXU5YlZ6OUNBTWZia3ZjcHhZWklQM3pKcGk3RTR1N3UxbnpJeE41a29YVDlFNGc?oc=5",
+       "source": "kalkine.ca"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
+    "symbol": "GT",
+    "price": 3.12,
+    "change": 0.21,
+    "change_pct": 7.2165,
+    "prev_close": 2.91,
+    "as_of": "2026-12-24T21:00:00+00:00",
+    "consensus": {
+     "period": "2026-12-01",
+     "strong_buy": 4,
+     "buy": 5,
+     "hold": 9,
+     "sell": 1,
+     "strong_sell": 0,
+     "score": 0.63,
+     "verdict": "Buy",
+     "prev_score": 0.68,
+     "trend": "down"
+    },
+    "mentions": {
+     "count": 1,
+     "headlines": [
+      {
+       "title": "Goodyear (NASDAQ:GT) Penny Stock Rallies 7% as a New Transformation Office and $90 Million Forward Gain Draw Focus",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeFhLVEN0Qldpd014YlpTMDhWaHBFZFlxVkJCVlNsQ0FWU1VEQUhSSjIyN2RxYUswTmtLTDBpY1NwUHhYQUYtTklhcG82TWZxWEdNMGMySmQzZzRWYmpxZDFnUHpBanltZEl5bW9RWVQ2Qkl4MDdpUjlyX3piWGo1eVZYQk9IcTRTUUF1OUctVURRSUtPNGZlY2tJcmtweEV2UFRBWVp5T0VhUnZMSmtwT2hETHhZeVA5bVAyUXRlWkF1eGRSTXVxSklsVGxGN0sxMTBRUFdrNEswdw?oc=5",
        "source": "kalkine.ca"
       }
      ]
