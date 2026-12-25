@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-25T08:24:04.021369+00:00",
+ "updated": "2026-12-25T08:29:15.732939+00:00",
  "finnhub": "ok",
  "analyst_moves": [
+  {
+   "title": "Key facts: CVR Energy closes refinery deal; JPMorgan cuts target to $23, keeps Underweight",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNEtpU3lKckJsakNfcE1jM1ltbTJwU1FVaGpXYzN2SU92Y3RRSTJ3Q0pXdkRqSHVIYWZFeW1ObndYeWtVQTZkOVBGeHk4ZGdCb2llb0xpdmlYNHNiUW5xaDd6dXlQTHpLc2pwTVdyMmRYcTllTEh3YUZMVEc5SDVla3BhWEFvZHR6OVdPMVppZmNGN24yQWp0b1JQT0ZFb2tnNGREbkkySjM1ckNIei11cC1tbjVVUU1QRGFreWtpNDN3UlU2U3pOWTMzcVVWRmotTTM3WlRzTnJJQmNZaWR3ZU5R?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-25T08:00:00+00:00",
+   "firm": "JPMorgan",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$23",
+   "ticker": null
+  },
   {
    "title": "Goldman Sachs Maintains Buy Rating on SpaceX, Reiterates Buy and $245 Price Target",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQlQ5dEhMQzlYQ2NtZzN4bnhpVDZ0MUlZX3I3c0llQk0yWFNyUng4YTdaME1hVGtLT1VXSEZESThEck5zWVkySERSa2pNclFNbmo0a0hBNlhLU0ZOY3ZjbXcwUGl2MnZabTFhQzB1bXZKaHlwM21aUmhfWFdlM2wyeEp3Sm5EWkdQR2t6TA?oc=5",
@@ -75,18 +87,6 @@
    "ticker": null
   },
   {
-   "title": "Stephens & Co. cuts Regions Financial price target to $30, keeps equal-weight",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWG43ZVloSEFUa2tDWVFOTldNSGF0RGQ5VVFNdVc3dVFHU1E0YjVJVllob09JV1hQYXBVVzBGMHZkcXZlNkEzQmdldDAzbmUzaXFHRk5aQWtLem9BdnpzUXhCcGFHTFV1aXRHb1JmRUFycHVXRU5YbHI3S3lla2tyQ2lVT0ZCXzZGU2daejNMUkJ4T0dza3pzY3BLcFU5Sy04UktWZ0lwZDNHZ2owYndmVGFlTGtRMGtaQ3h0Y0JKWWlFOHpk?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-24T20:38:09+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": "$30",
-   "ticker": null
-  },
-  {
    "title": "Stifel initiates Palantir Technologies coverage with Buy rating",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMnlSblk4SGwwMUlWX0xFckpla0VkUUVSZ0lPZGVLamxvcXk1R3hjMjBReE9iVUJfcXFvZk93UE8xYjVmNXRpc1ZBZkc0ekdueDVPam1wWFBHS0JkeDBQck5hSTJFWUhUdE9kcWpKSHVuZ3dCNzhJMU5LVVFNM05UbERPeEZIcGFIZVZ1OXROYzQ1QVlvZVpVYTQtNVo3a2FucUh4bXZ0U0RqSEQyME5ZQ1JvYzFndw?oc=5",
    "source": "scanx.trade",
@@ -120,6 +120,18 @@
    "action": "New coverage",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Deutsche Bank cuts Alexandria Real Estate PT to $44; maintains Hold",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGs3ckpzb1pzODlQbTdMcVVtRjBmdXJEb3l3ODRMQWU2MkxHT0stXzhKVW1LckZiNnpPdHpEeFJqbnpIZ2I0SjJVSlFtMHlGdUVfMVVIT1F5WVFkX19fTU5FODdsb2xzZGlrUm1lNE1Hc1FqdkNQM0ZXTmU1ZExmSk9qc1BOb3NYNGxjbVhKVG9mMmlnTV9kN0NQdVZWYkVXTVR1VFJ4azl3R1M0SzlxNGYyc24?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T16:28:38+00:00",
+   "firm": "Deutsche Bank",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$44",
    "ticker": null
   },
   {
@@ -1426,18 +1438,6 @@
    "published": "2026-12-23T12:36:21+00:00",
    "firm": null,
    "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "William Blair initiated coverage on Whitehawk Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaHZ3WV83UTJtSnZXSGlVUTktVVloVmVXNFdWZ2Z0Q3BjZkdXS1MyM2JoRVJVSkRmT2lKUkZmdUFkTXJpRXdsUmhjSHhJVkdZdFFPWkRsdVF6Y1k3Z3o0bHhOd0JaMzM2dW5XUjlUSEZoQjdVbkNEblFZRks5RWY4QVYxb3V2YVB4eWdfZ0xXX1JqSHVaRW0tNG5mbFBEMGNCaUM4?oc=5",
-   "source": "Quantisnow",
-   "summary": "",
-   "published": "2026-12-23T12:36:21+00:00",
-   "firm": null,
-   "action": "New coverage",
    "rating": null,
    "target": null,
    "ticker": null
@@ -3535,13 +3535,6 @@
     "published": "2026-12-24T12:54:10+00:00"
    },
    {
-    "title": "Top 65 Stocks Under 10 Rupees To Buy In December 2026 | High Potential Picks",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT1dZQkxqZDg4WDlxOC1qd0FfVUNDNlBuWDBzUmdnX2FXbF93ZXZveHY2OTBpV05sM3pKSE9NV0diRmlBYWk1cEx0cVVRenpEd05tOVhXeHViZl9saWRYSk1pWHk3YjFWbGVWSGdjc21OQkg1elhwT1Z3NEZGaXdXU3RNczI?oc=5",
-    "source": "Samco",
-    "summary": "",
-    "published": "2026-12-24T06:51:01+00:00"
-   },
-   {
     "title": "How Is Dazed Inc. (OTC:DAZD) Planning LazyDaze's Texas Expansion in 2027?",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLW9FZjFhMHB6cXQzY28wX0JieVBlZUxWeTlQMkpZTDRrcmI4YzJLa0dLcTZWemhqYklSWGQtUGFrX0VqUXRwZk5IR2NLb3RfbUhXeXBLU2hvY2lkdEd3Wkc1aTloNkttWDlWYTQ3NVhQdzFxdXo1RVJqQnh0ZFdZWHFSQ2tLNGdGLVFNUDlWT2Nyc1VvMDdZNFEzZHFROTdKSnRYcVh1ajdqX01Q?oc=5",
     "source": "Kalkine",
@@ -3610,6 +3603,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-23T23:35:27+00:00"
+   },
+   {
+    "title": "5 Best NYSE Penny Stocks to Buy According to Hedge Funds",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd3c2SDh2aGRDckdzSFJIcTdET1lNbTlsWkFQLTExZG5xYi1iemxYVWZid01zTUl2OFJETTlQb2g2SWxfd3hkR1lQUTFyMFNjclNGU0tvWVNtWGo2aFZiSXN4WnFQZlVDSWZ3Z2cxcGo5U01DaENnZXFNdHFJaWV4YmdoQXVYYW5LT09laUhIZ2xwWmc?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-23T23:18:38+00:00"
    }
   ],
   "stocks": [
