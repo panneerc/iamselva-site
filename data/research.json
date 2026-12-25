@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:53:23.997941+00:00",
+ "updated": "2026-12-25T00:58:36.213880+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -25,18 +25,6 @@
    "rating": null,
    "target": "$48",
    "ticker": null
-  },
-  {
-   "title": "Lam Research (NASDAQ:LRCX) Stock Falls 1.8% on Analyst Downgrade",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSkEwNUJrNnNxQVZ5WGVDQ3l2S2pYOVJNdDI1b0t5Nk4tX0ZGaEJTRzlUVFlMSFdTLVREckdocWpXZmxGOXhJUFVtR0d1V08yMEhPeHpkRmpSUXd4NGtpal9Vdk1pbF9mOXpDXzRYRW9IU2xOcS1CX3NOYUNKM09DWVp5ZHpXYi05MmdnRmR2Zk50VFNtYkRPa1R4MjE4dW9EeEJnTm5iVWU4eVJXa1pWTnFTeHN3Z2dXVzZwWQ?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-24T22:08:40+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "LRCX"
   },
   {
    "title": "BofA Securities raises Roblox price target to $48, keeps neutral rating",
@@ -144,6 +132,30 @@
    "action": "Target cut",
    "rating": "Buy",
    "target": "$36",
+   "ticker": null
+  },
+  {
+   "title": "NNOX Downgraded to Neutral by Ladenburg Thalmann",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdFdIZTA1Ymw2OU5lN1dvYW12SU5ONFR1VjNCZWhzUERyUUg2cVhzY2FHOW8wTDR3TmNUZzRmUEFJd0tfc0RSdFZWZGY5OHBSM3NKX2pvYUFSa2NZODdTeUlPbm9uWlNjWlNoSnpkRWc3ZTZaV3J4Y0Q1Vmo1SVRlMFhUb3pWU0diTDcxRmNBeDU?oc=5",
+   "source": "GuruFocus",
+   "summary": "",
+   "published": "2026-12-24T14:52:53+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Neutral",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "CMRC Downgraded by Needham to Hold",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RWFZJVGN4N1RQai1jUXF4NE1fVU44QUFLZDdsVTBjYnZlM3dVS180WHdFSUxEdWpNSHY1Q1R1MnM1M0RQQThNS1JrS19GYUhHb291bkVzTUR5TDNyWkNmY1luWXhSUkJHRzMzcVVReEtfX3NFZ3hZajNsUjhzdw?oc=5",
+   "source": "GuruFocus",
+   "summary": "",
+   "published": "2026-12-24T14:52:53+00:00",
+   "firm": "Needham",
+   "action": "Downgrade",
+   "rating": "Hold",
+   "target": null,
    "ticker": null
   },
   {
@@ -495,18 +507,6 @@
    "ticker": "MOV"
   },
   {
-   "title": "Summit Midstream Partners (NYSE:SMC) Downgraded by Weiss Ratings to \"Hold (C-)\"",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdFVlUWk5cmtTd2lBS1FLVGFqMDNwUjVKYy1DUmlXaWk0b2VUUjlkbm5hVmtBdGZJamxLTHgxczc3WjUxS3pPQnhGNTRGTEZWQWtuMEFvMEdocnQ3TkJsUUJvT2xWa01FV0RxeUxHc1p4OGtaQ0hOUUNaU1B3dk96emxiazA2cFViNFNuVlJ5bGE0dDRtbkUwN3AtUGRqQ2JZVnNBYkhYTmx6Q1hkQ1NiQ1RiMVA0R3lWMXplQ0IxUnVvWEVsX2p3aFloWmtYN3M?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-24T11:18:03+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "SMC"
-  },
-  {
    "title": "JPMorgan Chase & Co. (NYSE:JPM) Downgraded by Weiss Ratings to \"Buy (B)\"",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmNCUDdCREtNb2pvRjBiTnBEeVNFb09VTkprWF9OakRRSlhnbTA5T2FmeW1sRlByd2hNVzdBQzIxNkNrd0xoX2VvV2duUXlGX1dfTGpubzJFZFZqVVZka0NwSUR1VUdfWm1sX1dCdTZhbGZSbTVjTTlDN1d0YjEyRExwVDBadWlzWDhLbU9oODgtWDFjeUIxZzIwQ0RMVFlfdDBMdWxmdTU0ZWJHT0xLOWNpelBYTVEyRU5qaUxuSDZEUTA?oc=5",
    "source": "MarketBeat",
@@ -579,16 +579,16 @@
    "ticker": "REGN"
   },
   {
-   "title": "First American Financial (NYSE:FAF) Stock Gets Downgrade from Weiss Ratings",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbDg5enlnQVpSSldwc0FnNl82TzVIUUJJZTRjVmFEcTNtWktsbTFBUjdDNlFsM2EwUE5oUnJqNWdaTHdud20yVHB4RUlfNjZlRklmMExTZTF1NllNVGw1WlBncFd4UWFvcXZSdlZHUFE1MU1Rc0VTOFpjVlNKTk9lRVhvODZaRkxOSk1kOTZkTzRFYUdENnR6VUJVWVN3NmxENHRfc3lzekVHWk9aN0h1UzY3Q2VZMGVuNURsM2ZIWGRYTkVjN2VJbGZFMURXUXRl?oc=5",
+   "title": "Golar LNG (NASDAQ:GLNG) Downgraded by Weiss Ratings to Hold (C+)",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYWpHVFktUWZiTGtiR1pHZVY2dzRkeEtxckZQTlBXTjJkYU5tM2lLdV8yTkh0TE9xbDNpOWxFWWdYcTJubFJpVVgzN1JIYTRsNkdoc0M4VFVYaE93WGpEVmZZS3k3U1hGZjRRaGt1VU5vOHQ5a2VkWFdNM184ejZlRzdoRTFBUUI3RzNpdWZqcU10WFk4bXJiOE82MDRwZkc0M3gyU3FweUE5LVF0R21FZ1pwbFBkd0tSOXVUT2VR?oc=5",
    "source": "MarketBeat",
    "summary": "",
    "published": "2026-12-24T11:08:00+00:00",
    "firm": null,
    "action": "Downgrade",
-   "rating": null,
+   "rating": "Hold",
    "target": null,
-   "ticker": "FAF"
+   "ticker": "GLNG"
   },
   {
    "title": "JPMorgan Upgrades Tesla 2027 Delivery and Earnings Forecasts Amid Delivery Recovery",
@@ -684,18 +684,6 @@
    "action": "Upgrade",
    "rating": "Overweight",
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "KBW Cuts Circle Price Target to $50 From $90, Keeps Rating",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13UExCbnloeE85TzlVLS1oMk0zazVVRzRzVkw4ZlY3T1JER0tiRFVJbkh2SkVGRHhjYjUzMnNQMER6NnlGT0dDMU93SWdJSTdjSWFWbk5LaUd1Zw?oc=5",
-   "source": "TOKENPOST",
-   "summary": "",
-   "published": "2026-12-24T08:42:33+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": "$50",
    "ticker": null
   },
   {
@@ -1023,6 +1011,18 @@
    "ticker": null
   },
   {
+   "title": "INAB Downgraded by Jones Trading, Rating at Hold",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZE43R2ItNW1VRjdPQmdvOXE4SEdNSTEzWXI2alU3dTRiLUppbEt5OEg1Z0dqMUFjTmNiNUF3YXNwT0x3cjA2TkZvZUZoUWNvSmpnWnBpcVQ1XzNRRjJBUEZjem5hZTdxbmVQY05VMWh5RXIxMjB1Rjkxb2VObGdRRDB3ZU9aWDZ4MDRyTFdTUQ?oc=5",
+   "source": "GuruFocus",
+   "summary": "",
+   "published": "2026-12-23T16:55:19+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Hold",
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "MediciNova downgraded by H.C. Wainwright",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFJYekd3WE11bE9ybnJzTGNMeTB4OFVVT3MtUUpJVDlqVXFERENkRVpoY3h3LVJrM1B4VjNYNHgtZ180TWFLTmZFeXVabmJFeU90ODY4NWtiNEIxdjY0ckdKVzhzY3lPQ2lXaHR5cm9tUDM2QWJ0bDRPelpwOTdSd2xTREk5UUVn?oc=5",
    "source": "Quantisnow",
@@ -1105,18 +1105,6 @@
    "rating": "Neutral",
    "target": "$36",
    "ticker": null
-  },
-  {
-   "title": "Digital Turbine (NASDAQ:APPS) Stock Falls 3.3% on Analyst Downgrade",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV3FYZmxLREQ3QlltcWJuLW1xaUVjTlJvNF9ZQzBOMHRvN01KeGtwemJ0ckhrVjBtSGV2NmJ0WnZHMjZCcGI5QUEyd0Zuc3ZlLWFBMWZmNDZxbzVXTEh5Y19FYW1uUkNFalNXdmU4ejE5aTMzTVd6N0JTUWFHWHZYbFpiN3FndUFBWFZ3Vjd4NlNGWWoyZmVOM1djakdNdmpWNk9GeTNDVWtOM1ptV2wzYW85WGI2MEZFVmdrM3V3blY?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-23T15:30:06+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "APPS"
   },
   {
    "title": "Zacks Initiates Coverage of MMLP With Neutral Recommendation",
@@ -1285,6 +1273,18 @@
    "rating": "Hold",
    "target": "$32",
    "ticker": null
+  },
+  {
+   "title": "Erste Group Bank Upgrades Broadcom (NASDAQ:AVGO) to \"Buy\"",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLWFEa3Jhel9TeVUtZWZic0FBNjAtM0FnOXUwdm5VTTFnSVl5QVAyVUl0QUhwbFowWGlPSUk5V29fdFJ1SHlkMUM5aVhmaWJUUXBBUlR4cUgzcFhvUUk2TXUzaEl3V2VJcTdrSXFJRVhvaXhPZW9ZTklGYV9acUpzY3FMMXZKcGgzMlVlOFVwOUQtSjJxVmY3WE95a01Va01GZFFwV3Z1N29JN2t4TEUtc3h4OU4wQQ?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-23T13:21:45+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "AVGO"
   },
   {
    "title": "William Blair Initiates Coverage on Whitehawk Therapeutics (NASDAQ:WHWK)",
@@ -3392,13 +3392,6 @@
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
-    "title": "Bitdeer (NASDAQ:BTDR) Leaps 12% as Penny Stock Closes on a 620 MW Texas Site That Lifts U.S. Power to 2.5 GW",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZm9SZEVuajNsLWdodjFPN1JQeHlqYlBwalBLdURFdHBOV2ZKeVBMX2xHWUR5WHFKak9tR2JXc2R2X0U1eDE4bEF0VHFpVVZ2ZHg3SWhkUy0xakpiNmpickFJa0V1S2g5bVhnOFdCcW10amlidmtnSmdEc1hZSEdzSVVGYVF2UndQLTZQdk81OXdfZWl6Q3R5OWlZNXFYczIwSU11RXU5YlZ6OUNBTWZia3ZjcHhZWklQM3pKcGk3RTR1N3UxbnpJeE41a29YVDlFNGc?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
     "title": "NuScale Power (NYSE:SMR) Penny Stock Ends 6% Higher on Christmas Eve With $1.9 Billion Held in Cash and Investments",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOVFrWXZKZF94MGFMN0tQanlfam5qelZWWlZ2Zm5mNS0wVTdnTHI4UFFsajJGVld6V012ZzlDU3kxdWRVVWxkak9COVBZS3c0aHhfem1KUE8yLXhSZDQ2cmFvVUpUVjNqZVpoZ3JINVZBeERQaXJtaWtyRTZGZVc2Vi1RTEY0cE5WSHhXdC05TFVNa0J4YTJkMXF6YUd1bjRiVVdTTTlnQjZnR2tTNkNlQWtBSzdwTGZXVXFBMUQ3RjI0c3dnT29lMHVjSkM2TDlDTnRlX3hGcw?oc=5",
     "source": "kalkine.ca",
@@ -3406,8 +3399,8 @@
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
-    "title": "Goodyear (NASDAQ:GT) Penny Stock Rallies 7% as a New Transformation Office and $90 Million Forward Gain Draw Focus",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeFhLVEN0Qldpd014YlpTMDhWaHBFZFlxVkJCVlNsQ0FWU1VEQUhSSjIyN2RxYUswTmtLTDBpY1NwUHhYQUYtTklhcG82TWZxWEdNMGMySmQzZzRWYmpxZDFnUHpBanltZEl5bW9RWVQ2Qkl4MDdpUjlyX3piWGo1eVZYQk9IcTRTUUF1OUctVURRSUtPNGZlY2tJcmtweEV2UFRBWVp5T0VhUnZMSmtwT2hETHhZeVA5bVAyUXRlWkF1eGRSTXVxSklsVGxGN0sxMTBRUFdrNEswdw?oc=5",
+    "title": "Bitdeer (NASDAQ:BTDR) Leaps 12% as Penny Stock Closes on a 620 MW Texas Site That Lifts U.S. Power to 2.5 GW",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZm9SZEVuajNsLWdodjFPN1JQeHlqYlBwalBLdURFdHBOV2ZKeVBMX2xHWUR5WHFKak9tR2JXc2R2X0U1eDE4bEF0VHFpVVZ2ZHg3SWhkUy0xakpiNmpickFJa0V1S2g5bVhnOFdCcW10amlidmtnSmdEc1hZSEdzSVVGYVF2UndQLTZQdk81OXdfZWl6Q3R5OWlZNXFYczIwSU11RXU5YlZ6OUNBTWZia3ZjcHhZWklQM3pKcGk3RTR1N3UxbnpJeE41a29YVDlFNGc?oc=5",
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-24T20:07:00+00:00"
@@ -3420,8 +3413,8 @@
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
-    "title": "Jin Medical International (NASDAQ:ZJYL) Penny Stock Slides 6% After First-Half Wheelchair Revenue Declines",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQemNrOUg5YXY3cVZ5MmxTM0hxZk9iT2FPX3l1Q2xVenVlOFc0eVJqM1pmSTJtWnAyMmQxV2FwMXhBeGhTeFlmejBmTGtTbXFKQ01CTVJ2UUhKa3RCdHVBNW1qeXczcDg0ZnlXZW9KTzAtZDBTZTJMdWtrYjExUVpqSXh1OFRjcTMxZ0RDOXlJVGlhNHBtV2UzN1hkazJfbHdJSHowV3dHWGtRb3BNQW9jMUxPWW5YejhTYmROaW1lVlIwaWdsVF9kR1N1VjFMWGpIZU9r?oc=5",
+    "title": "Goodyear (NASDAQ:GT) Penny Stock Rallies 7% as a New Transformation Office and $90 Million Forward Gain Draw Focus",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeFhLVEN0Qldpd014YlpTMDhWaHBFZFlxVkJCVlNsQ0FWU1VEQUhSSjIyN2RxYUswTmtLTDBpY1NwUHhYQUYtTklhcG82TWZxWEdNMGMySmQzZzRWYmpxZDFnUHpBanltZEl5bW9RWVQ2Qkl4MDdpUjlyX3piWGo1eVZYQk9IcTRTUUF1OUctVURRSUtPNGZlY2tJcmtweEV2UFRBWVp5T0VhUnZMSmtwT2hETHhZeVA5bVAyUXRlWkF1eGRSTXVxSklsVGxGN0sxMTBRUFdrNEswdw?oc=5",
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-24T20:07:00+00:00"
@@ -3429,6 +3422,20 @@
    {
     "title": "Kosmos Energy (NYSE:KOS) Slides 4% in Penny Stock Session as Net Debt Sits Near $2.47 Billion",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWUpHQzFiMTE1amk3NGdUT21jTHFCMXQxbGpKTG5kaWhPcVFuaV8tSjJodV9ZT3lwSmw4a2pIdldjWkkwWFZhNUhGYUlLVzhHZElpcWJHMm5IZEo5TG1xS1R5ajl0M0lkX3BIMjZULUFQVHFsOU5XdDVLOHlxTzVDU3RjNUFaM3hlazJYUl9xT3dZSkN4azduN09zaEtGSjFYMUJreFpnbkZ2NnVRMFoza0JTOEtqT0h2Q2c?oc=5",
+    "source": "kalkine.ca",
+    "summary": "",
+    "published": "2026-12-24T20:07:00+00:00"
+   },
+   {
+    "title": "Jin Medical International (NASDAQ:ZJYL) Penny Stock Slides 6% After First-Half Wheelchair Revenue Declines",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQemNrOUg5YXY3cVZ5MmxTM0hxZk9iT2FPX3l1Q2xVenVlOFc0eVJqM1pmSTJtWnAyMmQxV2FwMXhBeGhTeFlmejBmTGtTbXFKQ01CTVJ2UUhKa3RCdHVBNW1qeXczcDg0ZnlXZW9KTzAtZDBTZTJMdWtrYjExUVpqSXh1OFRjcTMxZ0RDOXlJVGlhNHBtV2UzN1hkazJfbHdJSHowV3dHWGtRb3BNQW9jMUxPWW5YejhTYmROaW1lVlIwaWdsVF9kR1N1VjFMWGpIZU9r?oc=5",
+    "source": "kalkine.ca",
+    "summary": "",
+    "published": "2026-12-24T20:07:00+00:00"
+   },
+   {
+    "title": "ExxonMobil (NYSE:XOM) Stock Ticks Up 0.62% in Christmas Eve Session With $20 Billion 2027 Repurchase Plan in Focus",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUh0dXZTYzZhSjcwQXQ5Y0xlVkVaTFY3MHE3UnQ2aFhWNkdHd0NwSjZkY09OOTlnT2otMzhucGtPU1FYU3BXYkEyaU5RMkt4LUE4NmNha0hSU19qT083MHJoemVLaVpJUWNKREFiOE5OZm9LVEtrS096b3d5UUZjWWlVcEE4MTJKam9iOHFvbEtTb2FJRTc1R0xwdVczNDN0ZklNS01BYnZuOURtMDdFOVhnQ3lGS3FETlJNTnY4NEM5ZmlEMVlDS2ZpRXRqMXI4MmI5WVh3?oc=5",
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-24T20:07:00+00:00"
@@ -3590,13 +3597,6 @@
    {
     "title": "Why Is Aurora Innovation (NASDAQ:AUR) Penny Stock Trading Down 4% Today? A Truck Ramp Delay Meets a Heavy Cash Burn",
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaHNwcTBuemlwbGJlTHNFcXB6YWZSVXBJRVgxYWVweTUtdmI3VWY0eFAwSW9QT0UzU1hFaTRuSDU3NlJqOXZMcExZT0dUN1pMeUl2NFlXZFFsTlhpdGFnbndyTjZYT3ZraG0wWkJ0UG0xMVlURzQwRGt0REh0WUlUaEk1ZlRGZHYyMm1kTXdYNEpDbTZZLWQ0WmdrZXNnMm5MZ1U3QWMtbTU4YVdZWFFDcDVQTk5Nd05oRnZpc2ZPWWllWDlMcWNBS1pJT1dzb0JQSm03cGJrUkFkOXlFQTM4?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-23T20:35:00+00:00"
-   },
-   {
-    "title": "Twenty One Capital (NYSE:XXI) Penny Stock Trading Down 4% Today as Its Tether-Backed Bitcoin Treasury Faces a Discount Debate",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcW9heUJ2d2JISHVEU1d6MGlISWRIQ3Zaa2xLN19nOXNQMGdGcnFaOExJcnFBclBFZzAwY0pZLVROMnBQV0U1WFpHYkNYbnVWTjZFS19BUzJTdmFSaVNHUzEzZTRkclFvRms3XzYwVWU4RU1kSWFTa1BpdkZFQ3Vua1FXZTVKc1hpNWdTNlNQbEhXclJCNFpudlA4YzVseGN3c0dYaDZfaGY0V3lLd2dENkZHUXhOdWFfdy00cDdqTnk2OFRRY3RGTVZpMG5WRmFuWnd1SlQxN2l1RndMVVZ3aWlHbnM3MC1VNDc4Tw?oc=5",
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-23T20:35:00+00:00"
@@ -3881,37 +3881,6 @@
     "watch": false
    },
    {
-    "symbol": "BTDR",
-    "price": 3.45,
-    "change": 0.36,
-    "change_pct": 11.6505,
-    "prev_close": 3.09,
-    "as_of": "2026-12-24T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 3,
-     "buy": 15,
-     "hold": 2,
-     "sell": 0,
-     "strong_sell": 0,
-     "score": 1.05,
-     "verdict": "Buy",
-     "prev_score": 1.05,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "Bitdeer (NASDAQ:BTDR) Leaps 12% as Penny Stock Closes on a 620 MW Texas Site That Lifts U.S. Power to 2.5 GW",
-       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZm9SZEVuajNsLWdodjFPN1JQeHlqYlBwalBLdURFdHBOV2ZKeVBMX2xHWUR5WHFKak9tR2JXc2R2X0U1eDE4bEF0VHFpVVZ2ZHg3SWhkUy0xakpiNmpickFJa0V1S2g5bVhnOFdCcW10amlidmtnSmdEc1hZSEdzSVVGYVF2UndQLTZQdk81OXdfZWl6Q3R5OWlZNXFYczIwSU11RXU5YlZ6OUNBTWZia3ZjcHhZWklQM3pKcGk3RTR1N3UxbnpJeE41a29YVDlFNGc?oc=5",
-       "source": "kalkine.ca"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
     "symbol": "SMR",
     "price": 3.03,
     "change": 0.17,
@@ -3943,30 +3912,30 @@
     "watch": false
    },
    {
-    "symbol": "GT",
-    "price": 3.12,
-    "change": 0.21,
-    "change_pct": 7.2165,
-    "prev_close": 2.91,
+    "symbol": "BTDR",
+    "price": 3.45,
+    "change": 0.36,
+    "change_pct": 11.6505,
+    "prev_close": 3.09,
     "as_of": "2026-12-24T21:00:00+00:00",
     "consensus": {
      "period": "2026-12-01",
-     "strong_buy": 4,
-     "buy": 5,
-     "hold": 9,
-     "sell": 1,
+     "strong_buy": 3,
+     "buy": 15,
+     "hold": 2,
+     "sell": 0,
      "strong_sell": 0,
-     "score": 0.63,
+     "score": 1.05,
      "verdict": "Buy",
-     "prev_score": 0.68,
-     "trend": "down"
+     "prev_score": 1.05,
+     "trend": "flat"
     },
     "mentions": {
      "count": 1,
      "headlines": [
       {
-       "title": "Goodyear (NASDAQ:GT) Penny Stock Rallies 7% as a New Transformation Office and $90 Million Forward Gain Draw Focus",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeFhLVEN0Qldpd014YlpTMDhWaHBFZFlxVkJCVlNsQ0FWU1VEQUhSSjIyN2RxYUswTmtLTDBpY1NwUHhYQUYtTklhcG82TWZxWEdNMGMySmQzZzRWYmpxZDFnUHpBanltZEl5bW9RWVQ2Qkl4MDdpUjlyX3piWGo1eVZYQk9IcTRTUUF1OUctVURRSUtPNGZlY2tJcmtweEV2UFRBWVp5T0VhUnZMSmtwT2hETHhZeVA5bVAyUXRlWkF1eGRSTXVxSklsVGxGN0sxMTBRUFdrNEswdw?oc=5",
+       "title": "Bitdeer (NASDAQ:BTDR) Leaps 12% as Penny Stock Closes on a 620 MW Texas Site That Lifts U.S. Power to 2.5 GW",
+       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZm9SZEVuajNsLWdodjFPN1JQeHlqYlBwalBLdURFdHBOV2ZKeVBMX2xHWUR5WHFKak9tR2JXc2R2X0U1eDE4bEF0VHFpVVZ2ZHg3SWhkUy0xakpiNmpickFJa0V1S2g5bVhnOFdCcW10amlidmtnSmdEc1hZSEdzSVVGYVF2UndQLTZQdk81OXdfZWl6Q3R5OWlZNXFYczIwSU11RXU5YlZ6OUNBTWZia3ZjcHhZWklQM3pKcGk3RTR1N3UxbnpJeE41a29YVDlFNGc?oc=5",
        "source": "kalkine.ca"
       }
      ]
@@ -4005,18 +3974,30 @@
     "watch": false
    },
    {
-    "symbol": "ZJYL",
-    "price": 3.75,
-    "change": -0.26,
-    "change_pct": -6.4838,
-    "prev_close": 4.01,
-    "as_of": "2026-12-24T20:36:12+00:00",
+    "symbol": "GT",
+    "price": 3.12,
+    "change": 0.21,
+    "change_pct": 7.2165,
+    "prev_close": 2.91,
+    "as_of": "2026-12-24T21:00:00+00:00",
+    "consensus": {
+     "period": "2026-12-01",
+     "strong_buy": 4,
+     "buy": 5,
+     "hold": 9,
+     "sell": 1,
+     "strong_sell": 0,
+     "score": 0.63,
+     "verdict": "Buy",
+     "prev_score": 0.68,
+     "trend": "down"
+    },
     "mentions": {
      "count": 1,
      "headlines": [
       {
-       "title": "Jin Medical International (NASDAQ:ZJYL) Penny Stock Slides 6% After First-Half Wheelchair Revenue Declines",
-       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQemNrOUg5YXY3cVZ5MmxTM0hxZk9iT2FPX3l1Q2xVenVlOFc0eVJqM1pmSTJtWnAyMmQxV2FwMXhBeGhTeFlmejBmTGtTbXFKQ01CTVJ2UUhKa3RCdHVBNW1qeXczcDg0ZnlXZW9KTzAtZDBTZTJMdWtrYjExUVpqSXh1OFRjcTMxZ0RDOXlJVGlhNHBtV2UzN1hkazJfbHdJSHowV3dHWGtRb3BNQW9jMUxPWW5YejhTYmROaW1lVlIwaWdsVF9kR1N1VjFMWGpIZU9r?oc=5",
+       "title": "Goodyear (NASDAQ:GT) Penny Stock Rallies 7% as a New Transformation Office and $90 Million Forward Gain Draw Focus",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeFhLVEN0Qldpd014YlpTMDhWaHBFZFlxVkJCVlNsQ0FWU1VEQUhSSjIyN2RxYUswTmtLTDBpY1NwUHhYQUYtTklhcG82TWZxWEdNMGMySmQzZzRWYmpxZDFnUHpBanltZEl5bW9RWVQ2Qkl4MDdpUjlyX3piWGo1eVZYQk9IcTRTUUF1OUctVURRSUtPNGZlY2tJcmtweEV2UFRBWVp5T0VhUnZMSmtwT2hETHhZeVA5bVAyUXRlWkF1eGRSTXVxSklsVGxGN0sxMTBRUFdrNEswdw?oc=5",
        "source": "kalkine.ca"
       }
      ]
@@ -4048,6 +4029,25 @@
       {
        "title": "Kosmos Energy (NYSE:KOS) Slides 4% in Penny Stock Session as Net Debt Sits Near $2.47 Billion",
        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWUpHQzFiMTE1amk3NGdUT21jTHFCMXQxbGpKTG5kaWhPcVFuaV8tSjJodV9ZT3lwSmw4a2pIdldjWkkwWFZhNUhGYUlLVzhHZElpcWJHMm5IZEo5TG1xS1R5ajl0M0lkX3BIMjZULUFQVHFsOU5XdDVLOHlxTzVDU3RjNUFaM3hlazJYUl9xT3dZSkN4azduN09zaEtGSjFYMUJreFpnbkZ2NnVRMFoza0JTOEtqT0h2Q2c?oc=5",
+       "source": "kalkine.ca"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
+    "symbol": "ZJYL",
+    "price": 3.75,
+    "change": -0.26,
+    "change_pct": -6.4838,
+    "prev_close": 4.01,
+    "as_of": "2026-12-24T20:36:12+00:00",
+    "mentions": {
+     "count": 1,
+     "headlines": [
+      {
+       "title": "Jin Medical International (NASDAQ:ZJYL) Penny Stock Slides 6% After First-Half Wheelchair Revenue Declines",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQemNrOUg5YXY3cVZ5MmxTM0hxZk9iT2FPX3l1Q2xVenVlOFc0eVJqM1pmSTJtWnAyMmQxV2FwMXhBeGhTeFlmejBmTGtTbXFKQ01CTVJ2UUhKa3RCdHVBNW1qeXczcDg0ZnlXZW9KTzAtZDBTZTJMdWtrYjExUVpqSXh1OFRjcTMxZ0RDOXlJVGlhNHBtV2UzN1hkazJfbHdJSHowV3dHWGtRb3BNQW9jMUxPWW5YejhTYmROaW1lVlIwaWdsVF9kR1N1VjFMWGpIZU9r?oc=5",
        "source": "kalkine.ca"
       }
      ]
