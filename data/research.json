@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:43:38.069449+00:00",
+ "updated": "2026-12-25T09:49:03.517136+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -60,6 +60,18 @@
    "action": "Target cut",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "UBS raises Conagra Brands price target to $15, maintains neutral",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN1d3Y1l4WWhVNHpvamdNcFVDNUNMVklfRy1LQTlPc2dnNWlYZW1LRTBFOGN1VmFyNndZblhjM25kbkNLM1lCNnBhbTZsb3EtcHdvcE5GWEJkbUhvXzVhdldnNUdBcmF5eFl0eU9pOWJFMVhVaGJ3SmdWWjZvSDk4MmQwYXFaUUJBdXVORjVHcVhnaDhKN0VkRmx3Z0xpZFdva25xTFdXeVVFbEx0RWppWmw3VU5iV0U?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-25T00:26:28+00:00",
+   "firm": "UBS",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$15",
    "ticker": null
   },
   {
@@ -963,18 +975,6 @@
    "ticker": null
   },
   {
-   "title": "7 Cruise Ship Upgrades That Just Aren’t Worth the Money",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4THIzYzZHdEpBcVVPYXI4WFRHc3ZUNmYtQzdxTTJ6OFJreHI1SER3aDV6TmFackNLMU4yaFNDMEY4dm1ITTMwczRidEp2MWZ3bFZKeU1yTVd5WHRKcDl4UWJFWTRta0lpWFF1SVZVaUFzekV2?oc=5",
-   "source": "FinanceBuzz",
-   "summary": "",
-   "published": "2026-12-23T23:16:32+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Georgia Banking Shares Rise After Stephens Initiates Coverage",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOU5HNC1kQmNWNVQyd1NtZEx2VkU0V05PdS1FSzZxUkdIS05QMElSOGI0VHBMZHI2SmRXYTZybW5VOExWUDJ2X1lCVDdJOWhMOEJDT0E5d0JvZWItd2JvbnlmUmtGWnpWRmhCcmdvYnZwQW5MN0ExckJPNng1MkZzWWRzcUxrWUNlSlRkbk1ZcUxPNVlmVHJ2cFAyN2VES2tOTDZabEJ4NE02TzNBTjFjSTJBSHQ?oc=5",
    "source": "marketscreener",
@@ -1439,6 +1439,42 @@
    "firm": null,
    "action": "New coverage",
    "rating": "Outperform",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Hub Group downgraded by Raymond James",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUEEwRWpmZzduWWlMWVNNYURQVVlMTmdGUllyVV9GQ0Q5WHBoTjQxU3M5RWNUd0t1ZDFwRDYwNVR1REg2WWZXTEFiZHdYNWZ1NGFmbkpzWk5QTk1vc1FiNTVtZHVqRkhiTW5qYjg3dURVTVhydFdDSmlzWWlqeXV0ZUgtM1ZXZ2c?oc=5",
+   "source": "Quantisnow",
+   "summary": "",
+   "published": "2026-12-23T12:36:21+00:00",
+   "firm": "Raymond James",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Innovative Aerosystems downgraded by Freedom Broker with a new price target",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPakFBYklaLW40Zkc5Y0FGRndicHBSY2xpY0pIb1FMLXFaeS1oSDJJOEVydzFncG9wUTRlb1lKeTV0SVVhVXdYUklXU09VWVk1Z1RHYWNuRjlJOTQ1c09tYnpsUExNbWh0Ym5MMmlHX0tLTTBDQmhOQWJ5NGtQb3pSN1FfdkF3Z1NhUmdKVFRMNldjWTZSVDFFWHZLVDBnei1RSml5cUR5Yktua1NzWV9BWA?oc=5",
+   "source": "Quantisnow",
+   "summary": "",
+   "published": "2026-12-23T12:36:21+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Robert W. Baird initiated coverage on Avalyn Pharma with a new price target",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORHFNUU5rQmRZelNhU1VJZ1lVam1PUi1DMlBqN0I0QlNackJiSEoxYU80R0tjZTV6U2MxXy1MeHhENlhPcGtLQU82R3I2ci16aFh4SVI1WUxGSmZsMExTNk42WGxKakc4Nk44ZzloRmM0dWtVTXQtUHZsS184cDVKZlh1enE1TW0teDJWT0NDanIwQnlwclVvYUo2M1VBVlNNZ1E?oc=5",
+   "source": "Quantisnow",
+   "summary": "",
+   "published": "2026-12-23T12:36:21+00:00",
+   "firm": "Baird",
+   "action": "New coverage",
+   "rating": null,
    "target": null,
    "ticker": null
   }
@@ -3514,13 +3550,6 @@
     "published": "2026-12-24T17:38:18+00:00"
    },
    {
-    "title": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazN3RHowSUtGbWExUGRiX3ZBMTFQNFFraU8yUmNOd3ZEQUpfdXE1Y3Q1UFk3UVZuVVBDSmdYRi03TVA1N2ktXzZMSkNXZ0ZWQS04aFBBTXluclFYUlpUaldFdGJvZUx2bW93NHozUUcyQ1lBYUdRRndYbmxWaHVFTXF3U0pBSFdJODFRQUVweEpsY05iMjBnZkV1WjRZZlJuczZJR1pMdUdGNnRBdGxjZGNzRXNIMU1NREtINA?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-24T17:12:09+00:00"
-   },
-   {
     "title": "Micron, SanDisk and SK hynix Stocks Slide as China Chip War Threatens Memory Supply Chains",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb1p2NWkxZVdpZG42cnVLZUFVQW9FYTM5RW1ZQzJCQ2dpelpqZ3ppS1kyVTBJTGlGWGdKbVM1bVZod2hhX0lMYTExeGtWel9hU2VuT3AtdEtLS1dqOC1iZG5FVmtCbEFUeFI2cERkYWc3ZEkzSkxLQVBZcER2N0lQYzJmMi15N0VDME4zY09hMEdiYnRyaEE?oc=5",
     "source": "Yahoo Finance",
@@ -3577,13 +3606,6 @@
     "published": "2026-12-24T06:11:00+00:00"
    },
    {
-    "title": "Nasdaq Composite Stock in Focus: Powell Max Brand and Nasdaq Listing Frame the Powell Max (NASDAQ:PMAX) Story",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbzNVQm9hX0ZRTnZCeTVlZFRaaUVWSV9kWUEwNjZIbjlSdkw2QWtUM2JLb090RjVrRXB3OXJlVS1ibDA2TEx3bC1GOGJndFNkczdzQVdzWkcxclJldnhjTjdiSVp2d0FLVGM0WDVYLU53LV9tTzVYcE5jRFJaY0J5Mk5XY1NhNWZBbjc5cmhGemNiZGMwYWtqbzctX3pRWklZS3gyRWMxcGpuaDZ0NGVTOGZMOXBnVVY2TjBmR3ZaaGZpcjRNUHFCWjV5Q0dtd1JSRklqVWh1M1lCZ0syM2o4?oc=5",
-    "source": "Kalkine Media",
-    "summary": "",
-    "published": "2026-12-24T05:57:00+00:00"
-   },
-   {
     "title": "Amplia Therapeutics (ASX:ATX): Where Are Its Narmafotinib Cancer Trials Heading?",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXl2Y3I3a3VtX0hFRU5iNGVxeFlFUFlFbjgtMWR4eTh4SXJ1S2RDYUlHR25qZTRTTXNHWW5KMnhORnV0NTdPWFQ5WnMtMVhub0hBc0dIZ1RXZXZvTUF4TEItOFg5ckE0ZUFQU3RVTzVPYkxhNEdfOHZaVTE3aG1FSWVwdllITkZiNjR3QWRfR2tjVlhXU1BjOGw2eUZNQjJLdEdOVWNERzA5R01lZzdkMm1TblVteFk?oc=5",
     "source": "Kalkine",
@@ -3610,6 +3632,27 @@
     "source": "Nasdaq",
     "summary": "",
     "published": "2026-12-24T02:35:00+00:00"
+   },
+   {
+    "title": "5 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRm01aGhkT0RrMU5UY0ZNVlpTekxWRmF3c0xoVE03TEVwYlgtM19sTXpYaFgydEhBN2tKTXd1M1lLMHJDY2FUZy1WZ1ZtNi1VeW5oMTFqajRObGlyNVZjUExmdVpGcVBXTG9ydzZsMWY1TTRGRk9tRzBGWFJGVFg2b3FRbm5OQnU3XzBYSy0zZDZ3NWZWVjdVTUhCd3FidmJrTmFF?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-23T23:35:27+00:00"
+   },
+   {
+    "title": "5 Best NYSE Penny Stocks to Buy According to Hedge Funds",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd3c2SDh2aGRDckdzSFJIcTdET1lNbTlsWkFQLTExZG5xYi1iemxYVWZid01zTUl2OFJETTlQb2g2SWxfd3hkR1lQUTFyMFNjclNGU0tvWVNtWGo2aFZiSXN4WnFQZlVDSWZ3Z2cxcGo5U01DaENnZXFNdHFJaWV4YmdoQXVYYW5LT09laUhIZ2xwWmc?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-23T23:18:38+00:00"
+   },
+   {
+    "title": "What Makes Medical Properties Trust (MPT) a Compelling Idea for Hedge Funds?",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOckI4akpsR19PNThWNW5CYXJ0QU1CWEFuQmxvcmlraExyWWtnLTFRelFSeTl4aDc3YThkUEJUbVR2dmpyMWV1c1d1aEJlWS1uaUZ0bEVpd1d3eFRWU19pckZGb0NkNVBzUFRrWVBuUnJJbko5eXZpaHMwT0FpamgzX3N4QmZKbkFIWXZlYTJWWlNFS1h6R1Q4ZnpfM2g?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-23T23:16:55+00:00"
    }
   ],
   "stocks": [
@@ -4053,25 +4096,6 @@
        "title": "Kosmos Energy (NYSE:KOS) Slides 4% in Penny Stock Session as Net Debt Sits Near $2.47 Billion",
        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWUpHQzFiMTE1amk3NGdUT21jTHFCMXQxbGpKTG5kaWhPcVFuaV8tSjJodV9ZT3lwSmw4a2pIdldjWkkwWFZhNUhGYUlLVzhHZElpcWJHMm5IZEo5TG1xS1R5ajl0M0lkX3BIMjZULUFQVHFsOU5XdDVLOHlxTzVDU3RjNUFaM3hlazJYUl9xT3dZSkN4azduN09zaEtGSjFYMUJreFpnbkZ2NnVRMFoza0JTOEtqT0h2Q2c?oc=5",
        "source": "kalkine.ca"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "PMAX",
-    "price": 0.8209,
-    "change": 0.0252,
-    "change_pct": 3.167,
-    "prev_close": 0.7957,
-    "as_of": "2026-12-24T21:00:00+00:00",
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "Nasdaq Composite Stock in Focus: Powell Max Brand and Nasdaq Listing Frame the Powell Max (NASDAQ:PMAX) Story",
-       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbzNVQm9hX0ZRTnZCeTVlZFRaaUVWSV9kWUEwNjZIbjlSdkw2QWtUM2JLb090RjVrRXB3OXJlVS1ibDA2TEx3bC1GOGJndFNkczdzQVdzWkcxclJldnhjTjdiSVp2d0FLVGM0WDVYLU53LV9tTzVYcE5jRFJaY0J5Mk5XY1NhNWZBbjc5cmhGemNiZGMwYWtqbzctX3pRWklZS3gyRWMxcGpuaDZ0NGVTOGZMOXBnVVY2TjBmR3ZaaGZpcjRNUHFCWjV5Q0dtd1JSRklqVWh1M1lCZ0syM2o4?oc=5",
-       "source": "Kalkine Media"
       }
      ]
     },
