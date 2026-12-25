@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:14:35.830749+00:00",
+ "updated": "2026-12-25T03:20:16.510850+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -971,18 +971,6 @@
    "firm": null,
    "action": "Downgrade",
    "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Morgan Stanley Names Quantinuum Top Pick in Quantum Computing, Upgrades to Overweight",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40aVhFYlpHdTNvcGROemdhdnlSam84WEE5enVSTnR4Z2p6YUpDbW1xNDVtSmVhdFl0dy16X0Y5LTBiSTVyLXZTOFBQU3JFMmZ6WG9WLU1OckQxUzJidFgtOHdxT3c2SEdhRGU2RjJpRUd3dHdjWUE?oc=5",
-   "source": "BigGo Finance",
-   "summary": "",
-   "published": "2026-12-23T20:39:54+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Upgrade",
-   "rating": "Overweight",
    "target": null,
    "ticker": null
   },
@@ -3470,15 +3458,8 @@
     "published": "2026-12-24T19:33:00+00:00"
    },
    {
-    "title": "NuScale Power (NYSE:SMR) Penny Stock Shares Close 6% Higher as $1.9 Billion Cash Pile Stays in Focus",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY09qMGo3S0hHcVhjZ1ZkUVZVRzFTQkJMWnRhcG1zWHVncmRta1lZWWVrTVVKbWFCbkZTTTlxVl9aTlNyeG9NOGQ5VEJRaE1NNUlZbmxBdlAxV1d1QUpwcDdqUms5U0VPOXZwM3hCSnVYNmhUTmU1bTdiWDhDVXlVRE43Vm1jYlJiUm4tZWpyZ0RfdjM1YlVjSXJuU0x3bVIxNTdRTkp5dkk2TklueXR1UFJXMTFrZzduckJCdUZvNmJvZFRi?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-24T19:33:00+00:00"
-   },
-   {
-    "title": "What Indaptus Therapeutics (NASDAQ:INDP) Investors Should Know as Penny Stock Gains 5% After $24 Million Placement",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNazQ5RHJfdXhUaEhoSnlDaTZGVWlseFd5SE52NmdFcDYzUEdLVG9Jc0NPNDBCZTF4dDVYY084d2gzNENTNzFJYWZKZE9YVjlRVWxMdUFfLTZDbzJEU1VHR2lDX1BzTFY0RGo4cWZJNVJ0WHZxbUFVSnZReGdFdC1yOU0teThoRUZfbm9yMWRDTlNiOS16MlhaNjZSNUlTcE9WWkpCa2FSbGVwdmdRNUdnTGJ4bHpXa2Z1MHVfdG54R2RwNXdYdXB1T2NVdm5fMmZ1X0VKN2JOeHNXODJ5NFE?oc=5",
+    "title": "Eos Energy (NASDAQ:EOSE) Penny Stock Shares Close 17% Higher as $150 Million Tax Credit Sale Adds Cash",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYi1YSVJfckJ4Y1Q0VS15VHZGaXdPVVRHRjBLaXF1MjVnSWtWLUpZdlFLcVpmSThyLXdTNE5mUTFoejNISVJGbVdOS09qa2dEMG5QSDhKZzVlTjVISDJXTTYzT2lWdFNVZFcyc2RBQnhxMko2MzZVWmtfb3JrM0lLbng3NlBLcWI2V2xQWjh4ZXdob1lFTXl1OWQ1eFQtMTVZQTNpZkVQOUNSdVlzelYxZlBuZXlGZ2VvLXVtWGcyT245dGJnbnJVRHdXU0x3ajg?oc=5",
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-24T19:33:00+00:00"
@@ -3903,6 +3884,37 @@
       {
        "title": "Bitdeer (NASDAQ:BTDR) Leaps 12% as Penny Stock Closes on a 620 MW Texas Site That Lifts U.S. Power to 2.5 GW",
        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZm9SZEVuajNsLWdodjFPN1JQeHlqYlBwalBLdURFdHBOV2ZKeVBMX2xHWUR5WHFKak9tR2JXc2R2X0U1eDE4bEF0VHFpVVZ2ZHg3SWhkUy0xakpiNmpickFJa0V1S2g5bVhnOFdCcW10amlidmtnSmdEc1hZSEdzSVVGYVF2UndQLTZQdk81OXdfZWl6Q3R5OWlZNXFYczIwSU11RXU5YlZ6OUNBTWZia3ZjcHhZWklQM3pKcGk3RTR1N3UxbnpJeE41a29YVDlFNGc?oc=5",
+       "source": "kalkine.ca"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
+    "symbol": "SMR",
+    "price": 3.03,
+    "change": 0.17,
+    "change_pct": 5.9441,
+    "prev_close": 2.86,
+    "as_of": "2026-12-24T21:00:00+00:00",
+    "consensus": {
+     "period": "2026-12-01",
+     "strong_buy": 1,
+     "buy": 8,
+     "hold": 9,
+     "sell": 3,
+     "strong_sell": 2,
+     "score": 0.13,
+     "verdict": "Hold",
+     "prev_score": 0.26,
+     "trend": "down"
+    },
+    "mentions": {
+     "count": 1,
+     "headlines": [
+      {
+       "title": "NuScale Power (NYSE:SMR) Penny Stock Ends 6% Higher on Christmas Eve With $1.9 Billion Held in Cash and Investments",
+       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOVFrWXZKZF94MGFMN0tQanlfam5qelZWWlZ2Zm5mNS0wVTdnTHI4UFFsajJGVld6V012ZzlDU3kxdWRVVWxkak9COVBZS3c0aHhfem1KUE8yLXhSZDQ2cmFvVUpUVjNqZVpoZ3JINVZBeERQaXJtaWtyRTZGZVc2Vi1RTEY0cE5WSHhXdC05TFVNa0J4YTJkMXF6YUd1bjRiVVdTTTlnQjZnR2tTNkNlQWtBSzdwTGZXVXFBMUQ3RjI0c3dnT29lMHVjSkM2TDlDTnRlX3hGcw?oc=5",
        "source": "kalkine.ca"
       }
      ]
