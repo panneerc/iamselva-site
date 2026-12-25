@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:15:29.314384+00:00",
+ "updated": "2026-12-25T10:20:47.767354+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -27,15 +27,15 @@
    "ticker": null
   },
   {
-   "title": "UBS raises Tesla price target to $430, maintains Neutral rating",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMEFQVmJMNld4bm5MSnRtQUY2cG5BQUN6ODF5Q0EzSmllVm5JSHhwZUlBM1NWOHF5dzMzVE9MSGprRHg3ZGpwNDFoZmRkVml2c28xQnV3cjNLS1BOV1VCNTFqbWxRN2VBZkgtVmVpSHo5UGMwZFlGdW5pdnJxb2hWelgxamF5OTlVUTV0WC1TRUhlRF81T1F1YWVFUE53UWVEMUxmQ3hYSHNHNFMwazRoSkpNYTF6NkhRcjFCcHBQMA?oc=5",
+   "title": "Wells Fargo maintains Overweight on Tradeweb Markets, raises target to $125",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOUtpdTJfTnNINk5uMzlGeG5iV091SnNwOUItdXo5bXJTRUdkeEwxLThYbXdQdEhMNE5GdEgydWZCd2FUM0VGT2JfaUM0T3lBU1dINXNjdW9xaWxkaXFVdi1sRU5vZ2V3Z21DR1A2U1htLWtCd1pMa0ZLRjJyZHROeTdLZTZRMGtrT1B4bm5Dbk4zSmJuV2pCWXNtemVyaU1hWmJReDkteWxYQmViNU1pVnJmT2tfTEo3dmJzSg?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-25T04:40:38+00:00",
-   "firm": "UBS",
-   "action": "Target raised",
-   "rating": "Neutral",
-   "target": "$430",
+   "published": "2026-12-25T04:41:57+00:00",
+   "firm": "Wells Fargo",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$125",
    "ticker": null
   },
   {
@@ -120,6 +120,30 @@
    "action": "Downgrade",
    "rating": "Equal-weight",
    "target": "$190",
+   "ticker": null
+  },
+  {
+   "title": "JP Morgan lowers Camden Property Trust price target to $111",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdmp2U2JCSmNjSm5faXVYUURMNlJpQS12T3ZKRlkySU5FX3VOMkc1Qi1pX2ctZ1MwUzI4TXhodHNCT25HeVQ3Z2JaRkg4RTJxVVJ3ZURSeFRuMEJYTHFUWkdWNzBWNVR4MU1UcUE0QkNYRmplT3puWnhRRFJoODBwWHFnT1VGMnhQd1FLeTVKck11b3RyUEFScTQtbXc4SGUyQ3Y2UDk3ajdkWDdYTFhUX0V4V1BMY1djUjc0?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T21:32:03+00:00",
+   "firm": "JPMorgan",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$111",
+   "ticker": null
+  },
+  {
+   "title": "Cantor Fitzgerald lowers Camden Property Trust price target to $101",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0FkdHRtVzU1MlRJdlVDT3hVUjF3eXNrenpoX0F3NDJMTHctbTl4UGxNVmZGUE5iOGFic2ozRGpnUk1ydmtqazVueWRwWmU4MGs3Z1pmdkZFaDlsYTd1V21JNjFsN0paUjRPZE1kbFF0ajh0MnUwckxXTERGcHFpRDBHU1pOazlweWhaN2RBV2J6bzQzX3gwaGZMLWVLR09aZURFbGhwV3VWWW1fUkR1LUNfVTVVWHlQRndWQQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T21:03:07+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": null,
+   "target": "$101",
    "ticker": null
   },
   {
@@ -697,18 +721,6 @@
    "rating": null,
    "target": null,
    "ticker": "EVER"
-  },
-  {
-   "title": "Regeneron Pharmaceuticals (NASDAQ:REGN) Upgraded at Weiss Ratings",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQTJpeGpBSFJXcWpyUFRseHlKSG5HTDhzZ0ZyUlowVGw5MFp2ZzVzdG9IYUFYR0hrUGkyUWQyNy0tclVCazN6WHIzMXZaRTZrRlY3Rm9hYXpRUUlBNERabEdBcW9IWW5VV1ZJdmNZcFVPMjZmQzVEYXpJNHhsQUQ5YVVHdUM0d0E5SGVWWHJtRTNhSm11MTNET1k1eVZTMTBTemVMYWhrd2lEZWZjY3hfMkJVOUVjSzBFajBGQ2kxUnJzaUU?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-24T11:08:00+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "REGN"
   },
   {
    "title": "JPMorgan Upgrades Tesla 2027 Delivery and Earnings Forecasts Amid Delivery Recovery",
@@ -1439,18 +1451,6 @@
    "firm": null,
    "action": "New coverage",
    "rating": "Outperform",
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Hub Group downgraded by Raymond James",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUEEwRWpmZzduWWlMWVNNYURQVVlMTmdGUllyVV9GQ0Q5WHBoTjQxU3M5RWNUd0t1ZDFwRDYwNVR1REg2WWZXTEFiZHdYNWZ1NGFmbkpzWk5QTk1vc1FiNTVtZHVqRkhiTW5qYjg3dURVTVhydFdDSmlzWWlqeXV0ZUgtM1ZXZ2c?oc=5",
-   "source": "Quantisnow",
-   "summary": "",
-   "published": "2026-12-23T12:36:21+00:00",
-   "firm": "Raymond James",
-   "action": "Downgrade",
-   "rating": null,
    "target": null,
    "ticker": null
   }
@@ -3344,6 +3344,27 @@
  "penny": {
   "news": [
    {
+    "title": "87 Best Penny Stocks Under 5 Rs In India For December 2026",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PSmVSdUMzUGJ2a2FCM2hiSjZvSTNWbzBPSnc5UTlKTjRfbHlyZU9nc2hkamlpbnkxUlF6RlJjNUFjLThGdDdqZ2Q0QVpPMTVIVUV3WmIzZVYxTTJNbXRiMkpXcXhmcFNpb0NnOXRQaWFZU2c?oc=5",
+    "source": "Samco",
+    "summary": "",
+    "published": "2026-12-25T06:51:10+00:00"
+   },
+   {
+    "title": "5 Stocks That Will Make You Rich Over the Next 5 Years",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMm5jR3pmWVBBYW5oRjdZVGNKMG5rdTFoSGdYam9jRG5NdHhlRDk3cWFSY3hYaDRSbWQxdk1namh1WXV1SUJFRXJuUURzenpRY1pvTTlZN0JndmpoeS1yTGJOOV93V3RBUXROa0xjR3QtUjNOeE9rMHJzV3hkMW9FTlBLc25fUk04MFZWY09XRExCUQ?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-25T02:10:00+00:00"
+   },
+   {
+    "title": "A 62-Year-Old Retiree Lost $80,565 on $500,000 in Stocks and Bonds in 2022. The Same Retiree With 10% in Gold Lost $7,670 Less, and His Gold Has Nearly Doubled Since",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNekNoeVl2SzBWYzlPZEtPeENIaEFrNjZhWHBHODRVUXNhV0hjUkI5c0F1dW1ldFd4ODRtSkJsS2JBMEV3aUkyZFlIS0o4aGJ2VE1sTHlkNGY5Vnh0bjNZWHNaMnJMZUwyV3MtQXZYd0Y1MXRhWUl4WkVoZmFPQW9QcmJGSmd5WVhXOVN5MVR6cXA?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-24T23:53:00+00:00"
+   },
+   {
     "title": "South Korean penny stocks: 280 of 302 companies that consolidated shares to avoid delisting saw share prices fall",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uQl83UFZIMms3bWRqVG9mMlVZTEF0a1A4bEpCa05YUFZFSTB3cWI5amxBWWFhaUttVFJ0T3ZTQVJpQTlRU0tMd1d0VUZvZVZucVJqeHg5S29zMUlZVkFaMTFfZ1pTMXlDWjdXdUJib2kxekhpVHc?oc=5",
     "source": "BigGo Finance",
@@ -3477,6 +3498,13 @@
     "published": "2026-12-24T19:33:00+00:00"
    },
    {
+    "title": "MiMedx (NASDAQ:MDXG) Penny Stock Slides 4% With FTC-Cleared Sanara MedTech Acquisition in Focus",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObm9qRFY2Y1RDLTlNRC1nTTlUYXUxSU9kY0poN1N0VnZUUGZfREp5LWFCSlNvRG1kWDA3aG4zR2lQd0Q3TmRqN3BpYTBDT0kxUWZjYl9xQ3V6ZUpBWF94TWNMMXltZVJRMl8yNTRvOGV1LWdDZHkteloxM2JRNFBfci01WFE4cHlDcnBHNDhTUnFpR2xkY01uMThFUllPbzlLTDV3MkQ0VHpDQjNWTm42QTNzZHp6MllTLVZTeGZoekxKZFJEU0E?oc=5",
+    "source": "kalkine",
+    "summary": "",
+    "published": "2026-12-24T19:33:00+00:00"
+   },
+   {
     "title": "What Indaptus Therapeutics (NASDAQ:INDP) Investors Should Know as Penny Stock Gains 5% After $24 Million Placement",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNazQ5RHJfdXhUaEhoSnlDaTZGVWlseFd5SE52NmdFcDYzUEdLVG9Jc0NPNDBCZTF4dDVYY084d2gzNENTNzFJYWZKZE9YVjlRVWxMdUFfLTZDbzJEU1VHR2lDX1BzTFY0RGo4cWZJNVJ0WHZxbUFVSnZReGdFdC1yOU0teThoRUZfbm9yMWRDTlNiOS16MlhaNjZSNUlTcE9WWkpCa2FSbGVwdmdRNUdnTGJ4bHpXa2Z1MHVfdG54R2RwNXdYdXB1T2NVdm5fMmZ1X0VKN2JOeHNXODJ5NFE?oc=5",
     "source": "kalkine",
@@ -3486,13 +3514,6 @@
    {
     "title": "Eos Energy (NASDAQ:EOSE) Penny Stock Shares Close 17% Higher as $150 Million Tax Credit Sale Adds Cash",
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYi1YSVJfckJ4Y1Q0VS15VHZGaXdPVVRHRjBLaXF1MjVnSWtWLUpZdlFLcVpmSThyLXdTNE5mUTFoejNISVJGbVdOS09qa2dEMG5QSDhKZzVlTjVISDJXTTYzT2lWdFNVZFcyc2RBQnhxMko2MzZVWmtfb3JrM0lLbng3NlBLcWI2V2xQWjh4ZXdob1lFTXl1OWQ1eFQtMTVZQTNpZkVQOUNSdVlzelYxZlBuZXlGZ2VvLXVtWGcyT245dGJnbnJVRHdXU0x3ajg?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-24T19:33:00+00:00"
-   },
-   {
-    "title": "Goodyear (NASDAQ:GT) Penny Stock Gains 7% on $90 Million Goodyear Forward Benefit and Transformation Office",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZXNzSWpBNHFiOGJLWDVxSjJ0SXMzSjZ6NGY0WmxZWk1TZF9aUi1UYXI5M3RmRS1tM3ExcDdYNV84NE5DNk9JTU44cEZqQ3BpSEppNmNiMGVVVTBBNllxOVBDTG1zWDV5NThjbVNIWjc5b244ZkxxZFNicU1TR1Q4TTRqaHNvRUxqUXhNeE1QTFdkTy1WaFEwQmJVR2tGanp3TWVaOXhpeml1MS01ZFpTWm5nVWJSeEdJVFJSZ3VTTi1tLWV4TVNzODNpTzJULTc2blE?oc=5",
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-24T19:33:00+00:00"
@@ -3559,69 +3580,6 @@
     "source": "Kalkine",
     "summary": "",
     "published": "2026-12-24T05:52:00+00:00"
-   },
-   {
-    "title": "Bloom Energy vs. Plug Power: Which Fuel Cell Stock Is the Better Buy for 2027?",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObF91VmFGR0pEOVMyYnllbHdWRV82NENyeHBIQlBDdXZUUWs3REQ1ZjBqMUhtcmt3Z2pVQUZMNUtoUEFld2pTVVJBRy1kUkI5NVZUekF3MVphbldhN25UTVlTcEhhTVNPS3BQYkgyTC1vQml3TDE0WDlWdHlMWTllOW44SlhZNEVlaGVGQXZ3RjY1dVFKZUtGSHFhSmE?oc=5",
-    "source": "Nasdaq",
-    "summary": "",
-    "published": "2026-12-24T02:35:00+00:00"
-   },
-   {
-    "title": "5 Best NYSE Penny Stocks to Buy According to Hedge Funds",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd3c2SDh2aGRDckdzSFJIcTdET1lNbTlsWkFQLTExZG5xYi1iemxYVWZid01zTUl2OFJETTlQb2g2SWxfd3hkR1lQUTFyMFNjclNGU0tvWVNtWGo2aFZiSXN4WnFQZlVDSWZ3Z2cxcGo5U01DaENnZXFNdHFJaWV4YmdoQXVYYW5LT09laUhIZ2xwWmc?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-23T23:18:38+00:00"
-   },
-   {
-    "title": "Best Stocks Under $20 Right Now",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16TER3QkhNbGwxUGZMYW9qNHZzM2I0WnlOLVJXOUpvMUstZEt3VHdQVDRqUXg4Q3FGTFNleFluRFp1NERZODVwUHpWN0VTejB0d1QtWjhWcGNadw?oc=5",
-    "source": "Benzinga",
-    "summary": "",
-    "published": "2026-12-23T21:00:00+00:00"
-   },
-   {
-    "title": "Twenty One Capital (NYSE:XXI) Penny Stock Trading Down 4% Today as Its Tether-Backed Bitcoin Treasury Faces a Discount Debate",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcW9heUJ2d2JISHVEU1d6MGlISWRIQ3Zaa2xLN19nOXNQMGdGcnFaOExJcnFBclBFZzAwY0pZLVROMnBQV0U1WFpHYkNYbnVWTjZFS19BUzJTdmFSaVNHUzEzZTRkclFvRms3XzYwVWU4RU1kSWFTa1BpdkZFQ3Vua1FXZTVKc1hpNWdTNlNQbEhXclJCNFpudlA4YzVseGN3c0dYaDZfaGY0V3lLd2dENkZHUXhOdWFfdy00cDdqTnk2OFRRY3RGTVZpMG5WRmFuWnd1SlQxN2l1RndMVVZ3aWlHbnM3MC1VNDc4Tw?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-23T20:35:00+00:00"
-   },
-   {
-    "title": "Why Is UWM Holdings (NYSE:UWMC) Penny Stock Trading Down 5% Today? Mortgage Names Slip as Housing Builders Rise",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUUFsV2Fac1FCWXZwSFB3QUhobUx0cWJZbENDdWVYWHpZRUg0cUh4YWt0Q2ZINXZLc044OHFxc2tOcVNtVG05SHhoQWVzRWZwZ3cxeFdhLUlYUnp5amlnZmdTY1lsT3J2TFhSdGN2RWEwV1VESDBNSXVqb1pRLW9Rd0tWelNUdDNERGEtTkg2M1R1c0VzX0JaOTBoOTlRaDFjV3g5RE5aRVlnNWplZloyMlBKUGVacnFHUzNwRGJVODJUSXVNbHVxZm9jRVpPSFMtVVZZNlBUTWc?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-23T20:05:00+00:00"
-   },
-   {
-    "title": "Nuclear Bounce: newcleo (NASDAQ:NWCL) Penny Stock Trading Up 20% Today After a Sharp Two-Day Slide",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUnFDclB3eEh5Tkh0dzY2NXNxb2xyRlZJckUwdmJUenJNU3JyVXN5Q2Mzc05mRmdqX1JkY2diZXlBY09hNGRTLUVSQzRoMXZjM0hkN0FjcHFPb1U2OS0xR0s0Rk0xYzd3QlJUYnJoN0JYaEtnOWsybU9FeWVVcjlWSGpNbnFlWG9DQ0dGME1GYTUzTENtNHEwWWt6QkxzZTVwS1NlTklQY1BUQ1FYVDcxbldJS1FtZmVZU2dKS0lzb04tYVU?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-23T20:05:00+00:00"
-   },
-   {
-    "title": "Lucid Group (NASDAQ:LCID) Penny Stock Trading Down 5% Today as Robotaxi Hopes Meet a $1 Billion Quarterly Cash Burn",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLVd6LWVkc1FwWlJnVzZkTWVhTG0xN3BFcGc0dVpRMDFadHVGaHNzOVVaQ1ZLaDFMdkVaMlVndm1wZTBZelNraVZJMzh4Z0w1anlobkQ4Xzc0VHFsNE5JbTNjUmlyblNLRWpZbjJTNnJidU5XVUJiZW16d3NlazZWSzE0dm9lbTdmX1FFNlpGRE1GZFFfenhXTnQtc0NNRzF4NkMzOEppV1ZwbFljQjJlVkIxLUJlbk1ORFRrLUdOQTBYSXUwM3lYOF9pZjFRdG9uMEJ5X3J3c09jYURP?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-23T20:05:00+00:00"
-   },
-   {
-    "title": "FTC Clears Sanara Acquisition: MiMedx (NASDAQ:MDXG) Penny Stock Trading Up 20% Today",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ1ZXTVBva2R2ZnpzOGhYYXJWU0hsaHBvOUVKcnBrclNOUld3Tk1CazJ4WmpYRWJCa3g3Sldja3JKM1c4UVR4elFfLWxMbjlFTERFX3FhWnZCZWdnaUs2aXRJeXZRdXJKVVlzT092MDB1NmRLWlUwT1BPZk5aVHM1bW00aDkwQTYzSzhNd0w3Y1RmSVVZWDBDdl9FVzhZYWdPdlZ4WDF6SEVPV2xQUXhTdXVqLVRPQQ?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-23T18:40:00+00:00"
-   },
-   {
-    "title": "3 Penny Stocks to Watch Today, December 23",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wYXBGdFhWQjRscG1MVktnVTlDdWpvelZrdDN2ajNYRHZ5RXRhQ0NISVZNd3pVQTdnbGp6QzIwclROc25zMEtTV0pvZXdHTXVtM3lCcEZRWkt1WmhUaWluVmlCUUdNcmdlM1N2dld3dWRtZk41dE1hQ1otOA?oc=5",
-    "source": "TipRanks",
-    "summary": "",
-    "published": "2026-12-23T10:12:00+00:00"
    }
   ],
   "stocks": [
@@ -3821,8 +3779,8 @@
        "source": "kalkine.ca"
       },
       {
-       "title": "FTC Clears Sanara Acquisition: MiMedx (NASDAQ:MDXG) Penny Stock Trading Up 20% Today",
-       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ1ZXTVBva2R2ZnpzOGhYYXJWU0hsaHBvOUVKcnBrclNOUld3Tk1CazJ4WmpYRWJCa3g3Sldja3JKM1c4UVR4elFfLWxMbjlFTERFX3FhWnZCZWdnaUs2aXRJeXZRdXJKVVlzT092MDB1NmRLWlUwT1BPZk5aVHM1bW00aDkwQTYzSzhNd0w3Y1RmSVVZWDBDdl9FVzhZYWdPdlZ4WDF6SEVPV2xQUXhTdXVqLVRPQQ?oc=5",
+       "title": "MiMedx (NASDAQ:MDXG) Penny Stock Slides 4% With FTC-Cleared Sanara MedTech Acquisition in Focus",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObm9qRFY2Y1RDLTlNRC1nTTlUYXUxSU9kY0poN1N0VnZUUGZfREp5LWFCSlNvRG1kWDA3aG4zR2lQd0Q3TmRqN3BpYTBDT0kxUWZjYl9xQ3V6ZUpBWF94TWNMMXltZVJRMl8yNTRvOGV1LWdDZHkteloxM2JRNFBfci01WFE4cHlDcnBHNDhTUnFpR2xkY01uMThFUllPbzlLTDV3MkQ0VHpDQjNWTm42QTNzZHp6MllTLVZTeGZoekxKZFJEU0E?oc=5",
        "source": "kalkine"
       }
      ]
@@ -3866,42 +3824,6 @@
     "watch": false
    },
    {
-    "symbol": "GT",
-    "price": 3.12,
-    "change": 0.21,
-    "change_pct": 7.2165,
-    "prev_close": 2.91,
-    "as_of": "2026-12-24T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 4,
-     "buy": 5,
-     "hold": 9,
-     "sell": 1,
-     "strong_sell": 0,
-     "score": 0.63,
-     "verdict": "Buy",
-     "prev_score": 0.68,
-     "trend": "down"
-    },
-    "mentions": {
-     "count": 2,
-     "headlines": [
-      {
-       "title": "Goodyear (NASDAQ:GT) Penny Stock Rallies 7% as a New Transformation Office and $90 Million Forward Gain Draw Focus",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeFhLVEN0Qldpd014YlpTMDhWaHBFZFlxVkJCVlNsQ0FWU1VEQUhSSjIyN2RxYUswTmtLTDBpY1NwUHhYQUYtTklhcG82TWZxWEdNMGMySmQzZzRWYmpxZDFnUHpBanltZEl5bW9RWVQ2Qkl4MDdpUjlyX3piWGo1eVZYQk9IcTRTUUF1OUctVURRSUtPNGZlY2tJcmtweEV2UFRBWVp5T0VhUnZMSmtwT2hETHhZeVA5bVAyUXRlWkF1eGRSTXVxSklsVGxGN0sxMTBRUFdrNEswdw?oc=5",
-       "source": "kalkine.ca"
-      },
-      {
-       "title": "Goodyear (NASDAQ:GT) Penny Stock Gains 7% on $90 Million Goodyear Forward Benefit and Transformation Office",
-       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZXNzSWpBNHFiOGJLWDVxSjJ0SXMzSjZ6NGY0WmxZWk1TZF9aUi1UYXI5M3RmRS1tM3ExcDdYNV84NE5DNk9JTU44cEZqQ3BpSEppNmNiMGVVVTBBNllxOVBDTG1zWDV5NThjbVNIWjc5b244ZkxxZFNicU1TR1Q4TTRqaHNvRUxqUXhNeE1QTFdkTy1WaFEwQmJVR2tGanp3TWVaOXhpeml1MS01ZFpTWm5nVWJSeEdJVFJSZ3VTTi1tLWV4TVNzODNpTzJULTc2blE?oc=5",
-       "source": "kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
     "symbol": "ATER",
     "price": 2.29,
     "change": -1.07,
@@ -3926,37 +3848,6 @@
       {
        "title": "Aterian (NASDAQ:ATER) Sheds 32% as This Penny Stock's $18.0 Million Brand Sale and Reverse Split Plan Stay on the Books",
        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdG5PNTRjS09Xa1FDWkNrc1VXQ2NnQjd5N2tjVF85aGE1dDhiVDhEdnpCX3dVVUZoU201WWtZYjNCVklzYjd0UTRRQjNVcEJJMGt2SmtVT01VbDdQTERlUzRCMFpnZVRMbUpGMjNBZDhkeFRsSFdOUmlaSHZZRkxmeGt0bFdfYnJmVGY2eklPTkpqYnFkTUVqdm8wM05tOEN6XzdiaUNybUc3aUcyY3lKT2pEdkZneTh2WmpMT3hRMFlLZWdxQVJMczJ4Q0FIOHJ2U2hMN0p3Sy1vdFE?oc=5",
-       "source": "kalkine.ca"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "MDXG",
-    "price": 3.37,
-    "change": -0.13,
-    "change_pct": -3.7143,
-    "prev_close": 3.5,
-    "as_of": "2026-12-24T20:32:08+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 2,
-     "buy": 8,
-     "hold": 1,
-     "sell": 0,
-     "strong_sell": 0,
-     "score": 1.09,
-     "verdict": "Buy",
-     "prev_score": 1.09,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "MiMedx (NASDAQ:MDXG) Penny Stock Retreats 4% as FTC Clearance for Sanara MedTech Purchase Nears Closing",
-       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNUctMHZZaFdXcVp3SjFPOWxBTU5xZDJKYjk1Mzd0Z2VMdl9IYmI4clNrel9ielhZUlMxemNITjBncHlLVG1fUzcxZzFraVhDRTFSaWhlX0JsUHA3eEtVZEFxUG1XSDYxd1FuRjhxbUJYamF5dkZKcDBGZm9jclU4U19sZXAzVVZISFlldEZsV2RweUpqMHhDSVp6RUowTzFoa0h5bzFyVXg5ajZrSnpzRnJsN3VoUG9jcmltU2VCQkVMNXBTS2tXanozN3dVZ0k?oc=5",
        "source": "kalkine.ca"
       }
      ]
@@ -4019,6 +3910,37 @@
       {
        "title": "Bitdeer (NASDAQ:BTDR) Leaps 12% as Penny Stock Closes on a 620 MW Texas Site That Lifts U.S. Power to 2.5 GW",
        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZm9SZEVuajNsLWdodjFPN1JQeHlqYlBwalBLdURFdHBOV2ZKeVBMX2xHWUR5WHFKak9tR2JXc2R2X0U1eDE4bEF0VHFpVVZ2ZHg3SWhkUy0xakpiNmpickFJa0V1S2g5bVhnOFdCcW10amlidmtnSmdEc1hZSEdzSVVGYVF2UndQLTZQdk81OXdfZWl6Q3R5OWlZNXFYczIwSU11RXU5YlZ6OUNBTWZia3ZjcHhZWklQM3pKcGk3RTR1N3UxbnpJeE41a29YVDlFNGc?oc=5",
+       "source": "kalkine.ca"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
+    "symbol": "GT",
+    "price": 3.12,
+    "change": 0.21,
+    "change_pct": 7.2165,
+    "prev_close": 2.91,
+    "as_of": "2026-12-24T21:00:00+00:00",
+    "consensus": {
+     "period": "2026-12-01",
+     "strong_buy": 4,
+     "buy": 5,
+     "hold": 9,
+     "sell": 1,
+     "strong_sell": 0,
+     "score": 0.63,
+     "verdict": "Buy",
+     "prev_score": 0.68,
+     "trend": "down"
+    },
+    "mentions": {
+     "count": 1,
+     "headlines": [
+      {
+       "title": "Goodyear (NASDAQ:GT) Penny Stock Rallies 7% as a New Transformation Office and $90 Million Forward Gain Draw Focus",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeFhLVEN0Qldpd014YlpTMDhWaHBFZFlxVkJCVlNsQ0FWU1VEQUhSSjIyN2RxYUswTmtLTDBpY1NwUHhYQUYtTklhcG82TWZxWEdNMGMySmQzZzRWYmpxZDFnUHpBanltZEl5bW9RWVQ2Qkl4MDdpUjlyX3piWGo1eVZYQk9IcTRTUUF1OUctVURRSUtPNGZlY2tJcmtweEV2UFRBWVp5T0VhUnZMSmtwT2hETHhZeVA5bVAyUXRlWkF1eGRSTXVxSklsVGxGN0sxMTBRUFdrNEswdw?oc=5",
        "source": "kalkine.ca"
       }
      ]
