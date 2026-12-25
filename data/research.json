@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:50:27.668898+00:00",
+ "updated": "2026-12-25T08:56:00.291733+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -24,18 +24,6 @@
    "action": "Reiterated",
    "rating": "Buy",
    "target": "$245",
-   "ticker": null
-  },
-  {
-   "title": "Wells Fargo maintains Overweight on Tradeweb Markets, raises target to $125",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOUtpdTJfTnNINk5uMzlGeG5iV091SnNwOUItdXo5bXJTRUdkeEwxLThYbXdQdEhMNE5GdEgydWZCd2FUM0VGT2JfaUM0T3lBU1dINXNjdW9xaWxkaXFVdi1sRU5vZ2V3Z21DR1A2U1htLWtCd1pMa0ZLRjJyZHROeTdLZTZRMGtrT1B4bm5Dbk4zSmJuV2pCWXNtemVyaU1hWmJReDkteWxYQmViNU1pVnJmT2tfTEo3dmJzSg?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-25T04:41:57+00:00",
-   "firm": "Wells Fargo",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$125",
    "ticker": null
   },
   {
@@ -96,30 +84,6 @@
    "action": "Downgrade",
    "rating": "Equal-weight",
    "target": "$190",
-   "ticker": null
-  },
-  {
-   "title": "JP Morgan lowers Camden Property Trust price target to $111",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdmp2U2JCSmNjSm5faXVYUURMNlJpQS12T3ZKRlkySU5FX3VOMkc1Qi1pX2ctZ1MwUzI4TXhodHNCT25HeVQ3Z2JaRkg4RTJxVVJ3ZURSeFRuMEJYTHFUWkdWNzBWNVR4MU1UcUE0QkNYRmplT3puWnhRRFJoODBwWHFnT1VGMnhQd1FLeTVKck11b3RyUEFScTQtbXc4SGUyQ3Y2UDk3ajdkWDdYTFhUX0V4V1BMY1djUjc0?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-24T21:32:03+00:00",
-   "firm": "JPMorgan",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$111",
-   "ticker": null
-  },
-  {
-   "title": "Cantor Fitzgerald lowers Camden Property Trust price target to $101",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0FkdHRtVzU1MlRJdlVDT3hVUjF3eXNrenpoX0F3NDJMTHctbTl4UGxNVmZGUE5iOGFic2ozRGpnUk1ydmtqazVueWRwWmU4MGs3Z1pmdkZFaDlsYTd1V21JNjFsN0paUjRPZE1kbFF0ajh0MnUwckxXTERGcHFpRDBHU1pOazlweWhaN2RBV2J6bzQzX3gwaGZMLWVLR09aZURFbGhwV3VWWW1fUkR1LUNfVTVVWHlQRndWQQ?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-24T21:03:07+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": "$101",
    "ticker": null
   },
   {
@@ -1023,6 +987,18 @@
    "ticker": null
   },
   {
+   "title": "Morgan Stanley Names Quantinuum Top Pick in Quantum Computing, Upgrades to Overweight",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40aVhFYlpHdTNvcGROemdhdnlSam84WEE5enVSTnR4Z2p6YUpDbW1xNDVtSmVhdFl0dy16X0Y5LTBiSTVyLXZTOFBQU3JFMmZ6WG9WLU1OckQxUzJidFgtOHdxT3c2SEdhRGU2RjJpRUd3dHdjWUE?oc=5",
+   "source": "BigGo Finance",
+   "summary": "",
+   "published": "2026-12-23T20:39:54+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Upgrade",
+   "rating": "Overweight",
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Anthropic Rebounds More Than 10% After Two-Day Slide; Citi Initiates Coverage With Buy Rating and $185 Target, Sees Revenue Topping $1 Trillion by 2031",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UV2ktZFU3elJKR3czdVA0bXRtNlQzMjhVSHRRaEpGX0lBZGlnNGJlbEVFbzBQNVlBSkVabVBjOTYxbGVMemdqQ3RMUXlvZ0ItU0N0SDNpMjBDb2FiaUpqYlJ2VldmNW5aWGU1Q1M0dEt2SmYtTEE?oc=5",
    "source": "BigGo Finance",
@@ -1462,30 +1438,6 @@
    "published": "2026-12-23T12:36:21+00:00",
    "firm": null,
    "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "William Blair initiated coverage on Whitehawk Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaHZ3WV83UTJtSnZXSGlVUTktVVloVmVXNFdWZ2Z0Q3BjZkdXS1MyM2JoRVJVSkRmT2lKUkZmdUFkTXJpRXdsUmhjSHhJVkdZdFFPWkRsdVF6Y1k3Z3o0bHhOd0JaMzM2dW5XUjlUSEZoQjdVbkNEblFZRks5RWY4QVYxb3V2YVB4eWdfZ0xXX1JqSHVaRW0tNG5mbFBEMGNCaUM4?oc=5",
-   "source": "Quantisnow",
-   "summary": "",
-   "published": "2026-12-23T12:36:21+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Robert W. Baird initiated coverage on Avalyn Pharma with a new price target",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORHFNUU5rQmRZelNhU1VJZ1lVam1PUi1DMlBqN0I0QlNackJiSEoxYU80R0tjZTV6U2MxXy1MeHhENlhPcGtLQU82R3I2ci16aFh4SVI1WUxGSmZsMExTNk42WGxKakc4Nk44ZzloRmM0dWtVTXQtUHZsS184cDVKZlh1enE1TW0teDJWT0NDanIwQnlwclVvYUo2M1VBVlNNZ1E?oc=5",
-   "source": "Quantisnow",
-   "summary": "",
-   "published": "2026-12-23T12:36:21+00:00",
-   "firm": "Baird",
-   "action": "New coverage",
    "rating": null,
    "target": null,
    "ticker": null
@@ -3387,6 +3339,13 @@
     "published": "2026-12-25T02:10:00+00:00"
    },
    {
+    "title": "A 62-Year-Old Retiree Lost $80,565 on $500,000 in Stocks and Bonds in 2022. The Same Retiree With 10% in Gold Lost $7,670 Less, and His Gold Has Nearly Doubled Since",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNekNoeVl2SzBWYzlPZEtPeENIaEFrNjZhWHBHODRVUXNhV0hjUkI5c0F1dW1ldFd4ODRtSkJsS2JBMEV3aUkyZFlIS0o4aGJ2VE1sTHlkNGY5Vnh0bjNZWHNaMnJMZUwyV3MtQXZYd0Y1MXRhWUl4WkVoZmFPQW9QcmJGSmd5WVhXOVN5MVR6cXA?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-24T23:53:00+00:00"
+   },
+   {
     "title": "South Korean penny stocks: 280 of 302 companies that consolidated shares to avoid delisting saw share prices fall",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uQl83UFZIMms3bWRqVG9mMlVZTEF0a1A4bEpCa05YUFZFSTB3cWI5amxBWWFhaUttVFJ0T3ZTQVJpQTlRU0tMd1d0VUZvZVZucVJqeHg5S29zMUlZVkFaMTFfZ1pTMXlDWjdXdUJib2kxekhpVHc?oc=5",
     "source": "BigGo Finance",
@@ -3651,13 +3610,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-23T23:18:38+00:00"
-   },
-   {
-    "title": "What Makes Medical Properties Trust (MPT) a Compelling Idea for Hedge Funds?",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOckI4akpsR19PNThWNW5CYXJ0QU1CWEFuQmxvcmlraExyWWtnLTFRelFSeTl4aDc3YThkUEJUbVR2dmpyMWV1c1d1aEJlWS1uaUZ0bEVpd1d3eFRWU19pckZGb0NkNVBzUFRrWVBuUnJJbko5eXZpaHMwT0FpamgzX3N4QmZKbkFIWXZlYTJWWlNFS1h6R1Q4ZnpfM2g?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-23T23:16:55+00:00"
    }
   ],
   "stocks": [
