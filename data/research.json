@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-26T11:20:54.359495+00:00",
+ "updated": "2026-12-26T11:26:24.575718+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
-   "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORzhtQlJCVnZvWjdFQWZlYnpXdVluVk1nemV6T3NxaTFTYnlNTzJBdVRmZkZMYnhTS25XdjA1Y1VaNTJjc1FVQ0xsMW5OYVRXQXB4Mk9aeElaUVhQdWxEbkVJVHE0cjJHQmlkUHMxMU50bzQ3NnJabHcxVDEtT0d1TnFJaW1hZmtEQi0xb3dmck5BUTBQNFBpYllTNllxM1VxM1o3MDlJc0FOUGJpYl9uSmVGemlBcmpBZ19hYW55d3VKQWUxcVpOMTVKOHJxOXBpSVN4Uk42SkxXLTA5d09YQmVvZXJVQQ?oc=5",
-   "source": "The Globe and Mail",
+   "title": "Mechanics Bancorp (NASDAQ:MCHB) Downgraded by Weiss Ratings to Hold (C)",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSWJjR2plNUpiMmhWRXFReDVOOWNJSWducUVLNEEwOWxHUmwwT2pJZExiaGpJMFRpekNHTlU3VVVybk5HYWtBWnlUWmR2SUFIcjVfM3hCYUhDbTVyUkxiMjVwQ01TU0NIV0Y1dGpLQUZ3TC1GeDNyVFhWQ0R3dzFISU5QV2Zla3J1VVNVLUFiUzNEdXlBOThFRDY0T0JoUVpEeTJGYko5dGJNSndScnhLdjE3eldSb3JHbVdTcmhabnladlU0S05FSw?oc=5",
+   "source": "MarketBeat",
    "summary": "",
-   "published": "2026-12-26T10:41:30+00:00",
+   "published": "2026-12-26T11:24:06+00:00",
    "firm": null,
-   "action": "Target cut",
-   "rating": "Sell",
+   "action": "Downgrade",
+   "rating": "Hold",
    "target": null,
-   "ticker": null
+   "ticker": "MCHB"
   },
   {
    "title": "Hermès stock: Jefferies cuts target to EUR 1,350, keeps Buy",
@@ -23,6 +23,18 @@
    "firm": "Jefferies",
    "action": "Reiterated",
    "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRXgxZ1ZsT04ybXNwdVZqV09xRlJMWnJpZEwyNjd3QV9uM3dlaE5za0xZclIyb1RfRFpDV0tJWnFiYm51WHdQLUg5S21QRU8xQXMtbmF2bTZleUhEcExPS041eWpzd2Vidkt1WDBTeWhJcFNFb1hBNjZsd0ZRNncwS1FWMzVKVHhNSW01bU1pUFNkVC1KZ1U5WGhBWmFqdGVrN3o0M0sySndNNHM2X3hnRjVTN1paZm9PalZ1d0tpZUZCY0M3OTVxWkFJZnAzMGo1c1hreV9qWTllRTUzdHpLQ0M4OGZNZUZ2akJKTkd3?oc=5",
+   "source": "The Globe and Mail",
+   "summary": "",
+   "published": "2026-12-26T10:34:05+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": "Sell",
    "target": null,
    "ticker": null
   },
@@ -564,18 +576,6 @@
    "action": "Downgrade",
    "rating": "Sector Perform",
    "target": "$2.5",
-   "ticker": null
-  },
-  {
-   "title": "CoreWeave, Inc. Stock 12‑Month Price Target Raised to $101.86, Implies 79% Upside",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd1BlejRWTm5KSFBvZk1NMXFSMjRvS2dQd2ZzajdvdU9FMk1PZ0Z0QkJyc1VwcHdQMTlnT0otMXNnVEtCcmVhc0hrZ2FqSEtoTS1aS3U4c1lweFJfZUR3eHFHNE9MX3pYSE1sdHdVb3ZUMXowQ0tMRk1hY2VBS2lnN1pZQzRIeTFqTGE2WXAxV3d6eS0yU3BtX21UMWpsSDhjeFpOYVBiYng0ak4yQk1ZTzR3VC1sM3ZkNzdmckgxMjRPcFktUjMtQ01XZ2l6LTBMMk1BRg?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-25T10:20:00+00:00",
-   "firm": null,
-   "action": "Target raised",
-   "rating": null,
-   "target": "$101.86",
    "ticker": null
   },
   {
@@ -3224,6 +3224,13 @@
  "penny": {
   "news": [
    {
+    "title": "Here’s a red-hot penny stock under 20p to consider buying for 2027",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SVlBFM0VDbXJKdjFFbFU4WVAyVzBLOWpTbmJxbDBmLWJsOFRXMU1OdDNZZ2llVTdfOTl5a184ZzhIT0FWTHNtdGR3SExzODZ4aGVzbzZhRzFxcXJoc3l0SThfWXZjRUh3alhqOFk2Mk1xbVdVc3FBeW9ZM0dGOW8?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-26T07:36:00+00:00"
+   },
+   {
     "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVJIdXNUSW03a1N3cURQLXQxZTVPc2VldXdkVW96TjRqc0llVjQzUTRoUkJtWEsxek96Q2RFQTFCRVJTU21fNlJtSTZXMHloc1VRWGxVcjE4bUhrNDBzNjRWd004YlJFWFRGVC1uTTlCWldIZTMwR0ZOYkI2anJwUjBHSkR0N3UxUTdoblhEdw?oc=5",
     "source": "Yahoo Finance",
@@ -3292,6 +3299,20 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-24T23:53:00+00:00"
+   },
+   {
+    "title": "South Korean penny stocks: 280 of 302 companies that consolidated shares to avoid delisting saw share prices fall",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uQl83UFZIMms3bWRqVG9mMlVZTEF0a1A4bEpCa05YUFZFSTB3cWI5amxBWWFhaUttVFJ0T3ZTQVJpQTlRU0tMd1d0VUZvZVZucVJqeHg5S29zMUlZVkFaMTFfZ1pTMXlDWjdXdUJib2kxekhpVHc?oc=5",
+    "source": "BigGo Finance",
+    "summary": "",
+    "published": "2026-12-24T21:35:00+00:00"
+   },
+   {
+    "title": "Most Korean stocks fall despite share consolidations to avoid delisting",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQUdMVVlGcFNrZC0tQ2pLdS1LMHZoVmkydFNDQVJZeWxxc0oxUVh1NzJ6S0VPeDIwN3VaS091S0dYdWpQZjZZS054Tmd2TXhNR25NVlBtMjRfUHJfNUNtODBSZmFyUzJBWkVCSzZMS0hDbllhVERmUTRqRmwwWk1iWNIBlAFBVV95cUxOLU5nVVBIM2pTWTV6SXNKN0FLOWJUalhfQmwyUGRyTnFqUllsOWZwRjBXWWVIcWVFU2dHeGJ3YjlGeTB1dHFKSXRCeHpTTk9kYVh3ZDJhOTNXZng3aktDTWNPSWlYT0FxakdVOFFnTFp5MWlKc2NYdU9VemQ0UlFabC1UQ3Q3YmNlb19EVU1LZTEwcjJM?oc=5",
+    "source": "Chosunbiz",
+    "summary": "",
+    "published": "2026-12-24T21:00:00+00:00"
    },
    {
     "title": "Aterian (NASDAQ:ATER) Sheds 32% as This Penny Stock's $18.0 Million Brand Sale and Reverse Split Plan Stay on the Books",
@@ -3481,27 +3502,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-24T14:57:02+00:00"
-   },
-   {
-    "title": "Top Robotics Stocks to Add to Your Portfolio for 2027",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNWJ2XzVuWmJrdG9LOFhyc2EwR0hUUC0tMFIzUnhUYWtVal8tTzB2MlBVa0swOE50NmhCaHZlZnNWM0prOWtlZ3gxeURVZjI4NE1QSHNTdi1JT0dmbGV1UllSUm5FZi00U184ZnVVRnVubTcxZEFTTk5xbVZ0WnRkTXgzOW1SamFKQkpLY2VHYkJuZUI4OW13V1pTYlEtNEU?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-24T13:14:00+00:00"
-   },
-   {
-    "title": "Beyond the Santa Rally: 4 Large-Cap Stocks for the Long Term",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM01nTE5EV2thVnVuU0JxQmlsSkpORlFhSDFLWVIyaXVIVjJGakJyVmZPU0hRaFUtRUx5M2RuWmswOHVOa0FkRGUyR0YzVm5JWEZHRnoteHZ3UmxhSjZSTnpaYUxQS0x3RkZlQ1ZjU2EwNUpNd2tQX0pWeGpfbTZERExGSEZGa3RNYjNvX2RkQzU4THJ2X3c?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-24T13:06:00+00:00"
-   },
-   {
-    "title": "Jim Cramer vs. Wall Street: 5 Stocks They Disagree On",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdERHOWhrdmJuVno1YTFRd2NQZEpHUVI0LWwyV0JGbWVEdzZ1X3liaENTLUdibkZaLTNxVkhnVFZSd3NKVlhVa3RiZ2VnVURZdE13X0R1cEQ4aGxjM3FXXzF3TWNoemVJc0FlTDNQZURJQm1yTXd2b3lYUE5xUUc4ZVE5VFZyVllFOG5wN3VOWTlBZDNJ?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-24T12:54:10+00:00"
    }
   ],
   "stocks": [
