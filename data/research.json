@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:41:21.497153+00:00",
+ "updated": "2026-12-26T22:46:39.343248+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -484,7 +484,7 @@
   },
   {
    "title": "Salzgitter (SZGPY) Upgraded to Strong Buy: What Does It Mean for the Stock?",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWEs4TlVkOXpOMlIxenZGdE5KYnBRZDhVTXJnMkFxalNoOWtSVDBDSkFzVlFKdXFpakdlR1AzaTJZcmpSZFRKNHo1bEdINDF6a3MteXlvLVVRaVFJOVJ3bTNBQ2xGWTFGVldaUjFXa1JobXMtb3Jya2l3YnQzNmkxS01ETDAwUkh4dGhDUjh3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGJXcGpKSmI0bjlRMndLM3JaZ3pUMWY3bmZCcURiTDNfd0VlS3dpWl8zci1mYTVZVHc5UVpMNEpsNTB5azhYR2lCT1lqYVhjTzNscGFGWkFEUUY1UUNxM21XQnJfSDZmdDFtZTZQZUVTMnpTOERxSkVjdmZkN0trb1Awcy1LZFFOXzd6ekxR?oc=5",
    "source": "Yahoo Finance",
    "summary": "",
    "published": "2026-12-25T16:00:03+00:00",
@@ -924,6 +924,18 @@
    "action": "Reiterated",
    "rating": "Buy",
    "target": "$245",
+   "ticker": null
+  },
+  {
+   "title": "This Visteon Analyst Begins Coverage On A Bullish Note; Here Are Top Initiations For Thursday",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWHE0MVE0ak4tWkZxLVB0YVV4dDlWYU5ad3pwTzBPTnZMcnhmejhMaURtRmpkbkpsUVVvOHpZRExvYUZKd2xyWlRUeGloQzA3c3gxdG9SNWcyc3BURmNaRDRHWE9WaW9ITDVIc2JRTG9iRmZUVTVVdmxmSVZnNk1EQTBJNFppREhmYzFhcWZOVnhDTkRTX25pM2QxaWlybHFjYS1IQmRnVk5fX2pjWnJHMHVlSm1NTEQzVV9ubzh2Wk9RVE9VYVN5UC1YWXVjVTRTaHkzRFBtOXhNTFFZLUIwaUdR?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "summary": "",
+   "published": "2026-12-25T05:44:28+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": null,
+   "target": null,
    "ticker": null
   },
   {
@@ -3370,6 +3382,13 @@
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-24T19:33:00+00:00"
+   },
+   {
+    "title": "Kosmos Energy (NYSE:KOS) Penny Stock Falls 4% as $2.47 Billion Net Debt Stays in Focus",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbmtTVGlEUW1xWWE5d0FIc0E2Z3hyV0xTVkQ0SlFMTUYtQ3UxRjV1X0ZDZWNnYkxmbHktekNhZHl4YmhnSVlBR1dsYjhNazYzNW5BcUZrS2dhTU10RmxoOXpJNmVrYWt6akFwWlFBRDRjWHRzOXVvVUZLRXVNbkZ0MnhuNktaRlRRVE9qaGFlNWVEc05nU1YtcEp6eVBnaGo2dVRIai1ZM19tQkpSTDFIR1hn?oc=5",
+    "source": "kalkine",
+    "summary": "",
+    "published": "2026-12-24T19:33:00+00:00"
    }
   ],
   "stocks": [
@@ -3674,6 +3693,42 @@
     "watch": false
    },
    {
+    "symbol": "KOS",
+    "price": 1.62,
+    "change": -0.06,
+    "change_pct": -3.5714,
+    "prev_close": 1.68,
+    "as_of": "2026-12-24T21:00:00+00:00",
+    "consensus": {
+     "period": "2026-12-01",
+     "strong_buy": 3,
+     "buy": 5,
+     "hold": 5,
+     "sell": 3,
+     "strong_sell": 0,
+     "score": 0.5,
+     "verdict": "Buy",
+     "prev_score": 0.5,
+     "trend": "flat"
+    },
+    "mentions": {
+     "count": 2,
+     "headlines": [
+      {
+       "title": "Kosmos Energy (NYSE:KOS) Slides 4% in Penny Stock Session as Net Debt Sits Near $2.47 Billion",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWUpHQzFiMTE1amk3NGdUT21jTHFCMXQxbGpKTG5kaWhPcVFuaV8tSjJodV9ZT3lwSmw4a2pIdldjWkkwWFZhNUhGYUlLVzhHZElpcWJHMm5IZEo5TG1xS1R5ajl0M0lkX3BIMjZULUFQVHFsOU5XdDVLOHlxTzVDU3RjNUFaM3hlazJYUl9xT3dZSkN4azduN09zaEtGSjFYMUJreFpnbkZ2NnVRMFoza0JTOEtqT0h2Q2c?oc=5",
+       "source": "kalkine.ca"
+      },
+      {
+       "title": "Kosmos Energy (NYSE:KOS) Penny Stock Falls 4% as $2.47 Billion Net Debt Stays in Focus",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbmtTVGlEUW1xWWE5d0FIc0E2Z3hyV0xTVkQ0SlFMTUYtQ3UxRjV1X0ZDZWNnYkxmbHktekNhZHl4YmhnSVlBR1dsYjhNazYzNW5BcUZrS2dhTU10RmxoOXpJNmVrYWt6akFwWlFBRDRjWHRzOXVvVUZLRXVNbkZ0MnhuNktaRlRRVE9qaGFlNWVEc05nU1YtcEp6eVBnaGo2dVRIai1ZM19tQkpSTDFIR1hn?oc=5",
+       "source": "kalkine"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
     "symbol": "ATER",
     "price": 2.29,
     "change": -1.07,
@@ -3760,37 +3815,6 @@
       {
        "title": "Bitdeer (NASDAQ:BTDR) Leaps 12% as Penny Stock Closes on a 620 MW Texas Site That Lifts U.S. Power to 2.5 GW",
        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZm9SZEVuajNsLWdodjFPN1JQeHlqYlBwalBLdURFdHBOV2ZKeVBMX2xHWUR5WHFKak9tR2JXc2R2X0U1eDE4bEF0VHFpVVZ2ZHg3SWhkUy0xakpiNmpickFJa0V1S2g5bVhnOFdCcW10amlidmtnSmdEc1hZSEdzSVVGYVF2UndQLTZQdk81OXdfZWl6Q3R5OWlZNXFYczIwSU11RXU5YlZ6OUNBTWZia3ZjcHhZWklQM3pKcGk3RTR1N3UxbnpJeE41a29YVDlFNGc?oc=5",
-       "source": "kalkine.ca"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "KOS",
-    "price": 1.62,
-    "change": -0.06,
-    "change_pct": -3.5714,
-    "prev_close": 1.68,
-    "as_of": "2026-12-24T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 3,
-     "buy": 5,
-     "hold": 5,
-     "sell": 3,
-     "strong_sell": 0,
-     "score": 0.5,
-     "verdict": "Buy",
-     "prev_score": 0.5,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "Kosmos Energy (NYSE:KOS) Slides 4% in Penny Stock Session as Net Debt Sits Near $2.47 Billion",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWUpHQzFiMTE1amk3NGdUT21jTHFCMXQxbGpKTG5kaWhPcVFuaV8tSjJodV9ZT3lwSmw4a2pIdldjWkkwWFZhNUhGYUlLVzhHZElpcWJHMm5IZEo5TG1xS1R5ajl0M0lkX3BIMjZULUFQVHFsOU5XdDVLOHlxTzVDU3RjNUFaM3hlazJYUl9xT3dZSkN4azduN09zaEtGSjFYMUJreFpnbkZ2NnVRMFoza0JTOEtqT0h2Q2c?oc=5",
        "source": "kalkine.ca"
       }
      ]
