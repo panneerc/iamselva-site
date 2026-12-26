@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:12:53.157194+00:00",
+ "updated": "2026-12-26T04:18:18.434516+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -12,18 +12,6 @@
    "action": "Target cut",
    "rating": "Strong Buy",
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Cantor Fitzgerald reiterates overweight on Salesforce, keeps $300 target",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY0kzZVYwdEttUUpsVWI2SWVobzdGNVVub0I1RjFqclI0V0Zfb0JrSTVMSm9HQjE2WTBBN0tqN1d0X2FaRnBjbGNqM1RZSVdRREQ2cjFTTU1GRnRud0g1MHRJSkJZMExSSHoyTmlYdGlHdlNpdHliaF9uNEFPdkxaN2Yxb1RaSjdxUjBxTjRoZzUxX1RESE1ybTNnd2Jadm54Nnl4TWFYRVh0Vk9HMHo5R0dtM2xfTTVjX2lLbjl5cWkwczNJcUt4LWhwSQ?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-25T23:38:09+00:00",
-   "firm": null,
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$300",
    "ticker": null
   },
   {
@@ -97,6 +85,18 @@
    "rating": "Buy",
    "target": null,
    "ticker": "CNQ"
+  },
+  {
+   "title": "MU Stock Downgraded, Price Target Cut By Almost $1,000: BNP Paribas Flags 2028 Hyperscaler Capacity Risks",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPS0tNSUR1N1Z2OFl4eXVqbW5CVGFBQU84N1p0clRHd3Q5bWsxZ2o1N09uV3dXUWlGM05VTWw2cktWWGhVcEgwLW5YeV91blhzMHNtZE1JMXpBRDNaU1VCRTJqN01vcjJxOFlCdDdVVzNYOVQzMDFxTHljS1llNHVsQmF4aTFQRmlyS0xnVlhGTVZuWFMzclN0aUQ2QnRYVmlkSWhIR2ZONnRuNWw4Q3pVNHBRc21URE0wcGdVOU9ydndzV1ZwNGFvcDdFNWJHeXpSRVVDTzNJMTJWNnpJODdtWENFclF2VGhPQ3FWZ1MyMXd0bjlCWWdGdmZn?oc=5",
+   "source": "Stocktwits",
+   "summary": "",
+   "published": "2026-12-25T14:32:02+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": "$1,000",
+   "ticker": null
   },
   {
    "title": "Telsey Advisory Keeps Their Buy Rating on Target (TGT)",
@@ -315,6 +315,18 @@
    "ticker": null
   },
   {
+   "title": "Citigroup maintains Buy on Charter Communications, raises target to $150",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ3dUbXdNMHMzd0MwdTN0Y0RYUld3NE5iRHpLeFpkXzZval84a3ZPQ25UcFdHYnNuQm1lUzZHdy1BYUxpRmxlSURvaXY5Vy1uWkx6NHJhVUlkaUN0LWJiMUFvXzdxYkg0TUxobGVIUU5vU0tqTUtSVUxuaWo0eWNoVzRNNlJGU1RXSHFSei1IWTJnMkhLaGM2MmJiRkkzaUlOMTl5T29CQVlKSHJJQ180RVVxVmNucXpGbnVPUk9iWHpkQ2ZYYl9MeGI5NGw?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-25T09:01:55+00:00",
+   "firm": "Citi",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$150",
+   "ticker": null
+  },
+  {
    "title": "Key facts: CVR Energy closes refinery deal; JPMorgan cuts target to $23, keeps Underweight",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNEtpU3lKckJsakNfcE1jM1ltbTJwU1FVaGpXYzN2SU92Y3RRSTJ3Q0pXdkRqSHVIYWZFeW1ObndYeWtVQTZkOVBGeHk4ZGdCb2llb0xpdmlYNHNiUW5xaDd6dXlQTHpLc2pwTVdyMmRYcTllTEh3YUZMVEc5SDVla3BhWEFvZHR6OVdPMVppZmNGN24yQWp0b1JQT0ZFb2tnNGREbkkySjM1ckNIei11cC1tbjVVUU1QRGFreWtpNDN3UlU2U3pOWTMzcVVWRmotTTM3WlRzTnJJQmNZaWR3ZU5R?oc=5",
    "source": "TradingView",
@@ -351,6 +363,18 @@
    "ticker": null
   },
   {
+   "title": "Key facts: Broadcom revenue up 97%; Erste upgrades it to Buy; Burry buys shares",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcVk0R2xRZkFJRlQyeXhKdDN6WW1lYm9pUmxuQVRiNEZJNHA4WEIybzY0MlBSVTR5SUN2SExHUUVXZlpRQVBOYjAzb3hLMUpBNlFrakJSb0VqbTBBZkJvNUFHV09Xemt6UDhLTnFYMEx3M0FSbjlabHNLWm5kdXA4cGI1V0tELW1hbE1vcTJEVzYwbDVTSUxwSTMxVkNtRVczeXZiNUlXRDNqalJ1cnpkV1pWejVTX3V3N2lObUE3ZG4xNW92ZGx5SXZRc2xjRnZmX004?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-25T08:00:00+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": "Buy",
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Oscar Health, Inc. Stock 12‑Month Price Target Raised to $36.7, Implies 41% Upside",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMzJMc3R3eHB5d2JsMVpmWU92QW5vQkNPR3pEN0E0cVRvSzlPcFZkbHJwejlONXJBbnpDaTN2QTVKRTctOXB5SjVzQ1c1Q256dlg1QXJhWDZjOEZpUjJJdV9kTmdOOEIxaWFaTS1pd05mbUtCdHRXTDBLSGU1X1RNNWtuQ3k3alA5QjZKTlVUWFplblZZaHl1MTFXTGVhOG1VOXhSN3hBLWxSMHVueUFXN19QV01RTllSbEt0RlhjM3JmUEtDdTBiSjVqMVoxS2JuSmsxZW1B?oc=5",
    "source": "TradingView",
@@ -360,18 +384,6 @@
    "action": "Target raised",
    "rating": null,
    "target": "$36.7",
-   "ticker": null
-  },
-  {
-   "title": "Academy Sports and Outdoors, Inc. Stock 12‑Month Price Target Cut to $68.39, Implies 20% Upside",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZXMtWV82S3ZLejRaVUs3Y01mRFdGSGVFUjhvSU5YVVdnZ3ZCc1BUS2dLaUtmTUE2al91ZGhNYXQ0b29UY1E5RFNrTDVDMFdPNGJSWnBramMxSXJmbFJlVGQ3eVF3dndadm1Gc19YdWozcWljYkQ4THlwNVUyUExSZU5FRlRmcnlyaDVuQk1pTVJGZzBWYVFJekp0MGM4LTF2cERnSk0xQ0Q1VWFXRTdiakJfb2JhUUhQZFp0dWtKNzV2ck9HQ01xX3g1dVh0R2NHSFE0UzZkcUZXNzRETEx3ZEVDanRwaHM?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-25T07:20:00+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": "$68.39",
    "ticker": null
   },
   {
@@ -1215,18 +1227,6 @@
    "ticker": null
   },
   {
-   "title": "Nuvama initiates coverage on Adani Power, sees 16% upside on 23.7 GW expansion plans",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRjB1d1dwemczaFRCSVlhYkRaRWEzclBNakVVUVExa1pMRF9Bdl9hTTdUeEYtcFN2VE5PTTUwNzBOb0EtX2YwNFpwc201SGxQVUZOdmtBNW1EQjJBbldyZkJWWFZFWkRyb0JhYUVXM0NpaUpkMGgzV01sRGt1OTR1NUFiTlNzNm5JYk1idmJkMGEwLV8xLWhFX1BicHJWWE8yRExuMy0yMVE2TG1EU3lVU0FjR1hBeTcwWW11V2tQUUJHYkN3NHdTZ3lXONIB0gFBVV95cUxNckVTRlV0dEpKTHZhdl9uV1owUWNDSGRlWVpWUFBsUktqVUFFTW9OOWZiMEJvQ2ZzSk5rQ3NIZWhGZnNpbFgxVzA4NmxBeHpPQUlCdTcyUmRNbEI4VnVIUV9PS1ZFZTlwSkRWQ1g2TlVzblF2ZFhWVFVBalM3UjlnV0dZU0d1c0xNSXBXZ1k0S0p6WTR6bXdmYmZDUC1qd3lBTVdrUkJPOFRZTFU1Ry1GYWo0aWY0RVowUnJjY3g1SThQc04wQmc2VS1qY3JSUXZ1aWc?oc=5",
-   "source": "The Financial Express",
-   "summary": "",
-   "published": "2026-12-24T04:17:40+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "PPL (PPL) was downgraded to a Hold Rating at ATB Cormark Capital Markets",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPczQ1M1pzaDA2X0NWbjBjMWlIdFU0TGJCMXJNRHJsMUxhQTlROFJJQVd4d3M2dzB4QTlocTdQTGluYV9tTTBHekhXUDFfbHZOd1FNWHAxLVF0UVJvdGl3N2lVR2N2TnlaTmpPRjctNjhDcTNudmVYejE2YlZMbENoRVBmY1FkVGJseVFreUZ5cXdSNGJkUGRlbXpYblM5OFhfZ21OQTdUVGpMNEh3b3RlYllJMC1QbFFMSW9uaklPSlVWNzdJNmxvQXU1SVAydFBlZ3dTeWJOelc0NjlvQ2tzZnlQbFVJZDRtV0E?oc=5",
    "source": "The Globe and Mail",
@@ -1287,6 +1287,18 @@
    "ticker": null
   },
   {
+   "title": "Morgan Stanley Says Bitcoin's Post-Quantum Upgrade Faces Governance Hurdle",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZemZpM05fbUsySmxWaExZTzJTOUxOUDFESUxtRlNYeGNnNHNoS0UxazR3S3VQS1RzcFAyVkZPXzFETVRqbGhEUkM0V0lRcnRuWGZJUkhBZWUwWDVkV1BpbU5Za3hLZzAwaXpzeUZ3R1dqa1c5UFE?oc=5",
+   "source": "BigGo Finance",
+   "summary": "",
+   "published": "2026-12-23T19:05:00+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Morgan Stanley Keeps Their Hold Rating on VICI Properties (VICI)",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaFZXd2k5TEtwNEQ1dC1sd1Qza0RmZWhrUjVTbDJ2ay1uTFY2MEdhWFA1UDluNlJzUUN3OTlFTjl6c1l5RW5RVnJwQnBHYV8xTkh6eVNXLS1wRnNDYURBeGhfcXhiNkhyTElTR0kwYk44emx6N2h1QXk2WFpsWTdkRXRJT040eFBhMWNfaGFiNE45SkFTM2NkaWsyQWdhOElxaXl0YWljOGJrakxTMGZ2MVlQd1lMbDBLby1NWXhxMjBaOVA4WnhCTVIwREdIeDYwcXBlaW5vZ1pUbHduMlhRMQ?oc=5",
    "source": "The Globe and Mail",
@@ -1306,18 +1318,6 @@
    "published": "2026-12-23T18:25:09+00:00",
    "firm": "Morgan Stanley",
    "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "This Hub Group Analyst Is No Longer Bullish; Here Are Top Downgrades For Wednesday",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOEljd2pWNHlSOU1wM0g0c1NkVVFoYmRJNWpOOGJPUzBZc2hRMDZuOTc1Y1FON3RldUZXNDF4dndtYnY2OGUyMDRaMmJ1dGltUThzQ0RLSE12UjUyd0NqTnJCU1dFUE56RDMtZG1SVWVKZmNoQnVEcVo1U0sxVXc4YW9QeDR0ZFJUR3V4MU94YmswMGlvR09ZLVZNZGRIdGtPc05SUy1QeERiZklwaUdHakM2UWJBNGRvZlBKRThyOFZ3QXJSWlBMUHVSS0hOMF94a2pJ?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "summary": "",
-   "published": "2026-12-23T18:14:35+00:00",
-   "firm": null,
-   "action": "Downgrade",
    "rating": null,
    "target": null,
    "ticker": null
