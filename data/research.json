@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:18:16.075981+00:00",
+ "updated": "2026-12-26T23:23:47.130980+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -27,18 +27,6 @@
    "ticker": "MCHB"
   },
   {
-   "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORzhtQlJCVnZvWjdFQWZlYnpXdVluVk1nemV6T3NxaTFTYnlNTzJBdVRmZkZMYnhTS25XdjA1Y1VaNTJjc1FVQ0xsMW5OYVRXQXB4Mk9aeElaUVhQdWxEbkVJVHE0cjJHQmlkUHMxMU50bzQ3NnJabHcxVDEtT0d1TnFJaW1hZmtEQi0xb3dmck5BUTBQNFBpYllTNllxM1VxM1o3MDlJc0FOUGJpYl9uSmVGemlBcmpBZ19hYW55d3VKQWUxcVpOMTVKOHJxOXBpSVN4Uk42SkxXLTA5d09YQmVvZXJVQQ?oc=5",
-   "source": "The Globe and Mail",
-   "summary": "",
-   "published": "2026-12-26T10:41:30+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": "Sell",
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Hermès stock: Jefferies cuts target to EUR 1,350, keeps Buy",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZzFLWVczUWtyYWNlSkNaOUk2MWFiQnNiY25GV1M4anJrSTFYZU05ekVQT2VZWjFOaUVIMUdZMXdNRFhZS25SMGcxbmk4akc2X0pGOXpxaWdDbHIwT0tPY3d3TlZJcWZTSG4yY05TZXVwQUg1d3pRdERIMm9GSFUxcmcxcWhkbERKNl9NQmpVNWY2STVXMXJtaWhkVGlkS0Q4RjVpLThyRk9WMVlsZWZOWlNzS2dQZkh5WVlwUw?oc=5",
    "source": "AD HOC NEWS",
@@ -47,6 +35,18 @@
    "firm": "Jefferies",
    "action": "Reiterated",
    "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRXgxZ1ZsT04ybXNwdVZqV09xRlJMWnJpZEwyNjd3QV9uM3dlaE5za0xZclIyb1RfRFpDV0tJWnFiYm51WHdQLUg5S21QRU8xQXMtbmF2bTZleUhEcExPS041eWpzd2Vidkt1WDBTeWhJcFNFb1hBNjZsd0ZRNncwS1FWMzVKVHhNSW01bU1pUFNkVC1KZ1U5WGhBWmFqdGVrN3o0M0sySndNNHM2X3hnRjVTN1paZm9PalZ1d0tpZUZCY0M3OTVxWkFJZnAzMGo1c1hreV9qWTllRTUzdHpLQ0M4OGZNZUZ2akJKTkd3?oc=5",
+   "source": "The Globe and Mail",
+   "summary": "",
+   "published": "2026-12-26T10:34:05+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": "Sell",
    "target": null,
    "ticker": null
   },
@@ -411,18 +411,6 @@
    "ticker": "EPAC"
   },
   {
-   "title": "Wedbush raises Eupraxia Pharmaceuticals price target to $25",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcERBY1l3bVBPeEFVZGctbmRKZVNZY1V5OEM4Nk1BWWtFLTM4MmRQZEdVN0tUbEg5WVhGMUplRHVoR2tWVWpoNVNPMm5VUkNaNXRxZUZoUXhkN1Y4TWRzRzV3dVNwajZ2clpNeXRReUxLQU1XVlh6Y3BTMV9UMHlEdl82Y1dYNTFGWXhPWUFqcUZfQjBtS1NpSGFyVHFnN3U5QUFxQzR5MV8yX1pxUTlwWDRR?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-26T04:57:12+00:00",
-   "firm": "Wedbush",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$25",
-   "ticker": null
-  },
-  {
    "title": "Rating Revisions Surge: 197 Upgrades and 303 Downgrades Across Key Sectors This Week",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXZ6REt3MUJOTGNuV3JRcXc1SnpSWmNnTkh3MnhkQWgyVngzODlhOUlSY3o4M0VGZjd4SHl3UGRmTy13R2I3bjEyNWxhVlpJcWQ3MXZZUVFRRkM1dkNpSzBFMTVIUXlKVzhGalg5Tk5NZU43UmRIQlVQVkRxV3JYNkc4ckZjbDcyd0hKOHQ2Mm9Wc0tRNWplM2M0SWN5R1UtRk52Tzl5X2RLdE1lNXZUZVkybTk1UFFfYmhTMDNYZmFnLV9YNWdWX3RDRTA?oc=5",
    "source": "MarketsMojo",
@@ -483,18 +471,6 @@
    "ticker": null
   },
   {
-   "title": "BLZE Stock On Track For Its Best Day Since March 2024 – ‘Game-Changing’ CoreWeave Deal Sparks Analyst Upgrades",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb0dyT3V3clMyX3J4NjRFcXdPMEF6SmYydXNBWkxHOHRBMXVDOXA2UnprUGoyeXBtU3ltM3I0VDZHeHI2NU56QWI4V0lIa3d1ZmlBSjJwN3R0ZDNyMWlBNlN2Q3d3Z2JqZkR1b3ZqY29QYmx4SWd4d2tlM1RiTGIxMFNucXVvUEdOMEQ5djRxNDhJXzhBdlF0WG1lM2VuaGlUSUdDQTNuQmRydTBXMllUaEE4WHpxSHVSTTc2a3NjWUxhRUUzOWpkV0t3?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2026-12-25T16:04:32+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Culp (CULP) Upgraded to Strong Buy: Here's What You Should Know",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRWI5ZTBGQnNDVE5mYnZEWThmbUgwaGlPZmhhYU9zV3d4dm9Ja0UySm5JWTJTdWI3RFZsRnZwNHRETEdPMUdET3RqVXdsazYtcEkwamY3UVN0ZmxTa05oQW1BM2t6MXNtaHBhYmFUTGdQOWVzdEMtN1FSUHlNSHNCNHBTVHJCS2ZXODl4ZWROX2FVamxGRndITUJn?oc=5",
    "source": "Yahoo Finance",
@@ -505,18 +481,6 @@
    "rating": "Strong Buy",
    "target": null,
    "ticker": "CULP"
-  },
-  {
-   "title": "Salzgitter (SZGPY) Upgraded to Strong Buy: What Does It Mean for the Stock?",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWEs4TlVkOXpOMlIxenZGdE5KYnBRZDhVTXJnMkFxalNoOWtSVDBDSkFzVlFKdXFpakdlR1AzaTJZcmpSZFRKNHo1bEdINDF6a3MteXlvLVVRaVFJOVJ3bTNBQ2xGWTFGVldaUjFXa1JobXMtb3Jya2l3YnQzNmkxS01ETDAwUkh4dGhDUjh3?oc=5",
-   "source": "Yahoo Finance",
-   "summary": "",
-   "published": "2026-12-25T16:00:03+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": "Strong Buy",
-   "target": null,
-   "ticker": "SZGPY"
   },
   {
    "title": "NN (NNBR) Upgraded to Strong Buy: What Does It Mean for the Stock?",
@@ -555,8 +519,8 @@
    "ticker": "KROS"
   },
   {
-   "title": "Keros Therapeutics (KROS) Upgraded to Strong Buy: What Does It Mean for the Stock?",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWVNuWFJCNUROa3ZMS2hzN0xlZTdmUGNLUWRfcy1lSDRFdTJib256OHAyejd3cDRLU2RWV2o5cE9fYTlxSmxKMHMtRVp5VDlSODZlV3J0RFRqU3doMllTN2tpajNXN1hZQTJEWWwyM29pV18wNXRUaTQtU29WbThLU245RXBvXzhjOXY4djJKZzZUd0RZdEI4NHNvWnFfbUFi?oc=5",
+   "title": "FIRST BANK (FRBA) Moves to Strong Buy: Rationale Behind the Upgrade",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYmtRbm9sb2JfLU5jUXZOcldrTEZ3SEZrVUd4QlVIUG1raGFpNGdwdFg0eExLYTRPT0NoVk0zSUwwdTN0UFFfVFg3ZUJiSjZLY190UlozVDZweGFGM0VnMXptVkpjRkJucEp5RkhveWtJZlhMTkFpZjNHWmNhN2V5Mlg0WWZXSDlsMS04Tk5PWjNCVm8?oc=5",
    "source": "Nasdaq",
    "summary": "",
    "published": "2026-12-25T16:00:00+00:00",
@@ -564,7 +528,7 @@
    "action": "Upgrade",
    "rating": "Strong Buy",
    "target": null,
-   "ticker": "KROS"
+   "ticker": "FRBA"
   },
   {
    "title": "All You Need to Know About SmarFinancial (SMBK) Rating Upgrade to Buy",
@@ -795,18 +759,6 @@
    "ticker": null
   },
   {
-   "title": "CoreWeave, Inc. Stock 12‑Month Price Target Raised to $101.86, Implies 79% Upside",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd1BlejRWTm5KSFBvZk1NMXFSMjRvS2dQd2ZzajdvdU9FMk1PZ0Z0QkJyc1VwcHdQMTlnT0otMXNnVEtCcmVhc0hrZ2FqSEtoTS1aS3U4c1lweFJfZUR3eHFHNE9MX3pYSE1sdHdVb3ZUMXowQ0tMRk1hY2VBS2lnN1pZQzRIeTFqTGE2WXAxV3d6eS0yU3BtX21UMWpsSDhjeFpOYVBiYng0ak4yQk1ZTzR3VC1sM3ZkNzdmckgxMjRPcFktUjMtQ01XZ2l6LTBMMk1BRg?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-25T10:20:00+00:00",
-   "firm": null,
-   "action": "Target raised",
-   "rating": null,
-   "target": "$101.86",
-   "ticker": null
-  },
-  {
    "title": "SpaceX-Tesla Merger Talk Returns, SPCX Stock Eyes $250, TSLA Targets $500 on Analysts Upgrades",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN1BGOHZ1TzlOTkJOaHd5THdoSzJTekFkR250RXNDSmtjcS1TZXg5SWQtdFc3dkpzNlFEVmJxbmp5cVI5Wjk3UnR6MXJlT3JpN1prOHBoMVdqaEVHQVIyaGhnLUtYa2pzSUpXU1p0dEgyWGlCcHM0ZFk1MTdIRFlyNkFyb0lkeHNMRGFlUUV2WnlpaGxiVW5sS0tZVUwwb0phdkZYN21ZaERJRTRfRHFFcnZKdUhEcl9icEdfR1ZPVVpWQ2dnMVg4NUp2TnNHdw?oc=5",
    "source": "FXLeaders",
@@ -927,18 +879,6 @@
    "ticker": null
   },
   {
-   "title": "This Visteon Analyst Begins Coverage On A Bullish Note; Here Are Top Initiations For Thursday",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWHE0MVE0ak4tWkZxLVB0YVV4dDlWYU5ad3pwTzBPTnZMcnhmejhMaURtRmpkbkpsUVVvOHpZRExvYUZKd2xyWlRUeGloQzA3c3gxdG9SNWcyc3BURmNaRDRHWE9WaW9ITDVIc2JRTG9iRmZUVTVVdmxmSVZnNk1EQTBJNFppREhmYzFhcWZOVnhDTkRTX25pM2QxaWlybHFjYS1IQmRnVk5fX2pjWnJHMHVlSm1NTEQzVV9ubzh2Wk9RVE9VYVN5UC1YWXVjVTRTaHkzRFBtOXhNTFFZLUIwaUdR?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "summary": "",
-   "published": "2026-12-25T05:44:28+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Learn Why The Bull Case For ONEOK Stock Could Change Following Credit Rating Upgrades",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGlya3RPWHlqakduX20yU0gxbkFPejNUSXBHTTIweEFwVE5YUFJZNi1wVzd2VU16NW1XNURUTDB6UEFEeE14LWFITjFiU3kyQkh4WG5nOGdCUkZHLWt0YU13aV9vUlhQQ04tcEZadjFTLXdzS00tRm9DR1ZwN0ZTMzVUNFFVM0d5OGdpNkxfd1ljZnhaeHhXWTVFbDYweHdJN0NPWld4NEp4dHJpdzhnU1BSSnNWZWlkYTMwWWxB0gHDAUFVX3lxTE1NMllUWUpoRmtGQVNzQ1lOcVZXU2FXMFViQmR6VEVVQzdhOVBreVhuMHpKNF9lb0stdlFBa3RUaHFrcm9KWlQ3MHdtNlVtRi1sQ1ZHMFFjdTNSOHRqZ0FIQ19PQW9oNTFMeGNhcnF0b1Qyc2t2QUZMUEo5MGY0VHNLc2Vlc21Qc2l0MnJZbDJleE1KZF9zTXZVZHNjTEtkdGxyRExoY0lHUHRmX1dqRnRMVHI5ZTh3NnpJSUhuX1JzN3ozVQ?oc=5",
    "source": "Simply Wall St",
@@ -948,6 +888,18 @@
    "action": "Upgrade",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "enGene Therapeutics Inc. Stock 12‑Month Price Target Raised to $4.83, Implies 161% Upside",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdlhvZG10NTlFNXRvM3hzLVd0UWhIdV9pYzdydDlSUjR5R2ZNd3lONXFsTzFIbmxxSzV5YUsxU3doQWJKaG5Pc2UwVGYwak9LRmE5dDROVmxQUldFOE80d2RydWN6a09qdV9yWmM2SHQ0THRZSTRlRE1aWF93ZGszOWhRSktiLUx0dHhuQTRfWGlGWkRtRHZTTmVMMXZCM1ZMTERJa19KSC1xbkl1bFN6b1VQRzBVUEV2SUlzNVhxME53TlBxeTFuR3k2bDMydU1TRG9kZTZBLUt5MGUwTW9kVA?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-25T04:20:00+00:00",
+   "firm": null,
+   "action": "Target raised",
+   "rating": null,
+   "target": "$4.83",
    "ticker": null
   },
   {
@@ -1189,30 +1141,6 @@
    "rating": "Buy",
    "target": null,
    "ticker": "AMPL"
-  },
-  {
-   "title": "Goldman Sachs lowers Par Pacific price target to $71, maintains neutral",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQTR2SGJXSi14UTI4ZjhWbGJJU2cxay1HOVYwTTF2VjZUOTkxME8yQjRnYnVNZlBya1lNY2pPTHpWRnhZN2VPemZ1Z2o1Um5ka1dDSUM3UW5sZjhDLWl6cW5XRjJyYmhCR29Va29YOHVkNkdCdmJsZjNhUTZ5RnZkQ3ZCNmNlenNMSUVCRF95clVJV00waGJ0WkxoX0RBT1V5ZUJ0SFhxNlluZEJTcTQ2V3NwN2RuNEg1UnVmUnFXenM?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-24T00:45:42+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$71",
-   "ticker": null
-  },
-  {
-   "title": "Barclays Keeps Their Buy Rating on Talen Energy Corp (TLN)",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU0otczkydGVLOU82Tlg5Sk14N0VZZmNyYVVlX0RYNG11ZUs0Q2VnSUViWE5TWHBoVkJtSkpkM1BERS1heHZXc1B0ekFCaS1RQ1VmU2x3YVpUd0p4LTlpX1gyWUIxWF96bFJPOHBmM1p0RzVhUUdZTUJnVkwwdGdIVEU3dmlERHBlLWNSYmItWDlvUko5M0V0dzNDQkV0Q2p0cjlZVW0tOXRYS196VXZsb3RJYlRWVHBTY3U5WUw5cTRZNHdwNi1zcXN4V1FEQjFnbWJ0Zk9qOA?oc=5",
-   "source": "The Globe and Mail",
-   "summary": "",
-   "published": "2026-12-23T23:22:22+00:00",
-   "firm": "Barclays",
-   "action": "Reiterated",
-   "rating": "Buy",
-   "target": null,
-   "ticker": "TLN"
   }
  ],
  "consensus": [
@@ -3160,20 +3088,6 @@
     "published": "2026-12-25T16:32:57+00:00"
    },
    {
-    "title": "Billionaire Prem Watsa Added 672,000 Shares of 2 Dividend Stocks That Could Generate $6.8 Million a Year for His Company",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWl96a1h5UU91S255VEJCUWRlWEVNbFE1cmNDcDVYbDZDT1VHbkdlMzlZdmNOWTlaNDV5YlVFclh6dDgyQjhBdXNpMkZJXzRvMzhyYnpfbVVaai1FVFV0X2htOWQ3UnMxWHlOY2I2b19ZM1k0WmMySmJnMU1jX2ltQy12U1Zfcy1JcnR4X3BhOEUwem5SWGpUT1RBYVpYQQ?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-25T16:26:54+00:00"
-   },
-   {
-    "title": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd2xvdEdJYWxhYU5xZEk3QUNkTm9fbzNaUDRtZmhiMDdiRzhxVlM2Q3FqSDEzeTkwZXJxVDlLbVB3NHRFcmxlTDRGV0R4WURhWUZrS0VncU9nbE1MTTFmNGpOZHRpVDZ3Qk9ZQjdhVlp5bDJGcE9iTDRtSDU2RnNHR0VZeGZUcEp5VnI5SzNpU3NFUQ?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-25T10:32:01+00:00"
-   },
-   {
     "title": "5 Best Long-Term Stocks To Buy According to English Capital Management",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXdPVlVjWjBoT3RWdWVhV2o1R0VfN2NmR0ZabnVKSjZCcW83RzhJWjE4eVVzeEphM3AtOEtCZEZ6RndtUFFEZ3hsWG1NaXh6Y0c0cnprclJUSF92bGk4Zy0xNUxUNllrdkNwU0JSakVTM0JfZ2J3d25nQnEzSlR3aDdpZnlXUllYTzkwenJsbGp5dw?oc=5",
     "source": "Yahoo Finance",
@@ -3200,6 +3114,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-24T23:53:00+00:00"
+   },
+   {
+    "title": "3 Defense Stocks Retail Investors Are Watching After New AI Chip Export Controls",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaWxZRXVrTk1aQnFET2x4UjZYdElDV016cEJTSTUzclN0OG5XSjB1X1lBVm9DT1dJbGY2M1phanhFWXJ5cFEwX2U1a2k4aUdzdDMtVXlFdW1FRVFBbFFmRUtTLTY3N2VERkladExNcURuTExDdjN5dGxrSG9VU3JGaENyX2dxWllJNFlSVm1tWmJiN3FzVGVacTZjT3Fpb0E?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-24T22:11:26+00:00"
    },
    {
     "title": "South Korean penny stocks: 280 of 302 companies that consolidated shares to avoid delisting saw share prices fall",
@@ -3379,6 +3300,13 @@
    {
     "title": "Xanadu (NASDAQ:XNDU) Penny Stock Climbs 12% With Photonic Quantum Computing Plans in Focus",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOXpNSTJQdEFZWktjdVQwVVdWYk1wbXZxTVJNaFV4ZnJSWXJXbGVZNFcxVHNiTXdxSjg1cS1rOW9fUU1McTgxLWFiWWRveVFJOG5rV2dCdmhDNHdoU2M0WmI0WG1oMk5DNk5PNVU3XzZCdTZpUjdpSjJGdFZhMHF1Q0lRemNEUmptWDFjVmlOT0ZkZjRHZEFMQ2pXMEJRSVBldmJyUTBRQXpINFJyVTkzNWlVU0I1b29oaUN4YzJLQQ?oc=5",
+    "source": "kalkine",
+    "summary": "",
+    "published": "2026-12-24T19:33:00+00:00"
+   },
+   {
+    "title": "Kosmos Energy (NYSE:KOS) Penny Stock Falls 4% as $2.47 Billion Net Debt Stays in Focus",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbmtTVGlEUW1xWWE5d0FIc0E2Z3hyV0xTVkQ0SlFMTUYtQ3UxRjV1X0ZDZWNnYkxmbHktekNhZHl4YmhnSVlBR1dsYjhNazYzNW5BcUZrS2dhTU10RmxoOXpJNmVrYWt6akFwWlFBRDRjWHRzOXVvVUZLRXVNbkZ0MnhuNktaRlRRVE9qaGFlNWVEc05nU1YtcEp6eVBnaGo2dVRIai1ZM19tQkpSTDFIR1hn?oc=5",
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-24T19:33:00+00:00"
@@ -3686,6 +3614,42 @@
     "watch": false
    },
    {
+    "symbol": "KOS",
+    "price": 1.62,
+    "change": -0.06,
+    "change_pct": -3.5714,
+    "prev_close": 1.68,
+    "as_of": "2026-12-24T21:00:00+00:00",
+    "consensus": {
+     "period": "2026-12-01",
+     "strong_buy": 3,
+     "buy": 5,
+     "hold": 5,
+     "sell": 3,
+     "strong_sell": 0,
+     "score": 0.5,
+     "verdict": "Buy",
+     "prev_score": 0.5,
+     "trend": "flat"
+    },
+    "mentions": {
+     "count": 2,
+     "headlines": [
+      {
+       "title": "Kosmos Energy (NYSE:KOS) Slides 4% in Penny Stock Session as Net Debt Sits Near $2.47 Billion",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWUpHQzFiMTE1amk3NGdUT21jTHFCMXQxbGpKTG5kaWhPcVFuaV8tSjJodV9ZT3lwSmw4a2pIdldjWkkwWFZhNUhGYUlLVzhHZElpcWJHMm5IZEo5TG1xS1R5ajl0M0lkX3BIMjZULUFQVHFsOU5XdDVLOHlxTzVDU3RjNUFaM3hlazJYUl9xT3dZSkN4azduN09zaEtGSjFYMUJreFpnbkZ2NnVRMFoza0JTOEtqT0h2Q2c?oc=5",
+       "source": "kalkine.ca"
+      },
+      {
+       "title": "Kosmos Energy (NYSE:KOS) Penny Stock Falls 4% as $2.47 Billion Net Debt Stays in Focus",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbmtTVGlEUW1xWWE5d0FIc0E2Z3hyV0xTVkQ0SlFMTUYtQ3UxRjV1X0ZDZWNnYkxmbHktekNhZHl4YmhnSVlBR1dsYjhNazYzNW5BcUZrS2dhTU10RmxoOXpJNmVrYWt6akFwWlFBRDRjWHRzOXVvVUZLRXVNbkZ0MnhuNktaRlRRVE9qaGFlNWVEc05nU1YtcEp6eVBnaGo2dVRIai1ZM19tQkpSTDFIR1hn?oc=5",
+       "source": "kalkine"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
     "symbol": "ATER",
     "price": 2.29,
     "change": -1.07,
@@ -3772,37 +3736,6 @@
       {
        "title": "Bitdeer (NASDAQ:BTDR) Leaps 12% as Penny Stock Closes on a 620 MW Texas Site That Lifts U.S. Power to 2.5 GW",
        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZm9SZEVuajNsLWdodjFPN1JQeHlqYlBwalBLdURFdHBOV2ZKeVBMX2xHWUR5WHFKak9tR2JXc2R2X0U1eDE4bEF0VHFpVVZ2ZHg3SWhkUy0xakpiNmpickFJa0V1S2g5bVhnOFdCcW10amlidmtnSmdEc1hZSEdzSVVGYVF2UndQLTZQdk81OXdfZWl6Q3R5OWlZNXFYczIwSU11RXU5YlZ6OUNBTWZia3ZjcHhZWklQM3pKcGk3RTR1N3UxbnpJeE41a29YVDlFNGc?oc=5",
-       "source": "kalkine.ca"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "KOS",
-    "price": 1.62,
-    "change": -0.06,
-    "change_pct": -3.5714,
-    "prev_close": 1.68,
-    "as_of": "2026-12-24T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 3,
-     "buy": 5,
-     "hold": 5,
-     "sell": 3,
-     "strong_sell": 0,
-     "score": 0.5,
-     "verdict": "Buy",
-     "prev_score": 0.5,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "Kosmos Energy (NYSE:KOS) Slides 4% in Penny Stock Session as Net Debt Sits Near $2.47 Billion",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWUpHQzFiMTE1amk3NGdUT21jTHFCMXQxbGpKTG5kaWhPcVFuaV8tSjJodV9ZT3lwSmw4a2pIdldjWkkwWFZhNUhGYUlLVzhHZElpcWJHMm5IZEo5TG1xS1R5ajl0M0lkX3BIMjZULUFQVHFsOU5XdDVLOHlxTzVDU3RjNUFaM3hlazJYUl9xT3dZSkN4azduN09zaEtGSjFYMUJreFpnbkZ2NnVRMFoza0JTOEtqT0h2Q2c?oc=5",
        "source": "kalkine.ca"
       }
      ]
