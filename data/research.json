@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:47:45.830451+00:00",
+ "updated": "2026-12-26T00:52:55.698271+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -87,16 +87,16 @@
    "ticker": "TGT"
   },
   {
-   "title": "JP Morgan raises Morgan Stanley price target to $198, keeps Neutral",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVXZWUFp5MEdBX2pvRW1UeHJVSlNIREp3SERwa0xTLTNZeEJIUndYMlhVMjNuV1dWR0ZjajhjbFNpdEJ0T3hzOGVFQ2tubHlXcERxd1oyZzdpODJHSlAwU0h1aGdFVzROTEJlOFZuQnlvQWlSLXR0bF9tRVgwN21pQVc2TXlLTHBuYWs4VzNMUmx4eWNqeWRwM19OZ2Z2X2dvRUNFUVd2N2VNZDQtcE1jZDdCbUZfMHFYdTRyeXRB?oc=5",
-   "source": "scanx.trade",
+   "title": "Virtu Financial (NYSE:VIRT) Upgraded to \"Strong-Buy\" at Zacks Research",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRXlneFhMV045NXNKeGI4ajlYWUNpZUVqRDd6RE5vZ2I5TFZzUktHZXhVWFhGc1RRbUt2MXJQRkRaSXFlWldOcEZSOFpKM2xEa3BCM25PY1RoSGc1VlBuZlRVWGU2aFYwR3U4TmpWX2UwRXpLazFvaENPUHJsRk1BY09laklrVUNlTVpXWE51MUctU282RGRINjFrNWV6Z2FfSzFnNTJJNDZLTFlvTHAxYnVJbWdCZlNmQV83TVVEUVpkcDJfRXUw?oc=5",
+   "source": "MarketBeat",
    "summary": "",
-   "published": "2026-12-25T13:36:40+00:00",
-   "firm": "JPMorgan",
-   "action": "Target raised",
+   "published": "2026-12-25T11:37:50+00:00",
+   "firm": null,
+   "action": "Upgrade",
    "rating": null,
-   "target": "$198",
-   "ticker": null
+   "target": null,
+   "ticker": "VIRT"
   },
   {
    "title": "Zacks Research Upgrades Zillow Group (NASDAQ:Z) to \"Hold\"",
@@ -109,18 +109,6 @@
    "rating": null,
    "target": null,
    "ticker": "Z"
-  },
-  {
-   "title": "Virtu Financial (NYSE:VIRT) Upgraded to \"Strong-Buy\" at Zacks Research",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRXlneFhMV045NXNKeGI4ajlYWUNpZUVqRDd6RE5vZ2I5TFZzUktHZXhVWFhGc1RRbUt2MXJQRkRaSXFlWldOcEZSOFpKM2xEa3BCM25PY1RoSGc1VlBuZlRVWGU2aFYwR3U4TmpWX2UwRXpLazFvaENPUHJsRk1BY09laklrVUNlTVpXWE51MUctU282RGRINjFrNWV6Z2FfSzFnNTJJNDZLTFlvTHAxYnVJbWdCZlNmQV83TVVEUVpkcDJfRXUw?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-25T11:37:50+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "VIRT"
   },
   {
    "title": "Keros Therapeutics (NASDAQ:KROS) Downgraded by Weiss Ratings to \"Sell (D-)\"",
@@ -157,6 +145,18 @@
    "rating": null,
    "target": null,
    "ticker": "MRSH"
+  },
+  {
+   "title": "Valvoline (NYSE:VVV) Upgraded at Weiss Ratings",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ2pBTG9VNHR0aWdISUJHWFVvSWtWZWZDS1dQMzlCbWNwb0dOcFJmakJYeGFSeldCQjVlTk1BT0kyb1ZadTVoNnZmX3lOTFJ4cDQwcF9aNFZiaHVNOEtaMllPQnYzREZWM0FrNExwZTJtUkxiT05UQkNPcVg2SGQ0b1g0b2FadGpNTlBGek5vc3llVzZDTFBTalo4TlJWWGFEV3hHeUxqWXB0UQ?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-25T11:19:50+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "VVV"
   },
   {
    "title": "Daily Journal Corp. (S.C.) (NASDAQ:DJCO) Downgraded by Weiss Ratings to Sell (D+)",
@@ -444,30 +444,6 @@
    "action": "New coverage",
    "rating": "Hold",
    "target": "$142",
-   "ticker": null
-  },
-  {
-   "title": "Jefferies lowers Hims & Hers price target to $24, keeps hold",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2JyMFlPVVJidnhmMVIyTUJMVlNrcVNnZDV6X21sZjVyUXBuTFFmUFlJa1Jnc0VFeWMzYnJYNmpjUGx2aGpyRklidDdHemJ4cUF5TzZidzdUeW82RDFhbzBuU2VPWElQUkVlcGZvQlRGcXB4NlZ2M2JEMi02WW1SNGJaZkpSSThBTENiVnQ0WXd6aUxCOW9CSE1fSk1sYUtQdGgzdkdseXhBT0hvRnVHLUhPQU1tM1U?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-24T21:35:03+00:00",
-   "firm": "Jefferies",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$24",
-   "ticker": null
-  },
-  {
-   "title": "JP Morgan lowers Camden Property Trust price target to $111",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdmp2U2JCSmNjSm5faXVYUURMNlJpQS12T3ZKRlkySU5FX3VOMkc1Qi1pX2ctZ1MwUzI4TXhodHNCT25HeVQ3Z2JaRkg4RTJxVVJ3ZURSeFRuMEJYTHFUWkdWNzBWNVR4MU1UcUE0QkNYRmplT3puWnhRRFJoODBwWHFnT1VGMnhQd1FLeTVKck11b3RyUEFScTQtbXc4SGUyQ3Y2UDk3ajdkWDdYTFhUX0V4V1BMY1djUjc0?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-24T21:32:03+00:00",
-   "firm": "JPMorgan",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$111",
    "ticker": null
   },
   {
@@ -771,18 +747,6 @@
    "ticker": "NXT"
   },
   {
-   "title": "Carlsberg India shares close 18.54% higher; brokerages initiate coverage with buy calls",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORk5VWXJySFJEUFB4UGtqTFY5VFl4Tl9YWV9TMkdpc3JEQmdZVF9lT2pHa04xNkpKU1BtU2pvaTZzR2VWM1ZNM0Fwb0RqQnl1ZmhvR3BFaVoxcF9GQ3hIQU8wYnI5c3FWM1NVU19UQUk0Zlpra3ZpaDJvelkzcHExTnNqUFBIYy14NTQ1ZkJOdVB0ZzItbEpRc01wNW5TVldyX21sbFU1cFFpYXQ0clRoRmxtZ3JpU040MTZYaEZtOFRJSVN5LVp0SlhRMlJteUZxblI0emQ3UjVKQQ?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-24T11:34:41+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Flowserve (NYSE:FLS) Stock Rating Upgraded by Weiss Ratings",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObEVicXd5cDlkTzJxOTJCV0tuNGh1c2xaMFdfeVJHYmZzZVFMZ0VTVkxtb2FIenJQY0FVSGlQUkdVcFVCYUkydU53WUJBSXFkMDNwcFdYSWlOM2V3V3dIRndZTHN4d3FKWDBTM19mZ2J6cnFWbTFWbHRfZ0VqLTFrbHZCYjBNOG1FbTk3Vk9vRHc0SVEweGUzNUIyMUt5QThxTERxNHBQVG9RckU0M285S2JEZExhbTBQVW9n?oc=5",
    "source": "MarketBeat",
@@ -841,6 +805,18 @@
    "rating": null,
    "target": null,
    "ticker": "JPM"
+  },
+  {
+   "title": "Carlsberg India shares close 18.54% higher; brokerages initiate coverage with buy calls",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUUZzS0ZNQ05tVFdKUTJ0eE1TY0xtUHgwR3pHVDVGWnBJNVVHanpoYzFoeGVSQTFfdHRVUzhJd3gyM2Rka2ZSUU5wWHJlNGQ3cHdVWVBBNkFRbDRyZi00SmpVOTAtT1dYRER3UWtDZlpGaWtRbnpGWU9lYkhSejBpcHFIVXktd1hBOWtPMTdkN0NZR05sU3Y5YWw3R0xtVS0xMVRLUm1RUzMxT0FnVkotZXl1Y05OczRYNFJoUkZIVVJYd1RUUXVHWjYtWUNDbkVkNVlHZm5BVmh5blB0cUhlUllFc9IB6gFBVV95cUxQejNtcVROenZDQ09USkozS25HQ1Mta0JNTWNGWGZoajRPUE83WWU5clRfendBbl9fMmJnNEk2ekhzRTJPX1hRa1BHc0VRNXNxWGhYcnVNN3N4ZXJ5VC1GTGZpcy01Smplc2dnLVdJbnhja3lXMGc2VmpUaktQNDJqbDZzQXN4cnQ3M24wWW1uMDE4MmREc0JuVjJKMkVzaGIxRHBXeEd2RUFHR1ZhZk8zMUNqLVJsWElrM1dhNWNKT1k5U2w4em51TnViTTh6b1Q3alQ1bC1iaE9Cd2UyWVR4Ym8zLTJXaWxLUXc?oc=5",
+   "source": "BusinessLine",
+   "summary": "",
+   "published": "2026-12-24T11:16:09+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": null,
+   "target": null,
+   "ticker": null
   },
   {
    "title": "Hamilton Insurance Group (NYSE:HG) Downgraded by Weiss Ratings to Buy (A-)",
@@ -1203,18 +1179,6 @@
    "ticker": null
   },
   {
-   "title": "Carlsberg India IPO: HDFC Securities, Nirmal Bang Initiate With 'Buy' Call Despite Near-Term Margin Risks",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN3ZaT0plYUxwQUJqd1FaMC1Kd2JrM0VQSXJHcV9JSXdSRnVoR0dPek5aeGotVXRwOE9CM2VHa3Fsc0pET1FjU3A4R1hJZUhvYXdYNDFXZlVKaDZ1VnZ4bmRNN2F6WFFqTVVzU0Zzd1V3MmdwSDVYVTZLcU1yZXpsLUFYWlc0TVhDLWtGdmMwVVc2cFZKSlZkdWU2X3lfdk5VbW9LRUFsblFXMkwxelBiUDlveTBzeDhFWS1qVUMxazUxVGxsZ1MwMW1fRnJ0U0g2QWtEMW03ckFVR0ZLQ3c?oc=5",
-   "source": "NDTV Profit",
-   "summary": "",
-   "published": "2026-12-24T03:16:49+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "PPL (PPL) was downgraded to a Hold Rating at ATB Cormark Capital Markets",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPczQ1M1pzaDA2X0NWbjBjMWlIdFU0TGJCMXJNRHJsMUxhQTlROFJJQVd4d3M2dzB4QTlocTdQTGluYV9tTTBHekhXUDFfbHZOd1FNWHAxLVF0UVJvdGl3N2lVR2N2TnlaTmpPRjctNjhDcTNudmVYejE2YlZMbENoRVBmY1FkVGJseVFreUZ5cXdSNGJkUGRlbXpYblM5OFhfZ21OQTdUVGpMNEh3b3RlYllJMC1QbFFMSW9uaklPSlVWNzdJNmxvQXU1SVAydFBlZ3dTeWJOelc0NjlvQ2tzZnlQbFVJZDRtV0E?oc=5",
    "source": "The Globe and Mail",
@@ -1438,6 +1402,54 @@
    "published": "2026-12-23T10:00:00+00:00",
    "firm": "Goldman Sachs",
    "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Weekly Recap: Morgan Stanley's rating upgraded to Perform and its prospectus approved by FCA",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPM0I1V1hGaFVTd0JCRTlWc0tSMEN5Nk5fd0hWTllLQTgzU1ZHVGQ4Q0lSOXJaVjAxNXp0eHFOdlBKdTU3WGJ2OUdTOWhZc1NFOWpaUmFtS3VvRkN4TUFFTEN0a3NRRTY5eWp6cmFvN3p2RWI5aGZCM29ZNmZsVzhGOVE3MzFCeE5UMUR4MnlfTlhYSlRHeGs2X3B3N2htalkwb2pSWkhxSG9fZEo0R092Q0RfTHgtanEwRW41SndjemdzbHVQTWJnSkRFcjl0Qm1kSGotTXVqeTZzYWQwOUxTQnJUejJHRkZM?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T10:00:00+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Weekly Recap: Marvell revenue rises 52% and Bank of America upgrades to Buy",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLUpVY2Y4eXVNUG1pQXJ3NzQ5b1QxN3FjVk93c2d3cW5EWjhjQkt2eVJLMVhKQTVXY0t2SGY1bHZTdkR1VlpFSXNmSTdwdEpRT08xN2lEdGY0N1VoWFdtQXlFWUlSMGdYbkxvUE5PWmN1eU9XT1VkOUxEUS1VTEl2VDZIYmFJOVp2aHk3Tmozb2s4UndIc1NscW1mbXVndnVCUjJ3NnRFWk5VWWpnSVdWX3V6VHVwTE11YTVGTFRodGxwRUljNU9fZDZKbXNpdy1P?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T10:00:00+00:00",
+   "firm": "Bank of America",
+   "action": "Upgrade",
+   "rating": "Buy",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Weekly Recap: Coherent Q1 revenue rises 50% and BofA upgrades, Piper initiates coverage",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWlU4TVdPV1JrSk8ydDF0bkZOWWVCWTNiNVNJSFZ1a19jRmRyNElQQ2NCMEgzd2lKaVpJY1ZpWDV0cGIwY21KOUU3RlRqVHFvTUZ2X2c2cG1JM3k5TDltRm1PQ2J2ZFROZlhiRVI4MHdpUVdrSUdxcVl3VW96OHBpaWpOOHZOcEdfakdzZ2tsMlNWX0lpbDc3elk4ZHhseUZSTUUzM3B5djZjZDRzWFlGM0JzckFlVDhyRDZhWEFNVTc3QXFjajlrN0pCS3dRMHE2R3hhbFV4bmQycjRuNHpj?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T10:00:00+00:00",
+   "firm": "Bank of America",
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Morgan Stanley downgrades Reckitt to 'equal weight', cites China concerns",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYnBiTF8xRDh4TFFtZVd1M0VqTm1rX25naWVYOGJ4SHV3UUJENkNPS293UzVWeGlNRDNwMUFUWDNId1g4U1h6ZzF6WmdqYllwRlNPOUt2bFFiQkJHN0FwWnpXM25nQ19xYk4teFlhRFlQTzRFSFduRThaZnpNc1M0ZnQ3RWtpaXZaS1VvRno2U1pabkpmV3dYb1RZWlpZN2E4dTBrVkFYZkFfVW1uN2JQa0YyX014TDBFR2ZwQzJkandhSm44TnV3Vm5NSlBNRXhRaWl6OVE2VQ?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T09:38:03+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Downgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -3367,11 +3379,25 @@
     "published": "2026-12-25T03:47:00+00:00"
    },
    {
+    "title": "5 Best Long-Term Stocks To Buy According to English Capital Management",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXdPVlVjWjBoT3RWdWVhV2o1R0VfN2NmR0ZabnVKSjZCcW83RzhJWjE4eVVzeEphM3AtOEtCZEZ6RndtUFFEZ3hsWG1NaXh6Y0c0cnprclJUSF92bGk4Zy0xNUxUNllrdkNwU0JSakVTM0JfZ2J3d25nQnEzSlR3aDdpZnlXUllYTzkwenJsbGp5dw?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-25T03:43:00+00:00"
+   },
+   {
     "title": "5 Stocks That Will Make You Rich Over the Next 5 Years",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMm5jR3pmWVBBYW5oRjdZVGNKMG5rdTFoSGdYam9jRG5NdHhlRDk3cWFSY3hYaDRSbWQxdk1namh1WXV1SUJFRXJuUURzenpRY1pvTTlZN0JndmpoeS1yTGJOOV93V3RBUXROa0xjR3QtUjNOeE9rMHJzV3hkMW9FTlBLc25fUk04MFZWY09XRExCUQ?oc=5",
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-25T02:10:00+00:00"
+   },
+   {
+    "title": "A 62-Year-Old Retiree Lost $80,565 on $500,000 in Stocks and Bonds in 2022. The Same Retiree With 10% in Gold Lost $7,670 Less, and His Gold Has Nearly Doubled Since",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNekNoeVl2SzBWYzlPZEtPeENIaEFrNjZhWHBHODRVUXNhV0hjUkI5c0F1dW1ldFd4ODRtSkJsS2JBMEV3aUkyZFlIS0o4aGJ2VE1sTHlkNGY5Vnh0bjNZWHNaMnJMZUwyV3MtQXZYd0Y1MXRhWUl4WkVoZmFPQW9QcmJGSmd5WVhXOVN5MVR6cXA?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-24T23:53:00+00:00"
    },
    {
     "title": "South Korean penny stocks: 280 of 302 companies that consolidated shares to avoid delisting saw share prices fall",
@@ -3596,20 +3622,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-24T12:54:10+00:00"
-   },
-   {
-    "title": "What Is George Soros Buying? 5 New Stocks From His Latest Filing",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSTNnb0RGT05iakloNko0NnNOckdsSGNmTHJTRE5wRmJpWmVOVFBTaGVZY1JGZngtNWhtcEszQjc1eTNDb3dYRHhzRjBfUl8wanhhQTZkMVg4ZjJfamZyR1BLdzhxM2hWcXBCdG50Z2ViZUpCai1OTlZlS1BQUDJPcDRXS0xVV2x1TVYxTFdnUllRZ2dVNi1YUA?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-24T12:40:51+00:00"
-   },
-   {
-    "title": "How Is Dazed Inc. (OTC:DAZD) Planning LazyDaze's Texas Expansion in 2027?",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLW9FZjFhMHB6cXQzY28wX0JieVBlZUxWeTlQMkpZTDRrcmI4YzJLa0dLcTZWemhqYklSWGQtUGFrX0VqUXRwZk5IR2NLb3RfbUhXeXBLU2hvY2lkdEd3Wkc1aTloNkttWDlWYTQ3NVhQdzFxdXo1RVJqQnh0ZFdZWHFSQ2tLNGdGLVFNUDlWT2Nyc1VvMDdZNFEzZHFROTdKSnRYcVh1ajdqX01Q?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-24T06:48:00+00:00"
    }
   ],
   "stocks": [
