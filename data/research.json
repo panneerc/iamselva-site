@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:01:26.293167+00:00",
+ "updated": "2026-12-26T04:07:23.116254+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -97,30 +97,6 @@
    "rating": "Buy",
    "target": null,
    "ticker": "CNQ"
-  },
-  {
-   "title": "MU Stock Downgraded, Price Target Cut By Almost $1,000: BNP Paribas Flags 2028 Hyperscaler Capacity Risks",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPS0tNSUR1N1Z2OFl4eXVqbW5CVGFBQU84N1p0clRHd3Q5bWsxZ2o1N09uV3dXUWlGM05VTWw2cktWWGhVcEgwLW5YeV91blhzMHNtZE1JMXpBRDNaU1VCRTJqN01vcjJxOFlCdDdVVzNYOVQzMDFxTHljS1llNHVsQmF4aTFQRmlyS0xnVlhGTVZuWFMzclN0aUQ2QnRYVmlkSWhIR2ZONnRuNWw4Q3pVNHBRc21URE0wcGdVOU9ydndzV1ZwNGFvcDdFNWJHeXpSRVVDTzNJMTJWNnpJODdtWENFclF2VGhPQ3FWZ1MyMXd0bjlCWWdGdmZn?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2026-12-25T14:32:02+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": "$1,000",
-   "ticker": null
-  },
-  {
-   "title": "MU Stock Downgraded, Price Target Cut By Almost $1,000: BNP Paribas Flags 2028 Hyperscaler Capacity Risks",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPS0tNSUR1N1Z2OFl4eXVqbW5CVGFBQU84N1p0clRHd3Q5bWsxZ2o1N09uV3dXUWlGM05VTWw2cktWWGhVcEgwLW5YeV91blhzMHNtZE1JMXpBRDNaU1VCRTJqN01vcjJxOFlCdDdVVzNYOVQzMDFxTHljS1llNHVsQmF4aTFQRmlyS0xnVlhGTVZuWFMzclN0aUQ2QnRYVmlkSWhIR2ZONnRuNWw4Q3pVNHBRc21URE0wcGdVOU9ydndzV1ZwNGFvcDdFNWJHeXpSRVVDTzNJMTJWNnpJODdtWENFclF2VGhPQ3FWZ1MyMXd0bjlCWWdGdmZn?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2026-12-25T14:32:02+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": "$1,000",
-   "ticker": null
   },
   {
    "title": "Telsey Advisory Keeps Their Buy Rating on Target (TGT)",
@@ -1440,6 +1416,30 @@
    "action": "Target raised",
    "rating": null,
    "target": "$155",
+   "ticker": null
+  },
+  {
+   "title": "Weekly Recap: Goldman Sachs upgraded by Oppenheimer and guarantees $500,000 in notes",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNc0owVFZOWjdnMEhXdnczZVNiSU1LX0V5N3lUeHZwTzhaZWlPNWNEUXVVMlVaZVhqSTNBXzBzZTcxZUY2SFZuanQ5THRNdVVad3o4d0pNbWlOTWpqazI3NWJzRXpSRGpnY0RoYXM4N2hFUDRKRjVKS0NxbEhLVUVMUExyZ3cwNXJKZ2JzWjYxZDhmTDN4OW4yLUlkX28xTk5tVlEtLVlfZGh6emM0VVhQdU1ocjl0VFp0NkRkR1ZnVEI4UVoxSGhfR0VDLXdxWWtKazlGam1JdnExVWcy?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T10:00:00+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Weekly Recap: Morgan Stanley's rating upgraded to Perform and its prospectus approved by FCA",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPM0I1V1hGaFVTd0JCRTlWc0tSMEN5Nk5fd0hWTllLQTgzU1ZHVGQ4Q0lSOXJaVjAxNXp0eHFOdlBKdTU3WGJ2OUdTOWhZc1NFOWpaUmFtS3VvRkN4TUFFTEN0a3NRRTY5eWp6cmFvN3p2RWI5aGZCM29ZNmZsVzhGOVE3MzFCeE5UMUR4MnlfTlhYSlRHeGs2X3B3N2htalkwb2pSWkhxSG9fZEo0R092Q0RfTHgtanEwRW41SndjemdzbHVQTWJnSkRFcjl0Qm1kSGotTXVqeTZzYWQwOUxTQnJUejJHRkZM?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T10:00:00+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
    "ticker": null
   }
  ],
@@ -3332,6 +3332,13 @@
  "penny": {
   "news": [
    {
+    "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVJIdXNUSW03a1N3cURQLXQxZTVPc2VldXdkVW96TjRqc0llVjQzUTRoUkJtWEsxek96Q2RFQTFCRVJTU21fNlJtSTZXMHloc1VRWGxVcjE4bUhrNDBzNjRWd004YlJFWFRGVC1uTTlCWldIZTMwR0ZOYkI2anJwUjBHSkR0N3UxUTdoblhEdw?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-25T20:09:45+00:00"
+   },
+   {
     "title": "The 3 Best Stocks to Buy Before the New Year",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOS16YTNWYVIwUWdJNW51WlVjRS11ZXJDeUYwQVlORW1KcGFVZTNuRHJZckN5N1RVd0NhMDRLb3d4QVpvZm4zWW0zeTB5bjlpOGJ5M042bFEteXYtOVAwSjB0aVpYaktweUoyNENsRXhZVWp6SGs3TExfTzVpZVBLS2lNY2FuWG5tZFE?oc=5",
     "source": "Yahoo Finance",
@@ -3603,20 +3610,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-24T12:40:51+00:00"
-   },
-   {
-    "title": "How Is Dazed Inc. (OTC:DAZD) Planning LazyDaze's Texas Expansion in 2027?",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLW9FZjFhMHB6cXQzY28wX0JieVBlZUxWeTlQMkpZTDRrcmI4YzJLa0dLcTZWemhqYklSWGQtUGFrX0VqUXRwZk5IR2NLb3RfbUhXeXBLU2hvY2lkdEd3Wkc1aTloNkttWDlWYTQ3NVhQdzFxdXo1RVJqQnh0ZFdZWHFSQ2tLNGdGLVFNUDlWT2Nyc1VvMDdZNFEzZHFROTdKSnRYcVh1ajdqX01Q?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-24T06:48:00+00:00"
-   },
-   {
-    "title": "Zoono Group (ASX:ZNO): Shelf-Life Trials Advance After Capital Raising",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGhYemVqYTFvdEN6UDc1S2V0cENHd09hX2tEUVpsMXdzT2tKUFBpTGZtdThQMmhEekRBcmRkbnpkdkF2V0pCWVB4bGotNENlbkM0Z2t5VzBtWGVfRVFQNzctcGRyWm1Icjl5RjUyQ05fbGd1RUdvUXV0UTJJZ05vWmZoV1R3cFZCa2hhTW4zYXFmMFRxNHY2YTFRRlBueV9uZlMxWG1SRkgwb1k?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-24T06:12:00+00:00"
    }
   ],
   "stocks": [
@@ -4733,7 +4726,7 @@
    }
   },
   "KOS": {
-   "fetched": "2026-12-25T04:03:14.559538+00:00",
+   "fetched": "2026-12-26T04:07:23.116254+00:00",
    "latest": {
     "symbol": "KOS",
     "period": "2026-12-01",
