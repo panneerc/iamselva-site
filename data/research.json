@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:51:18.519630+00:00",
+ "updated": "2026-12-26T14:57:19.406286+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -975,30 +975,6 @@
    "ticker": null
   },
   {
-   "title": "CMRC Downgraded by Needham to Hold",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RWFZJVGN4N1RQai1jUXF4NE1fVU44QUFLZDdsVTBjYnZlM3dVS180WHdFSUxEdWpNSHY1Q1R1MnM1M0RQQThNS1JrS19GYUhHb291bkVzTUR5TDNyWkNmY1luWXhSUkJHRzMzcVVReEtfX3NFZ3hZajNsUjhzdw?oc=5",
-   "source": "GuruFocus",
-   "summary": "",
-   "published": "2026-12-24T14:52:53+00:00",
-   "firm": "Needham",
-   "action": "Downgrade",
-   "rating": "Hold",
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "NNOX Downgraded to Neutral by Ladenburg Thalmann",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdFdIZTA1Ymw2OU5lN1dvYW12SU5ONFR1VjNCZWhzUERyUUg2cVhzY2FHOW8wTDR3TmNUZzRmUEFJd0tfc0RSdFZWZGY5OHBSM3NKX2pvYUFSa2NZODdTeUlPbm9uWlNjWlNoSnpkRWc3ZTZaV3J4Y0Q1Vmo1SVRlMFhUb3pWU0diTDcxRmNBeDU?oc=5",
-   "source": "GuruFocus",
-   "summary": "",
-   "published": "2026-12-24T14:52:53+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Neutral",
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Morgan Stanley maintains Paychex at Equal-Weight, raises price target to $109 from $108",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeG9IZjJqajc0ZUcyZlkyak1lNENENmlybnpuLVZYaTR2cEl6bkZjY2VQWnUwbEQ3VlEzWjAwM2ZuTS00YTRXbmpzVmk0STM3SDhjSkFlOGlLeDdmVl9EMWVFUXZXSFkwb0pQajFIQXlFR2lOV21FanpZczN3c0cyNXpfQTNxbmI1NXRDWmM5QU5WMVRQRW5YcmVhM2F6YUFkc0QxcUJveHVHTVpabGJKalhrNE5odFo5X2MxRW9KMHhRcTlUbGt1eElObjZiWHM1NXZYNHdDdi1hTU5ZM1ZJ?oc=5",
    "source": "TradingView",
@@ -1054,18 +1030,6 @@
    "published": "2026-12-24T10:15:02+00:00",
    "firm": "JPMorgan",
    "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "JPMorgan Research Report: Raises Tesla Q4 Delivery and EPS Estimates, Maintains \"Neutral\" Rating, Slightly Adjusts Targ…",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONklPUG5CcklyLXNRYnVodllZRzdxVk9CV1JkRG1UUWs5WEpvclcybjhwRmhUZ1c2UVNFV0x5Y21sT3dfQm15aVg3ZDhjODRITTdjTjJPTVhkQjJCLThHZVh0TEhyMFdNX2JZd2NVVDVqUlIyR1lWTTMwQXFGUERYX2JTaU9talZJRERKUDlzQ0JUYVBiTGc?oc=5",
-   "source": "深潮TechFlow",
-   "summary": "",
-   "published": "2026-12-24T10:06:53+00:00",
-   "firm": "JPMorgan",
-   "action": "Reiterated",
    "rating": null,
    "target": null,
    "ticker": null
@@ -1165,6 +1129,18 @@
    "rating": "Hold",
    "target": null,
    "ticker": "PPL"
+  },
+  {
+   "title": "Goldman Sachs lowers Par Pacific price target to $71, maintains neutral",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQTR2SGJXSi14UTI4ZjhWbGJJU2cxay1HOVYwTTF2VjZUOTkxME8yQjRnYnVNZlBya1lNY2pPTHpWRnhZN2VPemZ1Z2o1Um5ka1dDSUM3UW5sZjhDLWl6cW5XRjJyYmhCR29Va29YOHVkNkdCdmJsZjNhUTZ5RnZkQ3ZCNmNlenNMSUVCRF95clVJV00waGJ0WkxoX0RBT1V5ZUJ0SFhxNlluZEJTcTQ2V3NwN2RuNEg1UnVmUnFXenM?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T00:45:42+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$71",
+   "ticker": null
   },
   {
    "title": "Barclays Keeps Their Buy Rating on Talen Energy Corp (TLN)",
@@ -1526,7 +1502,7 @@
     "today": 0.9462,
     "high52": 360.83,
     "low52": 243.42,
-    "as_of_close": "2026-12-26T14:51:18.519630+00:00",
+    "as_of_close": "2026-12-26T14:57:19.406286+00:00",
     "week": 4.1676,
     "month": -2.787,
     "mtd": -3.2684,
@@ -1542,7 +1518,7 @@
     "today": 1.395,
     "high52": 559.15,
     "low52": 349.2,
-    "as_of_close": "2026-12-26T14:51:18.519630+00:00",
+    "as_of_close": "2026-12-26T14:57:19.406286+00:00",
     "week": 3.2025,
     "month": -4.7558,
     "mtd": -4.2221,
@@ -1558,7 +1534,7 @@
     "today": 0.7244,
     "high52": 243.37,
     "low52": 118.25,
-    "as_of_close": "2026-12-26T14:51:18.519630+00:00",
+    "as_of_close": "2026-12-26T14:57:19.406286+00:00",
     "week": 0.432,
     "month": -5.0033,
     "mtd": -7.0272,
@@ -1574,7 +1550,7 @@
     "today": 0.355,
     "high52": 287.2,
     "low52": 196,
-    "as_of_close": "2026-12-26T14:51:18.519630+00:00",
+    "as_of_close": "2026-12-26T14:57:19.406286+00:00",
     "week": 3.7181,
     "month": 12.1834,
     "mtd": 5.979,
@@ -1590,7 +1566,7 @@
     "today": 1.2059,
     "high52": 408.61,
     "low52": 259,
-    "as_of_close": "2026-12-26T14:51:18.519630+00:00",
+    "as_of_close": "2026-12-26T14:57:19.406286+00:00",
     "week": 3.6886,
     "month": 7.2538,
     "mtd": -0.7623,
@@ -1606,7 +1582,7 @@
     "today": 0.9134,
     "high52": 779.8192,
     "low52": 520.26,
-    "as_of_close": "2026-12-26T14:51:18.519630+00:00",
+    "as_of_close": "2026-12-26T14:57:19.406286+00:00",
     "week": 3.429,
     "month": 20.8234,
     "mtd": 16.326,
@@ -1622,7 +1598,7 @@
     "today": -0.1269,
     "high52": 490.9,
     "low52": 297.38,
-    "as_of_close": "2026-12-26T14:51:18.519630+00:00",
+    "as_of_close": "2026-12-26T14:57:19.406286+00:00",
     "week": 0.0483,
     "month": 3.5198,
     "mtd": -4.8848,
@@ -1638,7 +1614,7 @@
     "today": -0.3178,
     "high52": 495,
     "low52": 278,
-    "as_of_close": "2026-12-26T14:51:18.519630+00:00",
+    "as_of_close": "2026-12-26T14:57:19.406286+00:00",
     "week": 1.8744,
     "month": 32.4137,
     "mtd": 22.843,
@@ -1654,7 +1630,7 @@
     "today": -1.3371,
     "high52": 658.52,
     "low52": 188.22,
-    "as_of_close": "2026-12-26T14:51:18.519630+00:00",
+    "as_of_close": "2026-12-26T14:57:19.406286+00:00",
     "week": -6.1891,
     "month": 18.4888,
     "mtd": 12.4644,
@@ -1670,7 +1646,7 @@
     "today": 0.8123,
     "high52": 366.5,
     "low52": 279.1,
-    "as_of_close": "2026-12-26T14:51:18.519630+00:00",
+    "as_of_close": "2026-12-26T14:57:19.406286+00:00",
     "week": 2.3896,
     "month": -1.6544,
     "mtd": -3.3539,
@@ -1686,7 +1662,7 @@
     "today": 1.2973,
     "high52": 108.95,
     "low52": 56.56,
-    "as_of_close": "2026-12-26T14:51:18.519630+00:00",
+    "as_of_close": "2026-12-26T14:57:19.406286+00:00",
     "week": 6.5984,
     "month": 10.4023,
     "mtd": 6.5119,
@@ -1702,7 +1678,7 @@
     "today": 0.1588,
     "high52": 212.9399,
     "low52": 106.37,
-    "as_of_close": "2026-12-26T14:51:18.519630+00:00",
+    "as_of_close": "2026-12-26T14:57:19.406286+00:00",
     "week": 1.9093,
     "month": 27.2449,
     "mtd": 23.6178,
@@ -1720,7 +1696,7 @@
     "today": 0.7884,
     "high52": 781.62,
     "low52": 629.28,
-    "as_of_close": "2026-12-26T14:51:18.519630+00:00",
+    "as_of_close": "2026-12-26T14:57:19.406286+00:00",
     "week": 1.7652,
     "month": 3.2831,
     "mtd": 0.9974,
@@ -1736,7 +1712,7 @@
     "today": 0.5286,
     "high52": 762.86,
     "low52": 555.6,
-    "as_of_close": "2026-12-26T14:51:18.519630+00:00",
+    "as_of_close": "2026-12-26T14:57:19.406286+00:00",
     "week": 0.4337,
     "month": 7.3999,
     "mtd": 3.4475,
@@ -1749,7 +1725,7 @@
  },
  "_metric_cache": {
   "AAPL": {
-   "fetched": "2026-12-26T14:51:18.519630+00:00",
+   "fetched": "2026-12-26T14:57:19.406286+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 1.6052,
     "26WeekPriceReturnDaily": 15.2924,
@@ -1768,7 +1744,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "MSFT": {
-   "fetched": "2026-12-26T14:51:18.519630+00:00",
+   "fetched": "2026-12-26T14:57:19.406286+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -6.286,
     "26WeekPriceReturnDaily": 24.7874,
@@ -1787,7 +1763,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "NVDA": {
-   "fetched": "2026-12-26T14:51:18.519630+00:00",
+   "fetched": "2026-12-26T14:57:19.406286+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -36.8466,
     "26WeekPriceReturnDaily": -29.0992,
@@ -1806,7 +1782,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "AMZN": {
-   "fetched": "2026-12-26T14:51:18.519630+00:00",
+   "fetched": "2026-12-26T14:57:19.406286+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 9.9567,
     "26WeekPriceReturnDaily": 17.1287,
@@ -1825,7 +1801,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "GOOGL": {
-   "fetched": "2026-12-26T14:51:18.519630+00:00",
+   "fetched": "2026-12-26T14:57:19.406286+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -14.4439,
     "26WeekPriceReturnDaily": -15.3757,
@@ -1844,7 +1820,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "META": {
-   "fetched": "2026-12-26T14:51:18.519630+00:00",
+   "fetched": "2026-12-26T14:57:19.406286+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -5.2341,
     "26WeekPriceReturnDaily": 31.0726,
@@ -1863,7 +1839,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "TSLA": {
-   "fetched": "2026-12-26T14:51:18.519630+00:00",
+   "fetched": "2026-12-26T14:57:19.406286+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 4.1223,
     "26WeekPriceReturnDaily": 3.121,
@@ -1882,7 +1858,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "AVGO": {
-   "fetched": "2026-12-26T14:51:18.519630+00:00",
+   "fetched": "2026-12-26T14:57:19.406286+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 13.7059,
     "26WeekPriceReturnDaily": 4.7955,
@@ -1901,7 +1877,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "AMD": {
-   "fetched": "2026-12-26T14:51:18.519630+00:00",
+   "fetched": "2026-12-26T14:57:19.406286+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -23.5451,
     "26WeekPriceReturnDaily": -7.4541,
@@ -1920,7 +1896,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "JPM": {
-   "fetched": "2026-12-26T14:51:18.519630+00:00",
+   "fetched": "2026-12-26T14:57:19.406286+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -7.9927,
     "26WeekPriceReturnDaily": -6.7756,
@@ -1939,7 +1915,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "NFLX": {
-   "fetched": "2026-12-26T14:51:18.519630+00:00",
+   "fetched": "2026-12-26T14:57:19.406286+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -8.5471,
     "26WeekPriceReturnDaily": -9.9286,
@@ -1958,7 +1934,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "PLTR": {
-   "fetched": "2026-12-26T14:51:18.519630+00:00",
+   "fetched": "2026-12-26T14:57:19.406286+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 8.0845,
     "26WeekPriceReturnDaily": 78.3719,
@@ -1977,7 +1953,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "SPY": {
-   "fetched": "2026-12-26T14:51:18.519630+00:00",
+   "fetched": "2026-12-26T14:57:19.406286+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -3.5129,
     "26WeekPriceReturnDaily": 0.9065,
@@ -1995,7 +1971,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "QQQ": {
-   "fetched": "2026-12-26T14:51:18.519630+00:00",
+   "fetched": "2026-12-26T14:57:19.406286+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -8.1312,
     "26WeekPriceReturnDaily": -4.5975,
@@ -3416,13 +3392,6 @@
     "published": "2026-12-24T19:33:00+00:00"
    },
    {
-    "title": "Xanadu (NASDAQ:XNDU) Penny Stock Climbs 12% With Photonic Quantum Computing Plans in Focus",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOXpNSTJQdEFZWktjdVQwVVdWYk1wbXZxTVJNaFV4ZnJSWXJXbGVZNFcxVHNiTXdxSjg1cS1rOW9fUU1McTgxLWFiWWRveVFJOG5rV2dCdmhDNHdoU2M0WmI0WG1oMk5DNk5PNVU3XzZCdTZpUjdpSjJGdFZhMHF1Q0lRemNEUmptWDFjVmlOT0ZkZjRHZEFMQ2pXMEJRSVBldmJyUTBRQXpINFJyVTkzNWlVU0I1b29oaUN4YzJLQQ?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-24T19:33:00+00:00"
-   },
-   {
     "title": "Cable giant serving nearly 1M customers across 24 states delisted from NYSE as possible bankruptcy looms",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbGhGRjYzenU3RWFZYmdfOXBDNjBrLWs4UmFkTXRJS0pUMkRReDJmUExqTFVFTy05UU1QUEVmTXE0QWRvQnZka2ROWUhUMWJpZ3gtSjBRRnZ2Qi1PQ1R3SVhoWjZXTWNOMkVrM0RMYzFsaHFUQm9OcmEtZ0FJWnEyV25yUlRaOGFULVhYNEZ6UVJBODNMZ0oyV2diX0RtVjZ3Zm1KSnoySl92Vl9LdUFBdVVCN19icDBCdGNFZnNpQ3hXOTlhVmw3RA?oc=5",
     "source": "New York Post",
@@ -3442,6 +3411,20 @@
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-24T13:56:00+00:00"
+   },
+   {
+    "title": "Top Robotics Stocks to Add to Your Portfolio for 2027",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNWJ2XzVuWmJrdG9LOFhyc2EwR0hUUC0tMFIzUnhUYWtVal8tTzB2MlBVa0swOE50NmhCaHZlZnNWM0prOWtlZ3gxeURVZjI4NE1QSHNTdi1JT0dmbGV1UllSUm5FZi00U184ZnVVRnVubTcxZEFTTk5xbVZ0WnRkTXgzOW1SamFKQkpLY2VHYkJuZUI4OW13V1pTYlEtNEU?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-24T13:14:00+00:00"
+   },
+   {
+    "title": "Beyond the Santa Rally: 4 Large-Cap Stocks for the Long Term",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM01nTE5EV2thVnVuU0JxQmlsSkpORlFhSDFLWVIyaXVIVjJGakJyVmZPU0hRaFUtRUx5M2RuWmswOHVOa0FkRGUyR0YzVm5JWEZHRnoteHZ3UmxhSjZSTnpaYUxQS0x3RkZlQ1ZjU2EwNUpNd2tQX0pWeGpfbTZERExGSEZGa3RNYjNvX2RkQzU4THJ2X3c?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-24T13:06:00+00:00"
    }
   ],
   "stocks": [
