@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:44:07.400622+00:00",
+ "updated": "2026-12-26T05:49:15.868819+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -111,18 +111,6 @@
    "ticker": "CNQ"
   },
   {
-   "title": "Wells Fargo raises Globant price target to $48, keeps Equal-Weight",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdzVZMERPWWZfc2ktY0YxMjVxNUpwVC1jQjNLVG0xMjJQQTdKYXM0MUFUbGEwMWhIQjgzdllTb0s2eTVlc3dEdHIxQzhadklreHFFdEJpM212czB0SXVmTW8xalhxMUE0ZjVSeE9sS2RQSWNmT2FBeElJVDBnUXN6QU9VbTFKZXZmNHpSNDhVbHp5S1JROVVXbHp3bV9wQ2hpcEFuNzQ5REdRYnhpNG1GWkVZc3NDSkJNaGc?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-25T15:05:40+00:00",
-   "firm": "Wells Fargo",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$48",
-   "ticker": null
-  },
-  {
    "title": "MU Stock Downgraded, Price Target Cut By Almost $1,000: BNP Paribas Flags 2028 Hyperscaler Capacity Risks",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPS0tNSUR1N1Z2OFl4eXVqbW5CVGFBQU84N1p0clRHd3Q5bWsxZ2o1N09uV3dXUWlGM05VTWw2cktWWGhVcEgwLW5YeV91blhzMHNtZE1JMXpBRDNaU1VCRTJqN01vcjJxOFlCdDdVVzNYOVQzMDFxTHljS1llNHVsQmF4aTFQRmlyS0xnVlhGTVZuWFMzclN0aUQ2QnRYVmlkSWhIR2ZONnRuNWw4Q3pVNHBRc21URE0wcGdVOU9ydndzV1ZwNGFvcDdFNWJHeXpSRVVDTzNJMTJWNnpJODdtWENFclF2VGhPQ3FWZ1MyMXd0bjlCWWdGdmZn?oc=5",
    "source": "Stocktwits",
@@ -132,6 +120,18 @@
    "action": "Downgrade",
    "rating": null,
    "target": "$1,000",
+   "ticker": null
+  },
+  {
+   "title": "JP Morgan raises Morgan Stanley price target to $198, keeps Neutral",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVXZWUFp5MEdBX2pvRW1UeHJVSlNIREp3SERwa0xTLTNZeEJIUndYMlhVMjNuV1dWR0ZjajhjbFNpdEJ0T3hzOGVFQ2tubHlXcERxd1oyZzdpODJHSlAwU0h1aGdFVzROTEJlOFZuQnlvQWlSLXR0bF9tRVgwN21pQVc2TXlLTHBuYWs4VzNMUmx4eWNqeWRwM19OZ2Z2X2dvRUNFUVd2N2VNZDQtcE1jZDdCbUZfMHFYdTRyeXRB?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-25T13:36:40+00:00",
+   "firm": "JPMorgan",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$198",
    "ticker": null
   },
   {
@@ -423,18 +423,6 @@
    "ticker": null
   },
   {
-   "title": "Key facts: Dollar General sales up 3.1%, EPS 16.4%; two upgrades; forecasts beat estimates",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQamFiRjEzcVVIMDFMYk9LSTVXLVplaGhTZlNGM2haMl9pNkd1R3dmZ1ZHUnd6V1Bmb1E0cTdNMWhPSXJkS1NESFJ4TkkxQUl2ay0yQ3JMMndMZUczSDJudjFzcThpWHRLa2JYXzhUS1VIeDRxTFRTMzBqS3JXOFBKaVNYdnA0QUVrRVFoR2pxSDRLQzBWdUQ1TG5wNm5oeEFSd3lfaWZUZ2JMMEw2TWFSYUNOM3M1djExTGwteGRsSC1sR0VZLW82RlgzWEhkZ3NtMU1rZUZBMTBkN2ZEanpz?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-25T08:00:00+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Oscar Health, Inc. Stock 12‑Month Price Target Raised to $36.7, Implies 41% Upside",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMzJMc3R3eHB5d2JsMVpmWU92QW5vQkNPR3pEN0E0cVRvSzlPcFZkbHJwejlONXJBbnpDaTN2QTVKRTctOXB5SjVzQ1c1Q256dlg1QXJhWDZjOEZpUjJJdV9kTmdOOEIxaWFaTS1pd05mbUtCdHRXTDBLSGU1X1RNNWtuQ3k3alA5QjZKTlVUWFplblZZaHl1MTFXTGVhOG1VOXhSN3hBLWxSMHVueUFXN19QV01RTllSbEt0RlhjM3JmUEtDdTBiSjVqMVoxS2JuSmsxZW1B?oc=5",
    "source": "TradingView",
@@ -444,6 +432,18 @@
    "action": "Target raised",
    "rating": null,
    "target": "$36.7",
+   "ticker": null
+  },
+  {
+   "title": "Tractor Supply Company Stock 12‑Month Price Target Raised to $37.3, Implies 2% Upside",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbW1fazY0U3NBN2U3bUoyZUhvcmNudUoyT0hqQ2tJeWhGTXhpaWhybDhpQ1NVRVAzc05UaUdvWm94MlNvUmZQNF9CVjFIdzYwZlFXbGt1MFdsZjgtcTJ2bVZUeDdYamtoam91c29xUGJkV2tFTTJ3NUExLWdRLVVMejQ4My1xTno5dTlDVEJFS0J2M1d4c1g2WUpDVE1WQlVLY05BcFBhbzBtMWxKVmpmUEx5Nk5laWdCUXJEajVVaDVjN3RaR3M1dmxiOUZxZW1ILVVOU0tmUWJRYXZC?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-25T07:20:00+00:00",
+   "firm": null,
+   "action": "Target raised",
+   "rating": null,
+   "target": "$37.3",
    "ticker": null
   },
   {
@@ -1306,6 +1306,18 @@
    "published": "2026-12-23T18:25:09+00:00",
    "firm": "Morgan Stanley",
    "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "This Hub Group Analyst Is No Longer Bullish; Here Are Top Downgrades For Wednesday",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOEljd2pWNHlSOU1wM0g0c1NkVVFoYmRJNWpOOGJPUzBZc2hRMDZuOTc1Y1FON3RldUZXNDF4dndtYnY2OGUyMDRaMmJ1dGltUThzQ0RLSE12UjUyd0NqTnJCU1dFUE56RDMtZG1SVWVKZmNoQnVEcVo1U0sxVXc4YW9QeDR0ZFJUR3V4MU94YmswMGlvR09ZLVZNZGRIdGtPc05SUy1QeERiZklwaUdHakM2UWJBNGRvZlBKRThyOFZ3QXJSWlBMUHVSS0hOMF94a2pJ?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "summary": "",
+   "published": "2026-12-23T18:14:35+00:00",
+   "firm": null,
+   "action": "Downgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -3587,6 +3599,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-24T17:12:09+00:00"
+   },
+   {
+    "title": "What Is Behind Christmas Eve's Wild Penny-Stock Swings, From Triple-Digit Jumps to Reverse-Split Slides",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORTVHRlV6RVp6aHdBWElkWGFma2VKSEhHUTB0LU9USDU5NU5PRXhzMXc2cWdxaXBiemtBaXpKaGpJa3BQSklJcFY0TVdGVDczMXVxcjhkVjhKaV81blV6bXYwVWtlUW85NkEyUDBieTh5WlR6a1Y0VDVad1hmenE4TnpOd1NDbVhSUGhpSmFrVTFaMnRhR190azFINUhxb0xCODRTbjBadWZ1MXlSQU0wdW94WE03OXhtVk5zbzExaGhRZjZTeFQ2bklyRTZNYV9XYVpnbDh3?oc=5",
+    "source": "kalkine",
+    "summary": "",
+    "published": "2026-12-24T13:56:00+00:00"
    },
    {
     "title": "Top Robotics Stocks to Add to Your Portfolio for 2027",
