@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:56:15.631314+00:00",
+ "updated": "2026-12-26T03:01:39.251372+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -12,6 +12,18 @@
    "action": "Target cut",
    "rating": "Strong Buy",
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Cantor Fitzgerald reiterates overweight on Salesforce, keeps $300 target",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY0kzZVYwdEttUUpsVWI2SWVobzdGNVVub0I1RjFqclI0V0Zfb0JrSTVMSm9HQjE2WTBBN0tqN1d0X2FaRnBjbGNqM1RZSVdRREQ2cjFTTU1GRnRud0g1MHRJSkJZMExSSHoyTmlYdGlHdlNpdHliaF9uNEFPdkxaN2Yxb1RaSjdxUjBxTjRoZzUxX1RESE1ybTNnd2Jadm54Nnl4TWFYRVh0Vk9HMHo5R0dtM2xfTTVjX2lLbjl5cWkwczNJcUt4LWhwSQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-25T23:38:09+00:00",
+   "firm": null,
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$300",
    "ticker": null
   },
   {
@@ -111,15 +123,15 @@
    "ticker": "TGT"
   },
   {
-   "title": "ATB Cormark Maintains Buy on Enbridge (ENB:CA) With C$84.00 Target",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWmlwQWFmamNMTWNiN01jeDRfemNqa213ekZlMVJQMFdoRHFWNThzRV95LWU2M0Y5MkxEakplMkE4STk2UVdXTy1IcW13cU9NcFVVN2FER1ZpTG9fQjZUVEpGbnF3S2RMOEV3Zi1WXzRMVzA1TmhnVm9WeEduVWtlWm1sWkxvZmFIc3dkQmNKc3JLWnk4VmJCeXMtVF9xbm1odnJtWWF0a0s4dGFWOHk0c1lMNjMzcjJPZ0Q0TGlPSnNxaldSVF9fLXR0SVkwdXBpQlhDUUZUYl9MSGhzeXpfRHZ3?oc=5",
-   "source": "The Globe and Mail",
+   "title": "JP Morgan raises Morgan Stanley price target to $198, keeps Neutral",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVXZWUFp5MEdBX2pvRW1UeHJVSlNIREp3SERwa0xTLTNZeEJIUndYMlhVMjNuV1dWR0ZjajhjbFNpdEJ0T3hzOGVFQ2tubHlXcERxd1oyZzdpODJHSlAwU0h1aGdFVzROTEJlOFZuQnlvQWlSLXR0bF9tRVgwN21pQVc2TXlLTHBuYWs4VzNMUmx4eWNqeWRwM19OZ2Z2X2dvRUNFUVd2N2VNZDQtcE1jZDdCbUZfMHFYdTRyeXRB?oc=5",
+   "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-25T11:48:43+00:00",
-   "firm": null,
-   "action": "Reiterated",
+   "published": "2026-12-25T13:36:40+00:00",
+   "firm": "JPMorgan",
+   "action": "Target raised",
    "rating": null,
-   "target": "$84.00",
+   "target": "$198",
    "ticker": null
   },
   {
@@ -315,18 +327,6 @@
    "ticker": null
   },
   {
-   "title": "Citigroup maintains Buy on Charter Communications, raises target to $150",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ3dUbXdNMHMzd0MwdTN0Y0RYUld3NE5iRHpLeFpkXzZval84a3ZPQ25UcFdHYnNuQm1lUzZHdy1BYUxpRmxlSURvaXY5Vy1uWkx6NHJhVUlkaUN0LWJiMUFvXzdxYkg0TUxobGVIUU5vU0tqTUtSVUxuaWo0eWNoVzRNNlJGU1RXSHFSei1IWTJnMkhLaGM2MmJiRkkzaUlOMTl5T29CQVlKSHJJQ180RVVxVmNucXpGbnVPUk9iWHpkQ2ZYYl9MeGI5NGw?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-25T09:01:55+00:00",
-   "firm": "Citi",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$150",
-   "ticker": null
-  },
-  {
    "title": "Key facts: CVR Energy closes refinery deal; JPMorgan cuts target to $23, keeps Underweight",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNEtpU3lKckJsakNfcE1jM1ltbTJwU1FVaGpXYzN2SU92Y3RRSTJ3Q0pXdkRqSHVIYWZFeW1ObndYeWtVQTZkOVBGeHk4ZGdCb2llb0xpdmlYNHNiUW5xaDd6dXlQTHpLc2pwTVdyMmRYcTllTEh3YUZMVEc5SDVla3BhWEFvZHR6OVdPMVppZmNGN24yQWp0b1JQT0ZFb2tnNGREbkkySjM1ckNIei11cC1tbjVVUU1QRGFreWtpNDN3UlU2U3pOWTMzcVVWRmotTTM3WlRzTnJJQmNZaWR3ZU5R?oc=5",
    "source": "TradingView",
@@ -360,18 +360,6 @@
    "action": "Downgrade",
    "rating": null,
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Pony AI Inc. Stock 12‑Month Price Target Cut to $12.65, Implies 316% Upside",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN3NHakpzMEJvbVpzYW9iMWxiSW9rTXVVUFJWRnFPQjNQcGQ0YXpDbGlSd2V4WEtWN1kyQkRveVhBQVMyNzk2U1IzZFh4OGd2c2MwRm9OQUlrXzdzZUZoZW50U3FORWY0ZFZwVERRSFg2ZHFXRnQ0Y1Y3UnA1WFB3ZGpqUTJJT0ZBVWVpYzNTX3ZCR1Ryakt3T0dlRnh5alU2UmJQTVN3Z0NUZGZSNkl6cDVzVzh2VUREM3FBcFk4SDNWU29kQ3BQVDVHXzdDdw?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-25T07:20:00+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": "$12.65",
    "ticker": null
   },
   {
@@ -519,6 +507,18 @@
    "ticker": null
   },
   {
+   "title": "Jefferies lowers Hims & Hers price target to $24, keeps hold",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2JyMFlPVVJidnhmMVIyTUJMVlNrcVNnZDV6X21sZjVyUXBuTFFmUFlJa1Jnc0VFeWMzYnJYNmpjUGx2aGpyRklidDdHemJ4cUF5TzZidzdUeW82RDFhbzBuU2VPWElQUkVlcGZvQlRGcXB4NlZ2M2JEMi02WW1SNGJaZkpSSThBTENiVnQ0WXd6aUxCOW9CSE1fSk1sYUtQdGgzdkdseXhBT0hvRnVHLUhPQU1tM1U?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T21:38:15+00:00",
+   "firm": "Jefferies",
+   "action": "New coverage",
+   "rating": "Hold",
+   "target": "$142",
+   "ticker": null
+  },
+  {
    "title": "JP Morgan lowers Camden Property Trust price target to $111",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdmp2U2JCSmNjSm5faXVYUURMNlJpQS12T3ZKRlkySU5FX3VOMkc1Qi1pX2ctZ1MwUzI4TXhodHNCT25HeVQ3Z2JaRkg4RTJxVVJ3ZURSeFRuMEJYTHFUWkdWNzBWNVR4MU1UcUE0QkNYRmplT3puWnhRRFJoODBwWHFnT1VGMnhQd1FLeTVKck11b3RyUEFScTQtbXc4SGUyQ3Y2UDk3ajdkWDdYTFhUX0V4V1BMY1djUjc0?oc=5",
    "source": "scanx.trade",
@@ -552,6 +552,18 @@
    "action": "New coverage",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Deutsche Bank cuts Alexandria Real Estate PT to $44; maintains Hold",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGs3ckpzb1pzODlQbTdMcVVtRjBmdXJEb3l3ODRMQWU2MkxHT0stXzhKVW1LckZiNnpPdHpEeFJqbnpIZ2I0SjJVSlFtMHlGdUVfMVVIT1F5WVFkX19fTU5FODdsb2xzZGlrUm1lNE1Hc1FqdkNQM0ZXTmU1ZExmSk9qc1BOb3NYNGxjbVhKVG9mMmlnTV9kN0NQdVZWYkVXTVR1VFJ4azl3R1M0SzlxNGYyc24?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T16:28:38+00:00",
+   "firm": "Deutsche Bank",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$44",
    "ticker": null
   },
   {
@@ -1251,6 +1263,18 @@
    "ticker": null
   },
   {
+   "title": "Carlsberg India IPO: HDFC Securities, Nirmal Bang Initiate With 'Buy' Call Despite Near-Term Margin Risks",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN3ZaT0plYUxwQUJqd1FaMC1Kd2JrM0VQSXJHcV9JSXdSRnVoR0dPek5aeGotVXRwOE9CM2VHa3Fsc0pET1FjU3A4R1hJZUhvYXdYNDFXZlVKaDZ1VnZ4bmRNN2F6WFFqTVVzU0Zzd1V3MmdwSDVYVTZLcU1yZXpsLUFYWlc0TVhDLWtGdmMwVVc2cFZKSlZkdWU2X3lfdk5VbW9LRUFsblFXMkwxelBiUDlveTBzeDhFWS1qVUMxazUxVGxsZ1MwMW1fRnJ0U0g2QWtEMW03ckFVR0ZLQ3c?oc=5",
+   "source": "NDTV Profit",
+   "summary": "",
+   "published": "2026-12-24T03:16:49+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "PPL (PPL) was downgraded to a Hold Rating at ATB Cormark Capital Markets",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPczQ1M1pzaDA2X0NWbjBjMWlIdFU0TGJCMXJNRHJsMUxhQTlROFJJQVd4d3M2dzB4QTlocTdQTGluYV9tTTBHekhXUDFfbHZOd1FNWHAxLVF0UVJvdGl3N2lVR2N2TnlaTmpPRjctNjhDcTNudmVYejE2YlZMbENoRVBmY1FkVGJseVFreUZ5cXdSNGJkUGRlbXpYblM5OFhfZ21OQTdUVGpMNEh3b3RlYllJMC1QbFFMSW9uaklPSlVWNzdJNmxvQXU1SVAydFBlZ3dTeWJOelc0NjlvQ2tzZnlQbFVJZDRtV0E?oc=5",
    "source": "The Globe and Mail",
@@ -1426,18 +1450,6 @@
    "published": "2026-12-23T12:00:00+00:00",
    "firm": "JPMorgan",
    "action": "Target cut",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Africa’s ratings upgrades face 2027 test as debt bills mount",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObF9nWlhPTzA2OVpSM3hOYjg1bWpGMlZScmh4R0hDWkw2T0ZEbUtJYkN3dF9QTzZNblloZGdvVnZ5TlVwcU9pdkl5TVVSRURZN0pLR21QQUh5aGNKNTU4UjIxS2NRMnh3dUVOd210cm12c01vZ1FyZXVGWFpvUW5FWDdib2h1U0R4bm1wUXRkNVZBQQ?oc=5",
-   "source": "The Mighty 790 KFGO",
-   "summary": "",
-   "published": "2026-12-23T11:06:52+00:00",
-   "firm": null,
-   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -3367,13 +3379,6 @@
     "published": "2026-12-25T02:10:00+00:00"
    },
    {
-    "title": "A 62-Year-Old Retiree Lost $80,565 on $500,000 in Stocks and Bonds in 2022. The Same Retiree With 10% in Gold Lost $7,670 Less, and His Gold Has Nearly Doubled Since",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNekNoeVl2SzBWYzlPZEtPeENIaEFrNjZhWHBHODRVUXNhV0hjUkI5c0F1dW1ldFd4ODRtSkJsS2JBMEV3aUkyZFlIS0o4aGJ2VE1sTHlkNGY5Vnh0bjNZWHNaMnJMZUwyV3MtQXZYd0Y1MXRhWUl4WkVoZmFPQW9QcmJGSmd5WVhXOVN5MVR6cXA?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-24T23:53:00+00:00"
-   },
-   {
     "title": "South Korean penny stocks: 280 of 302 companies that consolidated shares to avoid delisting saw share prices fall",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uQl83UFZIMms3bWRqVG9mMlVZTEF0a1A4bEpCa05YUFZFSTB3cWI5amxBWWFhaUttVFJ0T3ZTQVJpQTlRU0tMd1d0VUZvZVZucVJqeHg5S29zMUlZVkFaMTFfZ1pTMXlDWjdXdUJib2kxekhpVHc?oc=5",
     "source": "BigGo Finance",
@@ -3395,15 +3400,15 @@
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
-    "title": "Stewards (NASDAQ:SWRD) Penny Stock Surges 15% Weeks After Dropping the PIXL at Plantation Purchase",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVEpCbVB1N0o2R3RGZUlEak5sWkdPcktBbEhlREl5enZIUnIwelVYSldVXzRGNm43RXZWbVRBTzVHdDRXQVVrbHVQTE5YbGFGOVczQk1FVmV0YjZWWmlTZmZGY0Y2NU9nU3FlSHNZRzJ1WXA0WVE1LXplcng2U3NTMFhfa0FMT3RoelItNzlhSjZlb3pzdl93d3N0elJzNGpMM2FoS0o0dFUtbXFoaFZhWEVuenBLTXQySFRrZVNkWnJZUlZkaVZR?oc=5",
+    "title": "York Space Systems (NYSE:YSS) Penny Stock Falls 4% With $581 Million Backlog and $14.9 Billion Pipeline Watched",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUk9hNW1Rb0NZNFVCZXh6Ul9MLUFoTko2NGNpWktCZXJvb1pROVVXRXlVQ3FXRjhpNHk2Wk9YNlVEUjZRbEkzaGdjSlBBWmwzbS04UmtTc2p4ZWFabDFZNkRsREt2TF9vQlhweXdHbzNFR0txZjZYSVd2RTZaOHBVc1dzTXZPZ1M0Vnl6eWR4Z3U2NEk3ZEVXN3RJUE90N2ExR1oxN3VOQmR0ay12cm1ibkY1UXMwUmhpUHZwb2NYSTJiV21BOUtEZzdKMjRXVFFsaEFJQ3JR?oc=5",
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
-    "title": "York Space Systems (NYSE:YSS) Penny Stock Falls 4% With $581 Million Backlog and $14.9 Billion Pipeline Watched",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUk9hNW1Rb0NZNFVCZXh6Ul9MLUFoTko2NGNpWktCZXJvb1pROVVXRXlVQ3FXRjhpNHk2Wk9YNlVEUjZRbEkzaGdjSlBBWmwzbS04UmtTc2p4ZWFabDFZNkRsREt2TF9vQlhweXdHbzNFR0txZjZYSVd2RTZaOHBVc1dzTXZPZ1M0Vnl6eWR4Z3U2NEk3ZEVXN3RJUE90N2ExR1oxN3VOQmR0ay12cm1ibkY1UXMwUmhpUHZwb2NYSTJiV21BOUtEZzdKMjRXVFFsaEFJQ3JR?oc=5",
+    "title": "Stewards (NASDAQ:SWRD) Penny Stock Surges 15% Weeks After Dropping the PIXL at Plantation Purchase",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVEpCbVB1N0o2R3RGZUlEak5sWkdPcktBbEhlREl5enZIUnIwelVYSldVXzRGNm43RXZWbVRBTzVHdDRXQVVrbHVQTE5YbGFGOVczQk1FVmV0YjZWWmlTZmZGY0Y2NU9nU3FlSHNZRzJ1WXA0WVE1LXplcng2U3NTMFhfa0FMT3RoelItNzlhSjZlb3pzdl93d3N0elJzNGpMM2FoS0o0dFUtbXFoaFZhWEVuenBLTXQySFRrZVNkWnJZUlZkaVZR?oc=5",
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-24T20:07:00+00:00"
@@ -3437,8 +3442,8 @@
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
-    "title": "Bitdeer (NASDAQ:BTDR) Leaps 12% as Penny Stock Closes on a 620 MW Texas Site That Lifts U.S. Power to 2.5 GW",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZm9SZEVuajNsLWdodjFPN1JQeHlqYlBwalBLdURFdHBOV2ZKeVBMX2xHWUR5WHFKak9tR2JXc2R2X0U1eDE4bEF0VHFpVVZ2ZHg3SWhkUy0xakpiNmpickFJa0V1S2g5bVhnOFdCcW10amlidmtnSmdEc1hZSEdzSVVGYVF2UndQLTZQdk81OXdfZWl6Q3R5OWlZNXFYczIwSU11RXU5YlZ6OUNBTWZia3ZjcHhZWklQM3pKcGk3RTR1N3UxbnpJeE41a29YVDlFNGc?oc=5",
+    "title": "Indaptus Therapeutics (NASDAQ:INDP) Penny Stock Gains 5% After Closing $24 Million Placement With Quarterly Loss Narrowing",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWlNPSy11SnhXNE96S2RDbTVZUGlUdzJhbkhtWGVBblN3RWhqU2RPU05FNG9pTTFudGFCYU1iR202Sk9nYzBiRlFxdXpSbG92NUxXdTJsWmNIRUM2dGk3OWV3LUlXdWxwX0p2VVktLW9teTZZZFdDbTdtaG1ZSzdCQUhYc0RUQVJnZ3ZGbE1QUlk3VWZPUzBsaFFFa0FrUW5sOTd2VGxWQmV0VXliRHd1TmNzY2tLMGtGbFZWN2xfdXJUU3lkRjNMME5GZ1pjYnl5aU9NTTFkLVlXUlVyb1MyWURxNXNNXzQ?oc=5",
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-24T20:07:00+00:00"
@@ -3451,13 +3456,6 @@
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
-    "title": "Indaptus Therapeutics (NASDAQ:INDP) Penny Stock Gains 5% After Closing $24 Million Placement With Quarterly Loss Narrowing",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWlNPSy11SnhXNE96S2RDbTVZUGlUdzJhbkhtWGVBblN3RWhqU2RPU05FNG9pTTFudGFCYU1iR202Sk9nYzBiRlFxdXpSbG92NUxXdTJsWmNIRUM2dGk3OWV3LUlXdWxwX0p2VVktLW9teTZZZFdDbTdtaG1ZSzdCQUhYc0RUQVJnZ3ZGbE1QUlk3VWZPUzBsaFFFa0FrUW5sOTd2VGxWQmV0VXliRHd1TmNzY2tLMGtGbFZWN2xfdXJUU3lkRjNMME5GZ1pjYnl5aU9NTTFkLVlXUlVyb1MyWURxNXNNXzQ?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
     "title": "NuScale Power (NYSE:SMR) Penny Stock Ends 6% Higher on Christmas Eve With $1.9 Billion Held in Cash and Investments",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOVFrWXZKZF94MGFMN0tQanlfam5qelZWWlZ2Zm5mNS0wVTdnTHI4UFFsajJGVld6V012ZzlDU3kxdWRVVWxkak9COVBZS3c0aHhfem1KUE8yLXhSZDQ2cmFvVUpUVjNqZVpoZ3JINVZBeERQaXJtaWtyRTZGZVc2Vi1RTEY0cE5WSHhXdC05TFVNa0J4YTJkMXF6YUd1bjRiVVdTTTlnQjZnR2tTNkNlQWtBSzdwTGZXVXFBMUQ3RjI0c3dnT29lMHVjSkM2TDlDTnRlX3hGcw?oc=5",
     "source": "kalkine.ca",
@@ -3465,8 +3463,8 @@
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
-    "title": "Jin Medical International (NASDAQ:ZJYL) Penny Stock Slides 6% After First-Half Wheelchair Revenue Declines",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQemNrOUg5YXY3cVZ5MmxTM0hxZk9iT2FPX3l1Q2xVenVlOFc0eVJqM1pmSTJtWnAyMmQxV2FwMXhBeGhTeFlmejBmTGtTbXFKQ01CTVJ2UUhKa3RCdHVBNW1qeXczcDg0ZnlXZW9KTzAtZDBTZTJMdWtrYjExUVpqSXh1OFRjcTMxZ0RDOXlJVGlhNHBtV2UzN1hkazJfbHdJSHowV3dHWGtRb3BNQW9jMUxPWW5YejhTYmROaW1lVlIwaWdsVF9kR1N1VjFMWGpIZU9r?oc=5",
+    "title": "Bitdeer (NASDAQ:BTDR) Leaps 12% as Penny Stock Closes on a 620 MW Texas Site That Lifts U.S. Power to 2.5 GW",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZm9SZEVuajNsLWdodjFPN1JQeHlqYlBwalBLdURFdHBOV2ZKeVBMX2xHWUR5WHFKak9tR2JXc2R2X0U1eDE4bEF0VHFpVVZ2ZHg3SWhkUy0xakpiNmpickFJa0V1S2g5bVhnOFdCcW10amlidmtnSmdEc1hZSEdzSVVGYVF2UndQLTZQdk81OXdfZWl6Q3R5OWlZNXFYczIwSU11RXU5YlZ6OUNBTWZia3ZjcHhZWklQM3pKcGk3RTR1N3UxbnpJeE41a29YVDlFNGc?oc=5",
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-24T20:07:00+00:00"
@@ -3486,15 +3484,22 @@
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
-    "title": "Stewards (NASDAQ:SWRD) Penny Stock Jumps 15% After Passing on PIXL at Plantation Acquisition",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmRRbXQ4blBMMkFvbEpDQlpta1RFM1dzQ2N3d2NhLXhjU2tocFNLb2EyZm5WWXFzY05LNGxSMlU5NE9yUXpqenhVQjVEWmxHMTRSWTlUMHdyTzY2VUpRSVJ0RkNxLXg1ZDVCU1RlSm1ZOFJkSF9kS2lMR01RVGVUR25ORDBnXzFWLVgyZFRHeHNoSXgzZHVWZzBfMUdqM19WdUZTWFVPV0hwbDBpUXZ4V2NJajJZemdRUjJEV2J2OEw?oc=5",
+    "title": "Jin Medical International (NASDAQ:ZJYL) Penny Stock Slides 6% After First-Half Wheelchair Revenue Declines",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQemNrOUg5YXY3cVZ5MmxTM0hxZk9iT2FPX3l1Q2xVenVlOFc0eVJqM1pmSTJtWnAyMmQxV2FwMXhBeGhTeFlmejBmTGtTbXFKQ01CTVJ2UUhKa3RCdHVBNW1qeXczcDg0ZnlXZW9KTzAtZDBTZTJMdWtrYjExUVpqSXh1OFRjcTMxZ0RDOXlJVGlhNHBtV2UzN1hkazJfbHdJSHowV3dHWGtRb3BNQW9jMUxPWW5YejhTYmROaW1lVlIwaWdsVF9kR1N1VjFMWGpIZU9r?oc=5",
+    "source": "kalkine.ca",
+    "summary": "",
+    "published": "2026-12-24T20:07:00+00:00"
+   },
+   {
+    "title": "York Space Systems (NYSE:YSS) Penny Stock Slips 4% With $581 Million Backlog and $14.9 Billion Pipeline in Focus",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSVB4VzFXTlRVRzBnajBpR1ZNbW1pbW9LUV9lRWZTM2N0YlpKekliVXlIaC16bm02Y2lMM3ozNXRpeDZQTURCTnV0VFJ4eERxUUVCMWc2Mkg3bXZRWDN6c0xWOTEwbG1sbzloVmVMb2hYRnpQV1JkN1dNRjdKd1REUkl6aWFLOVEyd21uaXJOcXZZRUMwejlCTVVuYmdwR1ZZUVBFV3VUMFV3eGIwMUF1WEtOaW1YcVQ5X29PZXdiLTNUSVowZlU2LVdBeW9JUWF1THVvVzNndFM?oc=5",
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-24T19:33:00+00:00"
    },
    {
-    "title": "York Space Systems (NYSE:YSS) Penny Stock Slips 4% With $581 Million Backlog and $14.9 Billion Pipeline in Focus",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSVB4VzFXTlRVRzBnajBpR1ZNbW1pbW9LUV9lRWZTM2N0YlpKekliVXlIaC16bm02Y2lMM3ozNXRpeDZQTURCTnV0VFJ4eERxUUVCMWc2Mkg3bXZRWDN6c0xWOTEwbG1sbzloVmVMb2hYRnpQV1JkN1dNRjdKd1REUkl6aWFLOVEyd21uaXJOcXZZRUMwejlCTVVuYmdwR1ZZUVBFV3VUMFV3eGIwMUF1WEtOaW1YcVQ5X29PZXdiLTNUSVowZlU2LVdBeW9JUWF1THVvVzNndFM?oc=5",
+    "title": "Stewards (NASDAQ:SWRD) Penny Stock Jumps 15% After Passing on PIXL at Plantation Acquisition",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmRRbXQ4blBMMkFvbEpDQlpta1RFM1dzQ2N3d2NhLXhjU2tocFNLb2EyZm5WWXFzY05LNGxSMlU5NE9yUXpqenhVQjVEWmxHMTRSWTlUMHdyTzY2VUpRSVJ0RkNxLXg1ZDVCU1RlSm1ZOFJkSF9kS2lMR01RVGVUR25ORDBnXzFWLVgyZFRHeHNoSXgzZHVWZzBfMUdqM19WdUZTWFVPV0hwbDBpUXZ4V2NJajJZemdRUjJEV2J2OEw?oc=5",
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-24T19:33:00+00:00"
@@ -3549,6 +3554,13 @@
     "published": "2026-12-24T19:33:00+00:00"
    },
    {
+    "title": "Kosmos Energy (NYSE:KOS) Penny Stock Falls 4% as $2.47 Billion Net Debt Stays in Focus",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbmtTVGlEUW1xWWE5d0FIc0E2Z3hyV0xTVkQ0SlFMTUYtQ3UxRjV1X0ZDZWNnYkxmbHktekNhZHl4YmhnSVlBR1dsYjhNazYzNW5BcUZrS2dhTU10RmxoOXpJNmVrYWt6akFwWlFBRDRjWHRzOXVvVUZLRXVNbkZ0MnhuNktaRlRRVE9qaGFlNWVEc05nU1YtcEp6eVBnaGo2dVRIai1ZM19tQkpSTDFIR1hn?oc=5",
+    "source": "kalkine",
+    "summary": "",
+    "published": "2026-12-24T19:33:00+00:00"
+   },
+   {
     "title": "Cable giant serving nearly 1M customers across 24 states delisted from NYSE as possible bankruptcy looms",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbGhGRjYzenU3RWFZYmdfOXBDNjBrLWs4UmFkTXRJS0pUMkRReDJmUExqTFVFTy05UU1QUEVmTXE0QWRvQnZka2ROWUhUMWJpZ3gtSjBRRnZ2Qi1PQ1R3SVhoWjZXTWNOMkVrM0RMYzFsaHFUQm9OcmEtZ0FJWnEyV25yUlRaOGFULVhYNEZ6UVJBODNMZ0oyV2diX0RtVjZ3Zm1KSnoySl92Vl9LdUFBdVVCN19icDBCdGNFZnNpQ3hXOTlhVmw3RA?oc=5",
     "source": "New York Post",
@@ -3566,6 +3578,20 @@
     "title": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazN3RHowSUtGbWExUGRiX3ZBMTFQNFFraU8yUmNOd3ZEQUpfdXE1Y3Q1UFk3UVZuVVBDSmdYRi03TVA1N2ktXzZMSkNXZ0ZWQS04aFBBTXluclFYUlpUaldFdGJvZUx2bW93NHozUUcyQ1lBYUdRRndYbmxWaHVFTXF3U0pBSFdJODFRQUVweEpsY05iMjBnZkV1WjRZZlJuczZJR1pMdUdGNnRBdGxjZGNzRXNIMU1NREtINA?oc=5",
     "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-24T17:12:09+00:00"
+   },
+   {
+    "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSkNzcE02RDRWR0tFU2tuM01TZXVnRm9XQ1FZMjkyM1htbjdUQVo5a2ZvdndiSTU1Rm9tTjV0NDByQ2JfN01nQVhOZEJsVUpmNFRjUGdBYnpNSkdtaV9oUk5MMzFnQUlmaE04RTZldG45WjZvOG1rLWZsRmo5eE8xRVJDbjV2TlNKRUFmcUl3ZzBQWG5wNVdad1dINmVLa2dfcFNFUUFwUnhOd2laZS0zMnVrVGtWTEFHUnBySVRB?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-24T14:57:02+00:00"
+   },
+   {
+    "title": "What Is Behind Christmas Eve's Wild Penny-Stock Swings, From Triple-Digit Jumps to Reverse-Split Slides",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORTVHRlV6RVp6aHdBWElkWGFma2VKSEhHUTB0LU9USDU5NU5PRXhzMXc2cWdxaXBiemtBaXpKaGpJa3BQSklJcFY0TVdGVDczMXVxcjhkVjhKaV81blV6bXYwVWtlUW85NkEyUDBieTh5WlR6a1Y0VDVad1hmenE4TnpOd1NDbVhSUGhpSmFrVTFaMnRhR190azFINUhxb0xCODRTbjBadWZ1MXlSQU0wdW94WE03OXhtVk5zbzExaGhRZjZTeFQ2bklyRTZNYV9XYVpnbDh3?oc=5",
+    "source": "kalkine",
     "summary": "",
     "published": "2026-12-24T17:12:09+00:00"
    },
@@ -3603,40 +3629,9 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-24T12:40:51+00:00"
-   },
-   {
-    "title": "How Is Dazed Inc. (OTC:DAZD) Planning LazyDaze's Texas Expansion in 2027?",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLW9FZjFhMHB6cXQzY28wX0JieVBlZUxWeTlQMkpZTDRrcmI4YzJLa0dLcTZWemhqYklSWGQtUGFrX0VqUXRwZk5IR2NLb3RfbUhXeXBLU2hvY2lkdEd3Wkc1aTloNkttWDlWYTQ3NVhQdzFxdXo1RVJqQnh0ZFdZWHFSQ2tLNGdGLVFNUDlWT2Nyc1VvMDdZNFEzZHFROTdKSnRYcVh1ajdqX01Q?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-24T06:48:00+00:00"
    }
   ],
   "stocks": [
-   {
-    "symbol": "SWRD",
-    "price": 2.84,
-    "change": 0.36,
-    "change_pct": 14.5161,
-    "prev_close": 2.48,
-    "as_of": "2026-12-24T18:01:38+00:00",
-    "mentions": {
-     "count": 2,
-     "headlines": [
-      {
-       "title": "Stewards (NASDAQ:SWRD) Penny Stock Surges 15% Weeks After Dropping the PIXL at Plantation Purchase",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVEpCbVB1N0o2R3RGZUlEak5sWkdPcktBbEhlREl5enZIUnIwelVYSldVXzRGNm43RXZWbVRBTzVHdDRXQVVrbHVQTE5YbGFGOVczQk1FVmV0YjZWWmlTZmZGY0Y2NU9nU3FlSHNZRzJ1WXA0WVE1LXplcng2U3NTMFhfa0FMT3RoelItNzlhSjZlb3pzdl93d3N0elJzNGpMM2FoS0o0dFUtbXFoaFZhWEVuenBLTXQySFRrZVNkWnJZUlZkaVZR?oc=5",
-       "source": "kalkine.ca"
-      },
-      {
-       "title": "Stewards (NASDAQ:SWRD) Penny Stock Jumps 15% After Passing on PIXL at Plantation Acquisition",
-       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmRRbXQ4blBMMkFvbEpDQlpta1RFM1dzQ2N3d2NhLXhjU2tocFNLb2EyZm5WWXFzY05LNGxSMlU5NE9yUXpqenhVQjVEWmxHMTRSWTlUMHdyTzY2VUpRSVJ0RkNxLXg1ZDVCU1RlSm1ZOFJkSF9kS2lMR01RVGVUR25ORDBnXzFWLVgyZFRHeHNoSXgzZHVWZzBfMUdqM19WdUZTWFVPV0hwbDBpUXZ4V2NJajJZemdRUjJEV2J2OEw?oc=5",
-       "source": "kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
    {
     "symbol": "YSS",
     "price": 4.14,
@@ -3667,6 +3662,30 @@
       {
        "title": "York Space Systems (NYSE:YSS) Penny Stock Slips 4% With $581 Million Backlog and $14.9 Billion Pipeline in Focus",
        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSVB4VzFXTlRVRzBnajBpR1ZNbW1pbW9LUV9lRWZTM2N0YlpKekliVXlIaC16bm02Y2lMM3ozNXRpeDZQTURCTnV0VFJ4eERxUUVCMWc2Mkg3bXZRWDN6c0xWOTEwbG1sbzloVmVMb2hYRnpQV1JkN1dNRjdKd1REUkl6aWFLOVEyd21uaXJOcXZZRUMwejlCTVVuYmdwR1ZZUVBFV3VUMFV3eGIwMUF1WEtOaW1YcVQ5X29PZXdiLTNUSVowZlU2LVdBeW9JUWF1THVvVzNndFM?oc=5",
+       "source": "kalkine"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
+    "symbol": "SWRD",
+    "price": 2.84,
+    "change": 0.36,
+    "change_pct": 14.5161,
+    "prev_close": 2.48,
+    "as_of": "2026-12-24T18:01:38+00:00",
+    "mentions": {
+     "count": 2,
+     "headlines": [
+      {
+       "title": "Stewards (NASDAQ:SWRD) Penny Stock Surges 15% Weeks After Dropping the PIXL at Plantation Purchase",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVEpCbVB1N0o2R3RGZUlEak5sWkdPcktBbEhlREl5enZIUnIwelVYSldVXzRGNm43RXZWbVRBTzVHdDRXQVVrbHVQTE5YbGFGOVczQk1FVmV0YjZWWmlTZmZGY0Y2NU9nU3FlSHNZRzJ1WXA0WVE1LXplcng2U3NTMFhfa0FMT3RoelItNzlhSjZlb3pzdl93d3N0elJzNGpMM2FoS0o0dFUtbXFoaFZhWEVuenBLTXQySFRrZVNkWnJZUlZkaVZR?oc=5",
+       "source": "kalkine.ca"
+      },
+      {
+       "title": "Stewards (NASDAQ:SWRD) Penny Stock Jumps 15% After Passing on PIXL at Plantation Acquisition",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmRRbXQ4blBMMkFvbEpDQlpta1RFM1dzQ2N3d2NhLXhjU2tocFNLb2EyZm5WWXFzY05LNGxSMlU5NE9yUXpqenhVQjVEWmxHMTRSWTlUMHdyTzY2VUpRSVJ0RkNxLXg1ZDVCU1RlSm1ZOFJkSF9kS2lMR01RVGVUR25ORDBnXzFWLVgyZFRHeHNoSXgzZHVWZzBfMUdqM19WdUZTWFVPV0hwbDBpUXZ4V2NJajJZemdRUjJEV2J2OEw?oc=5",
        "source": "kalkine"
       }
      ]
@@ -3782,42 +3801,6 @@
     "watch": false
    },
    {
-    "symbol": "GT",
-    "price": 3.12,
-    "change": 0.21,
-    "change_pct": 7.2165,
-    "prev_close": 2.91,
-    "as_of": "2026-12-24T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 4,
-     "buy": 5,
-     "hold": 9,
-     "sell": 1,
-     "strong_sell": 0,
-     "score": 0.63,
-     "verdict": "Buy",
-     "prev_score": 0.68,
-     "trend": "down"
-    },
-    "mentions": {
-     "count": 2,
-     "headlines": [
-      {
-       "title": "Goodyear (NASDAQ:GT) Penny Stock Rallies 7% as a New Transformation Office and $90 Million Forward Gain Draw Focus",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeFhLVEN0Qldpd014YlpTMDhWaHBFZFlxVkJCVlNsQ0FWU1VEQUhSSjIyN2RxYUswTmtLTDBpY1NwUHhYQUYtTklhcG82TWZxWEdNMGMySmQzZzRWYmpxZDFnUHpBanltZEl5bW9RWVQ2Qkl4MDdpUjlyX3piWGo1eVZYQk9IcTRTUUF1OUctVURRSUtPNGZlY2tJcmtweEV2UFRBWVp5T0VhUnZMSmtwT2hETHhZeVA5bVAyUXRlWkF1eGRSTXVxSklsVGxGN0sxMTBRUFdrNEswdw?oc=5",
-       "source": "kalkine.ca"
-      },
-      {
-       "title": "Goodyear (NASDAQ:GT) Penny Stock Gains 7% on $90 Million Goodyear Forward Benefit and Transformation Office",
-       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZXNzSWpBNHFiOGJLWDVxSjJ0SXMzSjZ6NGY0WmxZWk1TZF9aUi1UYXI5M3RmRS1tM3ExcDdYNV84NE5DNk9JTU44cEZqQ3BpSEppNmNiMGVVVTBBNllxOVBDTG1zWDV5NThjbVNIWjc5b244ZkxxZFNicU1TR1Q4TTRqaHNvRUxqUXhNeE1QTFdkTy1WaFEwQmJVR2tGanp3TWVaOXhpeml1MS01ZFpTWm5nVWJSeEdJVFJSZ3VTTi1tLWV4TVNzODNpTzJULTc2blE?oc=5",
-       "source": "kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
     "symbol": "INDP",
     "price": 3.45,
     "change": 0.175,
@@ -3854,6 +3837,42 @@
     "watch": false
    },
    {
+    "symbol": "GT",
+    "price": 3.12,
+    "change": 0.21,
+    "change_pct": 7.2165,
+    "prev_close": 2.91,
+    "as_of": "2026-12-24T21:00:00+00:00",
+    "consensus": {
+     "period": "2026-12-01",
+     "strong_buy": 4,
+     "buy": 5,
+     "hold": 9,
+     "sell": 1,
+     "strong_sell": 0,
+     "score": 0.63,
+     "verdict": "Buy",
+     "prev_score": 0.68,
+     "trend": "down"
+    },
+    "mentions": {
+     "count": 2,
+     "headlines": [
+      {
+       "title": "Goodyear (NASDAQ:GT) Penny Stock Rallies 7% as a New Transformation Office and $90 Million Forward Gain Draw Focus",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeFhLVEN0Qldpd014YlpTMDhWaHBFZFlxVkJCVlNsQ0FWU1VEQUhSSjIyN2RxYUswTmtLTDBpY1NwUHhYQUYtTklhcG82TWZxWEdNMGMySmQzZzRWYmpxZDFnUHpBanltZEl5bW9RWVQ2Qkl4MDdpUjlyX3piWGo1eVZYQk9IcTRTUUF1OUctVURRSUtPNGZlY2tJcmtweEV2UFRBWVp5T0VhUnZMSmtwT2hETHhZeVA5bVAyUXRlWkF1eGRSTXVxSklsVGxGN0sxMTBRUFdrNEswdw?oc=5",
+       "source": "kalkine.ca"
+      },
+      {
+       "title": "Goodyear (NASDAQ:GT) Penny Stock Gains 7% on $90 Million Goodyear Forward Benefit and Transformation Office",
+       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZXNzSWpBNHFiOGJLWDVxSjJ0SXMzSjZ6NGY0WmxZWk1TZF9aUi1UYXI5M3RmRS1tM3ExcDdYNV84NE5DNk9JTU44cEZqQ3BpSEppNmNiMGVVVTBBNllxOVBDTG1zWDV5NThjbVNIWjc5b244ZkxxZFNicU1TR1Q4TTRqaHNvRUxqUXhNeE1QTFdkTy1WaFEwQmJVR2tGanp3TWVaOXhpeml1MS01ZFpTWm5nVWJSeEdJVFJSZ3VTTi1tLWV4TVNzODNpTzJULTc2blE?oc=5",
+       "source": "kalkine"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
     "symbol": "SMR",
     "price": 3.03,
     "change": 0.17,
@@ -3883,6 +3902,42 @@
       {
        "title": "NuScale Power (NYSE:SMR) Penny Stock Shares Close 6% Higher as $1.9 Billion Cash Pile Stays in Focus",
        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY09qMGo3S0hHcVhjZ1ZkUVZVRzFTQkJMWnRhcG1zWHVncmRta1lZWWVrTVVKbWFCbkZTTTlxVl9aTlNyeG9NOGQ5VEJRaE1NNUlZbmxBdlAxV1d1QUpwcDdqUms5U0VPOXZwM3hCSnVYNmhUTmU1bTdiWDhDVXlVRE43Vm1jYlJiUm4tZWpyZ0RfdjM1YlVjSXJuU0x3bVIxNTdRTkp5dkk2TklueXR1UFJXMTFrZzduckJCdUZvNmJvZFRi?oc=5",
+       "source": "kalkine"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
+    "symbol": "KOS",
+    "price": 1.62,
+    "change": -0.06,
+    "change_pct": -3.5714,
+    "prev_close": 1.68,
+    "as_of": "2026-12-24T21:00:00+00:00",
+    "consensus": {
+     "period": "2026-12-01",
+     "strong_buy": 3,
+     "buy": 5,
+     "hold": 5,
+     "sell": 3,
+     "strong_sell": 0,
+     "score": 0.5,
+     "verdict": "Buy",
+     "prev_score": 0.5,
+     "trend": "flat"
+    },
+    "mentions": {
+     "count": 2,
+     "headlines": [
+      {
+       "title": "Kosmos Energy (NYSE:KOS) Slides 4% in Penny Stock Session as Net Debt Sits Near $2.47 Billion",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWUpHQzFiMTE1amk3NGdUT21jTHFCMXQxbGpKTG5kaWhPcVFuaV8tSjJodV9ZT3lwSmw4a2pIdldjWkkwWFZhNUhGYUlLVzhHZElpcWJHMm5IZEo5TG1xS1R5ajl0M0lkX3BIMjZULUFQVHFsOU5XdDVLOHlxTzVDU3RjNUFaM3hlazJYUl9xT3dZSkN4azduN09zaEtGSjFYMUJreFpnbkZ2NnVRMFoza0JTOEtqT0h2Q2c?oc=5",
+       "source": "kalkine.ca"
+      },
+      {
+       "title": "Kosmos Energy (NYSE:KOS) Penny Stock Falls 4% as $2.47 Billion Net Debt Stays in Focus",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbmtTVGlEUW1xWWE5d0FIc0E2Z3hyV0xTVkQ0SlFMTUYtQ3UxRjV1X0ZDZWNnYkxmbHktekNhZHl4YmhnSVlBR1dsYjhNazYzNW5BcUZrS2dhTU10RmxoOXpJNmVrYWt6akFwWlFBRDRjWHRzOXVvVUZLRXVNbkZ0MnhuNktaRlRRVE9qaGFlNWVEc05nU1YtcEp6eVBnaGo2dVRIai1ZM19tQkpSTDFIR1hn?oc=5",
        "source": "kalkine"
       }
      ]
@@ -4031,37 +4086,6 @@
       {
        "title": "Xtend AI Robotics (NYSE:XTND) Penny Stock Jumps 11% Following $100.7 Million Backlog Milestone",
        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWHhqVDlVXzV4LVl1a1E3V1g5OEdfUDRDRGJFU1pVSDFnZVlsWUR4aTFLZ3p1TXAwNWd1MmlHNWg3aElDZWU4U0ROSURFMzNTV05yem9LLVpjRTZpcm9yVVVqOWZPWUc4Z2xXLU04RXFMeTVKSG1vLUpybnp2dU50WGxLNkpNaFZ4LTBLMFQzVU5kUUphZXg1MTZfSC1jOUpGMzd4cDhrVzFsMGJGREhZcVdtU3RCUkdsRG9YMXVwRW9SOHkxVlprR0h5TTdhRWQ1b2c?oc=5",
-       "source": "kalkine.ca"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "KOS",
-    "price": 1.62,
-    "change": -0.06,
-    "change_pct": -3.5714,
-    "prev_close": 1.68,
-    "as_of": "2026-12-24T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 3,
-     "buy": 5,
-     "hold": 5,
-     "sell": 3,
-     "strong_sell": 0,
-     "score": 0.5,
-     "verdict": "Buy",
-     "prev_score": 0.5,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "Kosmos Energy (NYSE:KOS) Slides 4% in Penny Stock Session as Net Debt Sits Near $2.47 Billion",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWUpHQzFiMTE1amk3NGdUT21jTHFCMXQxbGpKTG5kaWhPcVFuaV8tSjJodV9ZT3lwSmw4a2pIdldjWkkwWFZhNUhGYUlLVzhHZElpcWJHMm5IZEo5TG1xS1R5ajl0M0lkX3BIMjZULUFQVHFsOU5XdDVLOHlxTzVDU3RjNUFaM3hlazJYUl9xT3dZSkN4azduN09zaEtGSjFYMUJreFpnbkZ2NnVRMFoza0JTOEtqT0h2Q2c?oc=5",
        "source": "kalkine.ca"
       }
      ]
