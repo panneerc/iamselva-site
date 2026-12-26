@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:50:23.316326+00:00",
+ "updated": "2026-12-26T04:55:47.611976+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -99,18 +99,6 @@
    "ticker": "CNQ"
   },
   {
-   "title": "MU Stock Downgraded, Price Target Cut By Almost $1,000: BNP Paribas Flags 2028 Hyperscaler Capacity Risks",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPS0tNSUR1N1Z2OFl4eXVqbW5CVGFBQU84N1p0clRHd3Q5bWsxZ2o1N09uV3dXUWlGM05VTWw2cktWWGhVcEgwLW5YeV91blhzMHNtZE1JMXpBRDNaU1VCRTJqN01vcjJxOFlCdDdVVzNYOVQzMDFxTHljS1llNHVsQmF4aTFQRmlyS0xnVlhGTVZuWFMzclN0aUQ2QnRYVmlkSWhIR2ZONnRuNWw4Q3pVNHBRc21URE0wcGdVOU9ydndzV1ZwNGFvcDdFNWJHeXpSRVVDTzNJMTJWNnpJODdtWENFclF2VGhPQ3FWZ1MyMXd0bjlCWWdGdmZn?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2026-12-25T14:32:02+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": "$1,000",
-   "ticker": null
-  },
-  {
    "title": "Telsey Advisory Keeps Their Buy Rating on Target (TGT)",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSEZodWd5ZWlEbTVSVGRZMUl6QlptWUlpMWppbGxpNE8yUXhpNFBHUGRQSVIzZ19LalQwby03TU9NcERkOHc1aVRETDF6aVZkaWd4Q1pOOWVXTnc3U29pUEk5OEFYSS1meHZxS19FTk96RzJ1czdSYWRWTFBIeWFtMWNCQW1pa3o1NU9jOFdsUTRHY2Y4Z2FaSkxyQVl2V1lRa29aQmZxSUN5SVM0dnVTalpsRDYxNGJtTHRwbEJBS0didklxcC1nMmNhNUZDWS0xR3VLVA?oc=5",
    "source": "The Globe and Mail",
@@ -121,6 +109,18 @@
    "rating": "Buy",
    "target": null,
    "ticker": "TGT"
+  },
+  {
+   "title": "JP Morgan raises Morgan Stanley price target to $198, keeps Neutral",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVXZWUFp5MEdBX2pvRW1UeHJVSlNIREp3SERwa0xTLTNZeEJIUndYMlhVMjNuV1dWR0ZjajhjbFNpdEJ0T3hzOGVFQ2tubHlXcERxd1oyZzdpODJHSlAwU0h1aGdFVzROTEJlOFZuQnlvQWlSLXR0bF9tRVgwN21pQVc2TXlLTHBuYWs4VzNMUmx4eWNqeWRwM19OZ2Z2X2dvRUNFUVd2N2VNZDQtcE1jZDdCbUZfMHFYdTRyeXRB?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-25T13:36:40+00:00",
+   "firm": "JPMorgan",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$198",
+   "ticker": null
   },
   {
    "title": "Virtu Financial (NYSE:VIRT) Upgraded to \"Strong-Buy\" at Zacks Research",
@@ -375,18 +375,6 @@
    "ticker": null
   },
   {
-   "title": "Key facts: Broadcom revenue up 97%; Erste upgrades it to Buy; Burry buys shares",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcVk0R2xRZkFJRlQyeXhKdDN6WW1lYm9pUmxuQVRiNEZJNHA4WEIybzY0MlBSVTR5SUN2SExHUUVXZlpRQVBOYjAzb3hLMUpBNlFrakJSb0VqbTBBZkJvNUFHV09Xemt6UDhLTnFYMEx3M0FSbjlabHNLWm5kdXA4cGI1V0tELW1hbE1vcTJEVzYwbDVTSUxwSTMxVkNtRVczeXZiNUlXRDNqalJ1cnpkV1pWejVTX3V3N2lObUE3ZG4xNW92ZGx5SXZRc2xjRnZmX004?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-25T08:00:00+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": "Buy",
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Oscar Health, Inc. Stock 12‑Month Price Target Raised to $36.7, Implies 41% Upside",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMzJMc3R3eHB5d2JsMVpmWU92QW5vQkNPR3pEN0E0cVRvSzlPcFZkbHJwejlONXJBbnpDaTN2QTVKRTctOXB5SjVzQ1c1Q256dlg1QXJhWDZjOEZpUjJJdV9kTmdOOEIxaWFaTS1pd05mbUtCdHRXTDBLSGU1X1RNNWtuQ3k3alA5QjZKTlVUWFplblZZaHl1MTFXTGVhOG1VOXhSN3hBLWxSMHVueUFXN19QV01RTllSbEt0RlhjM3JmUEtDdTBiSjVqMVoxS2JuSmsxZW1B?oc=5",
    "source": "TradingView",
@@ -459,18 +447,6 @@
    "ticker": null
   },
   {
-   "title": "enGene Therapeutics Inc. Stock 12‑Month Price Target Raised to $4.83, Implies 161% Upside",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdlhvZG10NTlFNXRvM3hzLVd0UWhIdV9pYzdydDlSUjR5R2ZNd3lONXFsTzFIbmxxSzV5YUsxU3doQWJKaG5Pc2UwVGYwak9LRmE5dDROVmxQUldFOE80d2RydWN6a09qdV9yWmM2SHQ0THRZSTRlRE1aWF93ZGszOWhRSktiLUx0dHhuQTRfWGlGWkRtRHZTTmVMMXZCM1ZMTERJa19KSC1xbkl1bFN6b1VQRzBVUEV2SUlzNVhxME53TlBxeTFuR3k2bDMydU1TRG9kZTZBLUt5MGUwTW9kVA?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-25T04:20:00+00:00",
-   "firm": null,
-   "action": "Target raised",
-   "rating": null,
-   "target": "$4.83",
-   "ticker": null
-  },
-  {
    "title": "Samsara (IOT) Could Be 17% Below Fair Value As Analyst Upgrades Lift Interest",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdFhSX2toNU9sZU1Rb2wxQ1FseG1nbmpXdjRNNGI4TmJ5TXUybTZCYjl6STJRWjV2aFpkT2JyczRBdnl5V2otSU9hQ2RmSEJsNWJsRUZXY01iTGxvQXBZOTdNODVvbkdvS0RzVWl6dWl3a3NvbE1lOU5GQzE0UEtzUkk4UTBfZ19pLWRlSHhFQk13bE5pbzF0UGM0NUY1VWM2d0FGR3cxYkZHX3RYNk04MkxQNnBINUhLUVEtTTNlbkrSAcYBQVVfeXFMTVJBMnVVVWJKZ3lmdHFwNEhVNWpNMi1aOUhrVktFM2F5bWc5N0tUQ1BKQkUxNkVpTzBDSkFvMEg0OEJnbTBTcE45UVZ5ak9PdTV3ZWV2eWg0M0lSSzJaaEpac0V6XzIxZW1saDA3ZHVWcjZGTllyYk9IWUhtanJ5NV8xTllZUEd5bTJqT2dvclMtZ2dOWGoyT0dDVExNTzA2d3cxOW04U3F2MlRQMFRJNkhiWjhGQ0kwRS1za0Y0cXFkOXo2TWlB?oc=5",
    "source": "Simply Wall St",
@@ -516,18 +492,6 @@
    "action": "Downgrade",
    "rating": "Equal-weight",
    "target": "$190",
-   "ticker": null
-  },
-  {
-   "title": "Jefferies initiates JBT Marel with Hold rating and $142 target",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMkdBNHd2ai1fYzNWeDRyYzd6cDd4UTRnTFE5TFBUN3pCcGF2cWJhSFVKNHdDbXNOb0JlNElMcUFMZEhkak1VWlhsWUZsQWo2WG1CYjFaeGVmRlc2YWhZMWRVTWxrbTV4WXVROGktdkFSbFdWT0sxM0N5M0FEMVlfZi02M1diTmZFV3gxZkEtX3RodWlGSzBJVHJoTDBTMzhIVVFRX3V5aU9Ednp1ZDJXd1p0a2NHN1k?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-24T21:38:15+00:00",
-   "firm": "Jefferies",
-   "action": "New coverage",
-   "rating": "Hold",
-   "target": "$142",
    "ticker": null
   },
   {
@@ -1239,18 +1203,6 @@
    "ticker": "TLN"
   },
   {
-   "title": "7 Cruise Ship Upgrades That Just Aren’t Worth the Money",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4THIzYzZHdEpBcVVPYXI4WFRHc3ZUNmYtQzdxTTJ6OFJreHI1SER3aDV6TmFackNLMU4yaFNDMEY4dm1ITTMwczRidEp2MWZ3bFZKeU1yTVd5WHRKcDl4UWJFWTRta0lpWFF1SVZVaUFzekV2?oc=5",
-   "source": "FinanceBuzz",
-   "summary": "",
-   "published": "2026-12-23T23:16:32+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Morgan Stanley Names Quantinuum Top Pick in Quantum Computing, Upgrades to Overweight",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40aVhFYlpHdTNvcGROemdhdnlSam84WEE5enVSTnR4Z2p6YUpDbW1xNDVtSmVhdFl0dy16X0Y5LTBiSTVyLXZTOFBQU3JFMmZ6WG9WLU1OckQxUzJidFgtOHdxT3c2SEdhRGU2RjJpRUd3dHdjWUE?oc=5",
    "source": "BigGo Finance",
@@ -1284,6 +1236,30 @@
    "action": "Upgrade",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "This Hub Group Analyst Is No Longer Bullish; Here Are Top Downgrades For Wednesday",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOEljd2pWNHlSOU1wM0g0c1NkVVFoYmRJNWpOOGJPUzBZc2hRMDZuOTc1Y1FON3RldUZXNDF4dndtYnY2OGUyMDRaMmJ1dGltUThzQ0RLSE12UjUyd0NqTnJCU1dFUE56RDMtZG1SVWVKZmNoQnVEcVo1U0sxVXc4YW9QeDR0ZFJUR3V4MU94YmswMGlvR09ZLVZNZGRIdGtPc05SUy1QeERiZklwaUdHakM2UWJBNGRvZlBKRThyOFZ3QXJSWlBMUHVSS0hOMF94a2pJ?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "summary": "",
+   "published": "2026-12-23T18:14:35+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Stifel Lifts SpaceX Price Target to $225, Says Starship Double Catch Retires a Major Business Risk",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ubDdDNWFJXzl6UUlzWGtHaGI5RFFYLWNmU1lFT05WNUwtdEROUEhTanJiQjJicXpFd3hXYy1ycDI1M3dWcDQzRzJ3Y2hNNmRSU281ajg0b2JQS1A3aVJuMXNaUnVYY2FfNDlyaFhZWVVxbVBkNXc?oc=5",
+   "source": "BigGo Finance",
+   "summary": "",
+   "published": "2026-12-23T17:05:00+00:00",
+   "firm": "Stifel",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$225",
    "ticker": null
   },
   {
@@ -1416,6 +1392,42 @@
    "action": "Upgrade",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Morgan Stanley downgrades Reckitt to 'equal weight', cites China concerns",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYnBiTF8xRDh4TFFtZVd1M0VqTm1rX25naWVYOGJ4SHV3UUJENkNPS293UzVWeGlNRDNwMUFUWDNId1g4U1h6ZzF6WmdqYllwRlNPOUt2bFFiQkJHN0FwWnpXM25nQ19xYk4teFlhRFlQTzRFSFduRThaZnpNc1M0ZnQ3RWtpaXZaS1VvRno2U1pabkpmV3dYb1RZWlpZN2E4dTBrVkFYZkFfVW1uN2JQa0YyX014TDBFR2ZwQzJkandhSm44TnV3Vm5NSlBNRXhRaWl6OVE2VQ?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T09:38:03+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Key facts: COHR Q1 revenue up 50%, guides Q2; BofA upgrades, Piper starts coverage",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZ3ZCM1VVZEdkX3YxS1l3bFBZNlZkQmFEbWMwVmF0OFJtRlp3d3lPSzNrZGpMR3JGZEx4NjRXRHNzSHA4QUhCRGlTcV91TE9CdGlnZ3BRMTdPUGxVZ1VWbDZzZDNSeEo3NVJNbS1VY3QxZXp4UkFlV19NUjRUemZJT2g3d3JIR3NlRHotaDExUmltNEZ4MnJEM2U0LWp2SW5LN01WM3RpR2t1M2VqdzdSYWNsNGJiUlZHbUd0NENMZm1PNVdYdWlSaEttRThDUjJhcEMtQjRB?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T08:00:00+00:00",
+   "firm": "Bank of America",
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Samsara Inc. Stock 12‑Month Price Target Raised to $53.21, Implies 23% Upside",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQzBVa2tEMW4xNGNIekN6Q1BsWVlvcVg0ZllxSlRSYWVOMDJoOFIzVFFGTExZaXNOSmJ4OWtmRjQ4d2U5cGJpcERLUGhTcllHYjdoZWlZRHcwY0tGX0VDQW4xNi1lWWZZbGVzdFdKR1F4di00OC05MDE5bUhVYnF6SEFmdU5HVVNwT3lTS1V1anN0aUJGN0JNV0hLUFF4M01kT2o5VnVPVm5xbk93R2djZThuZzBJN21ucWh0X2dhWGhQZE0wdVNPTGZleFkxVGxC?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-23T07:20:00+00:00",
+   "firm": null,
+   "action": "Target raised",
+   "rating": null,
+   "target": "$53.21",
    "ticker": null
   }
  ],
@@ -3553,13 +3565,6 @@
     "published": "2026-12-24T17:12:09+00:00"
    },
    {
-    "title": "What Is Behind Christmas Eve's Wild Penny-Stock Swings, From Triple-Digit Jumps to Reverse-Split Slides",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORTVHRlV6RVp6aHdBWElkWGFma2VKSEhHUTB0LU9USDU5NU5PRXhzMXc2cWdxaXBiemtBaXpKaGpJa3BQSklJcFY0TVdGVDczMXVxcjhkVjhKaV81blV6bXYwVWtlUW85NkEyUDBieTh5WlR6a1Y0VDVad1hmenE4TnpOd1NDbVhSUGhpSmFrVTFaMnRhR190azFINUhxb0xCODRTbjBadWZ1MXlSQU0wdW94WE03OXhtVk5zbzExaGhRZjZTeFQ2bklyRTZNYV9XYVpnbDh3?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-24T13:56:00+00:00"
-   },
-   {
     "title": "Top Robotics Stocks to Add to Your Portfolio for 2027",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNWJ2XzVuWmJrdG9LOFhyc2EwR0hUUC0tMFIzUnhUYWtVal8tTzB2MlBVa0swOE50NmhCaHZlZnNWM0prOWtlZ3gxeURVZjI4NE1QSHNTdi1JT0dmbGV1UllSUm5FZi00U184ZnVVRnVubTcxZEFTTk5xbVZ0WnRkTXgzOW1SamFKQkpLY2VHYkJuZUI4OW13V1pTYlEtNEU?oc=5",
     "source": "Yahoo Finance",
@@ -3586,6 +3591,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-24T12:40:51+00:00"
+   },
+   {
+    "title": "How Is Dazed Inc. (OTC:DAZD) Planning LazyDaze's Texas Expansion in 2027?",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLW9FZjFhMHB6cXQzY28wX0JieVBlZUxWeTlQMkpZTDRrcmI4YzJLa0dLcTZWemhqYklSWGQtUGFrX0VqUXRwZk5IR2NLb3RfbUhXeXBLU2hvY2lkdEd3Wkc1aTloNkttWDlWYTQ3NVhQdzFxdXo1RVJqQnh0ZFdZWHFSQ2tLNGdGLVFNUDlWT2Nyc1VvMDdZNFEzZHFROTdKSnRYcVh1ajdqX01Q?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-24T06:48:00+00:00"
    }
   ],
   "stocks": [
