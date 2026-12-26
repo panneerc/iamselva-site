@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:17:37.854047+00:00",
+ "updated": "2026-12-26T03:22:57.362069+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -12,6 +12,18 @@
    "action": "Target cut",
    "rating": "Strong Buy",
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Cantor Fitzgerald reiterates overweight on Salesforce, keeps $300 target",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY0kzZVYwdEttUUpsVWI2SWVobzdGNVVub0I1RjFqclI0V0Zfb0JrSTVMSm9HQjE2WTBBN0tqN1d0X2FaRnBjbGNqM1RZSVdRREQ2cjFTTU1GRnRud0g1MHRJSkJZMExSSHoyTmlYdGlHdlNpdHliaF9uNEFPdkxaN2Yxb1RaSjdxUjBxTjRoZzUxX1RESE1ybTNnd2Jadm54Nnl4TWFYRVh0Vk9HMHo5R0dtM2xfTTVjX2lLbjl5cWkwczNJcUt4LWhwSQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-25T23:38:09+00:00",
+   "firm": null,
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$300",
    "ticker": null
   },
   {
@@ -75,18 +87,6 @@
    "ticker": "SZGPY"
   },
   {
-   "title": "Nvidia Faces a 2027 Funding Test, a Ratings Downgrade and a Senate Tax Query",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT2ExdnY5cFlhWDdBbGhzRnBpVmMtblJQNWh4VV91czdBRXY0d3Q0SVFsSkxvNTlRdHB0OFhOTEhUeGx5SExrNElGUnV5YlA4R28xUmVtakgyUGZDOHZXZ0pJSlpWWlFpME5yNWM1OFVaQmp0R1hCemdIdEQ4d0VIdl9UUzVyWHY4d2V3ZHEzRWdmX3RHN0poRXdlNVZCbDRyVmdkTFdoVTQ2R1pFdHNjS1RGWDBNX0NSUnJ1SUE0b2ljZDh2cEpvMkJuUEtSem9wVVVGZnpkbi1sckRsWFoxMQ?oc=5",
-   "source": "AD HOC NEWS",
-   "summary": "",
-   "published": "2026-12-25T15:52:14+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "ATB Cormark Capital Markets Keeps Their Buy Rating on Canadian Natural (CNQ)",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUnljY3lYN2xPNmRJMktqSVlQS0RVcXVtNC1IYnNQZFluU2RXN3ZYWjl1aUZZbzVqRjQyUDB2NFlCOG9KeVR2Q0QzOWNtaVNZd1c0TzZZbDVvTnpLUGZVcVhMUXRkOE1rTmxuUFVFSXdzSDc4UXBBUmRMS1pxLW5wZUZ3ajJoYWhJNVhVSEdITkdVLWVGdWtleXk0MktXRFlWamxSdHYxRExTSjFqaE53NUNOQll1eE1sakloUlp3Qm5KM2RyVF9QSlZ0dkVHWWVpSU1zZFlxYl9KRjZrMGRDNGtfY2MwRXhyeDF4QjZkYw?oc=5",
    "source": "The Globe and Mail",
@@ -120,18 +120,6 @@
    "action": "Target raised",
    "rating": null,
    "target": "$198",
-   "ticker": null
-  },
-  {
-   "title": "ATB Cormark Maintains Buy on Enbridge (ENB:CA) With C$84.00 Target",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWmlwQWFmamNMTWNiN01jeDRfemNqa213ekZlMVJQMFdoRHFWNThzRV95LWU2M0Y5MkxEakplMkE4STk2UVdXTy1IcW13cU9NcFVVN2FER1ZpTG9fQjZUVEpGbnF3S2RMOEV3Zi1WXzRMVzA1TmhnVm9WeEduVWtlWm1sWkxvZmFIc3dkQmNKc3JLWnk4VmJCeXMtVF9xbm1odnJtWWF0a0s4dGFWOHk0c1lMNjMzcjJPZ0Q0TGlPSnNxaldSVF9fLXR0SVkwdXBpQlhDUUZUYl9MSGhzeXpfRHZ3?oc=5",
-   "source": "The Globe and Mail",
-   "summary": "",
-   "published": "2026-12-25T11:48:43+00:00",
-   "firm": null,
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$84.00",
    "ticker": null
   },
   {
@@ -363,18 +351,6 @@
    "ticker": null
   },
   {
-   "title": "Pony AI Inc. Stock 12‑Month Price Target Cut to $12.65, Implies 316% Upside",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN3NHakpzMEJvbVpzYW9iMWxiSW9rTXVVUFJWRnFPQjNQcGQ0YXpDbGlSd2V4WEtWN1kyQkRveVhBQVMyNzk2U1IzZFh4OGd2c2MwRm9OQUlrXzdzZUZoZW50U3FORWY0ZFZwVERRSFg2ZHFXRnQ0Y1Y3UnA1WFB3ZGpqUTJJT0ZBVWVpYzNTX3ZCR1Ryakt3T0dlRnh5alU2UmJQTVN3Z0NUZGZSNkl6cDVzVzh2VUREM3FBcFk4SDNWU29kQ3BQVDVHXzdDdw?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-25T07:20:00+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": "$12.65",
-   "ticker": null
-  },
-  {
    "title": "Oscar Health, Inc. Stock 12‑Month Price Target Raised to $36.7, Implies 41% Upside",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMzJMc3R3eHB5d2JsMVpmWU92QW5vQkNPR3pEN0E0cVRvSzlPcFZkbHJwejlONXJBbnpDaTN2QTVKRTctOXB5SjVzQ1c1Q256dlg1QXJhWDZjOEZpUjJJdV9kTmdOOEIxaWFaTS1pd05mbUtCdHRXTDBLSGU1X1RNNWtuQ3k3alA5QjZKTlVUWFplblZZaHl1MTFXTGVhOG1VOXhSN3hBLWxSMHVueUFXN19QV01RTllSbEt0RlhjM3JmUEtDdTBiSjVqMVoxS2JuSmsxZW1B?oc=5",
    "source": "TradingView",
@@ -435,6 +411,30 @@
    "ticker": null
   },
   {
+   "title": "Wells Fargo maintains Overweight on Tradeweb Markets, raises target to $125",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOUtpdTJfTnNINk5uMzlGeG5iV091SnNwOUItdXo5bXJTRUdkeEwxLThYbXdQdEhMNE5GdEgydWZCd2FUM0VGT2JfaUM0T3lBU1dINXNjdW9xaWxkaXFVdi1sRU5vZ2V3Z21DR1A2U1htLWtCd1pMa0ZLRjJyZHROeTdLZTZRMGtrT1B4bm5Dbk4zSmJuV2pCWXNtemVyaU1hWmJReDkteWxYQmViNU1pVnJmT2tfTEo3dmJzSg?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-25T04:41:57+00:00",
+   "firm": "Wells Fargo",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$125",
+   "ticker": null
+  },
+  {
+   "title": "UBS raises Tesla price target to $430, maintains Neutral rating",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMEFQVmJMNld4bm5MSnRtQUY2cG5BQUN6ODF5Q0EzSmllVm5JSHhwZUlBM1NWOHF5dzMzVE9MSGprRHg3ZGpwNDFoZmRkVml2c28xQnV3cjNLS1BOV1VCNTFqbWxRN2VBZkgtVmVpSHo5UGMwZFlGdW5pdnJxb2hWelgxamF5OTlVUTV0WC1TRUhlRF81T1F1YWVFUE53UWVEMUxmQ3hYSHNHNFMwazRoSkpNYTF6NkhRcjFCcHBQMA?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-25T04:40:38+00:00",
+   "firm": "UBS",
+   "action": "Target raised",
+   "rating": "Neutral",
+   "target": "$430",
+   "ticker": null
+  },
+  {
    "title": "Samsara (IOT) Could Be 17% Below Fair Value As Analyst Upgrades Lift Interest",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdFhSX2toNU9sZU1Rb2wxQ1FseG1nbmpXdjRNNGI4TmJ5TXUybTZCYjl6STJRWjV2aFpkT2JyczRBdnl5V2otSU9hQ2RmSEJsNWJsRUZXY01iTGxvQXBZOTdNODVvbkdvS0RzVWl6dWl3a3NvbE1lOU5GQzE0UEtzUkk4UTBfZ19pLWRlSHhFQk13bE5pbzF0UGM0NUY1VWM2d0FGR3cxYkZHX3RYNk04MkxQNnBINUhLUVEtTTNlbkrSAcYBQVVfeXFMTVJBMnVVVWJKZ3lmdHFwNEhVNWpNMi1aOUhrVktFM2F5bWc5N0tUQ1BKQkUxNkVpTzBDSkFvMEg0OEJnbTBTcE45UVZ5ak9PdTV3ZWV2eWg0M0lSSzJaaEpac0V6XzIxZW1saDA3ZHVWcjZGTllyYk9IWUhtanJ5NV8xTllZUEd5bTJqT2dvclMtZ2dOWGoyT0dDVExNTzA2d3cxOW04U3F2MlRQMFRJNkhiWjhGQ0kwRS1za0Y0cXFkOXo2TWlB?oc=5",
    "source": "Simply Wall St",
@@ -483,6 +483,18 @@
    "ticker": null
   },
   {
+   "title": "Jefferies initiates JBT Marel with Hold rating and $142 target",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMkdBNHd2ai1fYzNWeDRyYzd6cDd4UTRnTFE5TFBUN3pCcGF2cWJhSFVKNHdDbXNOb0JlNElMcUFMZEhkak1VWlhsWUZsQWo2WG1CYjFaeGVmRlc2YWhZMWRVTWxrbTV4WXVROGktdkFSbFdWT0sxM0N5M0FEMVlfZi02M1diTmZFV3gxZkEtX3RodWlGSzBJVHJoTDBTMzhIVVFRX3V5aU9Ednp1ZDJXd1p0a2NHN1k?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T21:38:15+00:00",
+   "firm": "Jefferies",
+   "action": "New coverage",
+   "rating": "Hold",
+   "target": "$142",
+   "ticker": null
+  },
+  {
    "title": "Jefferies lowers Hims & Hers price target to $24, keeps hold",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2JyMFlPVVJidnhmMVIyTUJMVlNrcVNnZDV6X21sZjVyUXBuTFFmUFlJa1Jnc0VFeWMzYnJYNmpjUGx2aGpyRklidDdHemJ4cUF5TzZidzdUeW82RDFhbzBuU2VPWElQUkVlcGZvQlRGcXB4NlZ2M2JEMi02WW1SNGJaZkpSSThBTENiVnQ0WXd6aUxCOW9CSE1fSk1sYUtQdGgzdkdseXhBT0hvRnVHLUhPQU1tM1U?oc=5",
    "source": "scanx.trade",
@@ -528,6 +540,18 @@
    "action": "New coverage",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Deutsche Bank cuts Alexandria Real Estate PT to $44; maintains Hold",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGs3ckpzb1pzODlQbTdMcVVtRjBmdXJEb3l3ODRMQWU2MkxHT0stXzhKVW1LckZiNnpPdHpEeFJqbnpIZ2I0SjJVSlFtMHlGdUVfMVVIT1F5WVFkX19fTU5FODdsb2xzZGlrUm1lNE1Hc1FqdkNQM0ZXTmU1ZExmSk9qc1BOb3NYNGxjbVhKVG9mMmlnTV9kN0NQdVZWYkVXTVR1VFJ4azl3R1M0SzlxNGYyc24?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T16:28:38+00:00",
+   "firm": "Deutsche Bank",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$44",
    "ticker": null
   },
   {
@@ -951,6 +975,18 @@
    "ticker": "GLNG"
   },
   {
+   "title": "BofA Securities Initiates Cloudflare(NET.US) With Buy Rating, Announces Target Price $450",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZkw1bmdWZEpoWUNWWWxZZm9xRC02M0xKT3U1QTg0eE01cW1WVUs1aHlJbGV0dWFkRVZnNXh1TzRhNEJTbXVIRWdobHdWS01raG9vVFVsZmlFNTdiS0UwdjhNOUNLQUxiT2t3Y0VMVWRJb2R6TTZxdkZHeEYzejRaTktBODFzOWFidS1sR2JHUDJ0Ul9VUGQteGI0OGRYM19CT2ZtQm1hZzBnSVRUdXM3LVRfYmpZX185T0Yw?oc=5",
+   "source": "Moomoo",
+   "summary": "",
+   "published": "2026-12-24T10:37:50+00:00",
+   "firm": "Bank of America",
+   "action": "New coverage",
+   "rating": "Buy",
+   "target": "$450",
+   "ticker": null
+  },
+  {
    "title": "JPMorgan Upgrades Tesla 2027 Delivery and Earnings Forecasts Amid Delivery Recovery",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN2Jqa01aNHJOdE80LVhmdW1ickNheVRDYU15eFV0ZEl6NUdUeXFUa2lzTHQwU1BPTkgwekV2ZWxTcjkzX3FqVVlXNFQzbjZmWk04OXlsSHo5eTg4ZWJOYVZxYzFmWnU2U0FLQXJDNmIxei1SbWZMUnVmVW5LN01uNVdMY0h5NDRpMW5RSEZLSmZ2OVljajVWTTJ0VzZRcHBMWG5KejRGSDBKMHdyaG4wWDRwNjJRNDRF?oc=5",
    "source": "KuCoin",
@@ -1227,6 +1263,18 @@
    "ticker": "PPL"
   },
   {
+   "title": "Goldman Sachs lowers Par Pacific price target to $71, maintains neutral",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQTR2SGJXSi14UTI4ZjhWbGJJU2cxay1HOVYwTTF2VjZUOTkxME8yQjRnYnVNZlBya1lNY2pPTHpWRnhZN2VPemZ1Z2o1Um5ka1dDSUM3UW5sZjhDLWl6cW5XRjJyYmhCR29Va29YOHVkNkdCdmJsZjNhUTZ5RnZkQ3ZCNmNlenNMSUVCRF95clVJV00waGJ0WkxoX0RBT1V5ZUJ0SFhxNlluZEJTcTQ2V3NwN2RuNEg1UnVmUnFXenM?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T00:45:42+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$71",
+   "ticker": null
+  },
+  {
    "title": "Barclays Keeps Their Buy Rating on Talen Energy Corp (TLN)",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU0otczkydGVLOU82Tlg5Sk14N0VZZmNyYVVlX0RYNG11ZUs0Q2VnSUViWE5TWHBoVkJtSkpkM1BERS1heHZXc1B0ekFCaS1RQ1VmU2x3YVpUd0p4LTlpX1gyWUIxWF96bFJPOHBmM1p0RzVhUUdZTUJnVkwwdGdIVEU3dmlERHBlLWNSYmItWDlvUko5M0V0dzNDQkV0Q2p0cjlZVW0tOXRYS196VXZsb3RJYlRWVHBTY3U5WUw5cTRZNHdwNi1zcXN4V1FEQjFnbWJ0Zk9qOA?oc=5",
    "source": "The Globe and Mail",
@@ -1380,6 +1428,18 @@
    "action": "Upgrade",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Disney price target raised to $155 from $143 at Goldman Sachs",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVFlEc0FoaWpqUU5HcFRYWm1XLWVIRl80VzdSa19uUF84a2NJUFZYR1FJcHhkd0N6WllMZno1TGQzLW1JY2lQU1d5THdaVjRiVGo2ZEpmQW9IdC1MWGV1N2VyRWZVMmwyMHNyQlhONkppbmZ1LXhjM2hfNEY5a1BkRVFFS0ZiQzFBQXUxUHFrZm5zVWR0Z1VIcTNDeWFWcUd2LXZUTUhQSzFzS0JfMHc?oc=5",
+   "source": "TipRanks",
+   "summary": "",
+   "published": "2026-12-23T10:35:10+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$155",
    "ticker": null
   }
  ],
