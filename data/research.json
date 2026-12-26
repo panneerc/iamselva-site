@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:52:00.359902+00:00",
+ "updated": "2026-12-26T22:57:15.848003+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -466,6 +466,30 @@
    "published": "2026-12-25T17:06:33+00:00",
    "firm": null,
    "action": "New coverage",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "BUZZ-Independence Realty gets 'outperform' rating as Raymond James starts coverage",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83MjRndDk5X25UWHl0ZDhHUVIyNENpMWNSdzJ2Z2Rqa1R3SU9LMjRYWVM2WUFjV09wVlU5bmEwRjI2Njh2N2pzeGxCNDZjOXRmWUJTVDl5S2c?oc=5",
+   "source": "Webull",
+   "summary": "",
+   "published": "2026-12-25T16:31:07+00:00",
+   "firm": "Raymond James",
+   "action": "New coverage",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "BLZE Stock On Track For Its Best Day Since March 2024 – ‘Game-Changing’ CoreWeave Deal Sparks Analyst Upgrades",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb0dyT3V3clMyX3J4NjRFcXdPMEF6SmYydXNBWkxHOHRBMXVDOXA2UnprUGoyeXBtU3ltM3I0VDZHeHI2NU56QWI4V0lIa3d1ZmlBSjJwN3R0ZDNyMWlBNlN2Q3d3Z2JqZkR1b3ZqY29QYmx4SWd4d2tlM1RiTGIxMFNucXVvUEdOMEQ5djRxNDhJXzhBdlF0WG1lM2VuaGlUSUdDQTNuQmRydTBXMllUaEE4WHpxSHVSTTc2a3NjWUxhRUUzOWpkV0t3?oc=5",
+   "source": "Stocktwits",
+   "summary": "",
+   "published": "2026-12-25T16:04:32+00:00",
+   "firm": null,
+   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -1165,6 +1189,18 @@
    "rating": "Buy",
    "target": null,
    "ticker": "AMPL"
+  },
+  {
+   "title": "Goldman Sachs lowers Par Pacific price target to $71, maintains neutral",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQTR2SGJXSi14UTI4ZjhWbGJJU2cxay1HOVYwTTF2VjZUOTkxME8yQjRnYnVNZlBya1lNY2pPTHpWRnhZN2VPemZ1Z2o1Um5ka1dDSUM3UW5sZjhDLWl6cW5XRjJyYmhCR29Va29YOHVkNkdCdmJsZjNhUTZ5RnZkQ3ZCNmNlenNMSUVCRF95clVJV00waGJ0WkxoX0RBT1V5ZUJ0SFhxNlluZEJTcTQ2V3NwN2RuNEg1UnVmUnFXenM?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T00:45:42+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$71",
+   "ticker": null
   },
   {
    "title": "Barclays Keeps Their Buy Rating on Talen Energy Corp (TLN)",
@@ -1930,7 +1966,7 @@
   }
  },
  "earnings": {
-  "fetched": "2026-12-26T22:52:00.359902+00:00",
+  "fetched": "2026-12-26T22:57:15.848003+00:00",
   "from": "2026-12-26",
   "to": "2027-01-09",
   "days": [
@@ -3101,13 +3137,6 @@
     "published": "2026-12-26T07:36:00+00:00"
    },
    {
-    "title": "If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaU5wU2xDWXpuWERfTW40ZXVGUHRWa2xuNmtYMV9Sb0NFVUdoOGdpZmU4aWRFMkxpQXgxb0N2M1NFUU1GcW5acjhVUEdBRTRQUllnZURlLXc5RFlkMHc3VmdvUU9qY3F4VXlBbHIzM0NkMzU4WWhIVzVfbVNWWVdWdGtoMloyQTJ6QjZWOWg5SW1MUQ?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-25T21:50:02+00:00"
-   },
-   {
     "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVJIdXNUSW03a1N3cURQLXQxZTVPc2VldXdkVW96TjRqc0llVjQzUTRoUkJtWEsxek96Q2RFQTFCRVJTU21fNlJtSTZXMHloc1VRWGxVcjE4bUhrNDBzNjRWd004YlJFWFRGVC1uTTlCWldIZTMwR0ZOYkI2anJwUjBHSkR0N3UxUTdoblhEdw?oc=5",
     "source": "Yahoo Finance",
@@ -3136,13 +3165,6 @@
     "published": "2026-12-25T16:32:57+00:00"
    },
    {
-    "title": "Billionaire Prem Watsa Added 672,000 Shares of 2 Dividend Stocks That Could Generate $6.8 Million a Year for His Company",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWl96a1h5UU91S255VEJCUWRlWEVNbFE1cmNDcDVYbDZDT1VHbkdlMzlZdmNOWTlaNDV5YlVFclh6dDgyQjhBdXNpMkZJXzRvMzhyYnpfbVVaai1FVFV0X2htOWQ3UnMxWHlOY2I2b19ZM1k0WmMySmJnMU1jX2ltQy12U1Zfcy1JcnR4X3BhOEUwem5SWGpUT1RBYVpYQQ?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-25T16:26:54+00:00"
-   },
-   {
     "title": "5 Best Long-Term Stocks To Buy According to English Capital Management",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXdPVlVjWjBoT3RWdWVhV2o1R0VfN2NmR0ZabnVKSjZCcW83RzhJWjE4eVVzeEphM3AtOEtCZEZ6RndtUFFEZ3hsWG1NaXh6Y0c0cnprclJUSF92bGk4Zy0xNUxUNllrdkNwU0JSakVTM0JfZ2J3d25nQnEzSlR3aDdpZnlXUllYTzkwenJsbGp5dw?oc=5",
     "source": "Yahoo Finance",
@@ -3169,6 +3191,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-24T23:53:00+00:00"
+   },
+   {
+    "title": "3 Defense Stocks Retail Investors Are Watching After New AI Chip Export Controls",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaWxZRXVrTk1aQnFET2x4UjZYdElDV016cEJTSTUzclN0OG5XSjB1X1lBVm9DT1dJbGY2M1phanhFWXJ5cFEwX2U1a2k4aUdzdDMtVXlFdW1FRVFBbFFmRUtTLTY3N2VERkladExNcURuTExDdjN5dGxrSG9VU3JGaENyX2dxWllJNFlSVm1tWmJiN3FzVGVacTZjT3Fpb0E?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-24T22:11:26+00:00"
    },
    {
     "title": "South Korean penny stocks: 280 of 302 companies that consolidated shares to avoid delisting saw share prices fall",
@@ -3358,6 +3387,13 @@
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-24T19:33:00+00:00"
+   },
+   {
+    "title": "Cable giant serving nearly 1M customers across 24 states delisted from NYSE as possible bankruptcy looms",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbGhGRjYzenU3RWFZYmdfOXBDNjBrLWs4UmFkTXRJS0pUMkRReDJmUExqTFVFTy05UU1QUEVmTXE0QWRvQnZka2ROWUhUMWJpZ3gtSjBRRnZ2Qi1PQ1R3SVhoWjZXTWNOMkVrM0RMYzFsaHFUQm9OcmEtZ0FJWnEyV25yUlRaOGFULVhYNEZ6UVJBODNMZ0oyV2diX0RtVjZ3Zm1KSnoySl92Vl9LdUFBdVVCN19icDBCdGNFZnNpQ3hXOTlhVmw3RA?oc=5",
+    "source": "New York Post",
+    "summary": "",
+    "published": "2026-12-24T18:20:00+00:00"
    }
   ],
   "stocks": [
