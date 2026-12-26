@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:37:56.703761+00:00",
+ "updated": "2026-12-26T20:43:25.830976+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -15,18 +15,6 @@
    "ticker": "MCHB"
   },
   {
-   "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORzhtQlJCVnZvWjdFQWZlYnpXdVluVk1nemV6T3NxaTFTYnlNTzJBdVRmZkZMYnhTS25XdjA1Y1VaNTJjc1FVQ0xsMW5OYVRXQXB4Mk9aeElaUVhQdWxEbkVJVHE0cjJHQmlkUHMxMU50bzQ3NnJabHcxVDEtT0d1TnFJaW1hZmtEQi0xb3dmck5BUTBQNFBpYllTNllxM1VxM1o3MDlJc0FOUGJpYl9uSmVGemlBcmpBZ19hYW55d3VKQWUxcVpOMTVKOHJxOXBpSVN4Uk42SkxXLTA5d09YQmVvZXJVQQ?oc=5",
-   "source": "The Globe and Mail",
-   "summary": "",
-   "published": "2026-12-26T10:41:30+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": "Sell",
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Hermès stock: Jefferies cuts target to EUR 1,350, keeps Buy",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZzFLWVczUWtyYWNlSkNaOUk2MWFiQnNiY25GV1M4anJrSTFYZU05ekVQT2VZWjFOaUVIMUdZMXdNRFhZS25SMGcxbmk4akc2X0pGOXpxaWdDbHIwT0tPY3d3TlZJcWZTSG4yY05TZXVwQUg1d3pRdERIMm9GSFUxcmcxcWhkbERKNl9NQmpVNWY2STVXMXJtaWhkVGlkS0Q4RjVpLThyRk9WMVlsZWZOWlNzS2dQZkh5WVlwUw?oc=5",
    "source": "AD HOC NEWS",
@@ -35,6 +23,18 @@
    "firm": "Jefferies",
    "action": "Reiterated",
    "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRXgxZ1ZsT04ybXNwdVZqV09xRlJMWnJpZEwyNjd3QV9uM3dlaE5za0xZclIyb1RfRFpDV0tJWnFiYm51WHdQLUg5S21QRU8xQXMtbmF2bTZleUhEcExPS041eWpzd2Vidkt1WDBTeWhJcFNFb1hBNjZsd0ZRNncwS1FWMzVKVHhNSW01bU1pUFNkVC1KZ1U5WGhBWmFqdGVrN3o0M0sySndNNHM2X3hnRjVTN1paZm9PalZ1d0tpZUZCY0M3OTVxWkFJZnAzMGo1c1hreV9qWTllRTUzdHpLQ0M4OGZNZUZ2akJKTkd3?oc=5",
+   "source": "The Globe and Mail",
+   "summary": "",
+   "published": "2026-12-26T10:34:05+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": "Sell",
    "target": null,
    "ticker": null
   },
@@ -432,18 +432,6 @@
    "action": "Target cut",
    "rating": "Strong Buy",
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "JP Morgan cuts Group 1 Automotive price target to $235",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQlNkaHZtSmZNQmFFalZsY0xuQ05iSTVuTkxMMmFlbmc4b0o5bUJFMWd5T0k1TFFrcnloRk5KUzhkdWIxTU03THAwT0U3cjRTdjR0ZlBUNEhRT0hmOHp5LTFtLXo1YUlUcWRLNFo4QWl6bWNsZUYzRFh0QzlOYnNqMFE3YW5tbWhzSUg1X0dsZlBDWXo0WkxNanljOGZ4ekNnRVM4Z2FwNENobVRDT2RmVlo2ME1QS3h2bFI5Q2Jn?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-25T23:49:43+00:00",
-   "firm": "JPMorgan",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$235",
    "ticker": null
   },
   {
@@ -1105,6 +1093,18 @@
    "rating": "Buy",
    "target": null,
    "ticker": "AMPL"
+  },
+  {
+   "title": "Goldman Sachs lowers Par Pacific price target to $71, maintains neutral",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQTR2SGJXSi14UTI4ZjhWbGJJU2cxay1HOVYwTTF2VjZUOTkxME8yQjRnYnVNZlBya1lNY2pPTHpWRnhZN2VPemZ1Z2o1Um5ka1dDSUM3UW5sZjhDLWl6cW5XRjJyYmhCR29Va29YOHVkNkdCdmJsZjNhUTZ5RnZkQ3ZCNmNlenNMSUVCRF95clVJV00waGJ0WkxoX0RBT1V5ZUJ0SFhxNlluZEJTcTQ2V3NwN2RuNEg1UnVmUnFXenM?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-24T00:45:42+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$71",
+   "ticker": null
   },
   {
    "title": "Barclays Keeps Their Buy Rating on Talen Energy Corp (TLN)",
@@ -4802,7 +4802,7 @@
    }
   },
   "SMR": {
-   "fetched": "2026-12-26T20:37:56.703761+00:00",
+   "fetched": "2026-12-26T20:43:25.830976+00:00",
    "latest": {
     "symbol": "SMR",
     "period": "2026-12-01",
@@ -6381,7 +6381,7 @@
    }
   },
   "IEP": {
-   "fetched": "2026-12-26T20:37:56.703761+00:00",
+   "fetched": "2026-12-26T20:43:25.830976+00:00",
    "latest": {
     "symbol": "IEP",
     "period": "2026-11-01",
@@ -7164,7 +7164,7 @@
    }
   },
   "INDP": {
-   "fetched": "2026-12-26T20:37:56.703761+00:00",
+   "fetched": "2026-12-26T20:43:25.830976+00:00",
    "latest": {
     "symbol": "INDP",
     "period": "2026-08-01",
@@ -7853,12 +7853,12 @@
    "previous": null
   },
   "SWRD": {
-   "fetched": "2026-12-26T20:37:56.703761+00:00",
+   "fetched": "2026-12-26T20:43:25.830976+00:00",
    "latest": null,
    "previous": null
   },
   "OI": {
-   "fetched": "2026-12-26T20:37:56.703761+00:00",
+   "fetched": "2026-12-26T20:43:25.830976+00:00",
    "latest": {
     "symbol": "OI",
     "period": "2026-12-01",
@@ -7879,7 +7879,7 @@
    }
   },
   "GT": {
-   "fetched": "2026-12-26T20:37:56.703761+00:00",
+   "fetched": "2026-12-26T20:43:25.830976+00:00",
    "latest": {
     "symbol": "GT",
     "period": "2026-12-01",
