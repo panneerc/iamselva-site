@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:40:15.832003+00:00",
+ "updated": "2026-12-26T23:45:55.493333+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -39,18 +39,6 @@
    "ticker": "MCHB"
   },
   {
-   "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORzhtQlJCVnZvWjdFQWZlYnpXdVluVk1nemV6T3NxaTFTYnlNTzJBdVRmZkZMYnhTS25XdjA1Y1VaNTJjc1FVQ0xsMW5OYVRXQXB4Mk9aeElaUVhQdWxEbkVJVHE0cjJHQmlkUHMxMU50bzQ3NnJabHcxVDEtT0d1TnFJaW1hZmtEQi0xb3dmck5BUTBQNFBpYllTNllxM1VxM1o3MDlJc0FOUGJpYl9uSmVGemlBcmpBZ19hYW55d3VKQWUxcVpOMTVKOHJxOXBpSVN4Uk42SkxXLTA5d09YQmVvZXJVQQ?oc=5",
-   "source": "The Globe and Mail",
-   "summary": "",
-   "published": "2026-12-26T10:41:30+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": "Sell",
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Hermès stock: Jefferies cuts target to EUR 1,350, keeps Buy",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZzFLWVczUWtyYWNlSkNaOUk2MWFiQnNiY25GV1M4anJrSTFYZU05ekVQT2VZWjFOaUVIMUdZMXdNRFhZS25SMGcxbmk4akc2X0pGOXpxaWdDbHIwT0tPY3d3TlZJcWZTSG4yY05TZXVwQUg1d3pRdERIMm9GSFUxcmcxcWhkbERKNl9NQmpVNWY2STVXMXJtaWhkVGlkS0Q4RjVpLThyRk9WMVlsZWZOWlNzS2dQZkh5WVlwUw?oc=5",
    "source": "AD HOC NEWS",
@@ -59,6 +47,18 @@
    "firm": "Jefferies",
    "action": "Reiterated",
    "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRXgxZ1ZsT04ybXNwdVZqV09xRlJMWnJpZEwyNjd3QV9uM3dlaE5za0xZclIyb1RfRFpDV0tJWnFiYm51WHdQLUg5S21QRU8xQXMtbmF2bTZleUhEcExPS041eWpzd2Vidkt1WDBTeWhJcFNFb1hBNjZsd0ZRNncwS1FWMzVKVHhNSW01bU1pUFNkVC1KZ1U5WGhBWmFqdGVrN3o0M0sySndNNHM2X3hnRjVTN1paZm9PalZ1d0tpZUZCY0M3OTVxWkFJZnAzMGo1c1hreV9qWTllRTUzdHpLQ0M4OGZNZUZ2akJKTkd3?oc=5",
+   "source": "The Globe and Mail",
+   "summary": "",
+   "published": "2026-12-26T10:34:05+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": "Sell",
    "target": null,
    "ticker": null
   },
@@ -423,6 +423,18 @@
    "ticker": "EPAC"
   },
   {
+   "title": "Wedbush raises Eupraxia Pharmaceuticals price target to $25",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcERBY1l3bVBPeEFVZGctbmRKZVNZY1V5OEM4Nk1BWWtFLTM4MmRQZEdVN0tUbEg5WVhGMUplRHVoR2tWVWpoNVNPMm5VUkNaNXRxZUZoUXhkN1Y4TWRzRzV3dVNwajZ2clpNeXRReUxLQU1XVlh6Y3BTMV9UMHlEdl82Y1dYNTFGWXhPWUFqcUZfQjBtS1NpSGFyVHFnN3U5QUFxQzR5MV8yX1pxUTlwWDRR?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-26T04:57:12+00:00",
+   "firm": "Wedbush",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$25",
+   "ticker": null
+  },
+  {
    "title": "Rating Revisions Surge: 197 Upgrades and 303 Downgrades Across Key Sectors This Week",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXZ6REt3MUJOTGNuV3JRcXc1SnpSWmNnTkh3MnhkQWgyVngzODlhOUlSY3o4M0VGZjd4SHl3UGRmTy13R2I3bjEyNWxhVlpJcWQ3MXZZUVFRRkM1dkNpSzBFMTVIUXlKVzhGalg5Tk5NZU43UmRIQlVQVkRxV3JYNkc4ckZjbDcyd0hKOHQ2Mm9Wc0tRNWplM2M0SWN5R1UtRk52Tzl5X2RLdE1lNXZUZVkybTk1UFFfYmhTMDNYZmFnLV9YNWdWX3RDRTA?oc=5",
    "source": "MarketsMojo",
@@ -591,18 +603,6 @@
    "ticker": null
   },
   {
-   "title": "Telsey Advisory Keeps Their Buy Rating on Target (TGT)",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSEZodWd5ZWlEbTVSVGRZMUl6QlptWUlpMWppbGxpNE8yUXhpNFBHUGRQSVIzZ19LalQwby03TU9NcERkOHc1aVRETDF6aVZkaWd4Q1pOOWVXTnc3U29pUEk5OEFYSS1meHZxS19FTk96RzJ1czdSYWRWTFBIeWFtMWNCQW1pa3o1NU9jOFdsUTRHY2Y4Z2FaSkxyQVl2V1lRa29aQmZxSUN5SVM0dnVTalpsRDYxNGJtTHRwbEJBS0didklxcC1nMmNhNUZDWS0xR3VLVA?oc=5",
-   "source": "The Globe and Mail",
-   "summary": "",
-   "published": "2026-12-25T13:44:45+00:00",
-   "firm": null,
-   "action": "Reiterated",
-   "rating": "Buy",
-   "target": null,
-   "ticker": "TGT"
-  },
-  {
    "title": "JP Morgan raises Morgan Stanley price target to $198, keeps Neutral",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVXZWUFp5MEdBX2pvRW1UeHJVSlNIREp3SERwa0xTLTNZeEJIUndYMlhVMjNuV1dWR0ZjajhjbFNpdEJ0T3hzOGVFQ2tubHlXcERxd1oyZzdpODJHSlAwU0h1aGdFVzROTEJlOFZuQnlvQWlSLXR0bF9tRVgwN21pQVc2TXlLTHBuYWs4VzNMUmx4eWNqeWRwM19OZ2Z2X2dvRUNFUVd2N2VNZDQtcE1jZDdCbUZfMHFYdTRyeXRB?oc=5",
    "source": "scanx.trade",
@@ -673,18 +673,6 @@
    "rating": null,
    "target": null,
    "ticker": "MRSH"
-  },
-  {
-   "title": "Valvoline (NYSE:VVV) Upgraded at Weiss Ratings",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ2pBTG9VNHR0aWdISUJHWFVvSWtWZWZDS1dQMzlCbWNwb0dOcFJmakJYeGFSeldCQjVlTk1BT0kyb1ZadTVoNnZmX3lOTFJ4cDQwcF9aNFZiaHVNOEtaMllPQnYzREZWM0FrNExwZTJtUkxiT05UQkNPcVg2SGQ0b1g0b2FadGpNTlBGek5vc3llVzZDTFBTalo4TlJWWGFEV3hHeUxqWXB0UQ?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-25T11:19:50+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "VVV"
   },
   {
    "title": "Daily Journal Corp. (S.C.) (NASDAQ:DJCO) Downgraded by Weiss Ratings to Sell (D+)",
@@ -924,18 +912,6 @@
    "action": "Reiterated",
    "rating": "Buy",
    "target": "$245",
-   "ticker": null
-  },
-  {
-   "title": "This Visteon Analyst Begins Coverage On A Bullish Note; Here Are Top Initiations For Thursday",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWHE0MVE0ak4tWkZxLVB0YVV4dDlWYU5ad3pwTzBPTnZMcnhmejhMaURtRmpkbkpsUVVvOHpZRExvYUZKd2xyWlRUeGloQzA3c3gxdG9SNWcyc3BURmNaRDRHWE9WaW9ITDVIc2JRTG9iRmZUVTVVdmxmSVZnNk1EQTBJNFppREhmYzFhcWZOVnhDTkRTX25pM2QxaWlybHFjYS1IQmRnVk5fX2pjWnJHMHVlSm1NTEQzVV9ubzh2Wk9RVE9VYVN5UC1YWXVjVTRTaHkzRFBtOXhNTFFZLUIwaUdR?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "summary": "",
-   "published": "2026-12-25T05:44:28+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
    "ticker": null
   },
   {
@@ -3124,11 +3100,11 @@
     "published": "2026-12-25T16:32:57+00:00"
    },
    {
-    "title": "Billionaire Prem Watsa Added 672,000 Shares of 2 Dividend Stocks That Could Generate $6.8 Million a Year for His Company",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWl96a1h5UU91S255VEJCUWRlWEVNbFE1cmNDcDVYbDZDT1VHbkdlMzlZdmNOWTlaNDV5YlVFclh6dDgyQjhBdXNpMkZJXzRvMzhyYnpfbVVaai1FVFV0X2htOWQ3UnMxWHlOY2I2b19ZM1k0WmMySmJnMU1jX2ltQy12U1Zfcy1JcnR4X3BhOEUwem5SWGpUT1RBYVpYQQ?oc=5",
+    "title": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd2xvdEdJYWxhYU5xZEk3QUNkTm9fbzNaUDRtZmhiMDdiRzhxVlM2Q3FqSDEzeTkwZXJxVDlLbVB3NHRFcmxlTDRGV0R4WURhWUZrS0VncU9nbE1MTTFmNGpOZHRpVDZ3Qk9ZQjdhVlp5bDJGcE9iTDRtSDU2RnNHR0VZeGZUcEp5VnI5SzNpU3NFUQ?oc=5",
     "source": "Yahoo Finance",
     "summary": "",
-    "published": "2026-12-25T16:26:54+00:00"
+    "published": "2026-12-25T10:32:01+00:00"
    },
    {
     "title": "5 Best Long-Term Stocks To Buy According to English Capital Management",
@@ -3157,6 +3133,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-24T23:53:00+00:00"
+   },
+   {
+    "title": "3 Defense Stocks Retail Investors Are Watching After New AI Chip Export Controls",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaWxZRXVrTk1aQnFET2x4UjZYdElDV016cEJTSTUzclN0OG5XSjB1X1lBVm9DT1dJbGY2M1phanhFWXJ5cFEwX2U1a2k4aUdzdDMtVXlFdW1FRVFBbFFmRUtTLTY3N2VERkladExNcURuTExDdjN5dGxrSG9VU3JGaENyX2dxWllJNFlSVm1tWmJiN3FzVGVacTZjT3Fpb0E?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-24T22:11:26+00:00"
    },
    {
     "title": "South Korean penny stocks: 280 of 302 companies that consolidated shares to avoid delisting saw share prices fall",
