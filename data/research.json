@@ -1,19 +1,7 @@
 {
- "updated": "2026-12-26T18:18:37.810976+00:00",
+ "updated": "2026-12-26T18:23:47.451352+00:00",
  "finnhub": "ok",
  "analyst_moves": [
-  {
-   "title": "First Financial Corporation Indiana (NASDAQ:THFF) Stock Gets Downgrade from Weiss Ratings",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeUF4YWxDdl9rdDZKY2RxUThFMWVra0J2OGt4dFRjUzh5bGlaZFctZUN4XzZEbjJCRTNvbnhLdjNmUndqY2JjbVBTUFJBb3BzNWVPNmJDQUhsdXNGejh0NmhpUElkd1dBczBHSDVXak41ZlRvTjJSZGJ3ZVFOZUdCTlFlMTFZdWRocG5OU2NJUUJuU0pacWxHczRrMU1mV0xwTFNkQmk3WWM4V2pYbDltTnZGZHNGREJOalc0U2xmUllIcFdzZl9wWWdzUzlMTFBfUm8ycmgxWU5EZkxFVDdadGVpdw?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-26T11:24:07+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "THFF"
-  },
   {
    "title": "Mechanics Bancorp (NASDAQ:MCHB) Downgraded by Weiss Ratings to Hold (C)",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSWJjR2plNUpiMmhWRXFReDVOOWNJSWducUVLNEEwOWxHUmwwT2pJZExiaGpJMFRpekNHTlU3VVVybk5HYWtBWnlUWmR2SUFIcjVfM3hCYUhDbTVyUkxiMjVwQ01TU0NIV0Y1dGpLQUZ3TC1GeDNyVFhWQ0R3dzFISU5QV2Zla3J1VVNVLUFiUzNEdXlBOThFRDY0T0JoUVpEeTJGYko5dGJNSndScnhLdjE3eldSb3JHbVdTcmhabnladlU0S05FSw?oc=5",
@@ -40,14 +28,26 @@
   },
   {
    "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXdHOWI3NUJFTUhTN2FicENSRlFzY0JSS2owdXNjb19NQ2lwWGx5ZUVMSm9yYS1LNTV0aGZhTWYtcWZBZXBUVTVHZk5ueWJHYTFLSU5QUWtaN1JuZ09TYXpMNmlOeDFWd3NQR2t3UDk5dk9iSHo5N2liTUJqZUswMWd5T2gtTHdMZUVwRnZqT29meDRhT3QtZGQ5ckdwYms?oc=5",
-   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMlhjLTNsSzNFRWJoRUJrZ2RBbWEwMjRmNlk5UHZ0S2d4ejl5eWdYU1JVdHhGWFZ4WDNPVUtsQVI1YmZhVWpxN2E2cTN5dFhQclFkTEJIS3AxQzJjZVBvZ19uS3I0ZGQ3TmZvVGN2amFBcTdnTks1cXo1VFl2czJvWW1oR0xGRzQ5bUxJSFptTEV1c1FWZTVVNnJlMEpYc1hNV1Uw?oc=5",
+   "source": "Nasdaq",
    "summary": "",
-   "published": "2026-12-26T10:32:01+00:00",
+   "published": "2026-12-26T10:32:00+00:00",
    "firm": null,
    "action": "Target cut",
    "rating": "Sell",
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Intel Corporation Stock 12‑Month Price Target Cut to $84.69, Implies 48% Upside",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR3dkNWZ3U2JrLVU4QTdtYmsyRVd2YzhaeHpsSWhtUVhEU0Z1MUg2YXMwWVUxT0R5eW5TX0xhU18tU2JCNGNsdXJFZGtqY2NJTnV3T3hBWHpra2s3aWJOMEV3LWY3S1p0RUZvUkdTY0RZV1dJQkF0SFZxQVZiVWM5YVhjOUU2b0dFczY5N1cxNVdVbWR5YXljS3RTTW5TX3B1bzBKM1VSWjJldXZsRDljWGlFa1ZPNUVpTlRvTlBydXdVQThtWmJYc2JGNEdDTGNpS2pjSg?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-26T07:20:00+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": null,
+   "target": "$84.69",
    "ticker": null
   },
   {
@@ -97,18 +97,6 @@
    "rating": null,
    "target": null,
    "ticker": "MAGN"
-  },
-  {
-   "title": "Unum Group (NYSE:UNM) Stock Gets Downgrade from Wall Street Zen",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ1Nqd3ZGcktLSnZPMFNib3lYQ1pKcVoyYUhDZFhWNV9ITUdVUXJHa2NxWVVvQzR4MjJMYW1rNEg2T0h0THNROUQxa0l4V2s1ZEpsZjJtSDF5bWdmNkY2WmZkOW9sdm9WcGVJcXc2VW0zUFdYVWlWQzlXUnFldUxCX19maVlUbGZQcV94RmJxVl81R3FhdmFQbHpPci12QkRjTW5tX0x6bGZWZHhhOVl3Z1Q5eFJNS3ZXMnR0SzFVU1M?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-26T06:51:48+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "UNM"
   },
   {
    "title": "Enovix (NASDAQ:ENVX) Stock Rating Upgraded by Wall Street Zen",
@@ -231,42 +219,6 @@
    "ticker": "SOC"
   },
   {
-   "title": "Intuitive Machines (NASDAQ:LUNR) Stock Gets Downgrade from Wall Street Zen",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOVd6Vnc4VXdWcFBQYTBfai1QYWF3OHQwNWoyMTM0aTFFUnJPbUlZTGd4WVZ1ZkJZTmdkOGNGdEZLT0h3aWRHSGJwekxzdnNMSVJLd3IyaWF5MWtQWGsxekFmemd1VmN6Nzl1RkJIWG8ycTgyR0lhdHdjazIzWThHU2ZFUHV3VUdVemtvcGdVX09FcjRYY1hZd3BuLXl4UlEtNkdIUkNHMGJMdXpsUE1kc25GaDhhZmUtUFhDVk4yRkRqeEJNdnhhOG1SUC1ROG8?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-26T06:29:35+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "LUNR"
-  },
-  {
-   "title": "Westlake Chemical Partners (NYSE:WLKP) Stock Gets Downgrade from Wall Street Zen",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUHRpOVMxYjZldUhUd00zV2ttV1BrUnhGVTVZcy1sYkh5VURuNGVpbV85QzRCeUZTOG4tdE5PT2ZLVHN2ekxGOUFTZDEtVUZYUDdoZXpfTDh6LU1JcUpPaVg3eHV4cEJlM2I1bTI1emoyX3UxVzFvOGNfSDdFYnprLUR2Q2tJNG1sRlU5THBlT0RjZDUxNjhucE9IWk1BWnFISVJSWkgyLXlleHVOYWg0akpmRm1sUHAtd0pWQWdwSFREZ1dzYVBrWGhpVE9PbW1KMGRnUDhibw?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-26T06:29:35+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "WLKP"
-  },
-  {
-   "title": "Voyager Technologies (NYSE:VOYG) Stock Gets Downgrade from Wall Street Zen",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVmI5cDFKbk1DQnBwNTFqSWRZaG5uZF9CQzJEMGhldFJYMnpWVVFmbGhobGNyalZ6T2hJdWdoUW02dVRkdGxTRWsydnk3MHVEemsxXzJ6LVlsd0JqYXpvUTNqNnEzNDAyem84SlJrcjRhQlJtcjA4WlJQUDF4eWVlMXBnaFFFRkZmQnc5czc5T1VybVpjZU9ra1RiTWNjN1d2WDVXMDJaWUlfLWhZT0RqNjZXWmIxOFNfZDU4NW1vQnJEcGVuT1NjeUFUNzNOa0E?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-26T06:29:35+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "VOYG"
-  },
-  {
    "title": "Astera Labs (NASDAQ:ALAB) Stock Rating Upgraded by Wall Street Zen",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRWhsdEpiN3Zzdi1SWmItcllhYUxHNFhRbDcyU0F0anhWWUVvZDhWeWppanloMy1sNUtJTlZiQ0dEYVBXbTBTVnVjUy03S18wZGVieUZzSWVuel9YR0pMWTlDdWlReHhpNGVvOHdJVTdGZ1JkOW1QM3otNF9ER3VZTFVoZG1rRWZmYXIzczZnWnV1bW0tS21lcy1CS2p1TGRzNFhyYlVnOVhVaDBXQ3VjT1BVeG1tUWpFYnVGV0dRX1diYjVZ?oc=5",
    "source": "MarketBeat",
@@ -387,18 +339,6 @@
    "ticker": "AKR"
   },
   {
-   "title": "Ducommun (NYSE:DCO) Upgraded at Wall Street Zen",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLXR1S1p3bTBiVkFOQWJwMENuZkNxRTV0NUI2c200Mmd6a0wwSnNOMDdFaVlKY2FtTlU5RE9jRGx3WVhqSnZYWmtkMnR1aUJQTnpfMDMtcmJ6d2l1c1lrQTdzSGxHWXpXWDhOS292V3VQWnFqSWxLWUU1WTdmYkN6VUY5OGx5SFItdjJDbWxmTzNrRjg4c3E1X2U1QkcwVzcxWUlLeHBReWJyS3c?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-26T06:07:36+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "DCO"
-  },
-  {
    "title": "Wall Street Zen Upgrades Alico (NASDAQ:ALCO) to \"Hold\"",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ0lfTjRxeVp6aGVTTlp2SkZyRDBVdVBDSlJ2b3FhWlE0SVo5UEkwMEV1NXQ4Q21VcGg0aHZyOTVab2NDbV9pZl84UENtLS1rbVZaS2dPd3IxT2V5RDFscktiM05vb2IwdWxyeUJWNTJid1ZveE1GSGpvbmxyMDFHV1o4QUxWMFNpejB1dXhoaUhsUmJFUVh1OGE4SEhLb2NOZ2VudVdrMHlDOC1GMnJKWFJB?oc=5",
    "source": "MarketBeat",
@@ -483,6 +423,18 @@
    "ticker": null
   },
   {
+   "title": "Rating Revisions Surge: 197 Upgrades and 303 Downgrades Across Key Sectors This Week",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXZ6REt3MUJOTGNuV3JRcXc1SnpSWmNnTkh3MnhkQWgyVngzODlhOUlSY3o4M0VGZjd4SHl3UGRmTy13R2I3bjEyNWxhVlpJcWQ3MXZZUVFRRkM1dkNpSzBFMTVIUXlKVzhGalg5Tk5NZU43UmRIQlVQVkRxV3JYNkc4ckZjbDcyd0hKOHQ2Mm9Wc0tRNWplM2M0SWN5R1UtRk52Tzl5X2RLdE1lNXZUZVkybTk1UFFfYmhTMDNYZmFnLV9YNWdWX3RDRTA?oc=5",
+   "source": "MarketsMojo",
+   "summary": "",
+   "published": "2026-12-26T04:45:08+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Tigress Financial Cuts Nvidia Price Target but Keeps Strong Buy Rating",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaFlDRXh2MGhsa2l0R216Wkp4SE56MjRwYXhWWHpFTFRtZTZfYm8tU05JRkZZSTlHVlRCTGlROE54eC1Qem5tSlphM1FEREFtbjdzY1ZaaUt4ZzBDRUdjZHAyZ0l1SmVDSWRFNVFOUkcwOEtWeXNrbFBzRVRNZVE3YndWWVpBY0lGbVViRnFWUlJZLWpOOEdUdi1BcjVkdw?oc=5",
    "source": "SSBCrack",
@@ -531,6 +483,18 @@
    "ticker": "PCRHY"
   },
   {
+   "title": "FIRST BANK (FRBA) Moves to Strong Buy: Rationale Behind the Upgrade",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYmtRbm9sb2JfLU5jUXZOcldrTEZ3SEZrVUd4QlVIUG1raGFpNGdwdFg0eExLYTRPT0NoVk0zSUwwdTN0UFFfVFg3ZUJiSjZLY190UlozVDZweGFGM0VnMXptVkpjRkJucEp5RkhveWtJZlhMTkFpZjNHWmNhN2V5Mlg0WWZXSDlsMS04Tk5PWjNCVm8?oc=5",
+   "source": "Nasdaq",
+   "summary": "",
+   "published": "2026-12-25T16:00:00+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": "Strong Buy",
+   "target": null,
+   "ticker": "FRBA"
+  },
+  {
    "title": "Keros Therapeutics (KROS) Upgraded to Strong Buy: What Does It Mean for the Stock?",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWVNuWFJCNUROa3ZMS2hzN0xlZTdmUGNLUWRfcy1lSDRFdTJib256OHAyejd3cDRLU2RWV2o5cE9fYTlxSmxKMHMtRVp5VDlSODZlV3J0RFRqU3doMllTN2tpajNXN1hZQTJEWWwyM29pV18wNXRUaTQtU29WbThLU245RXBvXzhjOXY4djJKZzZUd0RZdEI4NHNvWnFfbUFi?oc=5",
    "source": "Nasdaq",
@@ -567,6 +531,18 @@
    "ticker": "CNQ"
   },
   {
+   "title": "Huatai downgrades GE Vernova to Sell on AI power order peak risk",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3BwLXFIN1RWS2Ftd2otMW15RDlpN1R0V0pBZVUwdWo5UXU2bTdrQXV3c2hmVVhqVEs1QXVSa013NGk0WXRMX2ZlM2s0Qjl5VUJ2Y0RrUFlRYkVhcDRpRmRtaFFJVkdVRmJueFV0b2VTb2NMZXJrQ05RNU5mWnNvNF9vYWpralRQMjJRMmRNNUtYTjA4ZnJnSVVkRXIxeTlyZVNxZ0ZpcGxvdzNCMEZSdlJuNEc3Zw?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-25T14:21:17+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Sell",
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "JP Morgan raises Morgan Stanley price target to $198, keeps Neutral",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVXZWUFp5MEdBX2pvRW1UeHJVSlNIREp3SERwa0xTLTNZeEJIUndYMlhVMjNuV1dWR0ZjajhjbFNpdEJ0T3hzOGVFQ2tubHlXcERxd1oyZzdpODJHSlAwU0h1aGdFVzROTEJlOFZuQnlvQWlSLXR0bF9tRVgwN21pQVc2TXlLTHBuYWs4VzNMUmx4eWNqeWRwM19OZ2Z2X2dvRUNFUVd2N2VNZDQtcE1jZDdCbUZfMHFYdTRyeXRB?oc=5",
    "source": "scanx.trade",
@@ -576,18 +552,6 @@
    "action": "Target raised",
    "rating": null,
    "target": "$198",
-   "ticker": null
-  },
-  {
-   "title": "Huatai downgrades GE Vernova to Sell on AI power order peak risk",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3BwLXFIN1RWS2Ftd2otMW15RDlpN1R0V0pBZVUwdWo5UXU2bTdrQXV3c2hmVVhqVEs1QXVSa013NGk0WXRMX2ZlM2s0Qjl5VUJ2Y0RrUFlRYkVhcDRpRmRtaFFJVkdVRmJueFV0b2VTb2NMZXJrQ05RNU5mWnNvNF9vYWpralRQMjJRMmRNNUtYTjA4ZnJnSVVkRXIxeTlyZVNxZ0ZpcGxvdzNCMEZSdlJuNEc3Zw?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-25T12:02:27+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Sell",
-   "target": null,
    "ticker": null
   },
   {
@@ -601,18 +565,6 @@
    "rating": null,
    "target": null,
    "ticker": "VIRT"
-  },
-  {
-   "title": "Almonty Industries (NASDAQ:ALM) Stock Gets Downgrade from Weiss Ratings",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQXJRVG5VNU1mT29ybjhTTXV0MV81M2pYT3FQZ0JZU3d2TXRWRDBhektTamxhOW9GOFo5djVHV1laZHJJSHE1NUpjVmY5UE1GYjJ0NGVGaDJuVWtZY1h2TEZIZjF0UVo4cmdkNDlXMm1WVXdzdlFjWS1lcFc5WjdvdDJBSkhmR29BTENlcnk4UllybUh5SkZFMUc1OFpHNi1mQzJURkZqYnZzeWtiN0xJTUw4b1gyMnhRTnZ1QVE5QkV0VkZjdnk3OUxWWQ?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-25T11:23:45+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "ALM"
   },
   {
    "title": "Keros Therapeutics (NASDAQ:KROS) Downgraded by Weiss Ratings to \"Sell (D-)\"",
@@ -651,16 +603,16 @@
    "ticker": "MRSH"
   },
   {
-   "title": "CNX Resources (NYSE:CNX) Stock Gets Downgrade from Weiss Ratings",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVlpxRlVObTN5NUVuZi0yRGMtOGtVcDY0cGpOYXQwN3VzS3R5U0ZDd3VPX0tzYlFraER2MVpCX3d2eEhoUzNyRGJacVBKdlRQWlVYRHdxRlhzWmx3NEdEbEswWDhJN3h1V3kyYzM0d0R0bUl6V1owMkd4aFFOMVhBdERmdFhQUFdKRURPVnRFakZiXzd1Y3lsdE12XzRwUTFhSUZOWWJKc0JSeVhhRTh0LU50Y294OHY0Y3dRbU1XZC1Bdw?oc=5",
+   "title": "Daily Journal Corp. (S.C.) (NASDAQ:DJCO) Downgraded by Weiss Ratings to Sell (D+)",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOakt0U2FrcXpBUUlISzdJNkw5Q0Q0QTBScUFUZUZoZHl5QzZkbkRoNExxZXZ1amFWOUl6czQ4ckoxeUk1SlNpVDNxZGZucjYteV9yaVdYSmRGUUVtVXdfSk9Scm1YRTNXUEdFRU9abVYxRFZfajF4YzU1VWxJVFYwb3ZxNzN2X3RGMHpwYkpOVlRXVHNYWkdvQm5QcHZaWXVRcEI3NU9nWFVFV2dJa3NQX1hqVHNBc2lIMTFCZE1sa0pRRzAyR3pkQUlhTUFkdw?oc=5",
    "source": "MarketBeat",
    "summary": "",
    "published": "2026-12-25T11:19:50+00:00",
    "firm": null,
    "action": "Downgrade",
-   "rating": null,
+   "rating": "Sell",
    "target": null,
-   "ticker": "CNX"
+   "ticker": "DJCO"
   },
   {
    "title": "Teledyne Technologies (NYSE:TDY) Upgraded to Buy (B+) at Weiss Ratings",
@@ -675,6 +627,18 @@
    "ticker": "TDY"
   },
   {
+   "title": "Kosmos Energy (NYSE:KOS) Downgraded by Weiss Ratings to \"Sell (E+)\"",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeU1OZ280d2laX0FkX0NRRjJvb1lwYzJkRk1wWC0zb090TGdQVlBBTnV3MXgxNDdlVXZhTW5KdUF2cXMwZUYwT1h2QzNVM0VSTVdDTFZwQ1JtRGJtSE9TWXVqZkNEdlA3M2o2MEJvZllINTJlQW84SHI0TDdRX3c4bjNfaUtQRGhtcGc3eTkyaGRkVWtvNTRvcWtYX2ZBWUhyVk81d0lYeWg2UTdzd1RUdEVBdTVOSXBrQm92ckxNRQ?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-25T11:19:49+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "KOS"
+  },
+  {
    "title": "WisdomTree (NYSE:WT) Downgraded by Weiss Ratings to Buy (B-)",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPekM1VzktVzIxR2pKOXVoOXVpX1RBTU9pV0hmZmtVT3gwWkg3cl8yeXZFZkcwblcwQ3pXbkFUUmxRbmNqNUUyU1pwVU52NDhKSWRHcENoZ2ZBRmcxaDdmMWN2NlRUYWZRdDlpVElGT20zTjRrTkdBMngwNjdMVlNkdG9SVVA4ZmVIYUFjSnF4UFhILWVxVmNKYUZhX29nS2FqUGFaNGRZZUtYeGdqYVdpUFBwZlJWalZD?oc=5",
    "source": "MarketBeat",
@@ -687,8 +651,8 @@
    "ticker": "WT"
   },
   {
-   "title": "Kosmos Energy (NYSE:KOS) Downgraded by Weiss Ratings to \"Sell (E+)\"",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeU1OZ280d2laX0FkX0NRRjJvb1lwYzJkRk1wWC0zb090TGdQVlBBTnV3MXgxNDdlVXZhTW5KdUF2cXMwZUYwT1h2QzNVM0VSTVdDTFZwQ1JtRGJtSE9TWXVqZkNEdlA3M2o2MEJvZllINTJlQW84SHI0TDdRX3c4bjNfaUtQRGhtcGc3eTkyaGRkVWtvNTRvcWtYX2ZBWUhyVk81d0lYeWg2UTdzd1RUdEVBdTVOSXBrQm92ckxNRQ?oc=5",
+   "title": "Sasol (NYSE:SSL) Downgraded by Weiss Ratings to \"Hold (C-)\"",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYnB0Yll5a3VJcHdRWGh5ejBUR1AzQVFLT1VfZkFUQzZhTGRsMDJ1dzZOdnVuTmVZZGdXSW55UzhxS29pRVBHZng2V1BGSE41WnB0QWIwQS1UdVRPYklLTUVrNTNNNE44U0tVZURPMjJNZGdrLTdXSi1sYTdoZ19OaHJTUzBHNGtKWC11bWpvVWpKZkE5bUFrTEpFVjdFVER4R3VrYU9Kbm5fQ0VyQjJtTm80NkE?oc=5",
    "source": "MarketBeat",
    "summary": "",
    "published": "2026-12-25T11:19:49+00:00",
@@ -696,7 +660,7 @@
    "action": "Downgrade",
    "rating": null,
    "target": null,
-   "ticker": "KOS"
+   "ticker": "SSL"
   },
   {
    "title": "Hippo (NYSE:HIPO) Downgraded by Weiss Ratings to Hold (C-)",
@@ -747,18 +711,6 @@
    "ticker": "NFG"
   },
   {
-   "title": "Truist Financial Keeps Their Hold Rating on Fiserv (FISV)",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQzRrOWR5al9LTklRZWQtNVE5VW9tN3RrNGZmTXh0bDR3elNCM002cnpKb1I3UVBnbURrQWtRd3FJT0xaN1B6NWxPQ0RjRHhBTlY3UGdEdjVVNGhwaWZNdU8xT0N0SlVCMlFYTFc3d2czMUp3VHg0MVBUMlF1cXdXSzJRamwtbHpfWE14Vko2NFhHb2xhdXBzbWU1Qy1EVzJXOGtMM2VXaklXblBzdl9TeG1YN2dtdzhoMm5hZ3FCSHpTa21SWmEtREtvY09qVFJTcV9MNHpkTQ?oc=5",
-   "source": "The Globe and Mail",
-   "summary": "",
-   "published": "2026-12-25T10:14:20+00:00",
-   "firm": "Truist",
-   "action": "Reiterated",
-   "rating": "Hold",
-   "target": null,
-   "ticker": "FISV"
-  },
-  {
    "title": "Key facts: IRT merger expected near Jan. 4, 2027; Raymond James initiates at Outperform",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMGlIQVNPclpxRVFDRUZLcW41S0xFdXB3Qm14cmxGSWFZVy13YnVGSzluc0Q3MjZ3bEJXNzVNdEtQNXN2NzFKZWw5WHVwWlJJNVhPV01hd1g4dG90OWVqeE1BdzRSeWoxQVc3RVRMOUZfc2hTcHJyS3NjV01kR19heDQxMS1HMnBuTmEyNGFxd25DMEtEdFB6a0NrVWZFRWgxd1JESFpqTWJ5RXBMMVlQdmVaWHJ3anJtUE10VTE1ZXVaTVVtaGptNndXZGp5UzNyOExLYXZHMy05aWhQZ2c?oc=5",
    "source": "TradingView",
@@ -791,6 +743,18 @@
    "firm": "Goldman Sachs",
    "action": "Downgrade",
    "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Key facts: Broadcom revenue up 97%; Erste upgrades it to Buy; Burry buys shares",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcVk0R2xRZkFJRlQyeXhKdDN6WW1lYm9pUmxuQVRiNEZJNHA4WEIybzY0MlBSVTR5SUN2SExHUUVXZlpRQVBOYjAzb3hLMUpBNlFrakJSb0VqbTBBZkJvNUFHV09Xemt6UDhLTnFYMEx3M0FSbjlabHNLWm5kdXA4cGI1V0tELW1hbE1vcTJEVzYwbDVTSUxwSTMxVkNtRVczeXZiNUlXRDNqalJ1cnpkV1pWejVTX3V3N2lObUE3ZG4xNW92ZGx5SXZRc2xjRnZmX004?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-25T08:00:00+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": "Buy",
    "target": null,
    "ticker": null
   },
@@ -891,6 +855,18 @@
    "ticker": "IOT"
   },
   {
+   "title": "Mahalaxmi Seamless Ltd Downgraded to Strong Sell Amid Technical and Fundamental Concerns",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUlJCcUlEbF8tZkMwTGJ3eU5PdkhMcHdGSllrVlZCNEJkTTd5ZGNMVjM2NnFiQXloNzVVRkd5QlpzZ0VTRHBlVC1qeDZaUXFMVHlUVTNxWWxDcEVKQktMMzhfNHdRTER2djlzVUw5NXNVc3VmQ0RqeXRta1Bmd01zVlFyRXRqamhYR2w3NjI5N2F4d2lIRkZHY3VlRjV6ZnpLQ3ZRSEthWU1sUmxFMWxGYWN6ZEtOZndzX2luaHhRQURuYnc5VmVTMkF3OGxXLVZxZGVqdEs2S1k5NjFUbXBVdUc5WUk?oc=5",
+   "source": "MarketsMojo",
+   "summary": "",
+   "published": "2026-12-25T02:41:11+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "CABO - Multi Gig Upgrades And Mobile Expansion Will Reshape Long Term Broadband Subscriber Trends",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNDlXSEttaW51UDFnVmNGb2lLRkt1NVBGRU9ja1pjRndtR2Z1LUtmb2pldnU4X0JJbkZhZUtlZ2VtVlVKSDFRNmxybHUycllTNHoyNEtBVlVhdl9Pa0xVMTBxMXJXd3NaeVZOWVY1LV9id3Q3aEl5U2FDa3BQNzdzVm43TGxmeFBqT0JlcVRqb250ZHdhMUR6UEp1Y1hvVl9wMWJjYTR1dGZXWkJEM1ZmOEo5VXQ5SElCWUxQZ3VaMGZ4cms4OVhpNEllc2tvSVl3bWlyT0FMbHZhUHcydGZIYk5Ed25pS1E?oc=5",
    "source": "Simply Wall St",
@@ -915,18 +891,6 @@
    "ticker": "STBA"
   },
   {
-   "title": "Lam Research (NASDAQ:LRCX) Stock Falls 1.8% on Analyst Downgrade",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSkEwNUJrNnNxQVZ5WGVDQ3l2S2pYOVJNdDI1b0t5Nk4tX0ZGaEJTRzlUVFlMSFdTLVREckdocWpXZmxGOXhJUFVtR0d1V08yMEhPeHpkRmpSUXd4NGtpal9Vdk1pbF9mOXpDXzRYRW9IU2xOcS1CX3NOYUNKM09DWVp5ZHpXYi05MmdnRmR2Zk50VFNtYkRPa1R4MjE4dW9EeEJnTm5iVWU4eVJXa1pWTnFTeHN3Z2dXVzZwWQ?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-24T22:08:40+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "LRCX"
-  },
-  {
    "title": "Wells Fargo downgrades Gilead Sciences to Equal-Weight, keeps $190 target",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORll4eEJabFRGU2tGc1drNkpod3JlUk0yYXpoSkNqRTZ2am9jWG8wVWs5R2VLWEJaT3RGb1V2OHhWbDhKc2dPM3FScGhqOFZRTmI4cDVCSFp1Z2lnb2ZGTnlWV3Bvbi1JTDlreGszMDAxUHBUdmlrYjFReXduVEF5YXhNV1VCbU9maEp5VnZoWnRXcURmSGY1Rm4tZGFaVEhpanMySUhXZGlxSmJhRXNuX0xnaERoS21zYnN4Vm9STnRJR3M?oc=5",
    "source": "scanx.trade",
@@ -939,15 +903,15 @@
    "ticker": null
   },
   {
-   "title": "Jefferies initiates JBT Marel with Hold rating and $142 target",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMkdBNHd2ai1fYzNWeDRyYzd6cDd4UTRnTFE5TFBUN3pCcGF2cWJhSFVKNHdDbXNOb0JlNElMcUFMZEhkak1VWlhsWUZsQWo2WG1CYjFaeGVmRlc2YWhZMWRVTWxrbTV4WXVROGktdkFSbFdWT0sxM0N5M0FEMVlfZi02M1diTmZFV3gxZkEtX3RodWlGSzBJVHJoTDBTMzhIVVFRX3V5aU9Ednp1ZDJXd1p0a2NHN1k?oc=5",
+   "title": "Jefferies lowers Hims & Hers price target to $24, keeps hold",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2JyMFlPVVJidnhmMVIyTUJMVlNrcVNnZDV6X21sZjVyUXBuTFFmUFlJa1Jnc0VFeWMzYnJYNmpjUGx2aGpyRklidDdHemJ4cUF5TzZidzdUeW82RDFhbzBuU2VPWElQUkVlcGZvQlRGcXB4NlZ2M2JEMi02WW1SNGJaZkpSSThBTENiVnQ0WXd6aUxCOW9CSE1fSk1sYUtQdGgzdkdseXhBT0hvRnVHLUhPQU1tM1U?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-24T21:38:15+00:00",
+   "published": "2026-12-24T21:35:03+00:00",
    "firm": "Jefferies",
-   "action": "New coverage",
-   "rating": "Hold",
-   "target": "$142",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$24",
    "ticker": null
   },
   {
@@ -1035,18 +999,6 @@
    "ticker": null
   },
   {
-   "title": "JPMorgan Research Report: Raises Tesla Q4 Delivery and EPS Estimates, Maintains \"Neutral\" Rating, Slightly Adjusts Targ…",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONklPUG5CcklyLXNRYnVodllZRzdxVk9CV1JkRG1UUWs5WEpvclcybjhwRmhUZ1c2UVNFV0x5Y21sT3dfQm15aVg3ZDhjODRITTdjTjJPTVhkQjJCLThHZVh0TEhyMFdNX2JZd2NVVDVqUlIyR1lWTTMwQXFGUERYX2JTaU9talZJRERKUDlzQ0JUYVBiTGc?oc=5",
-   "source": "深潮TechFlow",
-   "summary": "",
-   "published": "2026-12-24T10:06:53+00:00",
-   "firm": "JPMorgan",
-   "action": "Reiterated",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Goldman Sachs’ 2027 Outlook for Chinese Equities: Upgrades Hong Kong Stocks to Overweight as Opportunities Beyond AI Emerge",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeXAybXVoLVZBSmtIZVVockJ4MmxTQ1RMcnFQbGwwQ1hvWEx0TWxoMmxMY2tBR3RkdjU1UzJIZ0w4T0kzT0dhRTYySC1obEk1U2NmTjN4eUo2R2pxcy1TWkFWazRCRVdZNWVKd3d2SDFkTEtBNDRONjZUbGJIQkpVc2tpdEo3VTRpVGxXYVB3WlpyZk1fN3I5WnZ1Zm4zV2RGb0x3YlR2bDkzT3lfQ3c?oc=5",
    "source": "富途牛牛",
@@ -1068,18 +1020,6 @@
    "action": "Reiterated",
    "rating": null,
    "target": "$300",
-   "ticker": null
-  },
-  {
-   "title": "Pernod Ricard shares gain over 2% despite JP Morgan downgrade",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYzFLRmEyWHpDblk0WXhWeXhEZDI5bmcxa2VKOFEtQ2tTOGF5WHEwR0xsUGxIUFllbDlPREpKUXFqVDY2YTRpUHBMT0JiQktqaUZyajdYQTIwcHMxYkY1ZVV3SEdNSTgzVUo4VXB0bUc3X01idFl2aFRudmlReUFJNGF0R2JKSi1hRklBOEpsb1ZYNTNqT18wWks1U3NYUUJFbm9mN1MtNUtsUlA0UklLRmk5THpPcDVBdkpB?oc=5",
-   "source": "Idéal Investisseur",
-   "summary": "",
-   "published": "2026-12-24T08:00:00+00:00",
-   "firm": "JPMorgan",
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
    "ticker": null
   },
   {
