@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:15:52.058679+00:00",
+ "updated": "2026-12-26T14:21:53.402537+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -73,6 +73,18 @@
    "rating": null,
    "target": "$6.45",
    "ticker": null
+  },
+  {
+   "title": "Unum Group (NYSE:UNM) Stock Gets Downgrade from Wall Street Zen",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ1Nqd3ZGcktLSnZPMFNib3lYQ1pKcVoyYUhDZFhWNV9ITUdVUXJHa2NxWVVvQzR4MjJMYW1rNEg2T0h0THNROUQxa0l4V2s1ZEpsZjJtSDF5bWdmNkY2WmZkOW9sdm9WcGVJcXc2VW0zUFdYVWlWQzlXUnFldUxCX19maVlUbGZQcV94RmJxVl81R3FhdmFQbHpPci12QkRjTW5tX0x6bGZWZHhhOVl3Z1Q5eFJNS3ZXMnR0SzFVU1M?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-26T06:51:48+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "UNM"
   },
   {
    "title": "Enovix (NASDAQ:ENVX) Stock Rating Upgraded by Wall Street Zen",
@@ -363,15 +375,15 @@
    "ticker": null
   },
   {
-   "title": "JP Morgan cuts Group 1 Automotive price target to $235",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQlNkaHZtSmZNQmFFalZsY0xuQ05iSTVuTkxMMmFlbmc4b0o5bUJFMWd5T0k1TFFrcnloRk5KUzhkdWIxTU03THAwT0U3cjRTdjR0ZlBUNEhRT0hmOHp5LTFtLXo1YUlUcWRLNFo4QWl6bWNsZUYzRFh0QzlOYnNqMFE3YW5tbWhzSUg1X0dsZlBDWXo0WkxNanljOGZ4ekNnRVM4Z2FwNENobVRDT2RmVlo2ME1QS3h2bFI5Q2Jn?oc=5",
+   "title": "Cantor Fitzgerald reiterates overweight on Salesforce, keeps $300 target",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY0kzZVYwdEttUUpsVWI2SWVobzdGNVVub0I1RjFqclI0V0Zfb0JrSTVMSm9HQjE2WTBBN0tqN1d0X2FaRnBjbGNqM1RZSVdRREQ2cjFTTU1GRnRud0g1MHRJSkJZMExSSHoyTmlYdGlHdlNpdHliaF9uNEFPdkxaN2Yxb1RaSjdxUjBxTjRoZzUxX1RESE1ybTNnd2Jadm54Nnl4TWFYRVh0Vk9HMHo5R0dtM2xfTTVjX2lLbjl5cWkwczNJcUt4LWhwSQ?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-25T23:49:43+00:00",
-   "firm": "JPMorgan",
-   "action": "Target cut",
+   "published": "2026-12-25T23:38:09+00:00",
+   "firm": null,
+   "action": "Reiterated",
    "rating": null,
-   "target": "$235",
+   "target": "$300",
    "ticker": null
   },
   {
@@ -385,18 +397,6 @@
    "rating": null,
    "target": null,
    "ticker": "CLMB"
-  },
-  {
-   "title": "BLZE Stock On Track For Its Best Day Since March 2024 – ‘Game-Changing’ CoreWeave Deal Sparks Analyst Upgrades",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb0dyT3V3clMyX3J4NjRFcXdPMEF6SmYydXNBWkxHOHRBMXVDOXA2UnprUGoyeXBtU3ltM3I0VDZHeHI2NU56QWI4V0lIa3d1ZmlBSjJwN3R0ZDNyMWlBNlN2Q3d3Z2JqZkR1b3ZqY29QYmx4SWd4d2tlM1RiTGIxMFNucXVvUEdOMEQ5djRxNDhJXzhBdlF0WG1lM2VuaGlUSUdDQTNuQmRydTBXMllUaEE4WHpxSHVSTTc2a3NjWUxhRUUzOWpkV0t3?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2026-12-25T16:04:32+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
   },
   {
    "title": "Culp (CULP) Upgraded to Strong Buy: Here's What You Should Know",
@@ -483,18 +483,6 @@
    "ticker": null
   },
   {
-   "title": "Telsey Advisory Keeps Their Buy Rating on Target (TGT)",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSEZodWd5ZWlEbTVSVGRZMUl6QlptWUlpMWppbGxpNE8yUXhpNFBHUGRQSVIzZ19LalQwby03TU9NcERkOHc1aVRETDF6aVZkaWd4Q1pOOWVXTnc3U29pUEk5OEFYSS1meHZxS19FTk96RzJ1czdSYWRWTFBIeWFtMWNCQW1pa3o1NU9jOFdsUTRHY2Y4Z2FaSkxyQVl2V1lRa29aQmZxSUN5SVM0dnVTalpsRDYxNGJtTHRwbEJBS0didklxcC1nMmNhNUZDWS0xR3VLVA?oc=5",
-   "source": "The Globe and Mail",
-   "summary": "",
-   "published": "2026-12-25T13:44:45+00:00",
-   "firm": null,
-   "action": "Reiterated",
-   "rating": "Buy",
-   "target": null,
-   "ticker": "TGT"
-  },
-  {
    "title": "JP Morgan raises Morgan Stanley price target to $198, keeps Neutral",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVXZWUFp5MEdBX2pvRW1UeHJVSlNIREp3SERwa0xTLTNZeEJIUndYMlhVMjNuV1dWR0ZjajhjbFNpdEJ0T3hzOGVFQ2tubHlXcERxd1oyZzdpODJHSlAwU0h1aGdFVzROTEJlOFZuQnlvQWlSLXR0bF9tRVgwN21pQVc2TXlLTHBuYWs4VzNMUmx4eWNqeWRwM19OZ2Z2X2dvRUNFUVd2N2VNZDQtcE1jZDdCbUZfMHFYdTRyeXRB?oc=5",
    "source": "scanx.trade",
@@ -531,8 +519,8 @@
    "ticker": "Z"
   },
   {
-   "title": "Keros Therapeutics (NASDAQ:KROS) Downgraded by Weiss Ratings to \"Sell (D-)\"",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVWpPSTRuMVpwWnNoemF5bUdzajAtSmVLVTJkb1FLZlNwWkRZWjFjdFhfS2pLYlhaTjk2bDhOM3czYUYtRk1nRjFFV3JUbDBmWmRRLV9IVmdPVDhPUm1wbVdDTHRyTjFYLTFsQ2J2YXRWMEZqUEhERVhBM1otcjRERFBWRGI2WHg5LUY4Y3pfVWktRkNtZzZEX1dadEhTeExWMENWOTVjTGh1TzFTUkxtY1lmSm96cS1vSm5ybXpEdzkyWjJxODFNUkZn?oc=5",
+   "title": "Almonty Industries (NASDAQ:ALM) Stock Gets Downgrade from Weiss Ratings",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQXJRVG5VNU1mT29ybjhTTXV0MV81M2pYT3FQZ0JZU3d2TXRWRDBhektTamxhOW9GOFo5djVHV1laZHJJSHE1NUpjVmY5UE1GYjJ0NGVGaDJuVWtZY1h2TEZIZjF0UVo4cmdkNDlXMm1WVXdzdlFjWS1lcFc5WjdvdDJBSkhmR29BTENlcnk4UllybUh5SkZFMUc1OFpHNi1mQzJURkZqYnZzeWtiN0xJTUw4b1gyMnhRTnZ1QVE5QkV0VkZjdnk3OUxWWQ?oc=5",
    "source": "MarketBeat",
    "summary": "",
    "published": "2026-12-25T11:23:45+00:00",
@@ -540,7 +528,7 @@
    "action": "Downgrade",
    "rating": null,
    "target": null,
-   "ticker": "KROS"
+   "ticker": "ALM"
   },
   {
    "title": "CLEAR Secure (NYSE:YOU) Stock Rating Upgraded by Weiss Ratings",
@@ -567,18 +555,6 @@
    "ticker": "MRSH"
   },
   {
-   "title": "Daily Journal Corp. (S.C.) (NASDAQ:DJCO) Downgraded by Weiss Ratings to Sell (D+)",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOakt0U2FrcXpBUUlISzdJNkw5Q0Q0QTBScUFUZUZoZHl5QzZkbkRoNExxZXZ1amFWOUl6czQ4ckoxeUk1SlNpVDNxZGZucjYteV9yaVdYSmRGUUVtVXdfSk9Scm1YRTNXUEdFRU9abVYxRFZfajF4YzU1VWxJVFYwb3ZxNzN2X3RGMHpwYkpOVlRXVHNYWkdvQm5QcHZaWXVRcEI3NU9nWFVFV2dJa3NQX1hqVHNBc2lIMTFCZE1sa0pRRzAyR3pkQUlhTUFkdw?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-25T11:19:50+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Sell",
-   "target": null,
-   "ticker": "DJCO"
-  },
-  {
    "title": "Teledyne Technologies (NYSE:TDY) Upgraded to Buy (B+) at Weiss Ratings",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUXhmNUlsaXJsX2hrZGJ2TUNpQ1Y5cG5sY05EeEhwa0ZYb0FPYmlrcWJOZWx2QUwydGswNDVUQ0YxYW1FR3BtMERhdzY0X0ZRVXZYQjZzNG40a2RpS2p1a1ltQ3A0emdLMnVlSFBTd2V3d1hxRV93YWxfYXFLOFBLcDVTMmZqdUREUUxtbTBsOV94UEYybVlxS002dG5ablZpWjd2cGdSeFFsbXlqY2lBOFRYTkM3bGZXYzVHelJZSTY4aVR3WWc?oc=5",
    "source": "MarketBeat",
@@ -589,18 +565,6 @@
    "rating": "Buy",
    "target": null,
    "ticker": "TDY"
-  },
-  {
-   "title": "Kosmos Energy (NYSE:KOS) Downgraded by Weiss Ratings to \"Sell (E+)\"",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeU1OZ280d2laX0FkX0NRRjJvb1lwYzJkRk1wWC0zb090TGdQVlBBTnV3MXgxNDdlVXZhTW5KdUF2cXMwZUYwT1h2QzNVM0VSTVdDTFZwQ1JtRGJtSE9TWXVqZkNEdlA3M2o2MEJvZllINTJlQW84SHI0TDdRX3c4bjNfaUtQRGhtcGc3eTkyaGRkVWtvNTRvcWtYX2ZBWUhyVk81d0lYeWg2UTdzd1RUdEVBdTVOSXBrQm92ckxNRQ?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-25T11:19:49+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "KOS"
   },
   {
    "title": "WisdomTree (NYSE:WT) Downgraded by Weiss Ratings to Buy (B-)",
@@ -615,8 +579,8 @@
    "ticker": "WT"
   },
   {
-   "title": "Sasol (NYSE:SSL) Downgraded by Weiss Ratings to \"Hold (C-)\"",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYnB0Yll5a3VJcHdRWGh5ejBUR1AzQVFLT1VfZkFUQzZhTGRsMDJ1dzZOdnVuTmVZZGdXSW55UzhxS29pRVBHZng2V1BGSE41WnB0QWIwQS1UdVRPYklLTUVrNTNNNE44U0tVZURPMjJNZGdrLTdXSi1sYTdoZ19OaHJTUzBHNGtKWC11bWpvVWpKZkE5bUFrTEpFVjdFVER4R3VrYU9Kbm5fQ0VyQjJtTm80NkE?oc=5",
+   "title": "Kosmos Energy (NYSE:KOS) Downgraded by Weiss Ratings to \"Sell (E+)\"",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeU1OZ280d2laX0FkX0NRRjJvb1lwYzJkRk1wWC0zb090TGdQVlBBTnV3MXgxNDdlVXZhTW5KdUF2cXMwZUYwT1h2QzNVM0VSTVdDTFZwQ1JtRGJtSE9TWXVqZkNEdlA3M2o2MEJvZllINTJlQW84SHI0TDdRX3c4bjNfaUtQRGhtcGc3eTkyaGRkVWtvNTRvcWtYX2ZBWUhyVk81d0lYeWg2UTdzd1RUdEVBdTVOSXBrQm92ckxNRQ?oc=5",
    "source": "MarketBeat",
    "summary": "",
    "published": "2026-12-25T11:19:49+00:00",
@@ -624,19 +588,7 @@
    "action": "Downgrade",
    "rating": null,
    "target": null,
-   "ticker": "SSL"
-  },
-  {
-   "title": "Hippo (NYSE:HIPO) Downgraded by Weiss Ratings to Hold (C-)",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVUh3SEdSYkdVcWFhclR6TURMSFJPdUdWNF80TmxaZ2w3WUV3a1c4cS1rZkNZeDc4VW9leXRPX2FHN0dYcUdTcFZKTk5TdDRvZjgzWW1mTVBaOGVkSVo2VnhmRkhWcGxGQ1VsN1NpOWJuMlhXQ0NyX3ZmaWxrajJscC1SenliQ193Mm11cXItRDRjOWNEMVlhRFkyZEMzU1BIRVQ0RllOXzRkV3dtS1ZldTlENlp2QQ?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-25T11:19:48+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Hold",
-   "target": null,
-   "ticker": "HIPO"
+   "ticker": "KOS"
   },
   {
    "title": "Churchill Downs (NASDAQ:CHDN) Upgraded at Weiss Ratings",
@@ -663,16 +615,16 @@
    "ticker": "FTNT"
   },
   {
-   "title": "National Fuel Gas (NYSE:NFG) Downgraded by Weiss Ratings to \"Hold (C+)\"",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVY1M1A5TG5nNkJKUldTUjRyMUdTUThWQ3YweHF1WG9iOXRMeWV6Q3lENjBvRDdvdUxwRFZ6V0d4YnBzYmZZdGdsbUE3VkJmRlZGZHZhUHpycGtPdGsxMzVJT0ZJOVBldk5WUEEtVWNvZENMUjdNM1hyUUltbGpoZFA5THVVYXdTS25PTnUzM1UyWDROdHU4Mjh5VlUybUw1QmdTcXcxQXA0UXR2a3Brd0xHVXhUd1V4V2g5Tm9SeVQyQy1s?oc=5",
-   "source": "MarketBeat",
+   "title": "CoreWeave, Inc. Stock 12‑Month Price Target Raised to $101.86, Implies 79% Upside",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd1BlejRWTm5KSFBvZk1NMXFSMjRvS2dQd2ZzajdvdU9FMk1PZ0Z0QkJyc1VwcHdQMTlnT0otMXNnVEtCcmVhc0hrZ2FqSEtoTS1aS3U4c1lweFJfZUR3eHFHNE9MX3pYSE1sdHdVb3ZUMXowQ0tMRk1hY2VBS2lnN1pZQzRIeTFqTGE2WXAxV3d6eS0yU3BtX21UMWpsSDhjeFpOYVBiYng0ak4yQk1ZTzR3VC1sM3ZkNzdmckgxMjRPcFktUjMtQ01XZ2l6LTBMMk1BRg?oc=5",
+   "source": "TradingView",
    "summary": "",
-   "published": "2026-12-25T11:18:05+00:00",
+   "published": "2026-12-25T10:20:00+00:00",
    "firm": null,
-   "action": "Downgrade",
+   "action": "Target raised",
    "rating": null,
-   "target": null,
-   "ticker": "NFG"
+   "target": "$101.86",
+   "ticker": null
   },
   {
    "title": "Key facts: IRT merger expected near Jan. 4, 2027; Raymond James initiates at Outperform",
@@ -867,18 +819,6 @@
    "ticker": null
   },
   {
-   "title": "Deutsche Bank cuts Alexandria Real Estate PT to $44; maintains Hold",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGs3ckpzb1pzODlQbTdMcVVtRjBmdXJEb3l3ODRMQWU2MkxHT0stXzhKVW1LckZiNnpPdHpEeFJqbnpIZ2I0SjJVSlFtMHlGdUVfMVVIT1F5WVFkX19fTU5FODdsb2xzZGlrUm1lNE1Hc1FqdkNQM0ZXTmU1ZExmSk9qc1BOb3NYNGxjbVhKVG9mMmlnTV9kN0NQdVZWYkVXTVR1VFJ4azl3R1M0SzlxNGYyc24?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-24T16:28:38+00:00",
-   "firm": "Deutsche Bank",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$44",
-   "ticker": null
-  },
-  {
    "title": "Walt Disney (DIS) After Analyst Upgrades And Avengers Buzz Is It Fully Valued",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ0NxMHp3VEU1U2RwZjFEOW0zek4wMmtuSmpmM0ZlTDdWekxnLUlER05OcWRidVp0ZUFxbjhaSzU2aE8zUW1hM2RFMlJmQ1FOVmVyOGNVZTJSTFRta2k1QU1jNk5DTXdNaVFEc29KTzJFVV9RSzZWeU1zYXJLWU9ROUNHV1pHaTNVZ3ItcUptTk9Rb0hRQUtpX0c0eUMxa0VKUENMdE5ZdDQzSU5CU0FTU2Q5dGQydFFmUFBaWUZCUmvSAcYBQVVfeXFMTTQ4LXVPbDEtdU5PY1FDbHVzT2dIZjRQNUFCUFl6VmlZUnI3OU1wQm1ybkNvbXFGeDcyUU9KU1owQ0FjcXI0YVBROWhmVUpGNTNlZDdMVFhNR0Qwa0ZJLXdoT09tX05OdElCVE5LSG9aZi1hTkw5NmxEZmZDWGlOcGJjbmUzQUpRT2t0YlpXX3Z5VUNyX0pCeE1wRUt6UkhkR3N1VEpfUFAzdFhIY2hNN194M21lRDFpM2w2X2JFVk0zVEs1d1hR?oc=5",
    "source": "Simply Wall St",
@@ -939,30 +879,6 @@
    "ticker": null
   },
   {
-   "title": "CMRC Downgraded by Needham to Hold",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RWFZJVGN4N1RQai1jUXF4NE1fVU44QUFLZDdsVTBjYnZlM3dVS180WHdFSUxEdWpNSHY1Q1R1MnM1M0RQQThNS1JrS19GYUhHb291bkVzTUR5TDNyWkNmY1luWXhSUkJHRzMzcVVReEtfX3NFZ3hZajNsUjhzdw?oc=5",
-   "source": "GuruFocus",
-   "summary": "",
-   "published": "2026-12-24T14:52:53+00:00",
-   "firm": "Needham",
-   "action": "Downgrade",
-   "rating": "Hold",
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "NNOX Downgraded to Neutral by Ladenburg Thalmann",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdFdIZTA1Ymw2OU5lN1dvYW12SU5ONFR1VjNCZWhzUERyUUg2cVhzY2FHOW8wTDR3TmNUZzRmUEFJd0tfc0RSdFZWZGY5OHBSM3NKX2pvYUFSa2NZODdTeUlPbm9uWlNjWlNoSnpkRWc3ZTZaV3J4Y0Q1Vmo1SVRlMFhUb3pWU0diTDcxRmNBeDU?oc=5",
-   "source": "GuruFocus",
-   "summary": "",
-   "published": "2026-12-24T14:52:53+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Neutral",
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Paid in Upgrades, Not in Points",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWjZRYlZ3NVhlN2N1VXZDWFprbXhtT2ZPYUNtXzdMbGYxSFd2MjRTWG1oQWdwTjNlN2VnVUdFWmpNMVpJNHdiaE5mbjZpUlc4UHJZTWU3TmtEcXd6LUxTWXdpZmZnOHpJRTZJMEZLc2ZYai1wZVgxaGN5V3I0TmFETGs3YnF2ZUVuNGVDVGZjOWhHNnJ0aVNlV3F3?oc=5",
    "source": "Quantisnow",
@@ -971,18 +887,6 @@
    "firm": null,
    "action": "Upgrade",
    "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "SGRP Downgraded to Underperform as Retail Remodel Demand Weakens",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNy11YWJSWGhGY0NON3dpM2w0aXZKdjU2MUpuNGJINGM0TTdvVXh2T19iaF9Fc0FJOG9SdjR3aHBlVDhEZ0w1bjREVGJoN0FnT1pkRmNRd3JobWxRdE03WmZiRktJZkFBbkRiNmJvQzVjNVFFQVZ0bUx2VWxGYmVVRF9zbVIyZzRsODRObDBzNUh5X3BqbzlGdFZjVEZPNGZ4R2VlS2RlMVI1S2VTT0FJbm4tU2NQZUFJY21UcQ?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-24T14:28:00+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Underperform",
    "target": null,
    "ticker": null
   },
@@ -996,18 +900,6 @@
    "action": "Downgrade",
    "rating": null,
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Raymond James initiates coverage of Independence Realty Trust at Outperform, sets price target at $17",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVWhYQ3l1OXlMNTY4Yy1vVVVpVG9KSk51Vloyd0RhX1dGUHRjbVV3YzM4VTVETnFuS2dJNlI1bjhoOU40UzFBOEFLZ0lhaTdoVkRhYVRHNG14WnJ5cDd1ZnRfa21IWG9tSmpIcVlGMkcwVHUzMTl2RGUzT21IT0RMZ2VRVm53VTVXWkwtVVZTdEc2U01UeUlWdmIxSUwtc3ZxRUZfWi1lTmJvOGNvbmVZVEhnWnpMaEJCYWlyWVhabHlXRThMdkJJanBkLV9uODFhSU85dFp4dWFvNGFNUExWTDc0b2daYnBjNjU3VnVGRnNQUE0?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-24T14:19:49+00:00",
-   "firm": "Raymond James",
-   "action": "New coverage",
-   "rating": "Outperform",
-   "target": "$17",
    "ticker": null
   },
   {
@@ -3239,13 +3131,6 @@
     "published": "2026-12-25T02:16:00+00:00"
    },
    {
-    "title": "A 62-Year-Old Retiree Lost $80,565 on $500,000 in Stocks and Bonds in 2022. The Same Retiree With 10% in Gold Lost $7,670 Less, and His Gold Has Nearly Doubled Since",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNekNoeVl2SzBWYzlPZEtPeENIaEFrNjZhWHBHODRVUXNhV0hjUkI5c0F1dW1ldFd4ODRtSkJsS2JBMEV3aUkyZFlIS0o4aGJ2VE1sTHlkNGY5Vnh0bjNZWHNaMnJMZUwyV3MtQXZYd0Y1MXRhWUl4WkVoZmFPQW9QcmJGSmd5WVhXOVN5MVR6cXA?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-24T23:53:00+00:00"
-   },
-   {
     "title": "South Korean penny stocks: 280 of 302 companies that consolidated shares to avoid delisting saw share prices fall",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uQl83UFZIMms3bWRqVG9mMlVZTEF0a1A4bEpCa05YUFZFSTB3cWI5amxBWWFhaUttVFJ0T3ZTQVJpQTlRU0tMd1d0VUZvZVZucVJqeHg5S29zMUlZVkFaMTFfZ1pTMXlDWjdXdUJib2kxekhpVHc?oc=5",
     "source": "BigGo Finance",
@@ -3426,6 +3311,13 @@
     "source": "New York Post",
     "summary": "",
     "published": "2026-12-24T18:20:00+00:00"
+   },
+   {
+    "title": "S&P 500 Extends Winning Streak as Tech Stocks Fuel Year-End Rally",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTFRKazI3NzYwSHF0LXZEQ1FEVnB5SkFuR2NzUXdneDhFUDRJYzJfcVNZWjRWTWRjRkxTY3dJaVlteGZET1pBRUhEajgxTklsSGk4bzhZTWFjNEt3TGVSTExkTGkxVnFTVUloSFhFc1hQejh3TjBldnBvS19pY2t2ZjQtdFJQWXBJUThROHNfU08tY2ZGNUhEcw?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-24T17:37:59+00:00"
    },
    {
     "title": "What Is Behind Christmas Eve's Wild Penny-Stock Swings, From Triple-Digit Jumps to Reverse-Split Slides",
