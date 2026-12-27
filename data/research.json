@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:44:17.462434+00:00",
+ "updated": "2026-12-27T11:50:02.950031+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -15,18 +15,6 @@
    "ticker": "SARO"
   },
   {
-   "title": "Weiss Ratings Upgrades Frequency Electronics (NASDAQ:FEIM) to \"Buy (B-)\"",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU2o3Tzlzb0R6a0o3VEFoeEEwYmQ1R2RPU3EzNklON1hQTVBzb0c5a084RFJldDJtcFZ0cFFUV2tvc3F1bG1yUFVYakNQQk9vTm5sR2pnVHV0ZE04cE16Und1cFBObzJVNUt4MVRiOU54ZWE4WVdFMU1RVnFPa040dGRpb3c2N2xxOHZlSGNGNlV4WldsU1ZucXRjVjc5U3BSUWpkdHZobmEzT2UxSmpaUF9CcXgzdDRDWEZGbjB3NDRfZE1UT3c?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-27T11:09:50+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "FEIM"
-  },
-  {
    "title": "CommVault Systems (NASDAQ:CVLT) Stock Rating Upgraded by Weiss Ratings",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR2J2ZE5zckpSM05tLTByWUVjQ3FZRG1EZ3EwUUhsRjJoYXhZNUVnc2hvZVUxZy1DZlpNRTlTQ2JYemhMOXdpQjZ6QjNVWE5aSFdtZHlvbDNPQTlUMTR5cDBLeGZiNmVlWUE5dVl6dlhYNWR4dUpoTnJZN1MyZkFtQjkzYzJ3TjVudUIyUFFXSS1BQ1FjcnZIZGtxQzM4amswWF8yeHJ4OXNXb05VSHhKT29aNTJ2alA4NG9CUE9UcVZueXhLWVltVlJ3?oc=5",
    "source": "MarketBeat",
@@ -37,6 +25,18 @@
    "rating": null,
    "target": null,
    "ticker": "CVLT"
+  },
+  {
+   "title": "Weiss Ratings Upgrades Frequency Electronics (NASDAQ:FEIM) to \"Buy (B-)\"",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU2o3Tzlzb0R6a0o3VEFoeEEwYmQ1R2RPU3EzNklON1hQTVBzb0c5a084RFJldDJtcFZ0cFFUV2tvc3F1bG1yUFVYakNQQk9vTm5sR2pnVHV0ZE04cE16Und1cFBObzJVNUt4MVRiOU54ZWE4WVdFMU1RVnFPa040dGRpb3c2N2xxOHZlSGNGNlV4WldsU1ZucXRjVjc5U3BSUWpkdHZobmEzT2UxSmpaUF9CcXgzdDRDWEZGbjB3NDRfZE1UT3c?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-27T11:09:50+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "FEIM"
   },
   {
    "title": "Weiss Ratings Upgrades Octave Specialty Group (NYSE:OSG) to \"Sell (D-)\"",
@@ -96,6 +96,18 @@
    "action": "Target raised",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Truist Securities raises Park Hotels price target to $18, holds rating",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWQ1MjZzQUJsZnk0U3pGbUhPYkZfeWd2WTNuSnM2djg4YVM2bWlESm9FTmZ6U05yMEpfdldrVWFHc1E0LXJOcWhkVG50VkpRNkJZeVBVald5a19SYVJPMXpNSnBtNmpTajAyUGtvS0tqbXpNRFRaR2NuUWZEem5sVW85bjMzcDVjZnpMRlRIelVUWnlhaTBYTUJhbkpqbVpGZnFjRE1lSS1Ed0ljWi1UX1RITVlSOEE1cG1Ga3RrWQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-27T08:04:21+00:00",
+   "firm": "Truist",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$18",
    "ticker": null
   },
   {
@@ -364,10 +376,10 @@
   },
   {
    "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRXgxZ1ZsT04ybXNwdVZqV09xRlJMWnJpZEwyNjd3QV9uM3dlaE5za0xZclIyb1RfRFpDV0tJWnFiYm51WHdQLUg5S21QRU8xQXMtbmF2bTZleUhEcExPS041eWpzd2Vidkt1WDBTeWhJcFNFb1hBNjZsd0ZRNncwS1FWMzVKVHhNSW01bU1pUFNkVC1KZ1U5WGhBWmFqdGVrN3o0M0sySndNNHM2X3hnRjVTN1paZm9PalZ1d0tpZUZCY0M3OTVxWkFJZnAzMGo1c1hreV9qWTllRTUzdHpLQ0M4OGZNZUZ2akJKTkd3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORzhtQlJCVnZvWjdFQWZlYnpXdVluVk1nemV6T3NxaTFTYnlNTzJBdVRmZkZMYnhTS25XdjA1Y1VaNTJjc1FVQ0xsMW5OYVRXQXB4Mk9aeElaUVhQdWxEbkVJVHE0cjJHQmlkUHMxMU50bzQ3NnJabHcxVDEtT0d1TnFJaW1hZmtEQi0xb3dmck5BUTBQNFBpYllTNllxM1VxM1o3MDlJc0FOUGJpYl9uSmVGemlBcmpBZ19hYW55d3VKQWUxcVpOMTVKOHJxOXBpSVN4Uk42SkxXLTA5d09YQmVvZXJVQQ?oc=5",
    "source": "The Globe and Mail",
    "summary": "",
-   "published": "2026-12-26T10:34:05+00:00",
+   "published": "2026-12-26T10:41:30+00:00",
    "firm": null,
    "action": "Target cut",
    "rating": "Sell",
@@ -435,18 +447,6 @@
    "ticker": "ENVX"
   },
   {
-   "title": "Wall Street Zen Upgrades GoDaddy (NYSE:GDDY) to Buy",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS1lWcUdIazZvajM0NHJWb0lPQzdBVWVGZmJwOUF2bHQybkFOQjJIT0tuZDlOWEpuYnkzN0dCcFdDQ25QcElZcVFsTGZCZDI4UFpEZlhFdzF2N1oyMDgxWmRyYkRqWkkxWURpV3NGS1NWLVBhYXFUbVZ6d1VhaGhma09SbnJMY3JsM1EzUVFCcE1CRGxnRVdrUXM0b2d1dm5KcWZEa01LZUx4YTBaZnhEaQ?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-26T06:29:36+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": "Buy",
-   "target": null,
-   "ticker": "GDDY"
-  },
-  {
    "title": "Biodesix (NASDAQ:BDSX) Stock Rating Upgraded by Wall Street Zen",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMnRPRHFhbzhCa1FHUi1rRkExNWMxeWR3YVc5a2NPZTQ5UnZRcFhuLTNZTmM1YVh0QUV4S19ESzVudFdoN2xZNEY4VUw2aXNwWnBuQTRNVGRKekRWWDNnaDlIUENQVWNueDNqU3pnRlZCOEFuSWJLclRycnNHNlhhWEFjWVdPd2pKcjdUR3c4aFBtYlhHV24tLWo0aWo3c29hUXRtZzM2WVBwNHJIb1RxZjNlTkxwNFNOenB6ck91ZW0?oc=5",
    "source": "MarketBeat",
@@ -457,6 +457,18 @@
    "rating": null,
    "target": null,
    "ticker": "BDSX"
+  },
+  {
+   "title": "Wall Street Zen Upgrades GoDaddy (NYSE:GDDY) to Buy",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS1lWcUdIazZvajM0NHJWb0lPQzdBVWVGZmJwOUF2bHQybkFOQjJIT0tuZDlOWEpuYnkzN0dCcFdDQ25QcElZcVFsTGZCZDI4UFpEZlhFdzF2N1oyMDgxWmRyYkRqWkkxWURpV3NGS1NWLVBhYXFUbVZ6d1VhaGhma09SbnJMY3JsM1EzUVFCcE1CRGxnRVdrUXM0b2d1dm5KcWZEa01LZUx4YTBaZnhEaQ?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-26T06:29:36+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": "Buy",
+   "target": null,
+   "ticker": "GDDY"
   },
   {
    "title": "Palomar (NASDAQ:PLMR) Downgraded by Wall Street Zen to \"Hold\"",
@@ -999,18 +1011,6 @@
    "ticker": null
   },
   {
-   "title": "Mizuho raises DuPont de Nemours price target to $180, keeps Outperform",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUXl0WXJNT1ZFbkZRNG1kaVNDN2ZIeU9ZWlN2Tzl4ajFTV0FsSmNZSkVMQlJnNWtaOXVTN3NFeFZhNzRMUWNtc0tvMGVMUmxCOURHZEhPaVZIVzZOaGZZbkJUWjQ3QWpBbXAtMDJ6UUEyVTlWOWxKQ24ySl9DV3RIUFY5YklNbmFZLXh5MXlyNVc5UHhzb3VOQjNjNVI4a1ZsLUkxbk1hLTVKcjZuVXNpUnY0WU0xM0xDY1F6UlFDeEVJbHo1bFZZcg?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-25T06:42:30+00:00",
-   "firm": "Mizuho",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$180",
-   "ticker": null
-  },
-  {
    "title": "enGene Therapeutics Inc. Stock 12‑Month Price Target Raised to $4.83, Implies 161% Upside",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdlhvZG10NTlFNXRvM3hzLVd0UWhIdV9pYzdydDlSUjR5R2ZNd3lONXFsTzFIbmxxSzV5YUsxU3doQWJKaG5Pc2UwVGYwak9LRmE5dDROVmxQUldFOE80d2RydWN6a09qdV9yWmM2SHQ0THRZSTRlRE1aWF93ZGszOWhRSktiLUx0dHhuQTRfWGlGWkRtRHZTTmVMMXZCM1ZMTERJa19KSC1xbkl1bFN6b1VQRzBVUEV2SUlzNVhxME53TlBxeTFuR3k2bDMydU1TRG9kZTZBLUt5MGUwTW9kVA?oc=5",
    "source": "TradingView",
@@ -1056,18 +1056,6 @@
    "action": "Target cut",
    "rating": null,
    "target": "$44.27",
-   "ticker": null
-  },
-  {
-   "title": "Deutsche Bank cuts Alexandria Real Estate PT to $44; maintains Hold",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGs3ckpzb1pzODlQbTdMcVVtRjBmdXJEb3l3ODRMQWU2MkxHT0stXzhKVW1LckZiNnpPdHpEeFJqbnpIZ2I0SjJVSlFtMHlGdUVfMVVIT1F5WVFkX19fTU5FODdsb2xzZGlrUm1lNE1Hc1FqdkNQM0ZXTmU1ZExmSk9qc1BOb3NYNGxjbVhKVG9mMmlnTV9kN0NQdVZWYkVXTVR1VFJ4azl3R1M0SzlxNGYyc24?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-24T16:28:38+00:00",
-   "firm": "Deutsche Bank",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$44",
    "ticker": null
   },
   {
@@ -2984,6 +2972,13 @@
  "penny": {
   "news": [
    {
+    "title": "If You Buy Nvidia Today, Here's What It Needs to Do to Double Your Money in 2027",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNWozTkZKVW9QOUxQRDhhVWhvNkNmZlZseTNEOVAtR1hDcjJISkJQOHNYTWxEYlBNLTMzSnpDc2VHYnlQaTlNcDhiblhiTjlmQjdXa2c4QUo5aWFNbHNJMGhYeE5Tby1lZTJlZjFtSlRWYXlGVWw0WHFvbmFVWUgtSUhtbWhUQnhnM0JzVks5R1Rzb1ZRUGphOA?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-27T09:30:02+00:00"
+   },
+   {
     "title": "57 Best Metal Stocks To Buy In India December 2026",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tNnQzbjhzcnFFZGlJaUk3Uzd5ZV9zRUxaZWhiSHZ1WHdSTUtBV25FNlFUVnpveTdXTjhvZmpiY2E3THhic0RJN1drSlZXWXNlZ0hIZ0tzbXR1WldqTGs3T1Y4VjZ5azJXNzVrNg?oc=5",
     "source": "Samco",
@@ -2996,6 +2991,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-27T06:03:00+00:00"
+   },
+   {
+    "title": "Nvidia's Highest and Lowest 2027 Price Targets Are $220 Apart. Here's Where I Land.",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWU1vRGFLSFdJbnRRdlduOXlMdUN2aXFFVVRxMDFRRzNzNk40LUJhTnVXSHA4VnhzREJVTFRteHIzS084cUFJdGpZaHREalZ0dzRtWGI5UjZRVXA5UHNxR0dGdjAzdHk4czZzMU5DSFFFQmRUUFd1ZXI3alBqQTZYc25rTUlGYVlTUjdXMlBmSjVOeDdtSnZoNlhkOUJtT2c?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-27T05:20:00+00:00"
    },
    {
     "title": "4 penny stocks plunge up to 71% in six months. Do you own any?",
@@ -3103,13 +3105,6 @@
     "published": "2026-12-25T06:51:10+00:00"
    },
    {
-    "title": "47 Best Hotel Stocks To Watch In India For December 2026",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ic3FzeFQyaEpjMXNXdENnNzR3SU5YdE8xTDR5RjZMVXJHTEhidkpKUGZ2NXhVNWplVVFuZDFZN0tZLWw0MzZGY05QQ1ByYzFDTFlMQTZWeUcxd2tmeURFeWdtc2hYbXZIVW9CWA?oc=5",
-    "source": "Samco",
-    "summary": "",
-    "published": "2026-12-25T06:51:09+00:00"
-   },
-   {
     "title": "20 Best Stocks Under 50 Rs In India December 2026 For High Returns",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92U3Fjd2lHOGFGOGZCWE1YTDJpVmo0TktIVk5LUkx5NkE2R3B5M0Y5VjBmZWRYS25aNjB3SlhWMVFVUVNrRVZQX3YzM2FiOHg4b0FhN3kwY1dkejdFWWtFd0dNNlEtRVh4TjNLQnVzRFJWa1ZO?oc=5",
     "source": "Samco",
@@ -3122,6 +3117,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-25T02:10:00+00:00"
+   },
+   {
+    "title": "A 62-Year-Old Retiree Lost $80,565 on $500,000 in Stocks and Bonds in 2022. The Same Retiree With 10% in Gold Lost $7,670 Less, and His Gold Has Nearly Doubled Since",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNekNoeVl2SzBWYzlPZEtPeENIaEFrNjZhWHBHODRVUXNhV0hjUkI5c0F1dW1ldFd4ODRtSkJsS2JBMEV3aUkyZFlIS0o4aGJ2VE1sTHlkNGY5Vnh0bjNZWHNaMnJMZUwyV3MtQXZYd0Y1MXRhWUl4WkVoZmFPQW9QcmJGSmd5WVhXOVN5MVR6cXA?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-24T23:53:00+00:00"
    },
    {
     "title": "South Korean penny stocks: 280 of 302 companies that consolidated shares to avoid delisting saw share prices fall",
@@ -3248,20 +3250,6 @@
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-24T19:33:00+00:00"
-   },
-   {
-    "title": "MiMedx (NASDAQ:MDXG) Penny Stock Slides 4% With FTC-Cleared Sanara MedTech Acquisition in Focus",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObm9qRFY2Y1RDLTlNRC1nTTlUYXUxSU9kY0poN1N0VnZUUGZfREp5LWFCSlNvRG1kWDA3aG4zR2lQd0Q3TmRqN3BpYTBDT0kxUWZjYl9xQ3V6ZUpBWF94TWNMMXltZVJRMl8yNTRvOGV1LWdDZHkteloxM2JRNFBfci01WFE4cHlDcnBHNDhTUnFpR2xkY01uMThFUllPbzlLTDV3MkQ0VHpDQjNWTm42QTNzZHp6MllTLVZTeGZoekxKZFJEU0E?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-24T19:33:00+00:00"
-   },
-   {
-    "title": "Eos Energy (NASDAQ:EOSE) Penny Stock Shares Close 17% Higher as $150 Million Tax Credit Sale Adds Cash",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYi1YSVJfckJ4Y1Q0VS15VHZGaXdPVVRHRjBLaXF1MjVnSWtWLUpZdlFLcVpmSThyLXdTNE5mUTFoejNISVJGbVdOS09qa2dEMG5QSDhKZzVlTjVISDJXTTYzT2lWdFNVZFcyc2RBQnhxMko2MzZVWmtfb3JrM0lLbng3NlBLcWI2V2xQWjh4ZXdob1lFTXl1OWQ1eFQtMTVZQTNpZkVQOUNSdVlzelYxZlBuZXlGZ2VvLXVtWGcyT245dGJnbnJVRHdXU0x3ajg?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-24T19:33:00+00:00"
    }
   ],
   "stocks": [
@@ -3295,78 +3283,6 @@
       {
        "title": "York Space Systems (NYSE:YSS) Penny Stock Slips 4% With $581 Million Backlog and $14.9 Billion Pipeline in Focus",
        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSVB4VzFXTlRVRzBnajBpR1ZNbW1pbW9LUV9lRWZTM2N0YlpKekliVXlIaC16bm02Y2lMM3ozNXRpeDZQTURCTnV0VFJ4eERxUUVCMWc2Mkg3bXZRWDN6c0xWOTEwbG1sbzloVmVMb2hYRnpQV1JkN1dNRjdKd1REUkl6aWFLOVEyd21uaXJOcXZZRUMwejlCTVVuYmdwR1ZZUVBFV3VUMFV3eGIwMUF1WEtOaW1YcVQ5X29PZXdiLTNUSVowZlU2LVdBeW9JUWF1THVvVzNndFM?oc=5",
-       "source": "kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "EOSE",
-    "price": 1.72,
-    "change": 0.25,
-    "change_pct": 17.0068,
-    "prev_close": 1.47,
-    "as_of": "2026-12-24T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 3,
-     "buy": 6,
-     "hold": 8,
-     "sell": 0,
-     "strong_sell": 0,
-     "score": 0.71,
-     "verdict": "Buy",
-     "prev_score": 0.71,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 2,
-     "headlines": [
-      {
-       "title": "Eos Energy (NASDAQ:EOSE) Penny Stock Surges 17% on Christmas Eve After $150 Million Tax Credit Deal",
-       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGdISGZDMUQ3QnUxV3lBRXdCLWdBWWpSQ3ZrQU5LM0FpSXpFQzJWWmM4dmhSaF9HWndfejQ4TU1VUkVaT1M3ZkZZbENPb1MxNGJMUllZLTVnUGpjbk04MFJMbGJVc3Rna200b0x0UVN6S1JBOWQxdDlLUGhpeFZEenV3cDdoUk85VU9pQk5sNXJmOU9mVXdfbUFySzczUlcwLWVKdUI0YV9MbE9pRFFmUjJYY0ZpbG5neWZCd3hLaS1tSjFIWEpfSjVR?oc=5",
-       "source": "kalkine.ca"
-      },
-      {
-       "title": "Eos Energy (NASDAQ:EOSE) Penny Stock Shares Close 17% Higher as $150 Million Tax Credit Sale Adds Cash",
-       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYi1YSVJfckJ4Y1Q0VS15VHZGaXdPVVRHRjBLaXF1MjVnSWtWLUpZdlFLcVpmSThyLXdTNE5mUTFoejNISVJGbVdOS09qa2dEMG5QSDhKZzVlTjVISDJXTTYzT2lWdFNVZFcyc2RBQnhxMko2MzZVWmtfb3JrM0lLbng3NlBLcWI2V2xQWjh4ZXdob1lFTXl1OWQ1eFQtMTVZQTNpZkVQOUNSdVlzelYxZlBuZXlGZ2VvLXVtWGcyT245dGJnbnJVRHdXU0x3ajg?oc=5",
-       "source": "kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "MDXG",
-    "price": 3.37,
-    "change": -0.13,
-    "change_pct": -3.7143,
-    "prev_close": 3.5,
-    "as_of": "2026-12-24T20:32:08+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 2,
-     "buy": 8,
-     "hold": 1,
-     "sell": 0,
-     "strong_sell": 0,
-     "score": 1.09,
-     "verdict": "Buy",
-     "prev_score": 1.09,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 2,
-     "headlines": [
-      {
-       "title": "MiMedx (NASDAQ:MDXG) Penny Stock Retreats 4% as FTC Clearance for Sanara MedTech Purchase Nears Closing",
-       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNUctMHZZaFdXcVp3SjFPOWxBTU5xZDJKYjk1Mzd0Z2VMdl9IYmI4clNrel9ielhZUlMxemNITjBncHlLVG1fUzcxZzFraVhDRTFSaWhlX0JsUHA3eEtVZEFxUG1XSDYxd1FuRjhxbUJYamF5dkZKcDBGZm9jclU4U19sZXAzVVZISFlldEZsV2RweUpqMHhDSVp6RUowTzFoa0h5bzFyVXg5ajZrSnpzRnJsN3VoUG9jcmltU2VCQkVMNXBTS2tXanozN3dVZ0k?oc=5",
-       "source": "kalkine.ca"
-      },
-      {
-       "title": "MiMedx (NASDAQ:MDXG) Penny Stock Slides 4% With FTC-Cleared Sanara MedTech Acquisition in Focus",
-       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObm9qRFY2Y1RDLTlNRC1nTTlUYXUxSU9kY0poN1N0VnZUUGZfREp5LWFCSlNvRG1kWDA3aG4zR2lQd0Q3TmRqN3BpYTBDT0kxUWZjYl9xQ3V6ZUpBWF94TWNMMXltZVJRMl8yNTRvOGV1LWdDZHkteloxM2JRNFBfci01WFE4cHlDcnBHNDhTUnFpR2xkY01uMThFUllPbzlLTDV3MkQ0VHpDQjNWTm42QTNzZHp6MllTLVZTeGZoekxKZFJEU0E?oc=5",
        "source": "kalkine"
       }
      ]
@@ -3424,6 +3340,37 @@
     "watch": false
    },
    {
+    "symbol": "EOSE",
+    "price": 1.72,
+    "change": 0.25,
+    "change_pct": 17.0068,
+    "prev_close": 1.47,
+    "as_of": "2026-12-24T21:00:00+00:00",
+    "consensus": {
+     "period": "2026-12-01",
+     "strong_buy": 3,
+     "buy": 6,
+     "hold": 8,
+     "sell": 0,
+     "strong_sell": 0,
+     "score": 0.71,
+     "verdict": "Buy",
+     "prev_score": 0.71,
+     "trend": "flat"
+    },
+    "mentions": {
+     "count": 1,
+     "headlines": [
+      {
+       "title": "Eos Energy (NASDAQ:EOSE) Penny Stock Surges 17% on Christmas Eve After $150 Million Tax Credit Deal",
+       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGdISGZDMUQ3QnUxV3lBRXdCLWdBWWpSQ3ZrQU5LM0FpSXpFQzJWWmM4dmhSaF9HWndfejQ4TU1VUkVaT1M3ZkZZbENPb1MxNGJMUllZLTVnUGpjbk04MFJMbGJVc3Rna200b0x0UVN6S1JBOWQxdDlLUGhpeFZEenV3cDdoUk85VU9pQk5sNXJmOU9mVXdfbUFySzczUlcwLWVKdUI0YV9MbE9pRFFmUjJYY0ZpbG5neWZCd3hLaS1tSjFIWEpfSjVR?oc=5",
+       "source": "kalkine.ca"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
     "symbol": "IEP",
     "price": 2.6,
     "change": 0.21,
@@ -3448,6 +3395,37 @@
       {
        "title": "Icahn Enterprises (NASDAQ:IEP) Penny Stock Surges 9% as Energy Shares Advance During Christmas Eve Trading",
        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQll2OG5oRlZ5SjN2YldTa3M5T0VpVFdGMDNrLUVqWFNUVi0tWkZrU3RDZFZQMGo1OVQwdWxORlVPUERtN1ZSN3FOdXlRY1E0WVZEbHMzWFQ1WmJYNVRSSWFKU2lsTFN4RzJPLWM0ZlhmeUhsQ0xsbTd1Zi1CX3NJSldtWlA4NGFQVDl4YUtLTlV1LVo0RnBGcm9LeDRuWTNEMWtOMVYtM0RKdnlqNUd2TUQ2TTl1TktXZHpDc0dOelk3T3hrOGszN2lZY2k4QQ?oc=5",
+       "source": "kalkine.ca"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
+    "symbol": "MDXG",
+    "price": 3.37,
+    "change": -0.13,
+    "change_pct": -3.7143,
+    "prev_close": 3.5,
+    "as_of": "2026-12-24T20:32:08+00:00",
+    "consensus": {
+     "period": "2026-12-01",
+     "strong_buy": 2,
+     "buy": 8,
+     "hold": 1,
+     "sell": 0,
+     "strong_sell": 0,
+     "score": 1.09,
+     "verdict": "Buy",
+     "prev_score": 1.09,
+     "trend": "flat"
+    },
+    "mentions": {
+     "count": 1,
+     "headlines": [
+      {
+       "title": "MiMedx (NASDAQ:MDXG) Penny Stock Retreats 4% as FTC Clearance for Sanara MedTech Purchase Nears Closing",
+       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNUctMHZZaFdXcVp3SjFPOWxBTU5xZDJKYjk1Mzd0Z2VMdl9IYmI4clNrel9ielhZUlMxemNITjBncHlLVG1fUzcxZzFraVhDRTFSaWhlX0JsUHA3eEtVZEFxUG1XSDYxd1FuRjhxbUJYamF5dkZKcDBGZm9jclU4U19sZXAzVVZISFlldEZsV2RweUpqMHhDSVp6RUowTzFoa0h5bzFyVXg5ajZrSnpzRnJsN3VoUG9jcmltU2VCQkVMNXBTS2tXanozN3dVZ0k?oc=5",
        "source": "kalkine.ca"
       }
      ]
