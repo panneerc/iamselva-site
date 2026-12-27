@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:04:08.534843+00:00",
+ "updated": "2026-12-27T10:09:34.932662+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -279,18 +279,6 @@
    "ticker": null
   },
   {
-   "title": "Corteva, Inc. Stock 12‑Month Price Target Cut to $11.92, Implies 54% Upside",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRTBUOUh6WjBJR3pfcTItaEh1M2o5MjhMVDQwODZ4cHoweEJlZDJDWVFsNDF3WEVHV3AxTk1CQ1d5cUdEYVk0WHZ4azUxcmljMkRWNG1ReDdfOXN3YmJDRWY0RldOXzVIOHVjN3IzbnI0YTM3b3hST2ZlcDduYS0zRS1WRmhiOFZOb3BvanduSV91ZUpLb0pzazhmTkZKa0NzQWhtay1tbm4wMmRlT0JoT1JCenF2NC1HNU5YaVdTYUQ5ZnVlSk83TlVlaTU?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-26T07:20:00+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": "$11.92",
-   "ticker": null
-  },
-  {
    "title": "WPP plc Stock 12‑Month Price Target Raised to $26.96, Implies 1% Upside",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbEhsMFQ1cVVqMjB1MDBVTHp4WDdrN0wybXQ4UnNONF84VWpWaUItQk5WaHFlR0Fnb0l6cEFsb3B2aXhaakJwYVlKZ1Z0czJzWWNJZG1CbGRYanpaZFUxMUgtMVRmekFFWE1rVjZkYk03dU1waVpDalN6aFpWT1M4R1pwZkpPVDYwQ0lTaWFjaHJyYmtZS2NZX01qaUtsencteDFtRmhnOXdad3U3UDR5bkxIZGtGaERzT3VrR0VESGpIU0p1ekRrMkh3?oc=5",
    "source": "TradingView",
@@ -300,6 +288,18 @@
    "action": "Target raised",
    "rating": null,
    "target": "$26.96",
+   "ticker": null
+  },
+  {
+   "title": "Corteva, Inc. Stock 12‑Month Price Target Cut to $11.92, Implies 54% Upside",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRTBUOUh6WjBJR3pfcTItaEh1M2o5MjhMVDQwODZ4cHoweEJlZDJDWVFsNDF3WEVHV3AxTk1CQ1d5cUdEYVk0WHZ4azUxcmljMkRWNG1ReDdfOXN3YmJDRWY0RldOXzVIOHVjN3IzbnI0YTM3b3hST2ZlcDduYS0zRS1WRmhiOFZOb3BvanduSV91ZUpLb0pzazhmTkZKa0NzQWhtay1tbm4wMmRlT0JoT1JCenF2NC1HNU5YaVdTYUQ5ZnVlSk83TlVlaTU?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-26T07:20:00+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": null,
+   "target": "$11.92",
    "ticker": null
   },
   {
@@ -999,6 +999,18 @@
    "ticker": null
   },
   {
+   "title": "Key facts: Dollar General sales up 3.1%, EPS 16.4%; two upgrades; forecasts beat estimates",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQamFiRjEzcVVIMDFMYk9LSTVXLVplaGhTZlNGM2haMl9pNkd1R3dmZ1ZHUnd6V1Bmb1E0cTdNMWhPSXJkS1NESFJ4TkkxQUl2ay0yQ3JMMndMZUczSDJudjFzcThpWHRLa2JYXzhUS1VIeDRxTFRTMzBqS3JXOFBKaVNYdnA0QUVrRVFoR2pxSDRLQzBWdUQ1TG5wNm5oeEFSd3lfaWZUZ2JMMEw2TWFSYUNOM3M1djExTGwteGRsSC1sR0VZLW82RlgzWEhkZ3NtMU1rZUZBMTBkN2ZEanpz?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-25T08:00:00+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Oscar Health, Inc. Stock 12‑Month Price Target Raised to $36.7, Implies 41% Upside",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMzJMc3R3eHB5d2JsMVpmWU92QW5vQkNPR3pEN0E0cVRvSzlPcFZkbHJwejlONXJBbnpDaTN2QTVKRTctOXB5SjVzQ1c1Q256dlg1QXJhWDZjOEZpUjJJdV9kTmdOOEIxaWFaTS1pd05mbUtCdHRXTDBLSGU1X1RNNWtuQ3k3alA5QjZKTlVUWFplblZZaHl1MTFXTGVhOG1VOXhSN3hBLWxSMHVueUFXN19QV01RTllSbEt0RlhjM3JmUEtDdTBiSjVqMVoxS2JuSmsxZW1B?oc=5",
    "source": "TradingView",
@@ -1059,18 +1071,6 @@
    "ticker": null
   },
   {
-   "title": "Mizuho raises DuPont de Nemours price target to $180, keeps Outperform",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUXl0WXJNT1ZFbkZRNG1kaVNDN2ZIeU9ZWlN2Tzl4ajFTV0FsSmNZSkVMQlJnNWtaOXVTN3NFeFZhNzRMUWNtc0tvMGVMUmxCOURHZEhPaVZIVzZOaGZZbkJUWjQ3QWpBbXAtMDJ6UUEyVTlWOWxKQ24ySl9DV3RIUFY5YklNbmFZLXh5MXlyNVc5UHhzb3VOQjNjNVI4a1ZsLUkxbk1hLTVKcjZuVXNpUnY0WU0xM0xDY1F6UlFDeEVJbHo1bFZZcg?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-25T06:42:30+00:00",
-   "firm": "Mizuho",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$180",
-   "ticker": null
-  },
-  {
    "title": "enGene Therapeutics Inc. Stock 12‑Month Price Target Raised to $4.83, Implies 161% Upside",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdlhvZG10NTlFNXRvM3hzLVd0UWhIdV9pYzdydDlSUjR5R2ZNd3lONXFsTzFIbmxxSzV5YUsxU3doQWJKaG5Pc2UwVGYwak9LRmE5dDROVmxQUldFOE80d2RydWN6a09qdV9yWmM2SHQ0THRZSTRlRE1aWF93ZGszOWhRSktiLUx0dHhuQTRfWGlGWkRtRHZTTmVMMXZCM1ZMTERJa19KSC1xbkl1bFN6b1VQRzBVUEV2SUlzNVhxME53TlBxeTFuR3k2bDMydU1TRG9kZTZBLUt5MGUwTW9kVA?oc=5",
    "source": "TradingView",
@@ -1104,6 +1104,18 @@
    "action": "Target cut",
    "rating": null,
    "target": "$111",
+   "ticker": null
+  },
+  {
+   "title": "KB Home Stock 12‑Month Price Target Cut to $44.27, Implies 12% Upside",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONWExUkFLR1VOcVItS0NGNmVNUUdJUFItQkpqMDdWVnpMS3FFbm1lMjkzb1o0bWt2QTZ5X1dfU2Rlb2hoTW1SVm54RW9LZjhadXp0VUJuWEd2emFwcnVhRFNPenY2NTk4ZGZkNzEyRGsyVHlmUFRCR2tfb2lqYjg5aUZkbXRuRHdoUVpnQUZQQUNmVjNmWGNtN2psZUtvUnlrVjFONG41NlE1d1JWZ1p6WTNNT1FsZjdYNFhtUzd2UlR2QV9nMDZj?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-24T19:20:00+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": null,
+   "target": "$44.27",
    "ticker": null
   },
   {
