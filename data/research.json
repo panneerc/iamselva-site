@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:07:46.006542+00:00",
+ "updated": "2026-12-27T12:13:15.584084+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -108,18 +108,6 @@
    "action": "Target raised",
    "rating": null,
    "target": "$11",
-   "ticker": null
-  },
-  {
-   "title": "Truist Securities raises Park Hotels price target to $18, holds rating",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWQ1MjZzQUJsZnk0U3pGbUhPYkZfeWd2WTNuSnM2djg4YVM2bWlESm9FTmZ6U05yMEpfdldrVWFHc1E0LXJOcWhkVG50VkpRNkJZeVBVald5a19SYVJPMXpNSnBtNmpTajAyUGtvS0tqbXpNRFRaR2NuUWZEem5sVW85bjMzcDVjZnpMRlRIelVUWnlhaTBYTUJhbkpqbVpGZnFjRE1lSS1Ed0ljWi1UX1RITVlSOEE1cG1Ga3RrWQ?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-27T08:04:21+00:00",
-   "firm": "Truist",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$18",
    "ticker": null
   },
   {
@@ -303,6 +291,18 @@
    "ticker": "WFC"
   },
   {
+   "title": "SpaceX Stock Price Forecast: Morgan Stanley Maintains Overweight Rating, Sets $300 Price Target, Sees Over 100% Upside",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcVpidU5HenBaS1lnN1RWUjBsRXZ4SHB0MGl0d05OV2U0VjZhYkExWlRMWW1FbkVZRk1NZ3JlWE9FYTFiWjRzektHbnFKMUdtS3NfbEI4SnJ2bHR1UTRsa2VoTGw5aWJ6NFlVSF8zSi15Z0IzTjh6bGt6WTJ2UnI4LUJYRmczazRLOVFkbkg4YzktWi1qdTBvT1lmdXUwOTE1cDE1ekp6TWpTS1huUzE4YWNMcU1fT2N3OHQ4aGw5UUxpRXRHbndTb090ZzBFalFKUWlzQXZLdVNweGM?oc=5",
+   "source": "TradingKey",
+   "summary": "",
+   "published": "2026-12-26T20:07:51+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Reiterated",
+   "rating": "Overweight",
+   "target": "$300",
+   "ticker": null
+  },
+  {
    "title": "DIS Stock Surges To Over Four-Year Highs: Why These Three Analysts Have Hiked Price Targets On Disney",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNUW1lQ2tYcG9wS2V6U3dneDVXWFFYaldSRmREUTBXZUFTajZ6NDJtSmxVVmlCRlJkanU1VmJTUDFTbWQtM2xsVHd5ZFhPQnZCUUg4WFFTQ3JTTG1tMlhoZDJiWXBZa2c1d1VYVjBabHplMFZvMmNRS01Pb1VUZG9mdXFrVkdkMGtXZl9aWGllYkVDNVRMZm93YWNiaDJxT25yNGR2eHlPTUxlRFNqaU45aUpmNUc1dk5tT3ZGRXlBSkpFX1ZacTVsT1M1Ynh4N1JrZTVDeGJUdmxtRmlRR1pZMXNSc0ZtaF9nWFNMR0VTSXM2U2hjeEs4?oc=5",
    "source": "Stocktwits",
@@ -322,6 +322,18 @@
    "published": "2026-12-26T17:24:59+00:00",
    "firm": "Wells Fargo",
    "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "IREN Stock Slips, But A Top Wall Street Bank Is Bullish With Double-Upgrade And 50% Upside",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ29va2Zlc01NODlFWmhzNUlTQ0VRSlk5UkZ1NUJOaVRUOWJiYmdZaFVYbV83eGg1aEZtcFFOc3BHbk5WdkpnSkprdGU3QXJ3UWx0c3FVSUU4LVhFNVVvcjBBWF9OUFZTaFVlN1I1Smdpc2NHZ0ctd1BoRUxWNnhDNXFndjRFLUFYb1pQa2N3MUphU2JNZ01oWnVqMzNxNjZQQktjSmd2ZmFHRHBKQnBsQUZkY1B2b1R0b0E?oc=5",
+   "source": "Stocktwits",
+   "summary": "",
+   "published": "2026-12-26T16:24:12+00:00",
+   "firm": null,
+   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -376,10 +388,10 @@
   },
   {
    "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORzhtQlJCVnZvWjdFQWZlYnpXdVluVk1nemV6T3NxaTFTYnlNTzJBdVRmZkZMYnhTS25XdjA1Y1VaNTJjc1FVQ0xsMW5OYVRXQXB4Mk9aeElaUVhQdWxEbkVJVHE0cjJHQmlkUHMxMU50bzQ3NnJabHcxVDEtT0d1TnFJaW1hZmtEQi0xb3dmck5BUTBQNFBpYllTNllxM1VxM1o3MDlJc0FOUGJpYl9uSmVGemlBcmpBZ19hYW55d3VKQWUxcVpOMTVKOHJxOXBpSVN4Uk42SkxXLTA5d09YQmVvZXJVQQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRXgxZ1ZsT04ybXNwdVZqV09xRlJMWnJpZEwyNjd3QV9uM3dlaE5za0xZclIyb1RfRFpDV0tJWnFiYm51WHdQLUg5S21QRU8xQXMtbmF2bTZleUhEcExPS041eWpzd2Vidkt1WDBTeWhJcFNFb1hBNjZsd0ZRNncwS1FWMzVKVHhNSW01bU1pUFNkVC1KZ1U5WGhBWmFqdGVrN3o0M0sySndNNHM2X3hnRjVTN1paZm9PalZ1d0tpZUZCY0M3OTVxWkFJZnAzMGo1c1hreV9qWTllRTUzdHpLQ0M4OGZNZUZ2akJKTkd3?oc=5",
    "source": "The Globe and Mail",
    "summary": "",
-   "published": "2026-12-26T10:41:30+00:00",
+   "published": "2026-12-26T10:34:05+00:00",
    "firm": null,
    "action": "Target cut",
    "rating": "Sell",
@@ -802,18 +814,6 @@
    "published": "2026-12-25T16:31:07+00:00",
    "firm": "Raymond James",
    "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "BLZE Stock On Track For Its Best Day Since March 2024 – ‘Game-Changing’ CoreWeave Deal Sparks Analyst Upgrades",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb0dyT3V3clMyX3J4NjRFcXdPMEF6SmYydXNBWkxHOHRBMXVDOXA2UnprUGoyeXBtU3ltM3I0VDZHeHI2NU56QWI4V0lIa3d1ZmlBSjJwN3R0ZDNyMWlBNlN2Q3d3Z2JqZkR1b3ZqY29QYmx4SWd4d2tlM1RiTGIxMFNucXVvUEdOMEQ5djRxNDhJXzhBdlF0WG1lM2VuaGlUSUdDQTNuQmRydTBXMllUaEE4WHpxSHVSTTc2a3NjWUxhRUUzOWpkV0t3?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2026-12-25T16:04:32+00:00",
-   "firm": null,
-   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -3283,6 +3283,13 @@
    {
     "title": "Kosmos Energy (NYSE:KOS) Slides 4% in Penny Stock Session as Net Debt Sits Near $2.47 Billion",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWUpHQzFiMTE1amk3NGdUT21jTHFCMXQxbGpKTG5kaWhPcVFuaV8tSjJodV9ZT3lwSmw4a2pIdldjWkkwWFZhNUhGYUlLVzhHZElpcWJHMm5IZEo5TG1xS1R5ajl0M0lkX3BIMjZULUFQVHFsOU5XdDVLOHlxTzVDU3RjNUFaM3hlazJYUl9xT3dZSkN4azduN09zaEtGSjFYMUJreFpnbkZ2NnVRMFoza0JTOEtqT0h2Q2c?oc=5",
+    "source": "kalkine.ca",
+    "summary": "",
+    "published": "2026-12-24T20:07:00+00:00"
+   },
+   {
+    "title": "ExxonMobil (NYSE:XOM) Stock Ticks Up 0.62% in Christmas Eve Session With $20 Billion 2027 Repurchase Plan in Focus",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUh0dXZTYzZhSjcwQXQ5Y0xlVkVaTFY3MHE3UnQ2aFhWNkdHd0NwSjZkY09OOTlnT2otMzhucGtPU1FYU3BXYkEyaU5RMkt4LUE4NmNha0hSU19qT083MHJoemVLaVpJUWNKREFiOE5OZm9LVEtrS096b3d5UUZjWWlVcEE4MTJKam9iOHFvbEtTb2FJRTc1R0xwdVczNDN0ZklNS01BYnZuOURtMDdFOVhnQ3lGS3FETlJNTnY4NEM5ZmlEMVlDS2ZpRXRqMXI4MmI5WVh3?oc=5",
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-24T20:07:00+00:00"
