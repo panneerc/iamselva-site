@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-27T23:36:42.666116+00:00",
+ "updated": "2026-12-27T23:42:02.140256+00:00",
  "finnhub": "ok",
  "analyst_moves": [
+  {
+   "title": "Does Upgraded 2026 Guidance Change The Bull Case For Santander Stock (BME:SAN)?",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNemNIbUplWUFNOE5kY0ZOMTBqM1NDT2hUYjVtMWtKd3F0MENDaGlPQjBHUUJBN2FXcloyX1BQODNnUWhJTklqUjVXSG5vN3pQblFxMG9oSGE1QlRYbXJNSDVlM0hTSkFXQ1laSHkzR1ZGczBkVHJSU0dLelJRSkM0cVlVUFRvNGZ4V3VzOHZKTnhxMzUtd1JDbXltVHQ0RmN2?oc=5",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "published": "2026-12-27T23:11:38+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
   {
    "title": "UMBF Downgrades - UMB Financial Corporation analyst downgrades",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3dXlwMkVoRG9MUVQzYy1MWS1uYWZNZjVjcTlkZTNDX1R3Tkk5MkZKS1JEV3dxRm0xSlREbm1abG5QOEF2RmhSZnlOaXdnRE5kOTZTaFZkcW1SdUNIZ1BlYWNHSVZzLWdvUHc?oc=5",
@@ -939,18 +951,6 @@
    "ticker": null
   },
   {
-   "title": "Cantor Fitzgerald reiterates overweight on Salesforce, keeps $300 target",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY0kzZVYwdEttUUpsVWI2SWVobzdGNVVub0I1RjFqclI0V0Zfb0JrSTVMSm9HQjE2WTBBN0tqN1d0X2FaRnBjbGNqM1RZSVdRREQ2cjFTTU1GRnRud0g1MHRJSkJZMExSSHoyTmlYdGlHdlNpdHliaF9uNEFPdkxaN2Yxb1RaSjdxUjBxTjRoZzUxX1RESE1ybTNnd2Jadm54Nnl4TWFYRVh0Vk9HMHo5R0dtM2xfTTVjX2lLbjl5cWkwczNJcUt4LWhwSQ?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-25T23:38:09+00:00",
-   "firm": null,
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$300",
-   "ticker": null
-  },
-  {
    "title": "Morgan Stanley Backs Broadcom's Jalapeno: Oracle's $15.7 Billion Financing Seen as Order Endorsement, Maintains Overweight",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xWDZvbkFnVm5EMms4WUZOTkdITEJ1NFdBZ2dnNXNCRmhNN01McURCSDJYODRIWGFkZU5lU2JmV091LWQwMXJPVVNwVTlvWXNLT0VSOVVYYl9ZSUs0cUU2dGxRcktqMkxOVDA5TjZYWWFBV2JkRkE?oc=5",
    "source": "BigGo Finance",
@@ -1116,18 +1116,6 @@
    "action": "Reiterated",
    "rating": "Buy",
    "target": "$245",
-   "ticker": null
-  },
-  {
-   "title": "Nomura Maintains Neutral Rating on SMC: Fair PE Ratio Cut from 25x to 18x, Closely Monitoring Semiconductor Market Tren…",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45MVZwY05lVVk2SzZEai1hNWc4OTJDLVRwNkV5WXZORHFKZy1VWDlwcXFab0RzLW55dUlPMkl5S1QwS0tkREdUaTlneUlzaTdUNndEbFVWS1lvTjlFTzRYdE8zZTdMMlBUY0dtSWc0SmNKcmcxMFgwcm82bkpVZw?oc=5",
-   "source": "深潮TechFlow",
-   "summary": "",
-   "published": "2026-12-25T06:22:26+00:00",
-   "firm": null,
-   "action": "Reiterated",
-   "rating": "Neutral",
-   "target": null,
    "ticker": null
   },
   {
@@ -1882,7 +1870,7 @@
   }
  },
  "earnings": {
-  "fetched": "2026-12-27T19:39:36.549656+00:00",
+  "fetched": "2026-12-27T23:42:02.140256+00:00",
   "from": "2026-12-27",
   "to": "2027-01-10",
   "days": [
