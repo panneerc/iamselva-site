@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:47:55.267090+00:00",
+ "updated": "2026-12-27T01:53:10.034954+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -51,18 +51,6 @@
    "ticker": "MCHB"
   },
   {
-   "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORzhtQlJCVnZvWjdFQWZlYnpXdVluVk1nemV6T3NxaTFTYnlNTzJBdVRmZkZMYnhTS25XdjA1Y1VaNTJjc1FVQ0xsMW5OYVRXQXB4Mk9aeElaUVhQdWxEbkVJVHE0cjJHQmlkUHMxMU50bzQ3NnJabHcxVDEtT0d1TnFJaW1hZmtEQi0xb3dmck5BUTBQNFBpYllTNllxM1VxM1o3MDlJc0FOUGJpYl9uSmVGemlBcmpBZ19hYW55d3VKQWUxcVpOMTVKOHJxOXBpSVN4Uk42SkxXLTA5d09YQmVvZXJVQQ?oc=5",
-   "source": "The Globe and Mail",
-   "summary": "",
-   "published": "2026-12-26T10:41:30+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": "Sell",
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Hermès stock: Jefferies cuts target to EUR 1,350, keeps Buy",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZzFLWVczUWtyYWNlSkNaOUk2MWFiQnNiY25GV1M4anJrSTFYZU05ekVQT2VZWjFOaUVIMUdZMXdNRFhZS25SMGcxbmk4akc2X0pGOXpxaWdDbHIwT0tPY3d3TlZJcWZTSG4yY05TZXVwQUg1d3pRdERIMm9GSFUxcmcxcWhkbERKNl9NQmpVNWY2STVXMXJtaWhkVGlkS0Q4RjVpLThyRk9WMVlsZWZOWlNzS2dQZkh5WVlwUw?oc=5",
    "source": "AD HOC NEWS",
@@ -71,6 +59,18 @@
    "firm": "Jefferies",
    "action": "Reiterated",
    "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRXgxZ1ZsT04ybXNwdVZqV09xRlJMWnJpZEwyNjd3QV9uM3dlaE5za0xZclIyb1RfRFpDV0tJWnFiYm51WHdQLUg5S21QRU8xQXMtbmF2bTZleUhEcExPS041eWpzd2Vidkt1WDBTeWhJcFNFb1hBNjZsd0ZRNncwS1FWMzVKVHhNSW01bU1pUFNkVC1KZ1U5WGhBWmFqdGVrN3o0M0sySndNNHM2X3hnRjVTN1paZm9PalZ1d0tpZUZCY0M3OTVxWkFJZnAzMGo1c1hreV9qWTllRTUzdHpLQ0M4OGZNZUZ2akJKTkd3?oc=5",
+   "source": "The Globe and Mail",
+   "summary": "",
+   "published": "2026-12-26T10:34:05+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": "Sell",
    "target": null,
    "ticker": null
   },
@@ -435,6 +435,18 @@
    "ticker": "EPAC"
   },
   {
+   "title": "Wedbush raises Eupraxia Pharmaceuticals price target to $25",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcERBY1l3bVBPeEFVZGctbmRKZVNZY1V5OEM4Nk1BWWtFLTM4MmRQZEdVN0tUbEg5WVhGMUplRHVoR2tWVWpoNVNPMm5VUkNaNXRxZUZoUXhkN1Y4TWRzRzV3dVNwajZ2clpNeXRReUxLQU1XVlh6Y3BTMV9UMHlEdl82Y1dYNTFGWXhPWUFqcUZfQjBtS1NpSGFyVHFnN3U5QUFxQzR5MV8yX1pxUTlwWDRR?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-26T04:57:12+00:00",
+   "firm": "Wedbush",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$25",
+   "ticker": null
+  },
+  {
    "title": "Rating Revisions Surge: 197 Upgrades and 303 Downgrades Across Key Sectors This Week",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXZ6REt3MUJOTGNuV3JRcXc1SnpSWmNnTkh3MnhkQWgyVngzODlhOUlSY3o4M0VGZjd4SHl3UGRmTy13R2I3bjEyNWxhVlpJcWQ3MXZZUVFRRkM1dkNpSzBFMTVIUXlKVzhGalg5Tk5NZU43UmRIQlVQVkRxV3JYNkc4ckZjbDcyd0hKOHQ2Mm9Wc0tRNWplM2M0SWN5R1UtRk52Tzl5X2RLdE1lNXZUZVkybTk1UFFfYmhTMDNYZmFnLV9YNWdWX3RDRTA?oc=5",
    "source": "MarketsMojo",
@@ -459,13 +471,13 @@
    "ticker": "CLMB"
   },
   {
-   "title": "'Big Short' Investor Michael Burry Initiates PYPL Position At $49 — And Says Software Selloff Was Not A TACO Trade",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ2VmSDgwWG53Wl8tWEgzMks3andfUFltMkhwMXRzWDJVM00yanMtU0R2NlpvdjBFUGpOaDVqTTdOcEVySXkta2ZOX0FYY1pLcTdUbl8wSHFJR1dsOXh3OEJaNjZ1NzYzTkE3Z2hraU9hNTVha1JmS1FvRjJSajNaMGJUN1RrSnM2M05lZFpEUF9rM1pPbjFLbkRIelo1UmljS093OFZ6eGVXRFZCWkc2NUhPTlRSMHVybXhpX0ZrY0cxQnF5RnVDbEd3?oc=5",
+   "title": "BLZE Stock On Track For Its Best Day Since March 2024 – ‘Game-Changing’ CoreWeave Deal Sparks Analyst Upgrades",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb0dyT3V3clMyX3J4NjRFcXdPMEF6SmYydXNBWkxHOHRBMXVDOXA2UnprUGoyeXBtU3ltM3I0VDZHeHI2NU56QWI4V0lIa3d1ZmlBSjJwN3R0ZDNyMWlBNlN2Q3d3Z2JqZkR1b3ZqY29QYmx4SWd4d2tlM1RiTGIxMFNucXVvUEdOMEQ5djRxNDhJXzhBdlF0WG1lM2VuaGlUSUdDQTNuQmRydTBXMllUaEE4WHpxSHVSTTc2a3NjWUxhRUUzOWpkV0t3?oc=5",
    "source": "Stocktwits",
    "summary": "",
-   "published": "2026-12-25T17:06:33+00:00",
+   "published": "2026-12-25T16:04:32+00:00",
    "firm": null,
-   "action": "New coverage",
+   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -481,18 +493,6 @@
    "rating": "Strong Buy",
    "target": null,
    "ticker": "CULP"
-  },
-  {
-   "title": "Salzgitter (SZGPY) Upgraded to Strong Buy: What Does It Mean for the Stock?",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWEs4TlVkOXpOMlIxenZGdE5KYnBRZDhVTXJnMkFxalNoOWtSVDBDSkFzVlFKdXFpakdlR1AzaTJZcmpSZFRKNHo1bEdINDF6a3MteXlvLVVRaVFJOVJ3bTNBQ2xGWTFGVldaUjFXa1JobXMtb3Jya2l3YnQzNmkxS01ETDAwUkh4dGhDUjh3?oc=5",
-   "source": "Yahoo Finance",
-   "summary": "",
-   "published": "2026-12-25T16:00:03+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": "Strong Buy",
-   "target": null,
-   "ticker": "SZGPY"
   },
   {
    "title": "NN (NNBR) Upgraded to Strong Buy: What Does It Mean for the Stock?",
@@ -663,18 +663,6 @@
    "ticker": "MRSH"
   },
   {
-   "title": "Valvoline (NYSE:VVV) Upgraded at Weiss Ratings",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ2pBTG9VNHR0aWdISUJHWFVvSWtWZWZDS1dQMzlCbWNwb0dOcFJmakJYeGFSeldCQjVlTk1BT0kyb1ZadTVoNnZmX3lOTFJ4cDQwcF9aNFZiaHVNOEtaMllPQnYzREZWM0FrNExwZTJtUkxiT05UQkNPcVg2SGQ0b1g0b2FadGpNTlBGek5vc3llVzZDTFBTalo4TlJWWGFEV3hHeUxqWXB0UQ?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-25T11:19:50+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "VVV"
-  },
-  {
    "title": "Daily Journal Corp. (S.C.) (NASDAQ:DJCO) Downgraded by Weiss Ratings to Sell (D+)",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOakt0U2FrcXpBUUlISzdJNkw5Q0Q0QTBScUFUZUZoZHl5QzZkbkRoNExxZXZ1amFWOUl6czQ4ckoxeUk1SlNpVDNxZGZucjYteV9yaVdYSmRGUUVtVXdfSk9Scm1YRTNXUEdFRU9abVYxRFZfajF4YzU1VWxJVFYwb3ZxNzN2X3RGMHpwYkpOVlRXVHNYWkdvQm5QcHZaWXVRcEI3NU9nWFVFV2dJa3NQX1hqVHNBc2lIMTFCZE1sa0pRRzAyR3pkQUlhTUFkdw?oc=5",
    "source": "MarketBeat",
@@ -781,18 +769,6 @@
    "rating": null,
    "target": null,
    "ticker": "NFG"
-  },
-  {
-   "title": "Scotiabank downgrades Meren Energy to Sector Perform, sets C$2.5 target",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNzdjRlEtS0xfbTZSTHdJNW5pZjlWMVFYWGU0SGFjdXV6Rl9KVExOWTZudS12ZmU4aFlGejhPUjh2QXN0dFRWRjYwVTFwTTVCdTU0ZTdscFlYamhTNzVtNHhjQ0RrUE81V0IzdTVFRFFkbEdlN3lPc0FFM3A3WnEwQ0xZTXpVT2JLWkFXdjNmTmwzQWg3V0RvRU9NSlJlY28wbHM1OUxfTlFzV1ljM0VDZ01UU3BvSm80blRsY1JpVDVUMlhjUlM3aDVBNmFlMW8?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-25T11:15:43+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Sector Perform",
-   "target": "$2.5",
-   "ticker": null
   },
   {
    "title": "SpaceX-Tesla Merger Talk Returns, SPCX Stock Eyes $250, TSLA Targets $500 on Analysts Upgrades",
@@ -961,18 +937,6 @@
    "rating": null,
    "target": null,
    "ticker": "IOT"
-  },
-  {
-   "title": "Mahalaxmi Seamless Ltd Downgraded to Strong Sell Amid Technical and Fundamental Concerns",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUlJCcUlEbF8tZkMwTGJ3eU5PdkhMcHdGSllrVlZCNEJkTTd5ZGNMVjM2NnFiQXloNzVVRkd5QlpzZ0VTRHBlVC1qeDZaUXFMVHlUVTNxWWxDcEVKQktMMzhfNHdRTER2djlzVUw5NXNVc3VmQ0RqeXRta1Bmd01zVlFyRXRqamhYR2w3NjI5N2F4d2lIRkZHY3VlRjV6ZnpLQ3ZRSEthWU1sUmxFMWxGYWN6ZEtOZndzX2luaHhRQURuYnc5VmVTMkF3OGxXLVZxZGVqdEs2S1k5NjFUbXBVdUc5WUk?oc=5",
-   "source": "MarketsMojo",
-   "summary": "",
-   "published": "2026-12-25T02:41:11+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
   },
   {
    "title": "Jefferies lowers Hims & Hers price target to $24, keeps hold",
@@ -3173,6 +3137,13 @@
     "published": "2026-12-24T23:53:00+00:00"
    },
    {
+    "title": "3 Defense Stocks Retail Investors Are Watching After New AI Chip Export Controls",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaWxZRXVrTk1aQnFET2x4UjZYdElDV016cEJTSTUzclN0OG5XSjB1X1lBVm9DT1dJbGY2M1phanhFWXJ5cFEwX2U1a2k4aUdzdDMtVXlFdW1FRVFBbFFmRUtTLTY3N2VERkladExNcURuTExDdjN5dGxrSG9VU3JGaENyX2dxWllJNFlSVm1tWmJiN3FzVGVacTZjT3Fpb0E?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-24T22:11:26+00:00"
+   },
+   {
     "title": "South Korean penny stocks: 280 of 302 companies that consolidated shares to avoid delisting saw share prices fall",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uQl83UFZIMms3bWRqVG9mMlVZTEF0a1A4bEpCa05YUFZFSTB3cWI5amxBWWFhaUttVFJ0T3ZTQVJpQTlRU0tMd1d0VUZvZVZucVJqeHg5S29zMUlZVkFaMTFfZ1pTMXlDWjdXdUJib2kxekhpVHc?oc=5",
     "source": "BigGo Finance",
@@ -3285,13 +3256,6 @@
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
-    "title": "York Space Systems (NYSE:YSS) Penny Stock Slips 4% With $581 Million Backlog and $14.9 Billion Pipeline in Focus",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSVB4VzFXTlRVRzBnajBpR1ZNbW1pbW9LUV9lRWZTM2N0YlpKekliVXlIaC16bm02Y2lMM3ozNXRpeDZQTURCTnV0VFJ4eERxUUVCMWc2Mkg3bXZRWDN6c0xWOTEwbG1sbzloVmVMb2hYRnpQV1JkN1dNRjdKd1REUkl6aWFLOVEyd21uaXJOcXZZRUMwejlCTVVuYmdwR1ZZUVBFV3VUMFV3eGIwMUF1WEtOaW1YcVQ5X29PZXdiLTNUSVowZlU2LVdBeW9JUWF1THVvVzNndFM?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-24T19:33:00+00:00"
-   },
-   {
     "title": "NuScale Power (NYSE:SMR) Penny Stock Shares Close 6% Higher as $1.9 Billion Cash Pile Stays in Focus",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY09qMGo3S0hHcVhjZ1ZkUVZVRzFTQkJMWnRhcG1zWHVncmRta1lZWWVrTVVKbWFCbkZTTTlxVl9aTlNyeG9NOGQ5VEJRaE1NNUlZbmxBdlAxV1d1QUpwcDdqUms5U0VPOXZwM3hCSnVYNmhUTmU1bTdiWDhDVXlVRE43Vm1jYlJiUm4tZWpyZ0RfdjM1YlVjSXJuU0x3bVIxNTdRTkp5dkk2TklueXR1UFJXMTFrZzduckJCdUZvNmJvZFRi?oc=5",
     "source": "kalkine",
@@ -3374,42 +3338,6 @@
       {
        "title": "Stewards (NASDAQ:SWRD) Penny Stock Jumps 15% After Passing on PIXL at Plantation Acquisition",
        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmRRbXQ4blBMMkFvbEpDQlpta1RFM1dzQ2N3d2NhLXhjU2tocFNLb2EyZm5WWXFzY05LNGxSMlU5NE9yUXpqenhVQjVEWmxHMTRSWTlUMHdyTzY2VUpRSVJ0RkNxLXg1ZDVCU1RlSm1ZOFJkSF9kS2lMR01RVGVUR25ORDBnXzFWLVgyZFRHeHNoSXgzZHVWZzBfMUdqM19WdUZTWFVPV0hwbDBpUXZ4V2NJajJZemdRUjJEV2J2OEw?oc=5",
-       "source": "kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "YSS",
-    "price": 4.14,
-    "change": -0.18,
-    "change_pct": -4.1667,
-    "prev_close": 4.32,
-    "as_of": "2026-12-24T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 3,
-     "buy": 5,
-     "hold": 10,
-     "sell": 0,
-     "strong_sell": 0,
-     "score": 0.61,
-     "verdict": "Buy",
-     "prev_score": 0.67,
-     "trend": "down"
-    },
-    "mentions": {
-     "count": 2,
-     "headlines": [
-      {
-       "title": "York Space Systems (NYSE:YSS) Penny Stock Falls 4% With $581 Million Backlog and $14.9 Billion Pipeline Watched",
-       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUk9hNW1Rb0NZNFVCZXh6Ul9MLUFoTko2NGNpWktCZXJvb1pROVVXRXlVQ3FXRjhpNHk2Wk9YNlVEUjZRbEkzaGdjSlBBWmwzbS04UmtTc2p4ZWFabDFZNkRsREt2TF9vQlhweXdHbzNFR0txZjZYSVd2RTZaOHBVc1dzTXZPZ1M0Vnl6eWR4Z3U2NEk3ZEVXN3RJUE90N2ExR1oxN3VOQmR0ay12cm1ibkY1UXMwUmhpUHZwb2NYSTJiV21BOUtEZzdKMjRXVFFsaEFJQ3JR?oc=5",
-       "source": "kalkine.ca"
-      },
-      {
-       "title": "York Space Systems (NYSE:YSS) Penny Stock Slips 4% With $581 Million Backlog and $14.9 Billion Pipeline in Focus",
-       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSVB4VzFXTlRVRzBnajBpR1ZNbW1pbW9LUV9lRWZTM2N0YlpKekliVXlIaC16bm02Y2lMM3ozNXRpeDZQTURCTnV0VFJ4eERxUUVCMWc2Mkg3bXZRWDN6c0xWOTEwbG1sbzloVmVMb2hYRnpQV1JkN1dNRjdKd1REUkl6aWFLOVEyd21uaXJOcXZZRUMwejlCTVVuYmdwR1ZZUVBFV3VUMFV3eGIwMUF1WEtOaW1YcVQ5X29PZXdiLTNUSVowZlU2LVdBeW9JUWF1THVvVzNndFM?oc=5",
        "source": "kalkine"
       }
      ]
@@ -3681,6 +3609,37 @@
       {
        "title": "Aterian (NASDAQ:ATER) Sheds 32% as This Penny Stock's $18.0 Million Brand Sale and Reverse Split Plan Stay on the Books",
        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdG5PNTRjS09Xa1FDWkNrc1VXQ2NnQjd5N2tjVF85aGE1dDhiVDhEdnpCX3dVVUZoU201WWtZYjNCVklzYjd0UTRRQjNVcEJJMGt2SmtVT01VbDdQTERlUzRCMFpnZVRMbUpGMjNBZDhkeFRsSFdOUmlaSHZZRkxmeGt0bFdfYnJmVGY2eklPTkpqYnFkTUVqdm8wM05tOEN6XzdiaUNybUc3aUcyY3lKT2pEdkZneTh2WmpMT3hRMFlLZWdxQVJMczJ4Q0FIOHJ2U2hMN0p3Sy1vdFE?oc=5",
+       "source": "kalkine.ca"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
+    "symbol": "YSS",
+    "price": 4.14,
+    "change": -0.18,
+    "change_pct": -4.1667,
+    "prev_close": 4.32,
+    "as_of": "2026-12-24T21:00:00+00:00",
+    "consensus": {
+     "period": "2026-12-01",
+     "strong_buy": 3,
+     "buy": 5,
+     "hold": 10,
+     "sell": 0,
+     "strong_sell": 0,
+     "score": 0.61,
+     "verdict": "Buy",
+     "prev_score": 0.67,
+     "trend": "down"
+    },
+    "mentions": {
+     "count": 1,
+     "headlines": [
+      {
+       "title": "York Space Systems (NYSE:YSS) Penny Stock Falls 4% With $581 Million Backlog and $14.9 Billion Pipeline Watched",
+       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUk9hNW1Rb0NZNFVCZXh6Ul9MLUFoTko2NGNpWktCZXJvb1pROVVXRXlVQ3FXRjhpNHk2Wk9YNlVEUjZRbEkzaGdjSlBBWmwzbS04UmtTc2p4ZWFabDFZNkRsREt2TF9vQlhweXdHbzNFR0txZjZYSVd2RTZaOHBVc1dzTXZPZ1M0Vnl6eWR4Z3U2NEk3ZEVXN3RJUE90N2ExR1oxN3VOQmR0ay12cm1ibkY1UXMwUmhpUHZwb2NYSTJiV21BOUtEZzdKMjRXVFFsaEFJQ3JR?oc=5",
        "source": "kalkine.ca"
       }
      ]
