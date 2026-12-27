@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:15:31.923687+00:00",
+ "updated": "2026-12-27T00:20:55.052688+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -447,6 +447,18 @@
    "ticker": null
   },
   {
+   "title": "JP Morgan cuts Group 1 Automotive price target to $235",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQlNkaHZtSmZNQmFFalZsY0xuQ05iSTVuTkxMMmFlbmc4b0o5bUJFMWd5T0k1TFFrcnloRk5KUzhkdWIxTU03THAwT0U3cjRTdjR0ZlBUNEhRT0hmOHp5LTFtLXo1YUlUcWRLNFo4QWl6bWNsZUYzRFh0QzlOYnNqMFE3YW5tbWhzSUg1X0dsZlBDWXo0WkxNanljOGZ4ekNnRVM4Z2FwNENobVRDT2RmVlo2ME1QS3h2bFI5Q2Jn?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-25T23:49:43+00:00",
+   "firm": "JPMorgan",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$235",
+   "ticker": null
+  },
+  {
    "title": "Climb Global Solutions (CLMB) Stock Fair Value Rises After Q3 Beat And Analyst Upgrades",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTFFUjJ1TldaMUxJWFVzME5ZeGs5SnJRczdhOFZRQ0FlTEJ5Y3FJYnlwZHNHLVg0VWJ0SjJQcmJRYUJwd2RrU1YyWnZZYlNVMWFqYmUwN29Ib0JCc0xMNHI5cTQwNzZLRVpzWmJVcmpQajYxMHJZU1J2b0lGRHhBVU42UGlFN1dJMmFfTzBJbVFqekxfaklwZFVzaEU1Rzg?oc=5",
    "source": "Yahoo Finance",
@@ -589,18 +601,6 @@
    "rating": "Sell",
    "target": null,
    "ticker": null
-  },
-  {
-   "title": "Telsey Advisory Keeps Their Buy Rating on Target (TGT)",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSEZodWd5ZWlEbTVSVGRZMUl6QlptWUlpMWppbGxpNE8yUXhpNFBHUGRQSVIzZ19LalQwby03TU9NcERkOHc1aVRETDF6aVZkaWd4Q1pOOWVXTnc3U29pUEk5OEFYSS1meHZxS19FTk96RzJ1czdSYWRWTFBIeWFtMWNCQW1pa3o1NU9jOFdsUTRHY2Y4Z2FaSkxyQVl2V1lRa29aQmZxSUN5SVM0dnVTalpsRDYxNGJtTHRwbEJBS0didklxcC1nMmNhNUZDWS0xR3VLVA?oc=5",
-   "source": "The Globe and Mail",
-   "summary": "",
-   "published": "2026-12-25T13:44:45+00:00",
-   "firm": null,
-   "action": "Reiterated",
-   "rating": "Buy",
-   "target": null,
-   "ticker": "TGT"
   },
   {
    "title": "JP Morgan raises Morgan Stanley price target to $198, keeps Neutral",
@@ -1418,13 +1418,13 @@
     "today": 0.9462,
     "high52": 360.83,
     "low52": 243.42,
-    "as_of_close": "2026-12-26T21:16:07.315187+00:00",
-    "week": 4.1676,
+    "as_of_close": "2026-12-27T00:20:55.052688+00:00",
+    "week": 2.3419,
     "month": -3.5896,
-    "mtd": -3.2684,
-    "m3": 1.6052,
-    "ytd": 25.9582,
-    "year": 25.727,
+    "mtd": -2.3531,
+    "m3": 2.9025,
+    "ytd": 27.15,
+    "year": 26.2445,
     "month_is_mtd": false
    },
    {
@@ -1434,7 +1434,7 @@
     "today": 1.395,
     "high52": 559.15,
     "low52": 349.2,
-    "as_of_close": "2026-12-26T21:16:07.315187+00:00",
+    "as_of_close": "2026-12-27T00:20:55.052688+00:00",
     "week": 3.2025,
     "month": -5.3201,
     "mtd": -4.2221,
@@ -1450,7 +1450,7 @@
     "today": 0.7244,
     "high52": 243.37,
     "low52": 118.25,
-    "as_of_close": "2026-12-26T21:16:07.315187+00:00",
+    "as_of_close": "2026-12-27T00:20:55.052688+00:00",
     "week": 0.432,
     "month": -5.7545,
     "mtd": -7.0272,
@@ -1466,7 +1466,7 @@
     "today": 0.355,
     "high52": 287.2,
     "low52": 196,
-    "as_of_close": "2026-12-26T21:16:07.315187+00:00",
+    "as_of_close": "2026-12-27T00:20:55.052688+00:00",
     "week": 3.7181,
     "month": 7.9057,
     "mtd": 5.979,
@@ -1482,7 +1482,7 @@
     "today": 1.2059,
     "high52": 408.61,
     "low52": 259,
-    "as_of_close": "2026-12-26T21:16:07.315187+00:00",
+    "as_of_close": "2026-12-27T00:20:55.052688+00:00",
     "week": 3.6886,
     "month": 6.5282,
     "mtd": -0.7623,
@@ -1498,7 +1498,7 @@
     "today": 0.9134,
     "high52": 779.8192,
     "low52": 520.26,
-    "as_of_close": "2026-12-26T21:16:07.315187+00:00",
+    "as_of_close": "2026-12-27T00:20:55.052688+00:00",
     "week": 3.429,
     "month": 17.1601,
     "mtd": 16.326,
@@ -1514,7 +1514,7 @@
     "today": -0.1269,
     "high52": 490.9,
     "low52": 297.38,
-    "as_of_close": "2026-12-26T21:16:07.315187+00:00",
+    "as_of_close": "2026-12-27T00:20:55.052688+00:00",
     "week": 0.0483,
     "month": -1.62,
     "mtd": -4.8848,
@@ -1530,7 +1530,7 @@
     "today": -0.3178,
     "high52": 495,
     "low52": 278,
-    "as_of_close": "2026-12-26T21:16:07.315187+00:00",
+    "as_of_close": "2026-12-27T00:20:55.052688+00:00",
     "week": 1.8744,
     "month": 27.5469,
     "mtd": 22.843,
@@ -1546,7 +1546,7 @@
     "today": -1.3371,
     "high52": 658.52,
     "low52": 188.22,
-    "as_of_close": "2026-12-26T21:16:07.315187+00:00",
+    "as_of_close": "2026-12-27T00:20:55.052688+00:00",
     "week": -6.1891,
     "month": 13.3227,
     "mtd": 12.4644,
@@ -1562,7 +1562,7 @@
     "today": 0.8123,
     "high52": 366.5,
     "low52": 279.1,
-    "as_of_close": "2026-12-26T21:16:07.315187+00:00",
+    "as_of_close": "2026-12-27T00:20:55.052688+00:00",
     "week": 2.3896,
     "month": -3.5484,
     "mtd": -3.3539,
@@ -1578,7 +1578,7 @@
     "today": 1.2973,
     "high52": 108.95,
     "low52": 56.56,
-    "as_of_close": "2026-12-26T21:16:07.315187+00:00",
+    "as_of_close": "2026-12-27T00:20:55.052688+00:00",
     "week": 6.5984,
     "month": 7.6481,
     "mtd": 6.5119,
@@ -1594,7 +1594,7 @@
     "today": 0.1588,
     "high52": 212.9399,
     "low52": 106.37,
-    "as_of_close": "2026-12-26T21:16:07.315187+00:00",
+    "as_of_close": "2026-12-27T00:20:55.052688+00:00",
     "week": 1.9093,
     "month": 20.9038,
     "mtd": 23.6178,
@@ -1612,7 +1612,7 @@
     "today": 0.7884,
     "high52": 781.62,
     "low52": 629.28,
-    "as_of_close": "2026-12-26T21:16:07.315187+00:00",
+    "as_of_close": "2026-12-27T00:20:55.052688+00:00",
     "week": 1.7652,
     "month": 1.6353,
     "mtd": 0.9974,
@@ -1628,7 +1628,7 @@
     "today": 0.5286,
     "high52": 762.86,
     "low52": 555.6,
-    "as_of_close": "2026-12-26T21:16:07.315187+00:00",
+    "as_of_close": "2026-12-27T00:20:55.052688+00:00",
     "week": 0.4337,
     "month": 4.5853,
     "mtd": 3.4475,
@@ -1641,26 +1641,26 @@
  },
  "_metric_cache": {
   "AAPL": {
-   "fetched": "2026-12-26T21:16:07.315187+00:00",
+   "fetched": "2026-12-27T00:20:55.052688+00:00",
    "metric": {
-    "13WeekPriceReturnDaily": 1.6052,
-    "26WeekPriceReturnDaily": 15.2924,
+    "13WeekPriceReturnDaily": 2.9025,
+    "26WeekPriceReturnDaily": 17.455,
     "52WeekHigh": 360.83,
     "52WeekHighDate": "2026-11-13",
     "52WeekLow": 243.42,
     "52WeekLowDate": "2026-01-20",
-    "52WeekPriceReturnDaily": 25.727,
-    "5DayPriceReturnDaily": 4.1676,
-    "beta": 1.0933399,
+    "52WeekPriceReturnDaily": 26.2445,
+    "5DayPriceReturnDaily": 2.3419,
+    "beta": 1.0933819,
     "marketCapitalization": 5023339.5,
-    "monthToDatePriceReturnDaily": -3.2684,
-    "yearToDatePriceReturnDaily": 25.9582
+    "monthToDatePriceReturnDaily": -2.3531,
+    "yearToDatePriceReturnDaily": 27.15
    },
    "name": "Apple Inc.",
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "MSFT": {
-   "fetched": "2026-12-26T21:16:07.315187+00:00",
+   "fetched": "2026-12-27T00:20:55.052688+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -6.286,
     "26WeekPriceReturnDaily": 24.7874,
@@ -1679,7 +1679,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "NVDA": {
-   "fetched": "2026-12-26T21:16:07.315187+00:00",
+   "fetched": "2026-12-27T00:20:55.052688+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -36.8466,
     "26WeekPriceReturnDaily": -29.0992,
@@ -1698,7 +1698,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "AMZN": {
-   "fetched": "2026-12-26T21:16:07.315187+00:00",
+   "fetched": "2026-12-27T00:20:55.052688+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 9.9567,
     "26WeekPriceReturnDaily": 17.1287,
@@ -1717,7 +1717,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "GOOGL": {
-   "fetched": "2026-12-26T21:16:07.315187+00:00",
+   "fetched": "2026-12-27T00:20:55.052688+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -14.4439,
     "26WeekPriceReturnDaily": -15.3757,
@@ -1736,7 +1736,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "META": {
-   "fetched": "2026-12-26T21:16:07.315187+00:00",
+   "fetched": "2026-12-27T00:20:55.052688+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -5.2341,
     "26WeekPriceReturnDaily": 31.0726,
@@ -1755,7 +1755,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "TSLA": {
-   "fetched": "2026-12-26T21:16:07.315187+00:00",
+   "fetched": "2026-12-27T00:20:55.052688+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 4.1223,
     "26WeekPriceReturnDaily": 3.121,
@@ -1774,7 +1774,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "AVGO": {
-   "fetched": "2026-12-26T21:16:07.315187+00:00",
+   "fetched": "2026-12-27T00:20:55.052688+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 13.7059,
     "26WeekPriceReturnDaily": 4.7955,
@@ -1793,7 +1793,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "AMD": {
-   "fetched": "2026-12-26T21:16:07.315187+00:00",
+   "fetched": "2026-12-27T00:20:55.052688+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -23.5451,
     "26WeekPriceReturnDaily": -7.4541,
@@ -1812,7 +1812,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "JPM": {
-   "fetched": "2026-12-26T21:16:07.315187+00:00",
+   "fetched": "2026-12-27T00:20:55.052688+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -7.9927,
     "26WeekPriceReturnDaily": -6.7756,
@@ -1831,7 +1831,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "NFLX": {
-   "fetched": "2026-12-26T21:16:07.315187+00:00",
+   "fetched": "2026-12-27T00:20:55.052688+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -8.5471,
     "26WeekPriceReturnDaily": -9.9286,
@@ -1850,7 +1850,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "PLTR": {
-   "fetched": "2026-12-26T21:16:07.315187+00:00",
+   "fetched": "2026-12-27T00:20:55.052688+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 8.0845,
     "26WeekPriceReturnDaily": 78.3719,
@@ -1869,7 +1869,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "SPY": {
-   "fetched": "2026-12-26T21:16:07.315187+00:00",
+   "fetched": "2026-12-27T00:20:55.052688+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -3.5129,
     "26WeekPriceReturnDaily": 0.9065,
@@ -1887,7 +1887,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "QQQ": {
-   "fetched": "2026-12-26T21:16:07.315187+00:00",
+   "fetched": "2026-12-27T00:20:55.052688+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -8.1312,
     "26WeekPriceReturnDaily": -4.5975,
@@ -3266,6 +3266,13 @@
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
+    "title": "Stewards (NASDAQ:SWRD) Penny Stock Jumps 15% After Passing on PIXL at Plantation Acquisition",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmRRbXQ4blBMMkFvbEpDQlpta1RFM1dzQ2N3d2NhLXhjU2tocFNLb2EyZm5WWXFzY05LNGxSMlU5NE9yUXpqenhVQjVEWmxHMTRSWTlUMHdyTzY2VUpRSVJ0RkNxLXg1ZDVCU1RlSm1ZOFJkSF9kS2lMR01RVGVUR25ORDBnXzFWLVgyZFRHeHNoSXgzZHVWZzBfMUdqM19WdUZTWFVPV0hwbDBpUXZ4V2NJajJZemdRUjJEV2J2OEw?oc=5",
+    "source": "kalkine",
+    "summary": "",
+    "published": "2026-12-24T19:33:00+00:00"
+   },
+   {
     "title": "York Space Systems (NYSE:YSS) Penny Stock Slips 4% With $581 Million Backlog and $14.9 Billion Pipeline in Focus",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSVB4VzFXTlRVRzBnajBpR1ZNbW1pbW9LUV9lRWZTM2N0YlpKekliVXlIaC16bm02Y2lMM3ozNXRpeDZQTURCTnV0VFJ4eERxUUVCMWc2Mkg3bXZRWDN6c0xWOTEwbG1sbzloVmVMb2hYRnpQV1JkN1dNRjdKd1REUkl6aWFLOVEyd21uaXJOcXZZRUMwejlCTVVuYmdwR1ZZUVBFV3VUMFV3eGIwMUF1WEtOaW1YcVQ5X29PZXdiLTNUSVowZlU2LVdBeW9JUWF1THVvVzNndFM?oc=5",
     "source": "kalkine",
@@ -3296,13 +3303,6 @@
    {
     "title": "Eos Energy (NASDAQ:EOSE) Penny Stock Shares Close 17% Higher as $150 Million Tax Credit Sale Adds Cash",
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYi1YSVJfckJ4Y1Q0VS15VHZGaXdPVVRHRjBLaXF1MjVnSWtWLUpZdlFLcVpmSThyLXdTNE5mUTFoejNISVJGbVdOS09qa2dEMG5QSDhKZzVlTjVISDJXTTYzT2lWdFNVZFcyc2RBQnhxMko2MzZVWmtfb3JrM0lLbng3NlBLcWI2V2xQWjh4ZXdob1lFTXl1OWQ1eFQtMTVZQTNpZkVQOUNSdVlzelYxZlBuZXlGZ2VvLXVtWGcyT245dGJnbnJVRHdXU0x3ajg?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-24T19:33:00+00:00"
-   },
-   {
-    "title": "Stewards (NASDAQ:SWRD) Penny Stock Jumps 15% After Passing on PIXL at Plantation Acquisition",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmRRbXQ4blBMMkFvbEpDQlpta1RFM1dzQ2N3d2NhLXhjU2tocFNLb2EyZm5WWXFzY05LNGxSMlU5NE9yUXpqenhVQjVEWmxHMTRSWTlUMHdyTzY2VUpRSVJ0RkNxLXg1ZDVCU1RlSm1ZOFJkSF9kS2lMR01RVGVUR25ORDBnXzFWLVgyZFRHeHNoSXgzZHVWZzBfMUdqM19WdUZTWFVPV0hwbDBpUXZ4V2NJajJZemdRUjJEV2J2OEw?oc=5",
     "source": "kalkine",
     "summary": "",
     "published": "2026-12-24T19:33:00+00:00"
