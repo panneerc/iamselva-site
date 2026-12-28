@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-28T13:11:22.722609+00:00",
+ "updated": "2026-12-28T13:16:30.734147+00:00",
  "finnhub": "ok",
  "analyst_moves": [
+  {
+   "title": "Hippo (NYSE:HIPO) Downgraded by Texas Capital Securities to Hold",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZVBzTnBjSWRTOFZHSUlNNDQySTlpNklCbFBHaGVxLTJTdlZ4eUtJZ1ZLeDJmQV9zU0F6VE1EMHluQnZsTi1WV0lhM3JpZUxmejFVeDUzYV9DUmY5S05ieWNFTi1kcDBuSEsxNEVjal9zdjdBbU5xaUhEejU2Vkg2SS1PSXVJRWdQQlhEMy04cjNjMDRtdFJxRW5heFZNUmY3bUc3NGNxMDNHS2Y0RnRLZWh0aDhqTTcwbGFraEdVWDNlUQ?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-28T13:13:52+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Hold",
+   "target": null,
+   "ticker": "HIPO"
+  },
   {
    "title": "Chagee upgraded by CLSA with a new price target",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdTNadzhiN0dvdGxxNF9hRS1rOUdQZUJpUm9reGMwZkdNMzFuMTRIRER3MHFUeDd0VWxiYUpZdW9iUEhNcHRZc2NMcjdaWWtOaTdlUk1DeUFhT0thcWRfSWszREl5cjZxeWJ0M3NlWmo4bjJ3ZTdKSlJyRjJ1eWxRVFRRaTNvamlwYXRfZDZsalpjM3pG?oc=5",
@@ -231,6 +243,18 @@
    "ticker": null
   },
   {
+   "title": "JP Morgan raises Halozyme price target to $79 after strong Q3 results",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUWtrYzlabnhoU2FCZUpTSkVaWVR4aDBmcWd0dTI1UVhjN2psV3pGQmJkSjIyd1NrNkcxbzFzVWFSc3g2Q2NNWnBCbl9aaUY2Vk5wMUdBbjVjb25JdGRiWWNNLU5zXzRFWjBkenBYUzNsTXM4ZGl0VDlwYjlTRVNXNnUzd3NnZVdrVVdRM2Q2TWxnNUhlTDlYRS1jS3ZhcEptLXkzSE9USGR1eVdRSXdaQQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-28T10:54:06+00:00",
+   "firm": "JPMorgan",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$79",
+   "ticker": null
+  },
+  {
    "title": "Chagee (CHA) Upgraded to Outperform; Target Raised to $16",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcTFyMzZmWWpad3JPLURIYjZCaE1qeFlVUEJHRUl5dklfcVZla0c2bEhuRk9oeGM3SDBCX1hVTWlXeDZwdW80dGlKNFFJSFJYZUtnSWdRRWNqa2VMbXM1b3hjblBRUWU2N1BJR2R5TjBhbDdwTXNOMXZDNUloUnBON3FhTDQzekdLSGxXODZleFJiS0JSOHln?oc=5",
    "source": "GuruFocus",
@@ -299,18 +323,6 @@
    "firm": null,
    "action": "Upgrade",
    "rating": "Buy",
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Will Profit Outlook Upgrade Change Greggs Stock Narrative",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSi10cElFQ3kydDBqYkJUMUZPdXVPQjI5cHI0RDFkWnF3VVdVWUtXaDN0NjdJSDRWMkk3OHYtVUlIb2ZLaUc2V3BHTXpVbVVQczJjV1BrZmRwb0lyeWRqOW5MTWl4ZTNlZTFHS1BGdU1KVkhpTGcxaGlQNDNfZndnVGhFRVZKQXg4dldsaGFNVVlXSVladjh3bEFEVmVsajB4NkNhYjZtcE41UFA2QTlwVl9RMHFiZDE2ZUxVaFdiN1VYeGhzZkl0bGlxb191Z0k?oc=5",
-   "source": "Simply Wall St",
-   "summary": "",
-   "published": "2026-12-28T10:07:17+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
    "target": null,
    "ticker": null
   },
@@ -396,18 +408,6 @@
    "action": "Upgrade",
    "rating": null,
    "target": "$16",
-   "ticker": null
-  },
-  {
-   "title": "Keefe, Bruyette & Woods cuts Wells Fargo price target to $90",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOU1HSXdrZ0l5Y3BSazdjUlFldk02V3BMU1VKcGlKZTlmNnoxVHp5cW1IZnhyRG1ERGhfMDRyMzlQOTFHY1JrQUxvdmpYY3dqS29wX0xPNTc2WHVYZmE4V0Y4SHQ1ZG9mZWZybVhXdXBtY3VrYXN1VHJVVlJ3ek5MZ0EzdU9FZ0wxM0xKYkRodXVUczlvNEhYeFFjNEVuc0VoU0dKekV1MFd6UURzczQw?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-28T07:08:19+00:00",
-   "firm": "Wells Fargo",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$90",
    "ticker": null
   },
   {
@@ -555,18 +555,6 @@
    "ticker": null
   },
   {
-   "title": "BofA Securities Upgrades Apple Hospitality REIT Inc(APLE.US) to Buy Rating, Announces Target Price $23",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUjFpY0pCODdsYXREUXJrR181VzRXcTdkcElVbW9KY3l1eVloZ2p0V3JkbmstNm5mSDZ2LUhkd1dlUGZyd0k0T1RBQWZ6b04yamQ5X0kxTnJ3LTZSYUlJSDdnQzZlUVdXMTh4RU9YcXp5Q2gzRVRoRXo1Z0J0Y1RUVzVneWlXUlZ6QXN1WkNMNnNBa1lPZXl4UUpTV3VMX1dZS2lZRC1xbkRTX19m?oc=5",
-   "source": "富途牛牛",
-   "summary": "",
-   "published": "2026-12-28T02:44:35+00:00",
-   "firm": "Bank of America",
-   "action": "Upgrade",
-   "rating": "Buy",
-   "target": "$23",
-   "ticker": null
-  },
-  {
    "title": "Does Upgraded 2026 Guidance Change The Bull Case For Santander Stock (BME:SAN)?",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNemNIbUplWUFNOE5kY0ZOMTBqM1NDT2hUYjVtMWtKd3F0MENDaGlPQjBHUUJBN2FXcloyX1BQODNnUWhJTklqUjVXSG5vN3pQblFxMG9oSGE1QlRYbXJNSDVlM0hTSkFXQ1laSHkzR1ZGczBkVHJSU0dLelJRSkM0cVlVUFRvNGZ4V3VzOHZKTnhxMzUtd1JDbXltVHQ0RmN2?oc=5",
    "source": "Yahoo Finance",
@@ -612,6 +600,18 @@
    "action": "Target raised",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Mizuho Securities Upgrades Pinnacle West Capital Corp(PNW.US) to Buy Rating, Raises Target Price to $110",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGV2Y295cDBsLUJBLWg1cnV5dFhyMW9YUm5SeS1zMTZ6dHY4Umw4THduN0JtTDh5UHlaZERsOW5zcGhDWGs1T1pUb0JNNUtxX3RIaUcwdUxaUVpialZ3aDlPN054QnlyMENXVlhIR1VnVFNicFdncEJMWERud25qZDJRdFJJODVLbmJ2TU9haXIxc2o0M0h3MndYc1lvSzRCN3h1T25Nc2xfSDA0emc?oc=5",
+   "source": "富途牛牛",
+   "summary": "",
+   "published": "2026-12-27T13:50:05+00:00",
+   "firm": "Mizuho",
+   "action": "Upgrade",
+   "rating": "Buy",
+   "target": "$110",
    "ticker": null
   },
   {
@@ -711,15 +711,15 @@
    "ticker": null
   },
   {
-   "title": "B. Riley Securities Upgrades Anterix(ATEX.US) to Buy Rating, Raises Target Price to $103",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX3VMSUJIcWVJM1FIV25vb3ZOakQ0WUNhV0dxOGNfVVk0SVJ2R2tZdW91S1M1b2NGbWlVbXo3VGpYVzMwQU11R2l1N09iTkRGclNoS2thWVM0bldQSS1YMVlQdzYzZmVVdDJNS21sSE1mMTZsYmtPODU0b0pWWTg5SzBwYlRQZmlPMlBuZHJXOXdyTTV5c3c1THU4NzA3UW1XRzJGdmhIVmc0QQ?oc=5",
+   "title": "BofA Securities Upgrades United Therapeutics(UTHR.US) to Buy Rating, Raises Target Price to $676",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkFic3hCRTFyX0k5SEtta2NsaTljUFZDbnN5YXNkY2Zrbkh3dEE4OTYzTmFBb0lDOVRpQjMyRjF5b0Q5bTZaSGRYRzQyUjBETG1pdzFIVDhOLVlxVHgxOS1CdzAwS1QwN0RLeGgxSXBTM1ZnRVdEVl95alRtUFdCcmN6emI0bHg5T0Z1SzA0RWEzaVJGSWpXVGl1RXp1ZXlIYUxXbE9FQk0xRTNBdnA1cjM0QlhhZw?oc=5",
    "source": "富途牛牛",
    "summary": "",
-   "published": "2026-12-27T10:09:33+00:00",
-   "firm": null,
+   "published": "2026-12-27T08:05:58+00:00",
+   "firm": "Bank of America",
    "action": "Upgrade",
    "rating": "Buy",
-   "target": "$103",
+   "target": "$676",
    "ticker": null
   },
   {
@@ -3527,6 +3527,13 @@
     "published": "2026-12-26T21:30:21+00:00"
    },
    {
+    "title": "11 Best Penny Stocks Under 20 Rs In December 2026: A Guide For New Investors",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sazNKTWx5R2RmR2dwLWgyaXJJdlhLWUwxeGVhYnd0bFJwZWhrbU82XzJsd0U0UVNrenEyTll1RlVvY0dWXzRDQ0h1SkNwNTVEUmh4SDVNWkFkYlVYQXBSeHpLMXJnOUVpR1ZiWVVSRENlempD?oc=5",
+    "source": "Samco",
+    "summary": "",
+    "published": "2026-12-26T06:51:07+00:00"
+   },
+   {
     "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVJIdXNUSW03a1N3cURQLXQxZTVPc2VldXdkVW96TjRqc0llVjQzUTRoUkJtWEsxek96Q2RFQTFCRVJTU21fNlJtSTZXMHloc1VRWGxVcjE4bUhrNDBzNjRWd004YlJFWFRGVC1uTTlCWldIZTMwR0ZOYkI2anJwUjBHSkR0N3UxUTdoblhEdw?oc=5",
     "source": "Yahoo Finance",
@@ -3595,13 +3602,6 @@
     "source": "Chosunbiz",
     "summary": "",
     "published": "2026-12-24T21:00:00+00:00"
-   },
-   {
-    "title": "Stewards (NASDAQ:SWRD) Penny Stock Surges 15% Weeks After Dropping the PIXL at Plantation Purchase",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVEpCbVB1N0o2R3RGZUlEak5sWkdPcktBbEhlREl5enZIUnIwelVYSldVXzRGNm43RXZWbVRBTzVHdDRXQVVrbHVQTE5YbGFGOVczQk1FVmV0YjZWWmlTZmZGY0Y2NU9nU3FlSHNZRzJ1WXA0WVE1LXplcng2U3NTMFhfa0FMT3RoelItNzlhSjZlb3pzdl93d3N0elJzNGpMM2FoS0o0dFUtbXFoaFZhWEVuenBLTXQySFRrZVNkWnJZUlZkaVZR?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
    }
   ],
   "stocks": [
@@ -3631,25 +3631,6 @@
        "title": "Lloyds Banking Group (NYSE:LYG) Tops A Penny Stock List Packed With Giants",
        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUjZVdGY1TGZiZVVwNlBwYUQ1SnkwMjBqUi1POXZ0ODhKWmkyeVd2TEh6UGFiYkVWU1FyRjBfd3gwTTN3SFN4Wml4ZVd3c2V6Q0F3UFZ6NnlVN1RwdGdpc0NMbFhaUExTWGxnSjhhQUVTM3JiUXdFV2lJaE1ySlN2VTlkTHRERDd2dTd6bUxkb3oyT1VZTEx6NmRQaEtmYTZ3YWVkNkZrX3NHVktUQllHZEN3?oc=5",
        "source": "Kalkine Media"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "SWRD",
-    "price": 2.84,
-    "change": 0.36,
-    "change_pct": 14.5161,
-    "prev_close": 2.48,
-    "as_of": "2026-12-24T18:01:38+00:00",
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "Stewards (NASDAQ:SWRD) Penny Stock Surges 15% Weeks After Dropping the PIXL at Plantation Purchase",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVEpCbVB1N0o2R3RGZUlEak5sWkdPcktBbEhlREl5enZIUnIwelVYSldVXzRGNm43RXZWbVRBTzVHdDRXQVVrbHVQTE5YbGFGOVczQk1FVmV0YjZWWmlTZmZGY0Y2NU9nU3FlSHNZRzJ1WXA0WVE1LXplcng2U3NTMFhfa0FMT3RoelItNzlhSjZlb3pzdl93d3N0elJzNGpMM2FoS0o0dFUtbXFoaFZhWEVuenBLTXQySFRrZVNkWnJZUlZkaVZR?oc=5",
-       "source": "kalkine.ca"
       }
      ]
     },
