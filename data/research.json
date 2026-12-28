@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:59:10.894747+00:00",
+ "updated": "2026-12-28T06:05:14.285705+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -12,6 +12,18 @@
    "action": "Target raised",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Barclays lowers Uber price target to $100, maintains Overweight",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHhqanNDRmE2WWFwdzNJc0N5Y2RTYlBqeXFOMl9QVWtjNi1JTGlFMy1EVk9OcUM5MzA3dWUzTDBHVnlpeW92NmFmUngxYlplRlY3S2NRUjdMV2xlSzlVZm1WQTlpenN5SzlCaF9ISHhOSVQycks1MjBPZi0xeFpDcU03RDB4alpkb2NJdzM1V19mYW9XZlVzQzZ4ZXNSSmkxZ0g0Qm1sMlJ3aHV4cEQzc3JPMzczUQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-28T05:12:57+00:00",
+   "firm": "Barclays",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$100",
    "ticker": null
   },
   {
@@ -72,18 +84,6 @@
    "action": "Reiterated",
    "rating": "Buy",
    "target": "$650",
-   "ticker": null
-  },
-  {
-   "title": "BofA Securities Upgrades Apple Hospitality REIT Inc(APLE.US) to Buy Rating, Announces Target Price $23",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUjFpY0pCODdsYXREUXJrR181VzRXcTdkcElVbW9KY3l1eVloZ2p0V3JkbmstNm5mSDZ2LUhkd1dlUGZyd0k0T1RBQWZ6b04yamQ5X0kxTnJ3LTZSYUlJSDdnQzZlUVdXMTh4RU9YcXp5Q2gzRVRoRXo1Z0J0Y1RUVzVneWlXUlZ6QXN1WkNMNnNBa1lPZXl4UUpTV3VMX1dZS2lZRC1xbkRTX19m?oc=5",
-   "source": "富途牛牛",
-   "summary": "",
-   "published": "2026-12-28T02:44:35+00:00",
-   "firm": "Bank of America",
-   "action": "Upgrade",
-   "rating": "Buy",
-   "target": "$23",
    "ticker": null
   },
   {
@@ -255,15 +255,27 @@
    "ticker": null
   },
   {
-   "title": "B. Riley Securities Upgrades Anterix(ATEX.US) to Buy Rating, Raises Target Price to $103",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX3VMSUJIcWVJM1FIV25vb3ZOakQ0WUNhV0dxOGNfVVk0SVJ2R2tZdW91S1M1b2NGbWlVbXo3VGpYVzMwQU11R2l1N09iTkRGclNoS2thWVM0bldQSS1YMVlQdzYzZmVVdDJNS21sSE1mMTZsYmtPODU0b0pWWTg5SzBwYlRQZmlPMlBuZHJXOXdyTTV5c3c1THU4NzA3UW1XRzJGdmhIVmc0QQ?oc=5",
-   "source": "富途牛牛",
+   "title": "RBC maintains Outperform on Weatherford, cuts price target to $123",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOemVZUUhhWmwyVVVjUmF6U21YM25waEJYZFBrLU02SkdlUGlhSnNKdEotMTBSLXY2VHlPOGkwRWVxcTI0SDBYaXg4RExBMjllLW9LVXNDZTNoaDJBemVmZFNVTXVUdkFVMnF1Z2ZOZW93ZzhybFlmZVdQeHNSajJHU2ZxSXc1V0taM3dldHZ0TWZ5QUxOcW1udVlHZS1UUUprZ080UXI2dWx2Nk9RUHhUS01ZZ0xvdw?oc=5",
+   "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-27T10:09:33+00:00",
+   "published": "2026-12-27T09:18:56+00:00",
+   "firm": "RBC",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$123",
+   "ticker": null
+  },
+  {
+   "title": "KBW maintains Outperform on Goosehead Insurance, cuts target to $55",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUDUtblE5Z182LWlVTHdibDF0UlIwNG5JeXM4X0I5bUxzSlpTdElOTllvWVBTaHdlUjQ2TU54NTlFeVRmZEpSei1uV09RLWQtR05DZk5aVV9GNzhxck1PbUFtN0c0Vy12NmFYT21PVzlfZXY0aXVDdUMtLU1MbWVJQXVKYzhtamNqYTR5LUFVeXcza2h4eVZyb0RDNGE2eC04RG1kLW10MkEtRkE4a0g5S196Y1hmeHc?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-27T08:45:29+00:00",
    "firm": null,
-   "action": "Upgrade",
-   "rating": "Buy",
-   "target": "$103",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$55",
    "ticker": null
   },
   {
@@ -300,6 +312,30 @@
    "action": "Target raised",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "RBC Capital raises BlackBerry price target to $11, maintains Sector Perform",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSFJYZk5BcWVIWWdUOUdvY1NlcDkyeUN6cTJNcmcyWEE0YzNaNTFKdUxka25KcVFPZjlCTGtTekFMZFdhcjc2bVF4ZDR0VHpIM3FJQy1FRU9aTFc5UGl3N0JSZmU3Ml9oWmdsS3o0VGJUdGdWSVlNTDZXWEdGQTBvcDIzbnJ0TXltWVVBTFRUUVFJbXdTbjBBVU1rX2VDdlVuMWY5RktRUW9OdS13dmFVZm05bEp3RzdhZ0NicTl5NU1tTFBHb0E?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-27T08:12:28+00:00",
+   "firm": "RBC",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$11",
+   "ticker": null
+  },
+  {
+   "title": "BofA Securities Upgrades United Therapeutics(UTHR.US) to Buy Rating, Raises Target Price to $676",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkFic3hCRTFyX0k5SEtta2NsaTljUFZDbnN5YXNkY2Zrbkh3dEE4OTYzTmFBb0lDOVRpQjMyRjF5b0Q5bTZaSGRYRzQyUjBETG1pdzFIVDhOLVlxVHgxOS1CdzAwS1QwN0RLeGgxSXBTM1ZnRVdEVl95alRtUFdCcmN6emI0bHg5T0Z1SzA0RWEzaVJGSWpXVGl1RXp1ZXlIYUxXbE9FQk0xRTNBdnA1cjM0QlhhZw?oc=5",
+   "source": "富途牛牛",
+   "summary": "",
+   "published": "2026-12-27T08:05:58+00:00",
+   "firm": "Bank of America",
+   "action": "Upgrade",
+   "rating": "Buy",
+   "target": "$676",
    "ticker": null
   },
   {
@@ -540,6 +576,18 @@
    "action": "Target cut",
    "rating": null,
    "target": "$73",
+   "ticker": null
+  },
+  {
+   "title": "IREN Stock Slips, But A Top Wall Street Bank Is Bullish With Double-Upgrade And 50% Upside",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ29va2Zlc01NODlFWmhzNUlTQ0VRSlk5UkZ1NUJOaVRUOWJiYmdZaFVYbV83eGg1aEZtcFFOc3BHbk5WdkpnSkprdGU3QXJ3UWx0c3FVSUU4LVhFNVVvcjBBWF9OUFZTaFVlN1I1Smdpc2NHZ0ctd1BoRUxWNnhDNXFndjRFLUFYb1pQa2N3MUphU2JNZ01oWnVqMzNxNjZQQktjSmd2ZmFHRHBKQnBsQUZkY1B2b1R0b0E?oc=5",
+   "source": "Stocktwits",
+   "summary": "",
+   "published": "2026-12-26T16:24:12+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
    "ticker": null
   },
   {
@@ -3480,11 +3528,25 @@
     "published": "2026-12-26T10:10:00+00:00"
    },
    {
+    "title": "Canyon Resources (ASX:CAY) Develops Funding Pathway for Minim Martap Bauxite Project",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeWlxS2lKNFFtWUxUSFNKUm8wV0lleUZKTEdELTBZQ0R2cXhMNHE3QlQyRjU3ZEZnXzQyd0hQM0dGc21EZnpacWpJM1BUcEowblFoSDNxN1d4dTl1M0cxcVQ0U3ZPZWtKbll0a2IySXJBemt3QWRORGRZNUpUZ2VxbmllcndQQ2gzaG1DeTU5NmM4c1E5bWhRaXcxVUVHSHRabmc0ZFNsbDRicGhWSUQtRGE1ZlNDTHNGUERGcEhEYw?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-26T10:10:00+00:00"
+   },
+   {
     "title": "3 US Bank Stocks In Focus As 10 Year Treasury Yield Tops 5%",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObGRxcnNEVldfZDg1djRFb1E4RDA0RTBKN0R3ZVMwc1k1X01rSXZPZ0F4ZHJmS0dOZjRFblpyNEU0Z0o3aVlWNWJLd1JLZGJnbkNLWm02Z3d0Sk1zeTNod1Nuc1ZuTUt2dzRKcS1DdXhhQ0tKZHFPWmRkRDdZaEtZM1lJdXNhWWlHeTNwOWROeG4?oc=5",
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-26T07:07:00+00:00"
+   },
+   {
+    "title": "Top 65 Stocks Under 10 Rupees To Buy In December 2026 | High Potential Picks",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT1dZQkxqZDg4WDlxOC1qd0FfVUNDNlBuWDBzUmdnX2FXbF93ZXZveHY2OTBpV05sM3pKSE9NV0diRmlBYWk1cEx0cVVRenpEd05tOVhXeHViZl9saWRYSk1pWHk3YjFWbGVWSGdjc21OQkg1elhwT1Z3NEZGaXdXU3RNczI?oc=5",
+    "source": "Samco",
+    "summary": "",
+    "published": "2026-12-26T06:51:04+00:00"
    },
    {
     "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
@@ -3522,6 +3584,13 @@
     "published": "2026-12-25T10:32:01+00:00"
    },
    {
+    "title": "87 Best Penny Stocks Under 5 Rs In India For December 2026",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PSmVSdUMzUGJ2a2FCM2hiSjZvSTNWbzBPSnc5UTlKTjRfbHlyZU9nc2hkamlpbnkxUlF6RlJjNUFjLThGdDdqZ2Q0QVpPMTVIVUV3WmIzZVYxTTJNbXRiMkpXcXhmcFNpb0NnOXRQaWFZU2c?oc=5",
+    "source": "Samco",
+    "summary": "",
+    "published": "2026-12-25T06:51:10+00:00"
+   },
+   {
     "title": "5 Stocks That Will Make You Rich Over the Next 5 Years",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMm5jR3pmWVBBYW5oRjdZVGNKMG5rdTFoSGdYam9jRG5NdHhlRDk3cWFSY3hYaDRSbWQxdk1namh1WXV1SUJFRXJuUURzenpRY1pvTTlZN0JndmpoeS1yTGJOOV93V3RBUXROa0xjR3QtUjNOeE9rMHJzV3hkMW9FTlBLc25fUk04MFZWY09XRExCUQ?oc=5",
     "source": "Yahoo Finance",
@@ -3543,15 +3612,15 @@
     "published": "2026-12-24T21:00:00+00:00"
    },
    {
-    "title": "Stewards (NASDAQ:SWRD) Penny Stock Surges 15% Weeks After Dropping the PIXL at Plantation Purchase",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVEpCbVB1N0o2R3RGZUlEak5sWkdPcktBbEhlREl5enZIUnIwelVYSldVXzRGNm43RXZWbVRBTzVHdDRXQVVrbHVQTE5YbGFGOVczQk1FVmV0YjZWWmlTZmZGY0Y2NU9nU3FlSHNZRzJ1WXA0WVE1LXplcng2U3NTMFhfa0FMT3RoelItNzlhSjZlb3pzdl93d3N0elJzNGpMM2FoS0o0dFUtbXFoaFZhWEVuenBLTXQySFRrZVNkWnJZUlZkaVZR?oc=5",
+    "title": "Aterian (NASDAQ:ATER) Sheds 32% as This Penny Stock's $18.0 Million Brand Sale and Reverse Split Plan Stay on the Books",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdG5PNTRjS09Xa1FDWkNrc1VXQ2NnQjd5N2tjVF85aGE1dDhiVDhEdnpCX3dVVUZoU201WWtZYjNCVklzYjd0UTRRQjNVcEJJMGt2SmtVT01VbDdQTERlUzRCMFpnZVRMbUpGMjNBZDhkeFRsSFdOUmlaSHZZRkxmeGt0bFdfYnJmVGY2eklPTkpqYnFkTUVqdm8wM05tOEN6XzdiaUNybUc3aUcyY3lKT2pEdkZneTh2WmpMT3hRMFlLZWdxQVJMczJ4Q0FIOHJ2U2hMN0p3Sy1vdFE?oc=5",
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-24T20:07:00+00:00"
    },
    {
-    "title": "Aterian (NASDAQ:ATER) Sheds 32% as This Penny Stock's $18.0 Million Brand Sale and Reverse Split Plan Stay on the Books",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdG5PNTRjS09Xa1FDWkNrc1VXQ2NnQjd5N2tjVF85aGE1dDhiVDhEdnpCX3dVVUZoU201WWtZYjNCVklzYjd0UTRRQjNVcEJJMGt2SmtVT01VbDdQTERlUzRCMFpnZVRMbUpGMjNBZDhkeFRsSFdOUmlaSHZZRkxmeGt0bFdfYnJmVGY2eklPTkpqYnFkTUVqdm8wM05tOEN6XzdiaUNybUc3aUcyY3lKT2pEdkZneTh2WmpMT3hRMFlLZWdxQVJMczJ4Q0FIOHJ2U2hMN0p3Sy1vdFE?oc=5",
+    "title": "Stewards (NASDAQ:SWRD) Penny Stock Surges 15% Weeks After Dropping the PIXL at Plantation Purchase",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVEpCbVB1N0o2R3RGZUlEak5sWkdPcktBbEhlREl5enZIUnIwelVYSldVXzRGNm43RXZWbVRBTzVHdDRXQVVrbHVQTE5YbGFGOVczQk1FVmV0YjZWWmlTZmZGY0Y2NU9nU3FlSHNZRzJ1WXA0WVE1LXplcng2U3NTMFhfa0FMT3RoelItNzlhSjZlb3pzdl93d3N0elJzNGpMM2FoS0o0dFUtbXFoaFZhWEVuenBLTXQySFRrZVNkWnJZUlZkaVZR?oc=5",
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-24T20:07:00+00:00"
@@ -3569,49 +3638,9 @@
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "Icahn Enterprises (NASDAQ:IEP) Penny Stock Surges 9% as Energy Shares Advance During Christmas Eve Trading",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQll2OG5oRlZ5SjN2YldTa3M5T0VpVFdGMDNrLUVqWFNUVi0tWkZrU3RDZFZQMGo1OVQwdWxORlVPUERtN1ZSN3FOdXlRY1E0WVZEbHMzWFQ1WmJYNVRSSWFKU2lsTFN4RzJPLWM0ZlhmeUhsQ0xsbTd1Zi1CX3NJSldtWlA4NGFQVDl4YUtLTlV1LVo0RnBGcm9LeDRuWTNEMWtOMVYtM0RKdnlqNUd2TUQ2TTl1TktXZHpDc0dOelk3T3hrOGszN2lZY2k4QQ?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "MiMedx (NASDAQ:MDXG) Penny Stock Retreats 4% as FTC Clearance for Sanara MedTech Purchase Nears Closing",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNUctMHZZaFdXcVp3SjFPOWxBTU5xZDJKYjk1Mzd0Z2VMdl9IYmI4clNrel9ielhZUlMxemNITjBncHlLVG1fUzcxZzFraVhDRTFSaWhlX0JsUHA3eEtVZEFxUG1XSDYxd1FuRjhxbUJYamF5dkZKcDBGZm9jclU4U19sZXAzVVZISFlldEZsV2RweUpqMHhDSVp6RUowTzFoa0h5bzFyVXg5ajZrSnpzRnJsN3VoUG9jcmltU2VCQkVMNXBTS2tXanozN3dVZ0k?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "O-I Glass (NYSE:OI) Penny Stock Gains 7% as Investors Revisit a Third-Quarter Loss and Trimmed 2026 Outlook",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM3VqQ3lYMENYU3RiYWRzNEtKYk1SZ1pYUG5idDRQSlFqV1k1SS1LM1VLQWxKWGMwall5QllSMGxKaDBiOGZHeHlndXBiWmxCXzJTM1J5d21kYUdKTHhFeDNwRG1wM2JiaW5yWXh3ZGZRTWM2anVoQkdTZzdheTg3c2V0VXUzX2hSM0lrdjRWcUlVYWVjSWZwSDU2X3RHa3NDWDJsa2hET2s3Ml9DNUhBNDNfTHlwU3p5UGRtNWo1aDlXRjRyTWxnZEtHelFRQVpUOUtqLVRn?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
    }
   ],
   "stocks": [
-   {
-    "symbol": "SWRD",
-    "price": 2.84,
-    "change": 0.36,
-    "change_pct": 14.5161,
-    "prev_close": 2.48,
-    "as_of": "2026-12-24T18:01:38+00:00",
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "Stewards (NASDAQ:SWRD) Penny Stock Surges 15% Weeks After Dropping the PIXL at Plantation Purchase",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVEpCbVB1N0o2R3RGZUlEak5sWkdPcktBbEhlREl5enZIUnIwelVYSldVXzRGNm43RXZWbVRBTzVHdDRXQVVrbHVQTE5YbGFGOVczQk1FVmV0YjZWWmlTZmZGY0Y2NU9nU3FlSHNZRzJ1WXA0WVE1LXplcng2U3NTMFhfa0FMT3RoelItNzlhSjZlb3pzdl93d3N0elJzNGpMM2FoS0o0dFUtbXFoaFZhWEVuenBLTXQySFRrZVNkWnJZUlZkaVZR?oc=5",
-       "source": "kalkine.ca"
-      }
-     ]
-    },
-    "watch": false
-   },
    {
     "symbol": "ATER",
     "price": 2.29,
@@ -3637,6 +3666,25 @@
       {
        "title": "Aterian (NASDAQ:ATER) Sheds 32% as This Penny Stock's $18.0 Million Brand Sale and Reverse Split Plan Stay on the Books",
        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdG5PNTRjS09Xa1FDWkNrc1VXQ2NnQjd5N2tjVF85aGE1dDhiVDhEdnpCX3dVVUZoU201WWtZYjNCVklzYjd0UTRRQjNVcEJJMGt2SmtVT01VbDdQTERlUzRCMFpnZVRMbUpGMjNBZDhkeFRsSFdOUmlaSHZZRkxmeGt0bFdfYnJmVGY2eklPTkpqYnFkTUVqdm8wM05tOEN6XzdiaUNybUc3aUcyY3lKT2pEdkZneTh2WmpMT3hRMFlLZWdxQVJMczJ4Q0FIOHJ2U2hMN0p3Sy1vdFE?oc=5",
+       "source": "kalkine.ca"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
+    "symbol": "SWRD",
+    "price": 2.84,
+    "change": 0.36,
+    "change_pct": 14.5161,
+    "prev_close": 2.48,
+    "as_of": "2026-12-24T18:01:38+00:00",
+    "mentions": {
+     "count": 1,
+     "headlines": [
+      {
+       "title": "Stewards (NASDAQ:SWRD) Penny Stock Surges 15% Weeks After Dropping the PIXL at Plantation Purchase",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVEpCbVB1N0o2R3RGZUlEak5sWkdPcktBbEhlREl5enZIUnIwelVYSldVXzRGNm43RXZWbVRBTzVHdDRXQVVrbHVQTE5YbGFGOVczQk1FVmV0YjZWWmlTZmZGY0Y2NU9nU3FlSHNZRzJ1WXA0WVE1LXplcng2U3NTMFhfa0FMT3RoelItNzlhSjZlb3pzdl93d3N0elJzNGpMM2FoS0o0dFUtbXFoaFZhWEVuenBLTXQySFRrZVNkWnJZUlZkaVZR?oc=5",
        "source": "kalkine.ca"
       }
      ]
@@ -3699,99 +3747,6 @@
       {
        "title": "Eos Energy (NASDAQ:EOSE) Penny Stock Surges 17% on Christmas Eve After $150 Million Tax Credit Deal",
        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGdISGZDMUQ3QnUxV3lBRXdCLWdBWWpSQ3ZrQU5LM0FpSXpFQzJWWmM4dmhSaF9HWndfejQ4TU1VUkVaT1M3ZkZZbENPb1MxNGJMUllZLTVnUGpjbk04MFJMbGJVc3Rna200b0x0UVN6S1JBOWQxdDlLUGhpeFZEenV3cDdoUk85VU9pQk5sNXJmOU9mVXdfbUFySzczUlcwLWVKdUI0YV9MbE9pRFFmUjJYY0ZpbG5neWZCd3hLaS1tSjFIWEpfSjVR?oc=5",
-       "source": "kalkine.ca"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "IEP",
-    "price": 2.6,
-    "change": 0.21,
-    "change_pct": 8.7866,
-    "prev_close": 2.39,
-    "as_of": "2026-12-24T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-11-01",
-     "strong_buy": 2,
-     "buy": 2,
-     "hold": 1,
-     "sell": 0,
-     "strong_sell": 0,
-     "score": 1.2,
-     "verdict": "Strong buy",
-     "prev_score": 1.2,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "Icahn Enterprises (NASDAQ:IEP) Penny Stock Surges 9% as Energy Shares Advance During Christmas Eve Trading",
-       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQll2OG5oRlZ5SjN2YldTa3M5T0VpVFdGMDNrLUVqWFNUVi0tWkZrU3RDZFZQMGo1OVQwdWxORlVPUERtN1ZSN3FOdXlRY1E0WVZEbHMzWFQ1WmJYNVRSSWFKU2lsTFN4RzJPLWM0ZlhmeUhsQ0xsbTd1Zi1CX3NJSldtWlA4NGFQVDl4YUtLTlV1LVo0RnBGcm9LeDRuWTNEMWtOMVYtM0RKdnlqNUd2TUQ2TTl1TktXZHpDc0dOelk3T3hrOGszN2lZY2k4QQ?oc=5",
-       "source": "kalkine.ca"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "MDXG",
-    "price": 3.37,
-    "change": -0.13,
-    "change_pct": -3.7143,
-    "prev_close": 3.5,
-    "as_of": "2026-12-24T20:32:08+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 2,
-     "buy": 8,
-     "hold": 1,
-     "sell": 0,
-     "strong_sell": 0,
-     "score": 1.09,
-     "verdict": "Buy",
-     "prev_score": 1.09,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "MiMedx (NASDAQ:MDXG) Penny Stock Retreats 4% as FTC Clearance for Sanara MedTech Purchase Nears Closing",
-       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNUctMHZZaFdXcVp3SjFPOWxBTU5xZDJKYjk1Mzd0Z2VMdl9IYmI4clNrel9ielhZUlMxemNITjBncHlLVG1fUzcxZzFraVhDRTFSaWhlX0JsUHA3eEtVZEFxUG1XSDYxd1FuRjhxbUJYamF5dkZKcDBGZm9jclU4U19sZXAzVVZISFlldEZsV2RweUpqMHhDSVp6RUowTzFoa0h5bzFyVXg5ajZrSnpzRnJsN3VoUG9jcmltU2VCQkVMNXBTS2tXanozN3dVZ0k?oc=5",
-       "source": "kalkine.ca"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "OI",
-    "price": 4.37,
-    "change": 0.29,
-    "change_pct": 7.1078,
-    "prev_close": 4.08,
-    "as_of": "2026-12-24T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 5,
-     "buy": 5,
-     "hold": 5,
-     "sell": 1,
-     "strong_sell": 0,
-     "score": 0.88,
-     "verdict": "Buy",
-     "prev_score": 0.88,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "O-I Glass (NYSE:OI) Penny Stock Gains 7% as Investors Revisit a Third-Quarter Loss and Trimmed 2026 Outlook",
-       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM3VqQ3lYMENYU3RiYWRzNEtKYk1SZ1pYUG5idDRQSlFqV1k1SS1LM1VLQWxKWGMwall5QllSMGxKaDBiOGZHeHlndXBiWmxCXzJTM1J5d21kYUdKTHhFeDNwRG1wM2JiaW5yWXh3ZGZRTWM2anVoQkdTZzdheTg3c2V0VXUzX2hSM0lrdjRWcUlVYWVjSWZwSDU2X3RHa3NDWDJsa2hET2s3Ml9DNUhBNDNfTHlwU3p5UGRtNWo1aDlXRjRyTWxnZEtHelFRQVpUOUtqLVRn?oc=5",
        "source": "kalkine.ca"
       }
      ]
