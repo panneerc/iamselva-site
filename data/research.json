@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:03:27.886240+00:00",
+ "updated": "2026-12-28T13:11:22.722609+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -10,6 +10,18 @@
    "published": "2026-12-28T12:43:32+00:00",
    "firm": null,
    "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Bank of America Initiates Coverage of SS&C Technologies Stock",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02ZWhDb3A3dzg0Ml9OT01vbHV0ZUNMVnJWVEMtRWFXU2pEOWJPMk5GeEEyWkhHVVlkZVpsWFdaV1pGeE8zVWVsUXRVTE9KWV9zRzkxbFZIZkVFdw?oc=5",
+   "source": "TOKENPOST",
+   "summary": "",
+   "published": "2026-12-28T12:37:27+00:00",
+   "firm": "Bank of America",
+   "action": "New coverage",
    "rating": null,
    "target": null,
    "ticker": null
@@ -267,6 +279,18 @@
    "ticker": null
   },
   {
+   "title": "Citi cuts FuelCell Energy stock price target to $7.50 from $19",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWFFMRDRSd3RPNEVQaXBKbk1waHRMZDBNT1hSR3FaTEZkRFZCaUpRdFVaQVN3ZnBwWkZiYjRnZGg0SkFVdml2VGtKTkg2aFJGSHR0YWc2dm9iOGMxR3dSbTNHVk1Cb2ZtU29qRVhqemhLeTFmakFlT3lDZUgxQTdiQVpVZTJYMDVUTVFIaGk1czVSUzJhRVhGemdwRkVhMWxVTk16Zk9YS3U3Ukhpa2VRNXZ1U3U0eVU2MXFj?oc=5",
+   "source": "Investing",
+   "summary": "",
+   "published": "2026-12-28T10:15:32+00:00",
+   "firm": "Citi",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$7.50",
+   "ticker": null
+  },
+  {
    "title": "Erste Group upgrades Broadcom stock rating to Buy on AI growth",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRzJ6Vml2UGZjT1REWm1IQjZrd2ZBbmVfbktKSHhLa3dxSHNQX1pqZlZ4UjRPaGxRbG1sWDFtYXNwRHVxbjI0NGVRQU1XV2xWbVFuNGpXSzloNzVtNGNFV1dvU2Y5VlB3cVNtRTFoaGoxUlpvdDRwbHJWajRsSElWYzMwYTUyUi1JRllIeG9yWWRfd0QyU0Rxci16NXhKeWJSY09qT08xblp4ZFk3QzRvWWg3Q1pDMkowTHNwUkZaQQ?oc=5",
    "source": "Investing",
@@ -300,18 +324,6 @@
    "action": "Downgrade",
    "rating": null,
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Citi cuts FuelCell Energy stock price target to $7.50 from $19",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMUt4STYzdklkd29jczNvbzZma0VNOHNyek1WVE9tdGZzVUZuS3lsUDl3ZGoxT0JPazRPclA3NURSZ2FRTkVvMmVCdGYxYWl3aGFzLTRmUktQV1VfUmpCR0Z0am5waUotYnFYV2pPTktlZ2JvTzZyU1pBTDhaQldQUEMwbjhZdFFNTW9ndUM4YmRidzh1Vi1Sa2tuUFVhWm9ENjh0d2V4ejNaTmgwMW05T2Q0UW9pNlUxcGZyWA?oc=5",
-   "source": "Investing.com Nigeria",
-   "summary": "",
-   "published": "2026-12-28T09:59:19+00:00",
-   "firm": "Citi",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$7.50",
    "ticker": null
   },
   {
@@ -603,30 +615,6 @@
    "ticker": null
   },
   {
-   "title": "Mizuho Securities Upgrades Pinnacle West Capital Corp(PNW.US) to Buy Rating, Raises Target Price to $110",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGV2Y295cDBsLUJBLWg1cnV5dFhyMW9YUm5SeS1zMTZ6dHY4Umw4THduN0JtTDh5UHlaZERsOW5zcGhDWGs1T1pUb0JNNUtxX3RIaUcwdUxaUVpialZ3aDlPN054QnlyMENXVlhIR1VnVFNicFdncEJMWERud25qZDJRdFJJODVLbmJ2TU9haXIxc2o0M0h3MndYc1lvSzRCN3h1T25Nc2xfSDA0emc?oc=5",
-   "source": "富途牛牛",
-   "summary": "",
-   "published": "2026-12-27T13:50:05+00:00",
-   "firm": "Mizuho",
-   "action": "Upgrade",
-   "rating": "Buy",
-   "target": "$110",
-   "ticker": null
-  },
-  {
-   "title": "Western Digital: Not A Sell To Carry Into 2027 (Rating Upgrade) (WDC)",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOEdyZ3p4X0ZydV9Sc0swMkZtZzJnTGs4Z2c3YkhWTmdKS2VnaEZNSVVHVHdQd20zeWh4eWNHQWhCcXozdlA4RjNOR3VLMm5vTzRPTWhZSWlIMGVaVE83SDJ2NW5IS2NRMzUxQU5IaEY1OEIzM2N0ZjdaZHRQN0lLSTlEbENXVC1aUWU2eWdBazVXaWVrcWZoS3BsT09iX21oZGM0SkpGdnp6VGZNXzJiWDE0cUs4OGJOSWVZQw?oc=5",
-   "source": "Seeking Alpha",
-   "summary": "",
-   "published": "2026-12-27T13:20:00+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "WDC"
-  },
-  {
    "title": "Susquehanna initiates Unity Software with positive rating, $72 target",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSGZma0dPb2d4WHhaa3EyVHhCTlR6TERfQmN6RDJLOU1GUlRTNVQ5NUhvNGJKN0pqRVZwVWlacjJ1Y2ZFYktxeEN1MkthV1I5U0VyeUs5bEdvd3UtM0UteFEwaTc3b1ZaWThqMWh1dVlaZWtSblJJY1QwelktODNfX1VRRWdYbHFNbXBLc0RYNXE0LUtMS3FkakVOdXRQcUlGUldTVHRyYjRLS0hUanJGaW83UXB0b3Y3VEpv?oc=5",
    "source": "scanx.trade",
@@ -687,30 +675,6 @@
    "ticker": "OSG"
   },
   {
-   "title": "Starbucks (NASDAQ:SBUX) Upgraded to Hold (C+) at Weiss Ratings",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLUdfb3dpTDB6eklleFBpUnNzSVVMc0trWjVCZFU1ZkNfTm1UVGxOc05aajZQRndxaDRlYzdsbk9XU2ZFQkVaWnhSSnFpbzlRbUdaZFJDazZrZDRoVGkzaGpjV3otWko1REZ0engxQ2x5NDZHNWVFSWhCOWNmSFpabXY0R0d0NVpuVFFtMTRadndQN0lLbHVsbExEa1RBbi1fdjBRSFVsbUR6Z011Y2FhMWp4c2xURVdpV2RF?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-27T11:09:50+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": "Hold",
-   "target": null,
-   "ticker": "SBUX"
-  },
-  {
-   "title": "Corporacion Inmobiliaria Vesta (NYSE:VTMX) Upgraded at Weiss Ratings",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcFM2LXBabjQtSGN0N2ZicUNhNF9HSkpLTGJDZG83elZtMFN4WnZIcDAyLU9TLXJzVV9LMXB4SFRmMzkzZEx6ZkRUYlYtZ2dxM01tOWctcFhSeUM3a05Tb3c0cjQzV2o1eUlFOWg5MnRZMTVVdm1wd0I2dUtpSnk0NThlM0NScGRMV016S1RoUHdsN3dsenVuckM2aXEwOVdSS002YlB2SHhQSDVpdnJQQzhvRFJoSWw2LVEyVFo5aTZFRzVmc3pj?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-27T11:09:50+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "VTMX"
-  },
-  {
    "title": "RH (NYSE:RH) Stock Gets Downgrade from Weiss Ratings",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGtldHJqNHFUOTBkT1hQVmdwN2oyLVh5Y1BBakV2Zk1vR1BteU9lb2Rmamh1dE9USzJDQ3FiT2V5bFZXWG10QmFIV0dfdGoyOHlUSkxianluQzhGcGRUMDFnYmlnWU8zX2E4dGwtUklIbEN3dWtSNGRZV1ZnVGd2SElGOXpsVl96LXM2ZG11ckc1STRMcGg1LUZvSDVlRnRCaEI4MDY4UVRmRGZaWkw1aXZ3?oc=5",
    "source": "MarketBeat",
@@ -747,6 +711,18 @@
    "ticker": null
   },
   {
+   "title": "B. Riley Securities Upgrades Anterix(ATEX.US) to Buy Rating, Raises Target Price to $103",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX3VMSUJIcWVJM1FIV25vb3ZOakQ0WUNhV0dxOGNfVVk0SVJ2R2tZdW91S1M1b2NGbWlVbXo3VGpYVzMwQU11R2l1N09iTkRGclNoS2thWVM0bldQSS1YMVlQdzYzZmVVdDJNS21sSE1mMTZsYmtPODU0b0pWWTg5SzBwYlRQZmlPMlBuZHJXOXdyTTV5c3c1THU4NzA3UW1XRzJGdmhIVmc0QQ?oc=5",
+   "source": "富途牛牛",
+   "summary": "",
+   "published": "2026-12-27T10:09:33+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": "Buy",
+   "target": "$103",
+   "ticker": null
+  },
+  {
    "title": "Truist Securities raises Park Hotels price target to $18, holds rating",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWQ1MjZzQUJsZnk0U3pGbUhPYkZfeWd2WTNuSnM2djg4YVM2bWlESm9FTmZ6U05yMEpfdldrVWFHc1E0LXJOcWhkVG50VkpRNkJZeVBVald5a19SYVJPMXpNSnBtNmpTajAyUGtvS0tqbXpNRFRaR2NuUWZEem5sVW85bjMzcDVjZnpMRlRIelVUWnlhaTBYTUJhbkpqbVpGZnFjRE1lSS1Ed0ljWi1UX1RITVlSOEE1cG1Ga3RrWQ?oc=5",
    "source": "scanx.trade",
@@ -756,18 +732,6 @@
    "action": "Target raised",
    "rating": null,
    "target": "$18",
-   "ticker": null
-  },
-  {
-   "title": "Raymond James Downgrades Upbound Group(UPBD.US) to Hold Rating",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV1VTLXh5VHdnaHNYQXJwNDJIdUcwUUlrbTlubEZBWlk3ZzdiQ2UzVFpxRHU2VzQ1dlJaRURDMU1YXzJQMTlVbkV0clc2cUliUm1EM3dBWWZQLUxDY0sybm1id3FVTHBYSnFhSVhjVFpqQXFMZ3hNZ0tLbzRYcG1vd3V5Vkp0SHRDN3F1X1ZFSmxzYmlnODBuUDZ2dlFMWG9uY3dGNGdn?oc=5",
-   "source": "富途牛牛",
-   "summary": "",
-   "published": "2026-12-27T08:01:28+00:00",
-   "firm": "Raymond James",
-   "action": "Downgrade",
-   "rating": "Hold",
-   "target": null,
    "ticker": null
   },
   {
@@ -819,18 +783,6 @@
    "ticker": "AXTI"
   },
   {
-   "title": "Manhattan Associates (NASDAQ:MANH) Upgraded to \"Buy\" at Wall Street Zen",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZk9VSzNNRUN1ZlhfbEpBQTJ1R0dQQk9nTkwxVDE5MllGa1JnWi1DM0lhR29Db3NMWTZUSUgzSUVkSnA1QW5hZ1VnZ2ZQOWllMFBSREJBN2JFQXUtdlN1UVZKb3lrSm95elVDMnU0NlFKMjZMNHh0M1hfTnYybklpTjlRSkVDSHVZLUxWR0x0TExnQjdZalRfcVp0X05kQlhfLVNYMkVaamxJSklFQ0YzckdPaUQ2X1UzVzd6MDR4WFFGSXhEYmFSNg?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-27T06:09:00+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "MANH"
-  },
-  {
    "title": "Pasqal (NASDAQ:PSQL) Downgraded by Wall Street Zen to \"Strong Sell\"",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdDVLRXFGQjZnWVVXMHBzQnlLcEpEMjlCcTdnaURLdkZkbjFEVUhoZDhJMkk1Y1hqNFNVVFAwSFliVHE2WFNJaVNaUzFlVlEzTjV3eUhXSmdNUnNNcVNYS25MUDFIZ0g1U3FyczU2QlAwRUQ1bWUySUFiSDM1c3FSTWxFSE8tUGZEbEFPaXIxUlNxazhBbDI0elB2dkJWa1UzMU9JOE9rSk05YWwwYTU5cHpFNmZla2c0c2JoYVV3b0QzM2c?oc=5",
    "source": "MarketBeat",
@@ -867,18 +819,6 @@
    "ticker": "HAS"
   },
   {
-   "title": "Wall Street Zen Upgrades Xperi (NYSE:XPER) to \"Strong-Buy\"",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb2JOQjYzYW1KbXgwamIxRDhSN3NjRmlKcDZmUUd0Y2FqREpGSGxhREppRVFfNV95c0luam9GdmRWOHFqX3NjZmtzVlczdkRXVzIzVnJGOUJnWkg3V29nTm44ZlFjSlpuUUpEenUxX1hnb2h1RV9oNTd4cmpOeVY1VmpFUm56dGNCOHhRRm9XeXdzTjNJX3NDZS1yQjFEVWVYTU1Ia3p6MndzUVVUTk4wa2tRdGwwS0U?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-27T06:08:59+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "XPER"
-  },
-  {
    "title": "Independence Realty Trust (NYSE:IRT) Stock Gets Downgrade from Wall Street Zen",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNc0MxSFJ6X1FBUGdlck9YR0hVSHFTZWhucllIcEVYbFY1RktZenRfNjZmUDR3Q2Fua0NaMGd1SEFkbl9fXzN4ZjlHX2ZvQ01OcWhVbmRsSWs0NHlNTUdRZUVhTDN0ZFJ4MURZblJaWHRZQWRvMXotS3NXX3dvaFdTS251TXZfVTROY282a09KbUFLalRrTXlxWWQ5dEtMUm9KYkNmQ1l5Q2M5ZXZvWkdpbnBHbkRhb0doYWJkdDI2c3B5MG00U0NkeU5tNW41UG96cG5Fbg?oc=5",
    "source": "MarketBeat",
@@ -903,28 +843,16 @@
    "ticker": "BZUN"
   },
   {
-   "title": "Sonic Automotive (NYSE:SAH) Upgraded to Hold at Wall Street Zen",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNXlCNHBoZWItTFFpckl1eUozQ0EycTJTdEVTSUZZM3hZQkRXT0J1VHoxajVDSEZQRjlFZmNqT0lRemIyeXZOMzBkZ0RyTmFraFUtZWhGODRHYktpd0h6WmJDTHhCQVdqamV5SF9LZ0pkdmFES0g4bUdQSU1nS2pvYU00cmRLajRxS2pXS1ZXSHZqLWtwMjYwYk96NnhyWjV2TndaOU9FQzhRM0M3SDA2SDk0LUpGZkQtZFZIWTdLb0w?oc=5",
-   "source": "MarketBeat",
+   "title": "Bernstein initiates Palantir coverage with outperform rating, $274 target",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT01udUdNel9iWTdhbGpya1p3YzVUTl85SEx4TDBSeTBndmw0WGptckRnUEV0ZDVYMVhGbXZpd1F5U29BWHVRNmloTENSanhoSEdJTzRFLVQ4bm1oNUNrX1FKN21ZSmRienAyUjVBbkxRZWp4cmpEdXdETU1MMVdSaFBWUVpRVnBpdENEanFVQXJkZjd2VkFhc2tSNDdlbl9xYlUxcWZJTVRNeVV0bmxoLUxDdWQ3RHFOQ0h6TEt2SXotWFJzSjJ0aEZB?oc=5",
+   "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-27T06:08:57+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": "Hold",
-   "target": null,
-   "ticker": "SAH"
-  },
-  {
-   "title": "Wall Street Zen Upgrades PennyMac Mortgage Investment Trust (NYSE:PMT) to Sell",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQngzWWlDRFpYUG54clk3R0tLZVZPeDFid2hpQXV0MnBpYXZpMWcyRGFXMjdFeVczYTU3STU5T3daYXk1aDlpRDVJMlNBdWVFdUJxZ1ZrRHN4ZXNFRWpWYjA3MGM5aXNKYVdnZnd6R0Z2cko5d1NWdkJpR3dQRmRLNGx2WkNxa0FpYTZra3dHTy10aThEZkd6ZVFEMUxydDlmRF8xcXJTS2pRdVlDMW9Mem1IUWlxa1ZnejJyR0dtNVhkT1N6Ni1jTTBYZmY0VXJyQUk1Tg?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-27T06:08:57+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": "Sell",
-   "target": null,
-   "ticker": "PMT"
+   "published": "2026-12-26T22:28:52+00:00",
+   "firm": "Bernstein",
+   "action": "New coverage",
+   "rating": "Outperform",
+   "target": "$274",
+   "ticker": null
   },
   {
    "title": "Why JP Morgan and Oppenheimer Upgraded Wells Fargo (WFC) Within Two Days",
@@ -1047,6 +975,18 @@
    "ticker": null
   },
   {
+   "title": "Analyst Says Bitcoin Long-Term Holder Activity Hits Record High, With Large Transfers Possibly Linked to Wallet Security Upgrades",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPdXh6cFprMGh2NWF3TzF6amJSdkJyUFFpaXJNR0t2T2g2VVZDZEx3aVpuWjZRSzRJX0R1SXBOOEpLdWFqU1QzZEFsampoU2taMndVZG9JdEszMnZXblZQQzAycDlzSHFzVy1LZGJ3UTE2T2lXREVISV9DYjJ6T3dGd0JlTnYtbU5UODBvSUx6dldzanFZT3JLME5RMERjZXpCQlRmMXNWeUdUNmpNZ05OSnVCSXdFZ2JQcFhBVUUxZUpfOXVVUnNEMllPZDk2dV91aS1HTF8xcExUYm0zSkI0bHpfRVFmWTR3Nk5mTEpKeW1sVDdCdW13bUtObHRjUFZaMGZnUkZSTzdqVDZTNHpVQmJBR3g?oc=5",
+   "source": "WEEX",
+   "summary": "",
+   "published": "2026-12-26T14:22:23+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Wells Fargo lowers DraftKings price target to $18, keeps Equal-Weight",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNTZ0bVNSODRRYVk3MXY0bFZndjgyMHQyWHB2OWZVR0pVWVBkczZJZUFfWjhuR0dZQUxhSThxY3NWZkZwWllwVVQtWWp3TlRDWWpDLVlDUy02MWpRSmk2YUNJdE83QjFNRmhFWjQ2ZVNpNHY1elRCem01WEtBeXhpWEU0czBPeWc2U0xDZ2IzMHNXWlBKMzVHYWpseGtVTFQ1S3JPNmEtenVfTXhNVjFsVTduQXlyMmZzODZQeDhB?oc=5",
    "source": "scanx.trade",
@@ -1057,18 +997,6 @@
    "rating": null,
    "target": "$18",
    "ticker": null
-  },
-  {
-   "title": "What Do Anthropic (ANT) Claude Upgrades Mean For Safety And Enterprise AI?",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTVl1TUhwUzd3WmVQWGo5cFV5eC1rVmdzeVQ1SFdWNW5RT1VyaDlmVEFJSUNiWU1BTG5IMVFqM2pSbHpCMFRhT2dSSWs3QnU0RDFMTzRaaGxSb3VJbmRVWnJPd1pLN1pzUDB0OHVNS2N1V2FYRTFKUlFoZDFaSzlKb1pHTXpQbHFZOEdFZGRaZTRUcnZTa2RoZXNRVUJDNlU?oc=5",
-   "source": "Yahoo Finance",
-   "summary": "",
-   "published": "2026-12-26T13:09:07+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "ANT"
   },
   {
    "title": "Intel Corporation Stock 12‑Month Price Target Cut to $84.69, Implies 48% Upside",
