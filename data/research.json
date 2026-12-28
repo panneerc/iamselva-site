@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:27:21.802266+00:00",
+ "updated": "2026-12-28T22:32:42.610930+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -37,18 +37,6 @@
    "rating": null,
    "target": "$15",
    "ticker": "TLS"
-  },
-  {
-   "title": "Wells Fargo raises Host Hotels price target to $28",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM3p0VWdvaXVVdVpoX0phS3g0Wl9XaVFNbGpCel85NC1GMzFtN0dlTXlHd0dvcjRPbmZYMTNJbjl6aHJBbnpyUWFMZkctV2xiV0JJOFAxMHhSYjE1MFpoaG0wS0xmTllJZWhDOVNieHBTYnNvcktlbjloeEtncTBreHpRVXM4Tm9pbXRNcjlfdVZ4anNyNlYtRlNsYlR2YzFzU1pEbnB6aVFwQjczZGRNZjE5YjNvX28?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-28T20:21:46+00:00",
-   "firm": "Wells Fargo",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$28",
-   "ticker": null
   },
   {
    "title": "HC Wainwright & Co. maintains Kairos Pharma at Buy, raises price target to $21 from $12",
@@ -192,6 +180,18 @@
    "action": "Target cut",
    "rating": "Underperform",
    "target": "$35",
+   "ticker": null
+  },
+  {
+   "title": "Wells Fargo raises Concentra price target to $48, keeps Overweight",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNakMwTlZ0QUN1cDBvTm5qOHhIMkxVNVplYl84ZTk2M3p0dWttaDhBejd0U0liRDdWb25nMjlEclR0cDFYd1IzdTVSNDViNEcyNWxvV0I4ek9VMXpPbU5QUXotNkU5U25NREYyY0NNYUVRU05TVmt0eDZhdS1sN2tDZkx1NGZqMWFVd1lxVFJSNkVJRnhULTc5WkV2eGpRYUlHWDNfSGZyQjRDWkJmNUhQb0p2bVlfTDZDQmpuRWhR?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-28T17:41:55+00:00",
+   "firm": "Wells Fargo",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$48",
    "ticker": null
   },
   {
@@ -372,6 +372,18 @@
    "action": "Upgrade",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Morgan Stanley cuts KB Home price target to $33, maintains Underweight rating",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNelJGSHZ4a0ctT1l4ano5VWxJRmFBZkFma0s0SDJMbmxtdEFFVXRSVjNRZzE5cl81aEFmWmZHUHYxSGJjcnVOZGZpRFpMRGxPZGxocHdjSTJLR2cxSDJFWWV3WnAzb3VOVVR3Ynd6WUpNa0VkdE9hU0NuWEJNZktNMmhRZEJDTjZOTEYyYjBLUWRtaHlaXzVMOFEzbi14MUI2ZHh1NDZiakZkQVpFb21Ec3d3Z1U3c3R2UmNVd3I5eF9ldw?oc=5",
+   "source": "Business Upturn",
+   "summary": "",
+   "published": "2026-12-28T15:19:00+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Target cut",
+   "rating": "Underweight",
+   "target": "$33",
    "ticker": null
   },
   {
@@ -855,18 +867,6 @@
    "ticker": null
   },
   {
-   "title": "Weekly Recap: MITT completes Cherry Hill acquisition and BTIG cuts price target to $6.50",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR1NlRDl4ZFJfWEpfaGY4ekJtSzVwT2ItZTNNb2F2bzVhMm5nZjIzUFhvTXIyN2IzM3ZSN0h4b2NXUVlCSkhfLWFwNDNDT3dGakxQTk1Kb3V1eDU2Y01yOWd5MnFpbWg1eGRRZXZxeW5qMGJBcjVUeV9JQl9XZnJ4Zng3NmJQQk1LajFOUTBfcENvazFoMVpmT3MwZFRvQWh2YTRUaW5uNHlXYXNGNklTRDZFd3gyM2VINElmcDZLd3Vxemw5cnFJdnZ4RWNwaWxGVHJKR2wtWnR1WUVCSDJJQnVB?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-28T11:00:00+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": "$6.50",
-   "ticker": null
-  },
-  {
    "title": "Weekly Recap: Target sales rise and outlook is raised and Goldman cuts price target",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVVJV3RtcnZKWnkzT1JaSmdlZTZob0xpYVJvZ3hVS29idmZzRk5hZGxBTWl6R0J4ZS1EcG1YdTEyN2Y4eXV5RmxQNi1mWWpDQnI4dy1jM0VDTExiTldqbHpab1hiRzg3OXByajN6Umt3R0dGMXphYzE0elpLREFlc3JZTjk4c3NWdkpYY1J4b3ByY09qeXRnTnNkN3YtdDk4eUo4WmFsNHYzUE5EbDBVV18ySkczUjNjaURjUUp2bHBhcUlZYmpydkZKVzhnUmpRc04wUEdLWEgxWmhW?oc=5",
    "source": "TradingView",
@@ -876,6 +876,18 @@
    "action": "Target raised",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Weekly Recap: MITT completes Cherry Hill acquisition and BTIG cuts price target to $6.50",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR1NlRDl4ZFJfWEpfaGY4ekJtSzVwT2ItZTNNb2F2bzVhMm5nZjIzUFhvTXIyN2IzM3ZSN0h4b2NXUVlCSkhfLWFwNDNDT3dGakxQTk1Kb3V1eDU2Y01yOWd5MnFpbWg1eGRRZXZxeW5qMGJBcjVUeV9JQl9XZnJ4Zng3NmJQQk1LajFOUTBfcENvazFoMVpmT3MwZFRvQWh2YTRUaW5uNHlXYXNGNklTRDZFd3gyM2VINElmcDZLd3Vxemw5cnFJdnZ4RWNwaWxGVHJKR2wtWnR1WUVCSDJJQnVB?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-28T11:00:00+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": null,
+   "target": "$6.50",
    "ticker": null
   },
   {
@@ -936,18 +948,6 @@
    "action": "Reiterated",
    "rating": "Buy",
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Weekly Recap: Mineralys' Lohypto wins FDA approval and price target cut to $44",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUDNKX19sVEZ0cDJTelJleFJWaGtiWjlfRTJBS0FmRjU1dEpyZGdIeDZWaFg1dXRub2xqYTFxUUVSRUNEb0NDQU9rZjlPZmFsNDRieVNPMUdyeUFlMGo3a2dEZUFxc056NlNiZm85cWFoTHM3cGZQUWttVDMzSmJkSldaYmlzX0lGS1RpbUQ4OW1mNElOVS0zaWhxUWtwU2pMU0RFV0I3WFpXU2FUNW8yUEc5bjB3dnlkOHZTMHVTNUZNMUV0d0k1VVdhNGVSNXd1d1NV?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-28T11:00:00+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": "$44",
    "ticker": null
   },
   {
@@ -1020,6 +1020,18 @@
    "action": "New coverage",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "JP Morgan raises Halozyme price target to $79 after strong Q3 results",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUWtrYzlabnhoU2FCZUpTSkVaWVR4aDBmcWd0dTI1UVhjN2psV3pGQmJkSjIyd1NrNkcxbzFzVWFSc3g2Q2NNWnBCbl9aaUY2Vk5wMUdBbjVjb25JdGRiWWNNLU5zXzRFWjBkenBYUzNsTXM4ZGl0VDlwYjlTRVNXNnUzd3NnZVdrVVdRM2Q2TWxnNUhlTDlYRS1jS3ZhcEptLXkzSE9USGR1eVdRSXdaQQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-28T10:54:06+00:00",
+   "firm": "JPMorgan",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$79",
    "ticker": null
   },
   {
@@ -1104,18 +1116,6 @@
    "action": "Upgrade",
    "rating": null,
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "KeyBanc Cuts Meta Price Target to $880 and Keeps Overweight Rating",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VQktrZmN3Yk42YnJvQk5QWWRxQVhaaFZ3MWJpbmVRNFRfU3BOZ0ZBSFpMdVVhSTFhSTFKZDl1TXpMdUJfQ2ctdnA1RW43cHhuMFA2cnF2UXJXZw?oc=5",
-   "source": "TOKENPOST",
-   "summary": "",
-   "published": "2026-12-28T08:14:51+00:00",
-   "firm": "KeyBanc",
-   "action": "Target cut",
-   "rating": "Overweight",
-   "target": "$880",
    "ticker": null
   },
   {
@@ -1311,6 +1311,18 @@
    "ticker": null
   },
   {
+   "title": "Goldman Sachs Downgrades Bright Horizons Family Solutions(BFAM.US) to Hold Rating, Cuts Target Price to $53",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaUxEdlBzdnE2NTZKMldmMGFPclBaRFNIZldKU1p6Q1lFZHhkOU9BS1ZvWGI0SVg3WjNNVFNrbm1tbGF2VTdwNG93WlhqWE9TUlJoVEpyc1ZwSk5wM1YwYVBTN3U1cGREWFNZUk1OTDA3Z2FwUUFRMTMwd0l5Tm96QzRfVG5ZbGswTF9MZ0N2STEyNFRlbm9fUnptemFxTmVtdDdTNkhPNVh5V0MzVVp2WUxpaWZydw?oc=5",
+   "source": "富途牛牛",
+   "summary": "",
+   "published": "2026-12-27T17:50:55+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Downgrade",
+   "rating": "Hold",
+   "target": "$53",
+   "ticker": null
+  },
+  {
    "title": "BRZE Stock Gets Multiple Downgrades After $5.66B Salesforce Deal — Analysts See Shareholder Win, Potential Boost For Software Valuations",
    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQTklkLVRYRWROdnVnTVRJWGtOWDVQQlhiMHBrVzdFN1RkVG9VM3YyMHBCVFJ2SHVvb05ONExfakM3UkREVFRnVWV1YVA3Qld4VU5xNUJwR3ZXazJNc0xQMURXTFZFa0J1MF9jaWtYNzBreXRpRGFrdHpwUVlwZldxaXBlSS1tVFV1dlFYbDRNOVZpTDBURlhxM0hubnhpUTN2Q2xrOUQ3SHJvWUdZV1g1X1NteFFjVTBLWmNKUUEwX0cybjc3WmYxQkpfbnhMdmJPVjBxdHpwUTNQcTF1VnVUSTlzNVk3elI2aTdncjlmYWtBV0VRU1E3UGZoWmJhZGxmMHZFSjJuSzFuejlDcFM1S09ERDdqVFkzb1ZPZllRaUUtQlU?oc=5",
    "source": "Stocktwits",
@@ -1428,18 +1440,6 @@
    "action": "Target cut",
    "rating": null,
    "target": "$94",
-   "ticker": null
-  },
-  {
-   "title": "Goldman Sachs lowers Par Pacific price target to $71, maintains neutral",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQTR2SGJXSi14UTI4ZjhWbGJJU2cxay1HOVYwTTF2VjZUOTkxME8yQjRnYnVNZlBya1lNY2pPTHpWRnhZN2VPemZ1Z2o1Um5ka1dDSUM3UW5sZjhDLWl6cW5XRjJyYmhCR29Va29YOHVkNkdCdmJsZjNhUTZ5RnZkQ3ZCNmNlenNMSUVCRF95clVJV00waGJ0WkxoX0RBT1V5ZUJ0SFhxNlluZEJTcTQ2V3NwN2RuNEg1UnVmUnFXenM?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-27T10:27:04+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$71",
    "ticker": null
   }
  ],
@@ -3588,6 +3588,13 @@
  "penny": {
   "news": [
    {
+    "title": "The bull market looks strong, but an earnings shock could send stocks tumbling",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTU1Ec2R4MDRHV3JEdXExRWZVYkRRSUl2azVFY05WQXotMG96X25mSHZrQ19OS1l0VUZ6bFExdHVfZE5MTXpYUkI3UjJWb3JHZFBmTndYSEQxWk83QWxRUDhKOExLcnNaOGJaM2FqdXJKMFpDNG9ZT0NERU9MSkhnb250ZU5LWlhFOTZQbnBDeEQtSzU4RjJTRlJXRDRMWmVFbmNSVm9hTndqMUgtNzZMV05OVUNqQzd4OFhvTE5zd1lnQUxlREtEd2x5SkpoQnM?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-28T21:28:00+00:00"
+   },
+   {
     "title": "Stocks under pressure from strikes on Cuba, US chip export ban",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWpBUnZCR3N2bUhPSEtmN3dDMExSOGtjYWNsWDI3dW5yQkhxUVhXWXcySkhRZDhhYmNMQS1MWXFnOEJ0ZnA2M1U3UzdITEJ2Yy16NGpvaVZPZ0Q0dUVZRVNkbEgtUk5wRjV6ZnBNYzVLc3RjZEZ4amJIVDFXTVFkVWhlalhSYWV3MjZsYlRMQUNhdy04MkNVNkhnanlMOVdIWDhv?oc=5",
     "source": "Yahoo Finance",
@@ -3743,7 +3750,7 @@
    },
    {
     "title": "Penny stock sell-off continues as XL Holdings, Ecomate hit by intraday short selling curbs",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMUt6ai05eE01TnFKY2xrSTh1ckdIQ0I0ZUlqM0lKaUpKYmpZME5IbmZLbEdIWDZkSjRkM1hpdElPOVNxdDFBcFk0dklQcnliMk9zcjBDMFBCU3BPUjd5SS1naDNzN3I1ZG02NTF5YnRwdFRzSWVrX2owdzB1UVM1M1M2bjcwVmtWeFEyTlJsR3pDcldpVFhoREc0ZkRrOGpabTJRVkxQMVJyRGdJb1ZIS1NSSmF3Q3ZUcWNTemxhMDY1WGVkVUt6ZFgyMDRVUFQ0eFdyMUV3?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZDBwOWtYWDM5S0pBTW1KWUdHZExMSlozWDktWnFkYnZid3JwbDRYX1VucWwtMlVQWkFCOWwxREdFS1FzekV4cUFnczQ0RUJuSVQyRFExaHlCSmZiYlk4cnFJVnJwQzBoN0xScjFTT01tcHVIenlVTDRWQkxueG1adFR4UEx1MEFwRXBZazliLUpHOWZRS0RPRW1oTVFHaXdMdGNnNG85eEduRzBaSGpGcHdvVjNYWlBiS0xyTVVNZTJ5OGN4ZTFXV1dMMW0yZjc0SUN4NUhR?oc=5",
     "source": "KLSE Screener",
     "summary": "",
     "published": "2026-12-28T03:45:58+00:00"
@@ -3819,6 +3826,13 @@
     "published": "2026-12-26T21:30:21+00:00"
    },
    {
+    "title": "Best Penny Crypto to Buy in 2026 – Top 10 Low-Priced Coins",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fY2w1U1k5SWZtSWozNTVfS2toejZqN0dfZ1JEYThWSVhfVGw4WUF4Z2tXczhDcEpHZGFMeDlIa08tWnR5ZmI1VS1iQkhfRlBtTnNUMGhMZkRRbFhvY0Zkb2o2Yw?oc=5",
+    "source": "Coinspeaker",
+    "summary": "",
+    "published": "2026-12-26T08:00:00+00:00"
+   },
+   {
     "title": "Here’s a red-hot penny stock under 20p to consider buying for 2027",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SVlBFM0VDbXJKdjFFbFU4WVAyVzBLOWpTbmJxbDBmLWJsOFRXMU1OdDNZZ2llVTdfOTl5a184ZzhIT0FWTHNtdGR3SExzODZ4aGVzbzZhRzFxcXJoc3l0SThfWXZjRUh3alhqOFk2Mk1xbVdVc3FBeW9ZM0dGOW8?oc=5",
     "source": "Yahoo Finance",
@@ -3833,11 +3847,11 @@
     "published": "2026-12-26T07:07:00+00:00"
    },
    {
-    "title": "Top 65 Stocks Under 10 Rupees To Buy In December 2026 | High Potential Picks",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT1dZQkxqZDg4WDlxOC1qd0FfVUNDNlBuWDBzUmdnX2FXbF93ZXZveHY2OTBpV05sM3pKSE9NV0diRmlBYWk1cEx0cVVRenpEd05tOVhXeHViZl9saWRYSk1pWHk3YjFWbGVWSGdjc21OQkg1elhwT1Z3NEZGaXdXU3RNczI?oc=5",
+    "title": "11 Best Penny Stocks Under 20 Rs In December 2026: A Guide For New Investors",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sazNKTWx5R2RmR2dwLWgyaXJJdlhLWUwxeGVhYnd0bFJwZWhrbU82XzJsd0U0UVNrenEyTll1RlVvY0dWXzRDQ0h1SkNwNTVEUmh4SDVNWkFkYlVYQXBSeHpLMXJnOUVpR1ZiWVVSRENlempD?oc=5",
     "source": "Samco",
     "summary": "",
-    "published": "2026-12-26T06:51:04+00:00"
+    "published": "2026-12-26T06:51:07+00:00"
    },
    {
     "title": "The 3 Best Stocks to Buy Before the New Year",
