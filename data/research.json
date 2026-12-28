@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:48:05.416501+00:00",
+ "updated": "2026-12-28T00:53:12.323997+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -61,6 +61,18 @@
    "rating": null,
    "target": null,
    "ticker": "WDC"
+  },
+  {
+   "title": "Susquehanna initiates Unity Software with positive rating, $72 target",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSGZma0dPb2d4WHhaa3EyVHhCTlR6TERfQmN6RDJLOU1GUlRTNVQ5NUhvNGJKN0pqRVZwVWlacjJ1Y2ZFYktxeEN1MkthV1I5U0VyeUs5bEdvd3UtM0UteFEwaTc3b1ZaWThqMWh1dVlaZWtSblJJY1QwelktODNfX1VRRWdYbHFNbXBLc0RYNXE0LUtMS3FkakVOdXRQcUlGUldTVHRyYjRLS0hUanJGaW83UXB0b3Y3VEpv?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-27T11:51:46+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Positive",
+   "target": "$72",
+   "ticker": null
   },
   {
    "title": "Weiss Ratings Upgrades StandardAero (NYSE:SARO) to Hold (C)",
@@ -159,15 +171,51 @@
    "ticker": null
   },
   {
-   "title": "B. Riley Securities Upgrades Anterix(ATEX.US) to Buy Rating, Raises Target Price to $103",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX3VMSUJIcWVJM1FIV25vb3ZOakQ0WUNhV0dxOGNfVVk0SVJ2R2tZdW91S1M1b2NGbWlVbXo3VGpYVzMwQU11R2l1N09iTkRGclNoS2thWVM0bldQSS1YMVlQdzYzZmVVdDJNS21sSE1mMTZsYmtPODU0b0pWWTg5SzBwYlRQZmlPMlBuZHJXOXdyTTV5c3c1THU4NzA3UW1XRzJGdmhIVmc0QQ?oc=5",
-   "source": "富途牛牛",
+   "title": "Goldman Sachs lowers Par Pacific price target to $71, maintains neutral",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQTR2SGJXSi14UTI4ZjhWbGJJU2cxay1HOVYwTTF2VjZUOTkxME8yQjRnYnVNZlBya1lNY2pPTHpWRnhZN2VPemZ1Z2o1Um5ka1dDSUM3UW5sZjhDLWl6cW5XRjJyYmhCR29Va29YOHVkNkdCdmJsZjNhUTZ5RnZkQ3ZCNmNlenNMSUVCRF95clVJV00waGJ0WkxoX0RBT1V5ZUJ0SFhxNlluZEJTcTQ2V3NwN2RuNEg1UnVmUnFXenM?oc=5",
+   "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-27T10:09:33+00:00",
+   "published": "2026-12-27T10:27:04+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$71",
+   "ticker": null
+  },
+  {
+   "title": "RBC maintains Outperform on Weatherford, cuts price target to $123",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOemVZUUhhWmwyVVVjUmF6U21YM25waEJYZFBrLU02SkdlUGlhSnNKdEotMTBSLXY2VHlPOGkwRWVxcTI0SDBYaXg4RExBMjllLW9LVXNDZTNoaDJBemVmZFNVTXVUdkFVMnF1Z2ZOZW93ZzhybFlmZVdQeHNSajJHU2ZxSXc1V0taM3dldHZ0TWZ5QUxOcW1udVlHZS1UUUprZ080UXI2dWx2Nk9RUHhUS01ZZ0xvdw?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-27T09:18:56+00:00",
+   "firm": "RBC",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$123",
+   "ticker": null
+  },
+  {
+   "title": "KBW maintains Outperform on Goosehead Insurance, cuts target to $55",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUDUtblE5Z182LWlVTHdibDF0UlIwNG5JeXM4X0I5bUxzSlpTdElOTllvWVBTaHdlUjQ2TU54NTlFeVRmZEpSei1uV09RLWQtR05DZk5aVV9GNzhxck1PbUFtN0c0Vy12NmFYT21PVzlfZXY0aXVDdUMtLU1MbWVJQXVKYzhtamNqYTR5LUFVeXcza2h4eVZyb0RDNGE2eC04RG1kLW10MkEtRkE4a0g5S196Y1hmeHc?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-27T08:45:29+00:00",
    "firm": null,
-   "action": "Upgrade",
-   "rating": "Buy",
-   "target": "$103",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$55",
+   "ticker": null
+  },
+  {
+   "title": "Barclays raises Park Hotels price target to $19, maintains equal-weight",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM3VEbkZndDBKVzhENlgxMGxGWHF6MUpyQk5xN3M4TGROSHNwVTVBYkFvaVp1bWExUVJPLTVuYkNXWUd3N3JhRVRaZ2JzMFdtQUJ5N3pMdXFqMTNjSG1pcUUyWUtIUExxaEpuTlhoYTVpYmg3NVdtUXlJWklmak1aMGo4R3h5LVVSS1FjWEZiQXBhaC01dGNUelpiSDZrSGJseXJvMTAybG5id3JBakJhUmY2c0l2bHhQdlNPRXZoWXMtQXpCcDB5NjZaYXFNZw?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-27T08:35:59+00:00",
+   "firm": "Barclays",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$19",
    "ticker": null
   },
   {
@@ -195,15 +243,39 @@
    "ticker": null
   },
   {
-   "title": "Truist Securities raises Park Hotels price target to $18, holds rating",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWQ1MjZzQUJsZnk0U3pGbUhPYkZfeWd2WTNuSnM2djg4YVM2bWlESm9FTmZ6U05yMEpfdldrVWFHc1E0LXJOcWhkVG50VkpRNkJZeVBVald5a19SYVJPMXpNSnBtNmpTajAyUGtvS0tqbXpNRFRaR2NuUWZEem5sVW85bjMzcDVjZnpMRlRIelVUWnlhaTBYTUJhbkpqbVpGZnFjRE1lSS1Ed0ljWi1UX1RITVlSOEE1cG1Ga3RrWQ?oc=5",
+   "title": "BofA Securities Upgrades United Therapeutics(UTHR.US) to Buy Rating, Raises Target Price to $676",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkFic3hCRTFyX0k5SEtta2NsaTljUFZDbnN5YXNkY2Zrbkh3dEE4OTYzTmFBb0lDOVRpQjMyRjF5b0Q5bTZaSGRYRzQyUjBETG1pdzFIVDhOLVlxVHgxOS1CdzAwS1QwN0RLeGgxSXBTM1ZnRVdEVl95alRtUFdCcmN6emI0bHg5T0Z1SzA0RWEzaVJGSWpXVGl1RXp1ZXlIYUxXbE9FQk0xRTNBdnA1cjM0QlhhZw?oc=5",
+   "source": "富途牛牛",
+   "summary": "",
+   "published": "2026-12-27T08:05:58+00:00",
+   "firm": "Bank of America",
+   "action": "Upgrade",
+   "rating": "Buy",
+   "target": "$676",
+   "ticker": null
+  },
+  {
+   "title": "Raymond James Downgrades Upbound Group(UPBD.US) to Hold Rating",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV1VTLXh5VHdnaHNYQXJwNDJIdUcwUUlrbTlubEZBWlk3ZzdiQ2UzVFpxRHU2VzQ1dlJaRURDMU1YXzJQMTlVbkV0clc2cUliUm1EM3dBWWZQLUxDY0sybm1id3FVTHBYSnFhSVhjVFpqQXFMZ3hNZ0tLbzRYcG1vd3V5Vkp0SHRDN3F1X1ZFSmxzYmlnODBuUDZ2dlFMWG9uY3dGNGdn?oc=5",
+   "source": "富途牛牛",
+   "summary": "",
+   "published": "2026-12-27T08:01:28+00:00",
+   "firm": "Raymond James",
+   "action": "Downgrade",
+   "rating": "Hold",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Barclays lowers Weatherford price target to $148, keeps overweight",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGlUdnM4X3JVMTFSQS1rYkRkSi1JWkVCMlJxOHRzMmpHZ2RFNmVzSm5BbnRmMTlvU1cxek5nTVdKVmRmcDAyNVMtaHJNbWVHY0FNbHdlVHFfUU90Q2ljZDFBRGs0SFFzY21PXzdxUGVUeG1ZZ1o5WlhkajBuTWdqbENDZjh1MHRGVUpPajBKcVh0aE5NeDVJdGFXd3dGZGJ0VHJUdWdMNEEtSXYxR0s1TDF1WUJaYXp6cUE?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-27T08:04:21+00:00",
-   "firm": "Truist",
-   "action": "Target raised",
+   "published": "2026-12-27T08:01:24+00:00",
+   "firm": "Barclays",
+   "action": "Target cut",
    "rating": null,
-   "target": "$18",
+   "target": "$148",
    "ticker": null
   },
   {
@@ -447,6 +519,30 @@
    "ticker": null
   },
   {
+   "title": "IREN Stock Slips, But A Top Wall Street Bank Is Bullish With Double-Upgrade And 50% Upside",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ29va2Zlc01NODlFWmhzNUlTQ0VRSlk5UkZ1NUJOaVRUOWJiYmdZaFVYbV83eGg1aEZtcFFOc3BHbk5WdkpnSkprdGU3QXJ3UWx0c3FVSUU4LVhFNVVvcjBBWF9OUFZTaFVlN1I1Smdpc2NHZ0ctd1BoRUxWNnhDNXFndjRFLUFYb1pQa2N3MUphU2JNZ01oWnVqMzNxNjZQQktjSmd2ZmFHRHBKQnBsQUZkY1B2b1R0b0E?oc=5",
+   "source": "Stocktwits",
+   "summary": "",
+   "published": "2026-12-26T16:24:12+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "HOOD Stock Gains After Price Target Hike Driven By Rothera’s Prediction Market Success",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSmZjczkwZEdwem5pMTRPaUJoZTJHalRjcGxUWWRTcmJ1XzBOSU83S0ZMTXdRYlgtS3RwM0xPQ2NYRkZncG52ZWdRTTlOYzJ2M1laYy0ya3JxaGlKb2Q5bmFvSkRNYXFhbHRYdWwzNkF5LW1CVm8wUU8yQ2ZGR2taSXdoODNKNk90SkhRQUtZeEhRMjBfYnRPRGJNbDBEN0dwXzhOZHpuSlFfVGF1MVpSRkk3TzNHMmZzUDQyNk9RNEhqT3BVRzZzVHFxLWFyN19mWV9MU1FjWmg1Q3hKZW9MNW5VWC0?oc=5",
+   "source": "Stocktwits",
+   "summary": "",
+   "published": "2026-12-26T15:39:13+00:00",
+   "firm": null,
+   "action": "Target raised",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "INTC Stock Heads For Worst Day In Over 2 Years: ‘Strong Beat’ Fails To Offset Weak Q4 Outlook, Analyst Downgrades",
    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOZGZGdWFBNlZ1OHIycUs5bzRrQzBVSzZldUdpZDBlM2kyV0lFRHoxMFNZbVJram9Vb2t6Y1JQNXA5SkNUYy1MQnVsRk1kLWdqd3k0WG5QcUFjYTdRUHRFMWJvbFY5akZ5YlRaTExoejFURWxLRGQwTkpaRUVKNlg1dWxxNG9QdldJREtIaUF2V0Z2S2ZZN0o5OFRBTHBVckVZdGRZcFlQV3ByVjJPTHZEdk9henh1Um9qYmpIMHBvdERhYzViNGJZZ2c2VzEwbVZxTm4yb0tFNGI1MVZrejV5d29nalZFbTZQMWI5ZEVEQlJ6d0dVRTNuYmowQXhvczNkRmt0ZHJXMXVabUNlbkVYX1cteVdyRUVUeS1BTjZXcDVUdw?oc=5",
    "source": "Stocktwits",
@@ -540,30 +636,6 @@
    "action": "Target raised",
    "rating": null,
    "target": "$26.96",
-   "ticker": null
-  },
-  {
-   "title": "Fluence Energy, Inc. Stock 12‑Month Price Target Raised to $6.45",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOME5udk9LTHN0UGtNOXlyYzdHMmp3b2lNeU1lbmwyNjJ0Zm5UQUF3LXc1dE42YXZGLVJRcGg1M0Z0c3BvdlVYa0NyVEY4b2ZqdzhGdmFXOFN5NktYeTJWLVJrdXAzMTg0dHVLb1ZISXBFb1Z3aEdtQWN2TnVuTmg0cFdwbkJPZ2VTbGhiakxKZ19lV0pwV2hwRGt1cU5PeXp5bXdiMWtQLUpKRTN6T1NpeHg4T1F3aHlmaHJ5S0hzYW8?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-26T07:20:00+00:00",
-   "firm": null,
-   "action": "Target raised",
-   "rating": null,
-   "target": "$6.45",
-   "ticker": null
-  },
-  {
-   "title": "Citigroup raises Park Hotels & Resorts price target to $18, keeps Neutral",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSVFPSUhEeWFpSFlqWEFmWWtrWUtmN2FiLVhRSkdWX2JEUmRFcGJoZU9KOGRRSWttMW9GQXZaeDUwMFowazN6NEVMUXl0bjdDVDJ6b2s2WGxFT1RuV2RSOVdyTTYybEJUTVJWWVJLSW0yT2xhVFI4U1ItR2JIRVFYU1JpM3Q3UVYydUVHRHpCVTA0LUNuWnpxdWI3NllqUVpaSFRTMzdya1U2Z0xzRXZvN2dfZVZ1QUYxQ3B6MU9rbkxlTU9jUGc0ZlNn?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-26T06:42:39+00:00",
-   "firm": "Citi",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$18",
    "ticker": null
   },
   {
@@ -831,18 +903,6 @@
    "ticker": "EPAC"
   },
   {
-   "title": "Deutsche Bank cuts Alexandria Real Estate PT to $44; maintains Hold",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGs3ckpzb1pzODlQbTdMcVVtRjBmdXJEb3l3ODRMQWU2MkxHT0stXzhKVW1LckZiNnpPdHpEeFJqbnpIZ2I0SjJVSlFtMHlGdUVfMVVIT1F5WVFkX19fTU5FODdsb2xzZGlrUm1lNE1Hc1FqdkNQM0ZXTmU1ZExmSk9qc1BOb3NYNGxjbVhKVG9mMmlnTV9kN0NQdVZWYkVXTVR1VFJ4azl3R1M0SzlxNGYyc24?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-26T06:01:26+00:00",
-   "firm": "Deutsche Bank",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$44",
-   "ticker": null
-  },
-  {
    "title": "SpaceX Stock Eyes $250 as Tesla Merger Talk Returns, TSLA Targets $500 on Analysts Upgrades",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOXo4OEF4V2NFUThrb0NQZnYxNEZUdVBvLXBoVTAtbmhNTnplVWxxOTA3M29tUjdkWFNsTHJXa2dNTnA1d0xVZnNDSEN0c3dBcDVOQ2NOcml5TnRKcmRmQkoyaDlIdm5CZllRb21Jb1F1eU1oTkg5U1FzVjR1Z3dfWmpQMnU5VmlXUHpiYVdMYkVNNF9XV1NGZWYzZERCVEN5bVF3aFVjUEZMOG8ya2dKbVVLVktsZlhqYXl4UnpEZzNtTzFvU2Mwbks0UQ?oc=5",
    "source": "FXLeaders",
@@ -867,18 +927,6 @@
    "ticker": null
   },
   {
-   "title": "Scotiabank initiates HF Sinclair coverage with Sector Outperform rating",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVlY4djhfaFpNMFladkJNeG83Ujl4TFd6aHUxVVhfUHloWVJ4RlRFU1ZtS2xRYmFHbUd5MXZqdy1sbDVQVkFCM25FM0NBdTJRTWJTRVFPLXNXSWZQMGNHT21abDR4REM3ZGxTeGsxSDdZSGd1TkhVcGF3NDVfaXBySEVmdnQyNWxVdFRCeG9zNkxwdTRCa3dWSTBYZ3E2czFXVUQ3dDNZZjJtY3RkWFY3RFppU0t4ZnBNMWxQdXBSMGc?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-26T02:21:55+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": "Outperform",
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "JP Morgan cuts Group 1 Automotive price target to $235",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQlNkaHZtSmZNQmFFalZsY0xuQ05iSTVuTkxMMmFlbmc4b0o5bUJFMWd5T0k1TFFrcnloRk5KUzhkdWIxTU03THAwT0U3cjRTdjR0ZlBUNEhRT0hmOHp5LTFtLXo1YUlUcWRLNFo4QWl6bWNsZUYzRFh0QzlOYnNqMFE3YW5tbWhzSUg1X0dsZlBDWXo0WkxNanljOGZ4ekNnRVM4Z2FwNENobVRDT2RmVlo2ME1QS3h2bFI5Q2Jn?oc=5",
    "source": "scanx.trade",
@@ -888,18 +936,6 @@
    "action": "Target cut",
    "rating": null,
    "target": "$235",
-   "ticker": null
-  },
-  {
-   "title": "Morgan Stanley Backs Broadcom's Jalapeno: Oracle's $15.7 Billion Financing Seen as Order Endorsement, Maintains Overweight",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xWDZvbkFnVm5EMms4WUZOTkdITEJ1NFdBZ2dnNXNCRmhNN01McURCSDJYODRIWGFkZU5lU2JmV091LWQwMXJPVVNwVTlvWXNLT0VSOVVYYl9ZSUs0cUU2dGxRcktqMkxOVDA5TjZYWWFBV2JkRkE?oc=5",
-   "source": "BigGo Finance",
-   "summary": "",
-   "published": "2026-12-25T18:38:22+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Reiterated",
-   "rating": null,
-   "target": null,
    "ticker": null
   },
   {
@@ -951,18 +987,6 @@
    "ticker": null
   },
   {
-   "title": "Truist Financial Keeps Their Hold Rating on Fiserv (FISV)",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQzRrOWR5al9LTklRZWQtNVE5VW9tN3RrNGZmTXh0bDR3elNCM002cnpKb1I3UVBnbURrQWtRd3FJT0xaN1B6NWxPQ0RjRHhBTlY3UGdEdjVVNGhwaWZNdU8xT0N0SlVCMlFYTFc3d2czMUp3VHg0MVBUMlF1cXdXSzJRamwtbHpfWE14Vko2NFhHb2xhdXBzbWU1Qy1EVzJXOGtMM2VXaklXblBzdl9TeG1YN2dtdzhoMm5hZ3FCSHpTa21SWmEtREtvY09qVFJTcV9MNHpkTQ?oc=5",
-   "source": "The Globe and Mail",
-   "summary": "",
-   "published": "2026-12-25T10:14:20+00:00",
-   "firm": "Truist",
-   "action": "Reiterated",
-   "rating": "Hold",
-   "target": null,
-   "ticker": "FISV"
-  },
-  {
    "title": "Key facts: CVR Energy closes refinery deal; JPMorgan cuts target to $23, keeps Underweight",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNEtpU3lKckJsakNfcE1jM1ltbTJwU1FVaGpXYzN2SU92Y3RRSTJ3Q0pXdkRqSHVIYWZFeW1ObndYeWtVQTZkOVBGeHk4ZGdCb2llb0xpdmlYNHNiUW5xaDd6dXlQTHpLc2pwTVdyMmRYcTllTEh3YUZMVEc5SDVla3BhWEFvZHR6OVdPMVppZmNGN24yQWp0b1JQT0ZFb2tnNGREbkkySjM1ckNIei11cC1tbjVVUU1QRGFreWtpNDN3UlU2U3pOWTMzcVVWRmotTTM3WlRzTnJJQmNZaWR3ZU5R?oc=5",
    "source": "TradingView",
@@ -995,18 +1019,6 @@
    "firm": null,
    "action": "Upgrade",
    "rating": "Buy",
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Key facts: Dollar General sales up 3.1%, EPS 16.4%; two upgrades; forecasts beat estimates",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQamFiRjEzcVVIMDFMYk9LSTVXLVplaGhTZlNGM2haMl9pNkd1R3dmZ1ZHUnd6V1Bmb1E0cTdNMWhPSXJkS1NESFJ4TkkxQUl2ay0yQ3JMMndMZUczSDJudjFzcThpWHRLa2JYXzhUS1VIeDRxTFRTMzBqS3JXOFBKaVNYdnA0QUVrRVFoR2pxSDRLQzBWdUQ1TG5wNm5oeEFSd3lfaWZUZ2JMMEw2TWFSYUNOM3M1djExTGwteGRsSC1sR0VZLW82RlgzWEhkZ3NtMU1rZUZBMTBkN2ZEanpz?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-25T08:00:00+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
    "target": null,
    "ticker": null
   },
@@ -1056,42 +1068,6 @@
    "action": "Reiterated",
    "rating": "Buy",
    "target": "$245",
-   "ticker": null
-  },
-  {
-   "title": "Nomura Maintains Neutral Rating on SMC: Fair PE Ratio Cut from 25x to 18x, Closely Monitoring Semiconductor Market Tren…",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45MVZwY05lVVk2SzZEai1hNWc4OTJDLVRwNkV5WXZORHFKZy1VWDlwcXFab0RzLW55dUlPMkl5S1QwS0tkREdUaTlneUlzaTdUNndEbFVWS1lvTjlFTzRYdE8zZTdMMlBUY0dtSWc0SmNKcmcxMFgwcm82bkpVZw?oc=5",
-   "source": "深潮TechFlow",
-   "summary": "",
-   "published": "2026-12-25T06:22:26+00:00",
-   "firm": null,
-   "action": "Reiterated",
-   "rating": "Neutral",
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "enGene Therapeutics Inc. Stock 12‑Month Price Target Raised to $4.83, Implies 161% Upside",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdlhvZG10NTlFNXRvM3hzLVd0UWhIdV9pYzdydDlSUjR5R2ZNd3lONXFsTzFIbmxxSzV5YUsxU3doQWJKaG5Pc2UwVGYwak9LRmE5dDROVmxQUldFOE80d2RydWN6a09qdV9yWmM2SHQ0THRZSTRlRE1aWF93ZGszOWhRSktiLUx0dHhuQTRfWGlGWkRtRHZTTmVMMXZCM1ZMTERJa19KSC1xbkl1bFN6b1VQRzBVUEV2SUlzNVhxME53TlBxeTFuR3k2bDMydU1TRG9kZTZBLUt5MGUwTW9kVA?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-25T04:20:00+00:00",
-   "firm": null,
-   "action": "Target raised",
-   "rating": null,
-   "target": "$4.83",
-   "ticker": null
-  },
-  {
-   "title": "Nvidia Faces Governance Pressure as S&P Downgrades Credit Rating",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ITmVZXzNfMHZUMVdtWlJnWm9vUjV1eUFSdnVQV0xwbGlnLUU5YXBTV21jLUswYkY3VFNwTUoyemFxSWQzODZ4ZTd5UHNKd0tqaUN4cVdacFdzNHRabVhQaEtxUHUyWVZieEtsQWVB?oc=5",
-   "source": "Limapagi",
-   "summary": "",
-   "published": "2026-12-25T01:51:36+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
    "ticker": null
   }
  ],
@@ -3080,6 +3056,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-27T02:28:00+00:00"
+   },
+   {
+    "title": "The 4 Best Stocks to Buy for 2027 With $200 in Holiday Cash",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUVhSMElNU0VjaUVyNEduZkdfaWRuSFNKS2pjeTBmVG55ZFhoLXBOalNyd1dmVGtaaE92WjBBVjQ2ZGFEVVE4Y2hnbjVya1U2UVY5WTZGOWVQb2MxRkJSQWR2VmU3T3RVcnBLU1pha2lOc3pOOHBIMWNzNVZZcEV4TTRHZ183dngxeUhmbzYwUTE?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-27T00:28:00+00:00"
    },
    {
     "title": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
