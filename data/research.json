@@ -1,17 +1,29 @@
 {
- "updated": "2026-12-28T05:41:59.220896+00:00",
+ "updated": "2026-12-28T05:47:51.176302+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
    "title": "JP Morgan raises price target for Sandvik to SEK 395 (390), reiterates neutral - BN",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQmQ4UFdiZDNTSi1MbEdsUXpSSi1KbU92YVdCX3JXbDZPaWEwS0t5UzZvUmluS2taMnFJZlFqNnR1R29iTHZtU2ZyOWxXYlNmTmRqZDFXaTlneWo2VXV1YUMwRkg2Vk84NVE5dHZJYXdQTDRMaXJ5ZVdwdjhVdC1JQWc0NGExb2J1a0g1eEdDUnRRclZPODRwNnlmQXdzZW8zV2ZrbVFCc09HN0lJZ1licHZ1QUM2dks2UWRpdF9mMWFXUExZUUpsNEJwVQ?oc=5",
-   "source": "www.marketscreener",
+   "source": "marketscreener",
    "summary": "",
    "published": "2026-12-28T05:28:13+00:00",
    "firm": "JPMorgan",
    "action": "Target raised",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Barclays lowers Uber price target to $100, maintains Overweight",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHhqanNDRmE2WWFwdzNJc0N5Y2RTYlBqeXFOMl9QVWtjNi1JTGlFMy1EVk9OcUM5MzA3dWUzTDBHVnlpeW92NmFmUngxYlplRlY3S2NRUjdMV2xlSzlVZm1WQTlpenN5SzlCaF9ISHhOSVQycks1MjBPZi0xeFpDcU03RDB4alpkb2NJdzM1V19mYW9XZlVzQzZ4ZXNSSmkxZ0g0Qm1sMlJ3aHV4cEQzc3JPMzczUQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-28T05:12:57+00:00",
+   "firm": "Barclays",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$100",
    "ticker": null
   },
   {
@@ -96,18 +108,6 @@
    "action": "Downgrade",
    "rating": null,
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Goldman Sachs Downgrades Bright Horizons Family Solutions(BFAM.US) to Hold Rating, Cuts Target Price to $53",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaUxEdlBzdnE2NTZKMldmMGFPclBaRFNIZldKU1p6Q1lFZHhkOU9BS1ZvWGI0SVg3WjNNVFNrbm1tbGF2VTdwNG93WlhqWE9TUlJoVEpyc1ZwSk5wM1YwYVBTN3U1cGREWFNZUk1OTDA3Z2FwUUFRMTMwd0l5Tm96QzRfVG5ZbGswTF9MZ0N2STEyNFRlbm9fUnptemFxTmVtdDdTNkhPNVh5V0MzVVp2WUxpaWZydw?oc=5",
-   "source": "富途牛牛",
-   "summary": "",
-   "published": "2026-12-27T17:50:55+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Downgrade",
-   "rating": "Hold",
-   "target": "$53",
    "ticker": null
   },
   {
@@ -348,6 +348,30 @@
    "action": "Target raised",
    "rating": null,
    "target": "$18",
+   "ticker": null
+  },
+  {
+   "title": "Raymond James Downgrades Upbound Group(UPBD.US) to Hold Rating",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV1VTLXh5VHdnaHNYQXJwNDJIdUcwUUlrbTlubEZBWlk3ZzdiQ2UzVFpxRHU2VzQ1dlJaRURDMU1YXzJQMTlVbkV0clc2cUliUm1EM3dBWWZQLUxDY0sybm1id3FVTHBYSnFhSVhjVFpqQXFMZ3hNZ0tLbzRYcG1vd3V5Vkp0SHRDN3F1X1ZFSmxzYmlnODBuUDZ2dlFMWG9uY3dGNGdn?oc=5",
+   "source": "富途牛牛",
+   "summary": "",
+   "published": "2026-12-27T08:01:28+00:00",
+   "firm": "Raymond James",
+   "action": "Downgrade",
+   "rating": "Hold",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Barclays lowers Weatherford price target to $148, keeps overweight",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGlUdnM4X3JVMTFSQS1rYkRkSi1JWkVCMlJxOHRzMmpHZ2RFNmVzSm5BbnRmMTlvU1cxek5nTVdKVmRmcDAyNVMtaHJNbWVHY0FNbHdlVHFfUU90Q2ljZDFBRGs0SFFzY21PXzdxUGVUeG1ZZ1o5WlhkajBuTWdqbENDZjh1MHRGVUpPajBKcVh0aE5NeDVJdGFXd3dGZGJ0VHJUdWdMNEEtSXYxR0s1TDF1WUJaYXp6cUE?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-27T08:01:24+00:00",
+   "firm": "Barclays",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$148",
    "ticker": null
   },
   {
@@ -793,6 +817,18 @@
    "rating": null,
    "target": null,
    "ticker": "SOC"
+  },
+  {
+   "title": "Chagee (NASDAQ:CHA) Stock Gets Downgrade from Wall Street Zen",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaXd2NnlFWXIyM0hodDFYRkhKblNEa2Z6V0xpOGRjNkJKaTlCUXNLdm9MVTJ5X0V5aXJmS3lrc0laZzFnaVZuNGptckhWbkRjSDl4TVdJLWZ6U2F6MnBlSk5Ya1QyNWRCQlhVUVAxekVYd2RUVUZ5Mkt4WjZhWE41Tmx2LWRzWnVfTS1NQWFCcmdYRlFvZTByNHV6R01XM1htXzE3SldveGNQc2ZQbzNmTXFxNExKY2dBQk1hQUhR?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-26T06:29:35+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "CHA"
   },
   {
    "title": "Astera Labs (NASDAQ:ALAB) Stock Rating Upgraded by Wall Street Zen",
@@ -3378,6 +3414,13 @@
     "published": "2026-12-27T19:12:45+00:00"
    },
    {
+    "title": "Will the Stock Market Crash in 2027? What History Says.",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcWxkajRVVUV6T1dLbEpHSC1ldGxSVkxSams0SktXc1laeGgxWDR3VVQzS3FWQUF6NUhONmxoeFVKb0tzc1ktcVZZNG1ZRXE2R1FaRFFCVWt5S0pBbVowWjZpd3RSQWRpeUhBTWVfcjJtNldSbk56N1FRZmdEN0pyc2wxcUZpLWhLUjVlWXN5VVhNQ05uUW9uamFsM3U?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-27T17:05:01+00:00"
+   },
+   {
     "title": "The Best-Performing AI Stocks of 2026 Were Memory Stocks. Are They Buys for 2027?",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUVvZU1pVm50bWlfUGZMbE9SSC1kallKOHhwdW1uMHF1dzExWnVYNDhId0EwWndtWHluOS0zb250ZThwQU1hZnBYTkRRd18wcGlHVEhMcFdkQkpjMHhSQkdGWmxSdVdQNkJLWUU2b1FlS3FZOTgtU2VDQmc0R1RlaERYeG9TaUwyb2lodXg0QVZTd0JFZjVuSEZYOA?oc=5",
     "source": "Yahoo Finance",
@@ -3446,13 +3489,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-27T04:09:00+00:00"
-   },
-   {
-    "title": "Musk says SpaceX to give two shares to newly claimed child accounts",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMnZYWEo0U2VXcDVGcnV4NzQwS01sYV9jcGhRV3hVRndTN0ZubHRVdHhtSW82N0E0ekFYcjhnYU5xNkdqdmJNbnhFa2tLemVqeEV2VklSejJXY1M2dUJSZTM2TldFcEVUNHg1QVg1LTJ4NFBkYU5sOTBkUEtidE1WMUt4ODFMTTZFVVRJeTFyUkEyeUQtNDNJ?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-27T03:39:00+00:00"
    },
    {
     "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
