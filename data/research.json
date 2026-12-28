@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:16:47.857470+00:00",
+ "updated": "2026-12-28T21:22:07.104909+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -355,7 +355,7 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa2JWYTFVQ3JtU3JjbVlMcWZrSkl4bTlqZ29WUEJQb3VYU3huOGo5cVhiRHl6ajNwend6VUJsZWIxS3J1RmVuR2xVVkFCa18yWTdtaFN4MkJhVnRORXUxUTZjeUJLTENZbVVQLXM2YW93d0xxWVVDQnVpRllSNEM1SmdIOWN2b2MwemZKOGM1Y2ZxblhOazRVZ3FlTElUQ3ZXTWxxX2stdUlIX1E2?oc=5",
    "source": "StreetInsider",
    "summary": "",
-   "published": "2026-12-28T15:17:46+00:00",
+   "published": "2026-12-28T15:19:28+00:00",
    "firm": null,
    "action": "Upgrade",
    "rating": null,
@@ -540,18 +540,6 @@
    "action": "New coverage",
    "rating": "Outperform",
    "target": "$3.67",
-   "ticker": null
-  },
-  {
-   "title": "XPLR Infrastructure price target raised to $11 from $9 at Morgan Stanley",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNm4zWVR2b0hOcGs2MTUySW9xOWZERVhDUmUwM1pYMHlNa0p1OUxocEYxN0RYMDBkbllyNTdhMUp5X1BBaFZPUkJacXFrY29fdS1JZWE0MWJDUHJQWmt0OFhkczlHUXlLM0wzUDJiZGRuN2c4NUVoUXNNZkR6N25GN0prdjFEUU54SVdNT2lzMnVhVFpWTDFpd0RwQzZJaXNZUmlpNm1EdlowWWlPZXp0cHowRWJibEN3QWpDSw?oc=5",
-   "source": "TipRanks",
-   "summary": "",
-   "published": "2026-12-28T14:00:49+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$11",
    "ticker": null
   },
   {
@@ -879,6 +867,18 @@
    "ticker": null
   },
   {
+   "title": "Weekly Recap: Cactus extends loan draw deadline and Barclays cuts price target",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQmZpTEIyeTlfVU90eWhxak5DdHZ1bmxYTWtoQlRLNUhRMnZ2U1Q2ekFSMnF2U2ZJN2t0ZVozYjhLa00wLXZXQ2h5eVFSdnVzVWprbUE1U3kyUVRrOVA3MkY4S0FrY25tbnRVRER3SWRqS1lLNTZTYkhueVlGbTl1R3dVVXBDMDhKd0N5ZU1WdElZV2drb0pEMTczY3dHdTRRUDZkVWpYTEdZRmFKbXBaWmE1aE9WT1Fpd2FpNW5ObVZCT3FJYzJzOHJCcWhpMVR3SFJ4a1dn?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-28T11:00:00+00:00",
+   "firm": "Barclays",
+   "action": "Target cut",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Weekly Recap: Visa Truist raises price target to $482 and partners with MoonPay on stablecoin card launch",
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONWw3NXJrVDh2U1ZPcGNZbHJBeUZzekFBRkM5VFpLRzBhQVdGTHNWbUw2RVBQVG5Zb2tSYnZKODdtWU9JNk9Ca3E3NFJSaHY3clVlWEo0b3pCbjlHYmV1WklrUmRHeFpGQ1hycmxzeXM0dzc4akF0Y1BVdkJobWR1OWMza0dOZ2pfNkJIWVNVYmw0dVVTeWsxTkhuV2dldmI4OXc3T29ubkxOTWdDS1NxRGdpVGwyZGdSNHJhbXhpU1NZSUIzYnhHQnhlbmV4TG5NN1JXTHYxQUljdDFteFhaVmhBbEtCamlrbng3LVBMZUxhZ2p2aWJXSw?oc=5",
    "source": "TradingView",
@@ -900,18 +900,6 @@
    "action": "Target cut",
    "rating": null,
    "target": "$100",
-   "ticker": null
-  },
-  {
-   "title": "Weekly Recap: Cactus extends loan draw deadline and Barclays cuts price target",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQmZpTEIyeTlfVU90eWhxak5DdHZ1bmxYTWtoQlRLNUhRMnZ2U1Q2ekFSMnF2U2ZJN2t0ZVozYjhLa00wLXZXQ2h5eVFSdnVzVWprbUE1U3kyUVRrOVA3MkY4S0FrY25tbnRVRER3SWRqS1lLNTZTYkhueVlGbTl1R3dVVXBDMDhKd0N5ZU1WdElZV2drb0pEMTczY3dHdTRRUDZkVWpYTEdZRmFKbXBaWmE1aE9WT1Fpd2FpNW5ObVZCT3FJYzJzOHJCcWhpMVR3SFJ4a1dn?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-28T11:00:00+00:00",
-   "firm": "Barclays",
-   "action": "Target cut",
-   "rating": null,
-   "target": null,
    "ticker": null
   },
   {
@@ -1116,18 +1104,6 @@
    "action": "Upgrade",
    "rating": null,
    "target": "$16",
-   "ticker": null
-  },
-  {
-   "title": "Keefe, Bruyette & Woods cuts Wells Fargo price target to $90",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOU1HSXdrZ0l5Y3BSazdjUlFldk02V3BMU1VKcGlKZTlmNnoxVHp5cW1IZnhyRG1ERGhfMDRyMzlQOTFHY1JrQUxvdmpYY3dqS29wX0xPNTc2WHVYZmE4V0Y4SHQ1ZG9mZWZybVhXdXBtY3VrYXN1VHJVVlJ3ek5MZ0EzdU9FZ0wxM0xKYkRodXVUczlvNEhYeFFjNEVuc0VoU0dKekV1MFd6UURzczQw?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-28T07:08:19+00:00",
-   "firm": "Wells Fargo",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$90",
    "ticker": null
   },
   {
@@ -1429,6 +1405,42 @@
    "rating": null,
    "target": "$18",
    "ticker": null
+  },
+  {
+   "title": "Barclays lowers Weatherford price target to $148, keeps overweight",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGlUdnM4X3JVMTFSQS1rYkRkSi1JWkVCMlJxOHRzMmpHZ2RFNmVzSm5BbnRmMTlvU1cxek5nTVdKVmRmcDAyNVMtaHJNbWVHY0FNbHdlVHFfUU90Q2ljZDFBRGs0SFFzY21PXzdxUGVUeG1ZZ1o5WlhkajBuTWdqbENDZjh1MHRGVUpPajBKcVh0aE5NeDVJdGFXd3dGZGJ0VHJUdWdMNEEtSXYxR0s1TDF1WUJaYXp6cUE?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-27T08:01:24+00:00",
+   "firm": "Barclays",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$148",
+   "ticker": null
+  },
+  {
+   "title": "Herc (NYSE:HRI) Downgraded by Wall Street Zen to \"Hold\"",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMHNvbG85czJCWDNJZWZvM0NuSjBQdVZoUkExeFZGczV4T2pZalUtUXVlRV9OTzdyVTNCNlhxZ0tEa0tNWUFyU0pOa2dIVkMyTENfeDBSaHBPWEZPRnVocC11UWQxY3MxOFlJdlhJdEZicDIySkppMW9PN3E3dlI2MTlTUWxGX0xWa0t0Q3U2NzRBd0kyVkxtYWthRlR4MzF6RXVBUl92RHJsX2c4b092Y21Saw?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-27T06:13:57+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "HRI"
+  },
+  {
+   "title": "AXT (NASDAQ:AXTI) Stock Rating Upgraded by Wall Street Zen",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSzZJTEFQenZYZzYzS1lxeU1rWlNMTTZoa0cwNHc0NEtCSHkyTDFtcTRHblg5U0NJTDlQXzBOelA2YXpFb00tbTN2SVJUWG5pbXFTOW4zRllGUDQ3dU5GMTBfSloxU3BEY1dyTkktZlRnWmtObEJLd2tXUGJWVjJPUVF1WDhMM3M4cXlNWWZLd3BqTWVGTzRVQUtaYU9rYTFkdEpRWmlYWlZwNW5HWWFWQ25MWTJkZXZpQXc?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-27T06:09:00+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "AXTI"
   }
  ],
  "consensus": [
@@ -3611,6 +3623,13 @@
     "published": "2026-12-28T15:31:06+00:00"
    },
    {
+    "title": "AI model picks top 6 stocks to own in 2027",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX19pdXBDemZ5Rk9fcUNqSVBUZ3Z2STNOOUs5SUs5RDdQTFpkalQxb1BLaExvM1B4NFdBYUZwY0Z4c3NnN2tHckpLS0gzaDZIZUtUV2JVM3NIWGJGM3Aza0RBeGo5ZFFNeVJud2xKb09xY3VESEdhWnBrekJoUWJwVmJHWlhuRi13NGo0R3RR?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-28T15:29:32+00:00"
+   },
+   {
     "title": "Chip stocks fall as Trump lets AI chip export limits on China become law",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMndWX3pFMFNyVTFxd0lnc19ocGlZMmxLRmFIc3lScUQ0eGVFNXRtNThfUlpXemcxOWdCckJJVE5MSGIxRU5VcnkxSzdRbFltTUFPOXpaSmlaQ0k2ejJjTWxwOVpwRDZUMFRkdndaR1d3U3daal9pd3UwV1ZoOThkRUVYaV9lZVdaTnFZTG1TYVpDdmxsUzREMjdzVWY1a2ZyanV5MlYxWkxDS054dW5UTE5OVFhiYUFwbzk4MEdBSFEycFhleEkwbUZXeURMMDd0YXc?oc=5",
     "source": "Yahoo Finance",
@@ -3770,13 +3789,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-27T14:31:17+00:00"
-   },
-   {
-    "title": "The 4 Best Value Stocks to Buy for 2027 and the Rest of the Decade",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR0llaHc5MmpqaHNVMmc5WVBYaXdtV2ZOV25kREVFUjFLZ1hGZEczeksxb2NvM05HYkptaGdXd2xha3VOQ2QydTdqck1MV24weWdBYzZMZDA1M2IzOXdKcUJ5UHZSQmlxM2x0Q0xSQlRuLTZ3Mk1sS0NZX1dJQ29oM25tQV92SHBDeW92bTdRQWdDdw?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-27T10:37:02+00:00"
    },
    {
     "title": "4 penny stocks plunge up to 71% in six months. Do you own any?",
