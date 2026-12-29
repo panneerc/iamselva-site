@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:52:54.742992+00:00",
+ "updated": "2026-12-29T22:58:32.868517+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -60,18 +60,6 @@
    "action": "Target raised",
    "rating": null,
    "target": "$16",
-   "ticker": null
-  },
-  {
-   "title": "SXTP Upgraded by HC Wainwright, PT $3.00",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcTF4YkJuQ1FDMzlqNHl0a1hDbmNwSXR5U2tILWF0eGFPczExTC10S0Z2N0hKOXZOX0c5V3VGWnNHRTdSUmZGZWRLcEdwQk54N0ktanhyWmFONm9mUzVkZWtEcGpfazNLZ3REdUpGT2s1UmNjb3B6b2ZrRzVZaWN1UFRB?oc=5",
-   "source": "GuruFocus",
-   "summary": "",
-   "published": "2026-12-29T18:20:31+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": "$3.00",
    "ticker": null
   },
   {
@@ -787,11 +775,11 @@
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbm5VMElsQ0txdVFXSXBQc3RPbXNfaVVsNGc0djJkcVdnQVN2S3pDRlRiT01Va1J0UnpFZENzRXZJWjRBdjFBYktwcm02cHBIMmoxQ1lUOFV1RGEyX3V6d0FLTUlIX1FNcjdwOHIxN3lEcmR2LU1PdHplMVFadl9ES2pMMzhqaS1VcW83cXRsZkdIeUt4YXctdEdnZ0Iwand3QnFFSjdCdzRaWlpRZ1ZRUkJYdzFyUmFpQS1mS2tPWGFOVjg?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-29T00:47:23+00:00",
-   "firm": "Wells Fargo",
-   "action": "Target raised",
+   "published": "2026-12-29T00:35:46+00:00",
+   "firm": "Barclays",
+   "action": "Target cut",
    "rating": null,
-   "target": "$22",
+   "target": "$36",
    "ticker": null
   },
   {
@@ -1296,6 +1284,18 @@
    "action": "Upgrade",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "JP Morgan raises Incyte price target to $135, keeps Neutral rating",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY2d4Z0Vua2lPWDY5U1h3cmxtV2pSSnMzQzZ3WV84YWR2aENybFNyREVxRm52T25mSkpCTXVnT3dDV3JJZlY3NDJwWnJhYjk2RHlBenZ4a3BjUTRjMUxLdmN5T1psSC03ZlhJWlpiTUJkNkpiLVktVnJNN242R096dXY0T1ZxQnRKRFBwaDlwbzVTLTV1a1Z1UFZrbkNfNUJNTnFEVFAzNzl3TU1JcUpTTTJHckNRLUgtYkE?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-28T14:38:49+00:00",
+   "firm": "JPMorgan",
+   "action": "Target raised",
+   "rating": "Neutral",
+   "target": "$135",
    "ticker": null
   },
   {
@@ -3628,13 +3628,6 @@
     "published": "2026-12-29T04:21:00+00:00"
    },
    {
-    "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORDI5OVBrSXAwOUxOSk9SVzNoUjlmMThQQldLNnZtT3I5aHpqQWFMVDFUVVJodFdLWlVncGJuN2FBbi1tMzcya3U0SXNtdE4wV3ZKZWUwMDVHVGZQNFZmcWRyMXJYOHNCaFVsdWZPd01LX1EwMV9OaWNjUXc5Mk9uMGJ2a2hIZnVVVGk3TGE0UkY1dDdxX2lV?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-29T04:07:00+00:00"
-   },
-   {
     "title": "Forget NVIDIA: 5 Under-the-Radar AI Stocks",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRTdJbWRZOGlfT2lTbEpMY3hqS0t2X2hCX0RMWVQxNFhPZnp4aURxbkVkdkxIWHFmMFY0LTFmSVVPRWdiUFlRMDRfQy02UHluUzZiUHhLdzdtSkhtcTR2N3RFMHZOQ1N6Mk41WEg4QzlfMnZsUUJFdDE2M2FUQXNBejNHUFc2QjhhWGxybEZCSFdEMTlxNmc?oc=5",
     "source": "Yahoo Finance",
@@ -3780,6 +3773,13 @@
     "source": "KLSE Screener",
     "summary": "",
     "published": "2026-12-28T03:45:58+00:00"
+   },
+   {
+    "title": "3 Stocks I'd Be Comfortable Holding Forever, Starting With Berkshire Hathaway",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMWVLVnZ4THNGS3h1TG9Ya0JtVVFzSXhlWTJ2ZGRQR1lZSEZWb1hKb2xkVWNVZl9nWks3QlpzeWVNX1Znc05zYmtYRmVSN0NWaDR2TXVDZG9BTW45bVY2ZTBPWlB3d0IzcWRDM1JNQXdfcjBCVEZfU0JEY0drUHg5LUZvRVVtRVJfUU10T3ZIVnd0X0c3NjVuaktTRjU?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-27T20:43:02+00:00"
    },
    {
     "title": "5 Best Monthly Dividend Stocks to Buy for $3,000 a Month in 2027",
