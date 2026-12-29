@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:44:32.588565+00:00",
+ "updated": "2026-12-29T01:50:06.334476+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -13,6 +13,18 @@
    "rating": null,
    "target": null,
    "ticker": null
+  },
+  {
+   "title": "Alibaba Group (NYSE:BABA) Shares Down 2.4% After Analyst Downgrade",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUVZjYzdVVFpnUWtGZ01na0JkQU5vcnFGYVhYM1lQOWh0M1RpM25zYTVheWRnVzI5VF83TmgtN2ZIUGktbHM3UUxwRk16dkJEMmRDVjVWaWdIc253ZzZ5Q1pyWXdmNGwxM1VyRTBwRVRiQld0aGdaN1hxLTF5NE55QVU3SkMycXIzZnI4dTBGeDdfQTBwZGI2cjFWRlJxa3pqaE9ubXEwSHJCdVFDd25YZjVaalFubTRNc2c0NDBmNA?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-28T22:04:10+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "BABA"
   },
   {
    "title": "Anthropic's Margin Test: Barclays Flags a Fourth-Quarter Slowdown While Citi Starts Coverage at $185",
@@ -37,6 +49,18 @@
    "rating": null,
    "target": "$15",
    "ticker": "TLS"
+  },
+  {
+   "title": "Wells Fargo raises Host Hotels price target to $28",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM3p0VWdvaXVVdVpoX0phS3g0Wl9XaVFNbGpCel85NC1GMzFtN0dlTXlHd0dvcjRPbmZYMTNJbjl6aHJBbnpyUWFMZkctV2xiV0JJOFAxMHhSYjE1MFpoaG0wS0xmTllJZWhDOVNieHBTYnNvcktlbjloeEtncTBreHpRVXM4Tm9pbXRNcjlfdVZ4anNyNlYtRlNsYlR2YzFzU1pEbnB6aVFwQjczZGRNZjE5YjNvX28?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-28T20:21:46+00:00",
+   "firm": "Wells Fargo",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$28",
+   "ticker": null
   },
   {
    "title": "HC Wainwright & Co. maintains Kairos Pharma at Buy, raises price target to $21 from $12",
@@ -84,30 +108,6 @@
    "action": "Downgrade",
    "rating": "Hold",
    "target": "$147",
-   "ticker": null
-  },
-  {
-   "title": "Wells Fargo raises Halozyme Therapeutics price target to $110",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOGRjNVJEaElpSUJzX09oR1I5dGFpRHJleTQ5WWpwWnh0WC1DeTQzNDUtaldKekstcXRjQWdfVEZJMUhDQlVFTjRLWlk0STIxb1VuZEhyb0pJbjBmYTlDSjNoeUNrS1d3am1UVVVXWWJXREZFU0xNd1BSWFc0V2lfRnFBSFlBbWQwcHF4Ni1PaTNPUFotQjBqWC1kWU0tdkZmcnhRbzBWLU5BY0lRbXpnSnNvX0Y?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-28T18:41:02+00:00",
-   "firm": "Wells Fargo",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$110",
-   "ticker": null
-  },
-  {
-   "title": "JP Morgan maintains Overweight on Helios Technologies, cuts target to $90",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQS0Jqc0RzZ2UzWWdyM3hTcU5QZ1VlY0wzWHg5bkpHMmQwd1owY2NBNmFQa2JUMXVkNXpDN1ZmRUNBdkQ2TmFOWkJlaHZqd29ZSGVtTnZmRENTbGg2Tjk1UUlublpwS2RJd3pGMk95WDc1bDZBLW1qbDNNSHMya3hXSnJtYWpNNE4wTjhZT1dISG44U1BlUG1CR29UU28ySE52NnJjSEh5WFJZSlJVcFdpaFZiN1dpTk44Z1JTU0IySQ?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-28T18:39:14+00:00",
-   "firm": "JPMorgan",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$90",
    "ticker": null
   },
   {
@@ -219,18 +219,6 @@
    "ticker": null
   },
   {
-   "title": "Citigroup downgrades Universal Display to Sell, cuts price target to $71",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV2FPMEo5YW00Zlk2MTc3SmN1blY1eTlLeUV6RE42TnNLcjlEYXRjSV9NTFIydzNrZ3pBTHZkTUdfUk1qTVcyM29VRTdKdVM3eUJkdkIzU0lZaVI2M2ltY3A3RG5tVTdIclVlQmtvaXRhYlZCeXFQTG9KVWtORENVaXNpSDdVdXpSNHNYaG02WDNGek8xcXc0NVRuSkFMb3U5S0M4X2tkbDY3WVhva3JIVmw1Z2pIdUw4MHJ3cldB?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-28T17:18:30+00:00",
-   "firm": "Citi",
-   "action": "Downgrade",
-   "rating": "Sell",
-   "target": "$71",
-   "ticker": null
-  },
-  {
    "title": "PEP Downgraded by Freedom Broker to Hold, PT $147",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeGdEQ2JfYUpTb1JDWXVOV2E1aF90NEJIY0dGeHpXc2JHekhrTGJmdEJEU21kZEVWNkUtVHl0SExUVTRmZlZHRlEwSXU2cnZDUDQ2dU5qNU1sR2ZkbTVpY0ZpcXRDdVp3U0R2dlo3aHROZktTR0JkeTFJU2Q1VF8wZDVITlJsbmNjeW9IVDNHSQ?oc=5",
    "source": "GuruFocus",
@@ -252,18 +240,6 @@
    "action": "Downgrade",
    "rating": "Hold",
    "target": "$16.25",
-   "ticker": null
-  },
-  {
-   "title": "Piper Sandler cuts Align Technology price target to $205, maintains Overweight",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWWlKbDVxMlhIWlFrVGZnUHR4VzFPN2cwYmNoLW9JOHRkbDJNcnVvU2U0bWhwMHR1clhVRWlmRHBzSG0yWjBjc1RxZk1XYWVKUm9KSDRuTEM1TG4weHh2WkR4Rm52TUlHQ0RrZjhlOWRNS1RKNXpLTzNfM3B2Rno2RE1zRGpoR0E1enkxSXN1LUNzakFaeUFYQ0RuTXcxVURRWEJjOEdFUTNLNTlSM0NvYmluemRYazg?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-28T16:33:48+00:00",
-   "firm": "Piper Sandler",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$205",
    "ticker": null
   },
   {
@@ -363,27 +339,15 @@
    "ticker": null
   },
   {
-   "title": "UBS downgrades Stellantis to Sell from Neutral",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbk1Oa21vMWZoRXhMR18yUVYyRDBydk50U01OOThiNXR5T0t0T3ZLbXR2N2lTZEEtMVpvZjV5MktBNDg1VFh6QllCZVZhSWZRcXl4VVBkejYzWC1HZk9xQUZLbmxHcm4tVk9EOW9KZVJOdVQwV3BEX2hSbXZXOTE2RmwxQUJtNkpSOHVSdU1VWVRZTWZhLUlXZjZSQQ?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-28T15:48:55+00:00",
-   "firm": "UBS",
-   "action": "Downgrade",
-   "rating": "Sell",
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Piper Sandler raises Old Second Bancorp price target to $26",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYjVadkY2OFM2Y3ZjV0hBY1RGLUVPVzlZVGc3dEpCdWttRF9Fd1NkTDVtSXdzZTBIY09NSlI4Ynp5X3hXc05vZ1N3X29lWVpqSHFGOXlYSkdDalR6RUpWZlNwWUJVR3RwRDk5NF93VmtBRkpKeGZWaFlmdEM1MHlSUDQzanljYzFxUEthV25HZGJ5cFBIaHRlaERaUFpFSVVaOE1xYkc1SmZQcDVLMExuSGtFN3dxTC13NDhiWDEwSQ?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-28T15:48:55+00:00",
-   "firm": "UBS",
-   "action": "Downgrade",
-   "rating": "Sell",
-   "target": null,
+   "published": "2026-12-28T15:48:51+00:00",
+   "firm": "Piper Sandler",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$26",
    "ticker": null
   },
   {
@@ -420,6 +384,18 @@
    "action": "Upgrade",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Morgan Stanley cuts KB Home price target to $33, maintains Underweight rating",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNelJGSHZ4a0ctT1l4ano5VWxJRmFBZkFma0s0SDJMbmxtdEFFVXRSVjNRZzE5cl81aEFmWmZHUHYxSGJjcnVOZGZpRFpMRGxPZGxocHdjSTJLR2cxSDJFWWV3WnAzb3VOVVR3Ynd6WUpNa0VkdE9hU0NuWEJNZktNMmhRZEJDTjZOTEYyYjBLUWRtaHlaXzVMOFEzbi14MUI2ZHh1NDZiakZkQVpFb21Ec3d3Z1U3c3R2UmNVd3I5eF9ldw?oc=5",
+   "source": "Business Upturn",
+   "summary": "",
+   "published": "2026-12-28T15:19:00+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Target cut",
+   "rating": "Underweight",
+   "target": "$33",
    "ticker": null
   },
   {
@@ -579,6 +555,18 @@
    "ticker": null
   },
   {
+   "title": "CHA Upgraded by CLSA, PT Raised to $16.00",
+   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNT1lGeWFjUnpORm14bTRISDJzdkJTcl9fXzNObjcxdTlwRS05endERVBrTmxrYWp3WFlGYTNUNjVUbTQ3VmJicFJPX0NhRW1BVHlGc1d6MDgwTk5rZDdlMlZsSHNCYVMweC1DWHRybWg3ZlhkZlpuUHBOd21Lc3FzWWJSV203blV4LXpRV3VlRU1pNm5ZRkpDbGVNMUIxdFBKLW95dDJsLUxIdUE3cm5UVjV6bnJleTNTeG1aSzNXLU9aSERVNDJ0c3ZfQVVXWHpCYndka2NEMlVCRU9YUll2Z3d0UGRoVUlzQ3Q4NGVpdnAxWGVjZ1lCOGU1RmI1UWVYOWR5a3ZCdHJyYnBYdlp5SFJNeEpaLUh6TTdzd256X04tallZeE5iMnNWOXB4dFVRTy1ITVp1SQ?oc=5",
+   "source": "GuruFocus",
+   "summary": "",
+   "published": "2026-12-28T14:36:28+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": "$16.00",
+   "ticker": null
+  },
+  {
    "title": "SHEL Coverage Initiated by CICC at Outperform, PT $110",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTmtscHZLaFZDZ1FsUU9QRnFpd0NTOWZPX1R5RFJQLURMc1hMSFdKRV9CZmZ2Qk9yYW9SM2lEUjhnYWJqT3FGN2U1QTNvcGJ4ZDlFV2doaFBTQUhlUHFDdXJNQlB3QlI1MmpBdFhWbGswOWd3ZmtVdE5za0J5LWV6a18zYVJseFhXYmxMWUVSN3RXbkRmQXc?oc=5",
    "source": "GuruFocus",
@@ -600,6 +588,18 @@
    "action": "New coverage",
    "rating": "Outperform",
    "target": "$3.67",
+   "ticker": null
+  },
+  {
+   "title": "XPLR Infrastructure downgraded to Sector Perform from Outperform at RBC Capital",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVDVoUUV3bDZVR0pFSkFQcXIzZmtXRlBkU1dZdmtWOUd1eGFXQlhRbW1LcXJLNk1EZVRyZW14R2M3U0VoZmFBMWU1Z0J5QUN5T0syQm9CQ0ptMkRWaktPVWs4dFJnemdoQ1YyODNqOUZ6X3AwSW1oNzhXRE1oZms5MTdSQmNWa2J6blp2dkFfbGh1d1pDV3NGdWtCSUltUUJGSHRPNUdXWWx4NjJNeklOMl9CcmFycmpScnQtcThwenUzNEJpeEpUXw?oc=5",
+   "source": "TipRanks",
+   "summary": "",
+   "published": "2026-12-28T13:37:10+00:00",
+   "firm": "RBC",
+   "action": "Downgrade",
+   "rating": "Sector Perform",
+   "target": null,
    "ticker": null
   },
   {
@@ -694,18 +694,6 @@
    "published": "2026-12-28T12:43:32+00:00",
    "firm": null,
    "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Wedbush initiated coverage on Alaunos Therapeutics with a new price target",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRjhRRjJ5Mm51V3h0ZlRfV2k1cXNJVUVGa19lUG9zMVBWUjJ5eVdaVlA4S2prblFvUWJRODhiU3pDZ2w0ZTlXSE0xejhGWGlGM3FnY3RWTnR1S0F5d2tXTnNVSWJ3N1l6WDlfSVZmbDRkaHl6ZENRbG9MdlR6RXg2Qy1pM2dNWWR5UzEyWVpIbFZUNE9NczU1aG5lSDVPTmxadGpwbmVjdGI5ZGh3N3ZB?oc=5",
-   "source": "Quantisnow",
-   "summary": "",
-   "published": "2026-12-28T12:43:32+00:00",
-   "firm": "Wedbush",
-   "action": "New coverage",
    "rating": null,
    "target": null,
    "ticker": null
@@ -1263,6 +1251,18 @@
    "ticker": null
   },
   {
+   "title": "Bank of America Raises Micron Price Target to $1,100, Names It a Top Pick for 2027 on HBM Structural Growth",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kNFlnb1ZnMTFaZ25yZGhMRk1KRmxCamp2SHoybG5jQVpEdVBaWWhsMEIwWkpaS3c1cnZyanJSYmhoRk92RjFaQ043QkRYT3YtdTV4Tlg0MF9aZVU5a1lOdzlfQ0JFUFVFOGxrMjhmckdzX0FwWHc?oc=5",
+   "source": "BigGo Finance",
+   "summary": "",
+   "published": "2026-12-28T05:05:00+00:00",
+   "firm": "Bank of America",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$1,100",
+   "ticker": null
+  },
+  {
    "title": "Lumax Auto Shares Gain As Motilal Oswal Initiates Coverage With 'Buy'; Sees Up To 25% Upside",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZWVMSFFORS1fWVdETlJ4MnE2d0tuZWZ6cHRQRUNVYlV0R1ZsMEpua3pIRTFvNlFLa0llcDlrdld4dVoxVzVoUGh4aW9mdmRZVmF2czVmTUd2aWJ3ZUN3X08xUU9MbEhudWxraEdsWjRVVVJlV2pidmc0ajNJZzJsdTZja0hSU3pEVXNjMlZTODRzenV6XzF6LTAxQmdWcU9fSERJRDR1ckJhYlpJclkySkV3UVVuQk51dFFjY1hTbGd3dXNCdUFMVkQ4d0xka0NBUXpGZ2R3SQ?oc=5",
    "source": "NDTV Profit",
@@ -1335,35 +1335,11 @@
    "ticker": null
   },
   {
-   "title": "Goldman Sachs Downgrades Bright Horizons Family Solutions(BFAM.US) to Hold Rating, Cuts Target Price to $53",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaUxEdlBzdnE2NTZKMldmMGFPclBaRFNIZldKU1p6Q1lFZHhkOU9BS1ZvWGI0SVg3WjNNVFNrbm1tbGF2VTdwNG93WlhqWE9TUlJoVEpyc1ZwSk5wM1YwYVBTN3U1cGREWFNZUk1OTDA3Z2FwUUFRMTMwd0l5Tm96QzRfVG5ZbGswTF9MZ0N2STEyNFRlbm9fUnptemFxTmVtdDdTNkhPNVh5V0MzVVp2WUxpaWZydw?oc=5",
-   "source": "富途牛牛",
-   "summary": "",
-   "published": "2026-12-27T17:50:55+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Downgrade",
-   "rating": "Hold",
-   "target": "$53",
-   "ticker": null
-  },
-  {
    "title": "BRZE Stock Gets Multiple Downgrades After $5.66B Salesforce Deal — Analysts See Shareholder Win, Potential Boost For Software Valuations",
    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQTklkLVRYRWROdnVnTVRJWGtOWDVQQlhiMHBrVzdFN1RkVG9VM3YyMHBCVFJ2SHVvb05ONExfakM3UkREVFRnVWV1YVA3Qld4VU5xNUJwR3ZXazJNc0xQMURXTFZFa0J1MF9jaWtYNzBreXRpRGFrdHpwUVlwZldxaXBlSS1tVFV1dlFYbDRNOVZpTDBURlhxM0hubnhpUTN2Q2xrOUQ3SHJvWUdZV1g1X1NteFFjVTBLWmNKUUEwX0cybjc3WmYxQkpfbnhMdmJPVjBxdHpwUTNQcTF1VnVUSTlzNVk3elI2aTdncjlmYWtBV0VRU1E3UGZoWmJhZGxmMHZFSjJuSzFuejlDcFM1S09ERDdqVFkzb1ZPZllRaUUtQlU?oc=5",
    "source": "Stocktwits",
    "summary": "",
    "published": "2026-12-27T13:36:03+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Why GPIQ Has Become My Favorite Hybrid Covered Call ETF (Rating Downgrade)",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN3lheXVGa3ZZeEplTHZudGUzYktKVjR5RElTYXhUTDVIclZXWVJPeV9uOUVJV2R0SFRuRXBMakxqQ3BNR05KNUdKeFZZODJjY19LQnNMXzRyYndTTlNhNGJ2TlhneTJSVFdLYmdHdnY1NFJPQjg5OUhZWEJuUjVhaHJrRnJ6Y2htYlExM3VvZVlscVVlb1RXTXRtVE4?oc=5",
-   "source": "Seeking Alpha",
-   "summary": "",
-   "published": "2026-12-27T13:30:00+00:00",
    "firm": null,
    "action": "Downgrade",
    "rating": null,
@@ -1464,18 +1440,6 @@
    "action": "Target cut",
    "rating": null,
    "target": "$94",
-   "ticker": null
-  },
-  {
-   "title": "Goldman Sachs lowers Par Pacific price target to $71, maintains neutral",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQTR2SGJXSi14UTI4ZjhWbGJJU2cxay1HOVYwTTF2VjZUOTkxME8yQjRnYnVNZlBya1lNY2pPTHpWRnhZN2VPemZ1Z2o1Um5ka1dDSUM3UW5sZjhDLWl6cW5XRjJyYmhCR29Va29YOHVkNkdCdmJsZjNhUTZ5RnZkQ3ZCNmNlenNMSUVCRF95clVJV00waGJ0WkxoX0RBT1V5ZUJ0SFhxNlluZEJTcTQ2V3NwN2RuNEg1UnVmUnFXenM?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-27T10:27:04+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$71",
    "ticker": null
   }
  ],
