@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:18:00.030266+00:00",
+ "updated": "2026-12-29T00:23:30.285548+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -13,18 +13,6 @@
    "rating": null,
    "target": null,
    "ticker": null
-  },
-  {
-   "title": "Alibaba Group (NYSE:BABA) Shares Down 2.4% After Analyst Downgrade",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUVZjYzdVVFpnUWtGZ01na0JkQU5vcnFGYVhYM1lQOWh0M1RpM25zYTVheWRnVzI5VF83TmgtN2ZIUGktbHM3UUxwRk16dkJEMmRDVjVWaWdIc253ZzZ5Q1pyWXdmNGwxM1VyRTBwRVRiQld0aGdaN1hxLTF5NE55QVU3SkMycXIzZnI4dTBGeDdfQTBwZGI2cjFWRlJxa3pqaE9ubXEwSHJCdVFDd25YZjVaalFubTRNc2c0NDBmNA?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-28T22:04:10+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "BABA"
   },
   {
    "title": "Anthropic's Margin Test: Barclays Flags a Fourth-Quarter Slowdown While Citi Starts Coverage at $185",
@@ -49,6 +37,30 @@
    "rating": null,
    "target": "$15",
    "ticker": "TLS"
+  },
+  {
+   "title": "Evercore ISI lowers EastGroup Properties price target to $200",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUkphUkFKalI1ekY4VWdObHFwbHhaQTUzVHdmVFhiUDBUS2gtenNjZm9kZ2dXWTZuaTVVQ2pZdEwxdFJoLXZWZzh4WU1IZXBjMVlIemxRVzdjUk9zYjA3aVN0ZmVkeGhiT2xBY19BWC1oWktsM29OeU4xaXE0cEdQRjFmR2JvUlJzeWJQdjhHUDN3bG8xMUtJMUZ4MVdkMkVDMlNSM0VOR0VMUlFkOVBoNVozN0g?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-28T20:30:58+00:00",
+   "firm": "Evercore",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$200",
+   "ticker": null
+  },
+  {
+   "title": "Leerink initiates coverage on Aspen Neuroscience with Outperform rating",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZVRxcjF4aEJnRFVLWG4xVzc0N29uQTJvNlJpQi01Nl9Fd210aVVvcmpVYUtENGZqYkNNMHFqVFdwVGhaVXVETDJDa1V3Qm9DeFNNVkxOY3F2VmpuX2VaMmVVNkF4enh3OHc5NzdEV1I0T2RpbWl5ejRwWTlaSzZsbkg5ZlNsTHc1YnJ6ZUg0S1RwYTh1QUhDb21yN283SkVCWDlxSTdUd3lBUXZfZS1TTlc0Y1AyeURodTZMb0VTY2E3QQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-28T20:18:58+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Outperform",
+   "target": null,
+   "ticker": null
   },
   {
    "title": "HC Wainwright & Co. maintains Kairos Pharma at Buy, raises price target to $21 from $12",
@@ -120,6 +132,18 @@
    "action": "Target raised",
    "rating": null,
    "target": "$715",
+   "ticker": null
+  },
+  {
+   "title": "Keybanc maintains Overweight on CenterPoint Energy, raises target to $45",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM1ZkaGh6S3htUTJyNjV3YWRvYTc2MHNiVklySnNJNFNNcGJhT3JTWTBRb3hJejhsOHlSZG1NZHYxd0VoZE10YWhEZmZVbURuczY2ZkV1OXE5bjBUUDBUZXZ4TEhEZWNiV0EwWEdJSmEwS1dWd3ZwZTRpMDdOc2lxemNuanhTbjhyanhqcWZDNkV6VUoxX0NwRlJ2NHJiUWo3Q1lLbGFSTmJSRjc4X3djZlZJWjRhN25jckYxWnln?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-28T18:17:47+00:00",
+   "firm": "KeyBanc",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$45",
    "ticker": null
   },
   {
@@ -205,6 +229,18 @@
    "rating": "Hold",
    "target": null,
    "ticker": "HIPO"
+  },
+  {
+   "title": "Evercore lowers American Airlines price target to $13",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUXJQQnFTZmNCamhQU1BZNmR6VGlFOHRuTTBoZU9uMjBOOFJ5UTgtcjYwTmpmMXVfUXJ3ay1NYk4wOU5MVUtWbDBuUVUzSUdRYUNZYnhvWDhJM3VTbjNJcHJtSjE5U29OX2RLckt6U2pPd2dpWDVuQldqUHQ0WXZEQWhOdHp1OWJ0aHpOeXJHTmM0TjE1RFdEeHMyandDT19NbEJTMEJqNWVHQQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-28T17:38:56+00:00",
+   "firm": "Evercore",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$13",
+   "ticker": null
   },
   {
    "title": "PepsiCo stock rating downgraded to Hold by Freedom Broker on GLP-1 headwinds",
@@ -567,18 +603,6 @@
    "ticker": null
   },
   {
-   "title": "CHA Upgraded by CLSA, PT Raised to $16.00",
-   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNT1lGeWFjUnpORm14bTRISDJzdkJTcl9fXzNObjcxdTlwRS05endERVBrTmxrYWp3WFlGYTNUNjVUbTQ3VmJicFJPX0NhRW1BVHlGc1d6MDgwTk5rZDdlMlZsSHNCYVMweC1DWHRybWg3ZlhkZlpuUHBOd21Lc3FzWWJSV203blV4LXpRV3VlRU1pNm5ZRkpDbGVNMUIxdFBKLW95dDJsLUxIdUE3cm5UVjV6bnJleTNTeG1aSzNXLU9aSERVNDJ0c3ZfQVVXWHpCYndka2NEMlVCRU9YUll2Z3d0UGRoVUlzQ3Q4NGVpdnAxWGVjZ1lCOGU1RmI1UWVYOWR5a3ZCdHJyYnBYdlp5SFJNeEpaLUh6TTdzd256X04tallZeE5iMnNWOXB4dFVRTy1ITVp1SQ?oc=5",
-   "source": "GuruFocus",
-   "summary": "",
-   "published": "2026-12-28T14:36:28+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": "$16.00",
-   "ticker": null
-  },
-  {
    "title": "SHEL Coverage Initiated by CICC at Outperform, PT $110",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTmtscHZLaFZDZ1FsUU9QRnFpd0NTOWZPX1R5RFJQLURMc1hMSFdKRV9CZmZ2Qk9yYW9SM2lEUjhnYWJqT3FGN2U1QTNvcGJ4ZDlFV2doaFBTQUhlUHFDdXJNQlB3QlI1MmpBdFhWbGswOWd3ZmtVdE5za0J5LWV6a18zYVJseFhXYmxMWUVSN3RXbkRmQXc?oc=5",
    "source": "GuruFocus",
@@ -879,18 +903,6 @@
    "ticker": "UI"
   },
   {
-   "title": "Morgan Stanley raises Clorox price target to $94, keeps equal-weight",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2RUQU5RcElhVG5XUVhkQmFNSnZVZlVJNmRTTS1MLXNKMnF4WlZOcUhrbndSOFJfMVF0ZVlheFY1QlhZU3l5bldCbmRlRjZiejVhZVBHYjdZYUxNUWlha0UxUUhablotVXl3RWlPUl9pbGhKdXBGYmZrNlphSEZfZGZ3dEF4WFlZTzFRN0xMNk1KRWFkWTViZ2dYbXFKR2VTeFVuSDY4b3JMd2dBVlpkUnB1VUNrVGxKeThNQw?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-28T11:04:12+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$94",
-   "ticker": null
-  },
-  {
    "title": "Weekly Recap: GE Vernova downgraded by analysts and signs Polish grid supply deal",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN0xuaDlXd21URmtzSW01M2gzY1R6M1lyNUFkQ25LN0dBem53NUJQSV95STFpVk0yUzNvVmxUNVdiNFUyblFLUFdBcndOY1RFWGxjWXpwRWtDUnpJVjUwQWxfUjNlUkk1UEdmX3BSQ04tOXc3VjdLV0FYYUd3NHpVZWhGZms3ZThRZzhieUVNaEJ2NGxhNnhoc01rLTZFZ1dsN0tjNFQ3bmFyNk5NdmswQnR2TTU5Zk0zSk45TS1lOWhJSXhoamNXSTdweFY0a1BVQ2dpeFplTWlLQQ?oc=5",
    "source": "TradingView",
@@ -1035,18 +1047,6 @@
    "ticker": null
   },
   {
-   "title": "Weekly Recap: Duos Technologies closes $50M financing and price target cut to $5",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVnp0UkVZZzlyTjl5dV9rOVRVdXg0aTBtZlcxVUtqR2d0NkRITjZIakZuT2V0eUk1dThoeDV3Z21pZDZkX0ZGbVA4V2t3MVR1NmtpUUhlODRQV1N6eXBQNWtXaE1veEF1TGQwZFplNnltc29uemhEblhyWUQ3YWlkX3lQNzVpQk1hRG1BcExTNDNzekh5RUY4S0N2ZHlMc1hhbzVZNXVFUVBHcnJsYkRQMmVCN3BEbTQ3TXVrdnZKa2c1X2xfUm84UjlfRGFBdzJxZGt2VWln?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-28T11:00:00+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": "$5",
-   "ticker": null
-  },
-  {
    "title": "Weekly Recap: M&T Bank sets January 19 earnings date and price target cut to $210",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZzJzMG5FYjNJSnRIYW5rQW5yWW1sRnJSNk9ENlE2bDBidkdsaVVrdHV1VUctY3ZFc3RCWWxMQnk1RmlrU3l5ZG1PekR6NENtUEFmOHRhOWFfb2FPVl82WlU2X0l1SzVpdkF2cGlzMWRlbHVUSGVld1h5cTRJVG9mdkRxc1E3Qjd1YUVBcUsyckdvSnZleXpqaWl0VnN0akFpUEY5cWRpeXg5eEVxOGdneWJLT1JWRlN3STdkaDJuYnp1dlNOeFVMYmVhbVpNdGtaU21paVpNSl8?oc=5",
    "source": "TradingView",
@@ -1059,6 +1059,18 @@
    "ticker": null
   },
   {
+   "title": "Weekly Recap: Duos Technologies closes $50M financing and price target cut to $5",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVnp0UkVZZzlyTjl5dV9rOVRVdXg0aTBtZlcxVUtqR2d0NkRITjZIakZuT2V0eUk1dThoeDV3Z21pZDZkX0ZGbVA4V2t3MVR1NmtpUUhlODRQV1N6eXBQNWtXaE1veEF1TGQwZFplNnltc29uemhEblhyWUQ3YWlkX3lQNzVpQk1hRG1BcExTNDNzekh5RUY4S0N2ZHlMc1hhbzVZNXVFUVBHcnJsYkRQMmVCN3BEbTQ3TXVrdnZKa2c1X2xfUm84UjlfRGFBdzJxZGt2VWln?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-28T11:00:00+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": null,
+   "target": "$5",
+   "ticker": null
+  },
+  {
    "title": "Stock picks: FSM Global initiates coverage of Wee Hur Holdings with ‘buy’ rating",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcFpUeUZORXZRWkJtZHpqTWhEUThGM2ZIc2ZCb2VQMXFFUEgtd0FMaXhYQ0M4R3E4SjVrWUxVaTNUXzdyOU5lX2E1cG0zSl9NdW1jUlVtMFh6dHF5aGRodnBrWTA5am9UNk9TS1R3N29SRjlQT2o1aVhJR2pUQ2hRNDh5QXA4QldlZElCd2lpVFR4WDFicUZVb3ZPaERGTFhGSmVCLU43R0dyZEtXMEZjLWRscW1wUHc?oc=5",
    "source": "联合早报",
@@ -1068,18 +1080,6 @@
    "action": "New coverage",
    "rating": null,
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "JP Morgan raises Halozyme price target to $79 after strong Q3 results",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUWtrYzlabnhoU2FCZUpTSkVaWVR4aDBmcWd0dTI1UVhjN2psV3pGQmJkSjIyd1NrNkcxbzFzVWFSc3g2Q2NNWnBCbl9aaUY2Vk5wMUdBbjVjb25JdGRiWWNNLU5zXzRFWjBkenBYUzNsTXM4ZGl0VDlwYjlTRVNXNnUzd3NnZVdrVVdRM2Q2TWxnNUhlTDlYRS1jS3ZhcEptLXkzSE9USGR1eVdRSXdaQQ?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-28T10:54:06+00:00",
-   "firm": "JPMorgan",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$79",
    "ticker": null
   },
   {
@@ -1405,6 +1405,18 @@
    "rating": null,
    "target": null,
    "ticker": null
+  },
+  {
+   "title": "Western Digital: Not A Sell To Carry Into 2027 (Rating Upgrade) (WDC)",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOEdyZ3p4X0ZydV9Sc0swMkZtZzJnTGs4Z2c3YkhWTmdKS2VnaEZNSVVHVHdQd20zeWh4eWNHQWhCcXozdlA4RjNOR3VLMm5vTzRPTWhZSWlIMGVaVE83SDJ2NW5IS2NRMzUxQU5IaEY1OEIzM2N0ZjdaZHRQN0lLSTlEbENXVC1aUWU2eWdBazVXaWVrcWZoS3BsT09iX21oZGM0SkpGdnp6VGZNXzJiWDE0cUs4OGJOSWVZQw?oc=5",
+   "source": "Seeking Alpha",
+   "summary": "",
+   "published": "2026-12-27T13:20:00+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "WDC"
   },
   {
    "title": "Susquehanna initiates Unity Software with positive rating, $72 target",
@@ -3866,6 +3878,13 @@
     "source": "The Economic Times",
     "summary": "",
     "published": "2026-12-27T04:33:42+00:00"
+   },
+   {
+    "title": "The 4 Best Stocks to Buy for 2027 With $200 in Holiday Cash",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUVhSMElNU0VjaUVyNEduZkdfaWRuSFNKS2pjeTBmVG55ZFhoLXBOalNyd1dmVGtaaE92WjBBVjQ2ZGFEVVE4Y2hnbjVya1U2UVY5WTZGOWVQb2MxRkJSQWR2VmU3T3RVcnBLU1pha2lOc3pOOHBIMWNzNVZZcEV4TTRHZ183dngxeUhmbzYwUTE?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-27T00:28:00+00:00"
    }
   ],
   "stocks": [
