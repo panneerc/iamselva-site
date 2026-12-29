@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:33:22.871939+00:00",
+ "updated": "2026-12-29T03:38:49.557394+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -85,6 +85,18 @@
    "rating": null,
    "target": null,
    "ticker": "NVDA"
+  },
+  {
+   "title": "Wells Fargo raises Host Hotels price target to $28",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM3p0VWdvaXVVdVpoX0phS3g0Wl9XaVFNbGpCel85NC1GMzFtN0dlTXlHd0dvcjRPbmZYMTNJbjl6aHJBbnpyUWFMZkctV2xiV0JJOFAxMHhSYjE1MFpoaG0wS0xmTllJZWhDOVNieHBTYnNvcktlbjloeEtncTBreHpRVXM4Tm9pbXRNcjlfdVZ4anNyNlYtRlNsYlR2YzFzU1pEbnB6aVFwQjczZGRNZjE5YjNvX28?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-28T20:21:46+00:00",
+   "firm": "Wells Fargo",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$28",
+   "ticker": null
   },
   {
    "title": "HC Wainwright & Co. maintains Kairos Pharma at Buy, raises price target to $21 from $12",
@@ -252,18 +264,6 @@
    "action": "Downgrade",
    "rating": "Hold",
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Citigroup downgrades Universal Display to Sell, cuts price target to $71",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV2FPMEo5YW00Zlk2MTc3SmN1blY1eTlLeUV6RE42TnNLcjlEYXRjSV9NTFIydzNrZ3pBTHZkTUdfUk1qTVcyM29VRTdKdVM3eUJkdkIzU0lZaVI2M2ltY3A3RG5tVTdIclVlQmtvaXRhYlZCeXFQTG9KVWtORENVaXNpSDdVdXpSNHNYaG02WDNGek8xcXc0NVRuSkFMb3U5S0M4X2tkbDY3WVhva3JIVmw1Z2pIdUw4MHJ3cldB?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-28T17:18:30+00:00",
-   "firm": "Citi",
-   "action": "Downgrade",
-   "rating": "Sell",
-   "target": "$71",
    "ticker": null
   },
   {
@@ -663,8 +663,32 @@
    "ticker": null
   },
   {
-   "title": "Truist Securities maintains Buy on AMETEK, raises price target to $336",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMndxbEFfQy1SVUI5enR5dkZ5U0lwZjFRZndtQWtKcGNlY3VnZGJBaXZtQVBvUmYxYy1FSXNsUkZ5VjRVN3JJRXVmNW4zQUZyTUpJQkFDZlA2aFUzUTRtelhqTE01SjJ5TEU4anY3WDhsRk9hX0RqWEVJZ1RSQzI5dU83ZzhGRHpkbUhDYUF4Mi03b1VqVHptT2lyRGZYWm9WS0JDR1NJOXJFRnd0cVctaEwyZTd0TnRFSjVrSTZmUlpNQnpV?oc=5",
+   "title": "CHA Upgraded by CLSA, PT Raised to $16.00",
+   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNT1lGeWFjUnpORm14bTRISDJzdkJTcl9fXzNObjcxdTlwRS05endERVBrTmxrYWp3WFlGYTNUNjVUbTQ3VmJicFJPX0NhRW1BVHlGc1d6MDgwTk5rZDdlMlZsSHNCYVMweC1DWHRybWg3ZlhkZlpuUHBOd21Lc3FzWWJSV203blV4LXpRV3VlRU1pNm5ZRkpDbGVNMUIxdFBKLW95dDJsLUxIdUE3cm5UVjV6bnJleTNTeG1aSzNXLU9aSERVNDJ0c3ZfQVVXWHpCYndka2NEMlVCRU9YUll2Z3d0UGRoVUlzQ3Q4NGVpdnAxWGVjZ1lCOGU1RmI1UWVYOWR5a3ZCdHJyYnBYdlp5SFJNeEpaLUh6TTdzd256X04tallZeE5iMnNWOXB4dFVRTy1ITVp1SQ?oc=5",
+   "source": "GuruFocus",
+   "summary": "",
+   "published": "2026-12-28T14:36:28+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": "$16.00",
+   "ticker": null
+  },
+  {
+   "title": "RBC Capital lowers Vulcan Materials price target to $293",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOWRfdm05VXh5ZUs0aGNPYlRfczZsWjA1YU91UnZkZ3FLOXBpOVE4MFp6ZXhMODMwZHRCNGdQSmF5VGdDQ0txeGZsS0h6UWdmOURXTmtqdW9HZi1HdVJGaG1tNTFQaUZ3NDJ5X2lkNmlURTVHR3VJcGlmZ2o0ZXNiYUpJSi04djVpLVQ0QkptZ1Jxcmx1dk03TGZlV2FQd0hXX0dLWVBmRVA5NWFPUUZDZE83VHVuN3M4c21V?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-28T14:23:18+00:00",
+   "firm": "RBC",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$293",
+   "ticker": null
+  },
+  {
+   "title": "Truist Securities maintains Buy on RXO, raises target to $30",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTDlVRHlJMV96NFZBeXlNeDV6dUs0cUV0S213QVFCSjhpQW9WYzNDb3FCYmtiQ1oxclVMd01GZ0M0NmRmUkhxa1V4aHhoWHlkcFQyTmdaTEhvaTBTOVFIOEg4bnN5Q1VycmRqeTAxUkQ3XzRnZW9PalhjUGh1S2lXSGo2amZCY28yYzc1a3pPLUhYNTlVOGR1Q0oza25RS1h0RWJjUjdJU0VUVF9hR1Fta202SXJONFoyUHFlcXN3?oc=5",
    "source": "scanx.trade",
    "summary": "",
    "published": "2026-12-28T14:21:06+00:00",
@@ -1360,8 +1384,8 @@
   },
   {
    "title": "JP Morgan raises price target for Sandvik to SEK 395 (390), reiterates neutral - BN",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQmQ4UFdiZDNTSi1MbEdsUXpSSi1KbU92YVdCX3JXbDZPaWEwS0t5UzZvUmluS2taMnFJZlFqNnR1R29iTHZtU2ZyOWxXYlNmTmRqZDFXaTlneWo2VXV1YUMwRkg2Vk84NVE5dHZJYXdQTDRMaXJ5ZVdwdjhVdC1JQWc0NGExb2J1a0g1eEdDUnRRclZPODRwNnlmQXdzZW8zV2ZrbVFCc09HN0lJZ1licHZ1QUM2dks2UWRpdF9mMWFXUExZUUpsNEJwVQ?oc=5",
-   "source": "marketscreener",
+   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPRGJSbjZfNWJRM19CZWg5eUs0WUxqbkNPREZSUnMycy1LUy1yS3gzcXlMQ21GV0xReEZpNnk1VUpscXpjOTJqb1lNOWN6TXd5OVVYZEJjdWhfeTdsNGFPbDFlWFpmaXRILUF5UHBXQTJHdXlkTTB4bnJ6NWNSVUdSSkxQc3o1S2RVMW8yOXlNckgxNHJBYXNENU5lNnQ5ZllILTR0cWN1ZWVYdHdpZC1hVU1yS3dUZHJfcXV5NFBZbFlYNURjSzZULXZnVW45VXZZNEN2cHdKRU8yZ3ZLTUpiWDNuOW4zM0l1c292RkJpc0FPQ2x1NU5oZlRrQ1ZYQlBuTHZRazB4WVRQTFpQYTBqblhPLWF3Ny1LWFRST3J1eWQ4aHJWTHBReXBtRmZDc1hhdkFNNzk1UC0?oc=5",
+   "source": "www.marketscreener",
    "summary": "",
    "published": "2026-12-28T05:28:13+00:00",
    "firm": "JPMorgan",
@@ -1465,6 +1489,30 @@
    "rating": null,
    "target": null,
    "ticker": null
+  },
+  {
+   "title": "BRZE Stock Gets Multiple Downgrades After $5.66B Salesforce Deal — Analysts See Shareholder Win, Potential Boost For Software Valuations",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQTklkLVRYRWROdnVnTVRJWGtOWDVQQlhiMHBrVzdFN1RkVG9VM3YyMHBCVFJ2SHVvb05ONExfakM3UkREVFRnVWV1YVA3Qld4VU5xNUJwR3ZXazJNc0xQMURXTFZFa0J1MF9jaWtYNzBreXRpRGFrdHpwUVlwZldxaXBlSS1tVFV1dlFYbDRNOVZpTDBURlhxM0hubnhpUTN2Q2xrOUQ3SHJvWUdZV1g1X1NteFFjVTBLWmNKUUEwX0cybjc3WmYxQkpfbnhMdmJPVjBxdHpwUTNQcTF1VnVUSTlzNVk3elI2aTdncjlmYWtBV0VRU1E3UGZoWmJhZGxmMHZFSjJuSzFuejlDcFM1S09ERDdqVFkzb1ZPZllRaUUtQlU?oc=5",
+   "source": "Stocktwits",
+   "summary": "",
+   "published": "2026-12-27T13:36:03+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Western Digital: Not A Sell To Carry Into 2027 (Rating Upgrade) (WDC)",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOEdyZ3p4X0ZydV9Sc0swMkZtZzJnTGs4Z2c3YkhWTmdKS2VnaEZNSVVHVHdQd20zeWh4eWNHQWhCcXozdlA4RjNOR3VLMm5vTzRPTWhZSWlIMGVaVE83SDJ2NW5IS2NRMzUxQU5IaEY1OEIzM2N0ZjdaZHRQN0lLSTlEbENXVC1aUWU2eWdBazVXaWVrcWZoS3BsT09iX21oZGM0SkpGdnp6VGZNXzJiWDE0cUs4OGJOSWVZQw?oc=5",
+   "source": "Seeking Alpha",
+   "summary": "",
+   "published": "2026-12-27T13:20:00+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "WDC"
   }
  ],
  "consensus": [
@@ -3710,13 +3758,6 @@
     "published": "2026-12-28T07:29:00+00:00"
    },
    {
-    "title": "Top 14 Pharma Stocks To Buy In India December 2026",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSmxaNUxpT2wtdzdBOEMwZ18tbzhmM3NVOXN1RXlaTy1wR1N2SmZRb0RKSlZPSUpvRnhxaTlHQnBpYXV5X2RhNHNlYnEtYjctblphSkpUbWJHRDRoRWZwY3ZXMmMwRlBYZWR2TFhMcUhHU0lOd19VVmY4a0pxYUF2djNyOWp0TE9Rc0E?oc=5",
-    "source": "Samco",
-    "summary": "",
-    "published": "2026-12-28T06:51:02+00:00"
-   },
-   {
     "title": "Penny stock selling continues, intraday short selling in XL Holdings and Ecomate suspended",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNHk2S0ZxWVg3blItQ2tvZHlyY0NHQWpXb19ac19KTFBnV0h6NmJTOVBFeVdyNEg5T2lpaGRxV0dldFY1XzM1VVRzN0RZS00yRWJnbWRMRk9pbG9nWjlqdlZ0MlJQeFlUTFQ4LUZfdjd4NUtEX0lwTG9EbVZqb1A4STczRnA5ZjE1THkxLUVNNktBWjZmYzBXSWlfa3hyQQ?oc=5",
     "source": "Traders Union",
@@ -3827,6 +3868,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-27T00:28:00+00:00"
+   },
+   {
+    "title": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOUlJZ3NTbkRKX3NIVmtGemIzMnVINUVOVnNJN3dXdk9IdElyd3d3bU9ZS2xGb0tsb0MtX0JlbW5ISV9mbHZtVXpyMHJwUjUwTHFiOHFtdEFtalRjWDFlWE05Yk1pYms4WkxKNlRicU56OWF0aEhsNXE1TlktQUZ6RWFzR0VDeGZxZ2VLa0I0REtfdw?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-27T00:05:00+00:00"
    }
   ],
   "stocks": [
