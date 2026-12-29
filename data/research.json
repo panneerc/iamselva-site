@@ -1,19 +1,7 @@
 {
- "updated": "2026-12-29T20:14:22.867946+00:00",
+ "updated": "2026-12-29T20:19:34.048726+00:00",
  "finnhub": "ok",
  "analyst_moves": [
-  {
-   "title": "BTIG Cuts Coinbase (COIN) Stock Price Target for 2027 by Nearly 30%",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSnIxZlJnNHNBNUYydVlWWGFwX3phYXZ3a3k1dUFOdkNCTU1sVGtUQmJFNzIzSHh5RmdlS1hhQlpSbldOQVdrSGpaSGh5ZW9kUER2Z2FlTi1sLTVYczNZemZiNXAtcS1WS3VmR1VPRHRyUWFIVWJyNFdNcE5iYzktU0xuYkxVY05aMG9ncGFRMmVfdnZDV3Zr0gGcAUFVX3lxTE1aaDJmZ0RWc0lBNEV5M1ZJYUpKQm5wNGdyQmhQLXgzRm5xbmFtNFVlZllaMnYyQzBuMHZzM21BWVhOM1RTY3J3c1dlbnBpWElYLUhwdnpkWEFNMWJwZ1Zqd2U5cUtQU0J0LUM1M0RyRnRrOHJPRUpoQTRYVUZVWk1JNXczMVE5UmRFQlhralNVMmVMN0w1bmtkLV8tNA?oc=5",
-   "source": "Coinpedia",
-   "summary": "",
-   "published": "2026-12-29T18:46:53+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": null,
-   "ticker": "COIN"
-  },
   {
    "title": "Jefferies maintains Huntsman at Buy, raises price target to $12 from $11",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTHlmMUZYd1Z3TEpMdUxfZ1dxbWt1eE1UU21CZ2czTlJsUVloLWMyWnRGdWxpQlh3cWRSYU1aS3N1U21fbi12WXhfNEdIaWMwVzlMTDNCcmgzM0VTVVZYQkxRY2xNeEhNTnBrbVh4N2kzZERlZEFsUjJSWjFfRklHTFU4Mml0VjRtSjFGd2REN2VOYy1ZT1AxV2tyNW42aUNNdndMc2dHbEJNMnFacGJSelhjMEdsSzZnTzAzODlXRzhXQVlVY0tfZ21fcw?oc=5",
@@ -25,6 +13,18 @@
    "rating": "Buy",
    "target": "$12",
    "ticker": null
+  },
+  {
+   "title": "BTIG Cuts Coinbase (COIN) Stock Price Target for 2027 by Nearly 30%",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON3Y0bUFSWEx4bmZkcV9IbFJDa2NCRDJFcjJTMWI2RERvV21DLUh4VFZQaGJxeE9fQm1Fa1pnZU5WX2NkYnJqMWpPSm9MU3gxUHhsd2MyUUNWQnpoT3piR0ppdVYyMVBQSlF5cWZYbzdYQnhmUDJTbkhUSmNxbk5JcExwYWlCNi1nZklnRU96YUdSTTJYdzBaMDR2ZjJCYUdLV2g5U1FiUl9jTHNjVXlfTVZta0U0aXlPRUJKMXdKX3Y0Zw?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-29T18:45:27+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": null,
+   "target": null,
+   "ticker": "COIN"
   },
   {
    "title": "Jefferies cuts ABUS price target to $4.75 after court ruling",
@@ -60,6 +60,18 @@
    "action": "Target raised",
    "rating": "Buy",
    "target": "$149",
+   "ticker": null
+  },
+  {
+   "title": "Freedom Capital Downgrades PepsiCo as Weight-Loss Drug Use Grows",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUmdXcFBNdExWemhGa1VqajJveGswcFZtcm9McVVDWndyTmgwQVVDaVdqYkVUbUdBS2ZPbjMtdjY0aV81dE9jOV9qM0Y2bDM1aVlMMTZfTzF0UkVDR2tyc0pXQjRhRloyMWxZMFhYSk9DdXJ6ZkRsZDNwbG00YjdzSndGdDUtVGliSXpGdjU3RjlJWkFGVDBzdDBIX0F4NEo5cHZuOHlTX1F1b3JUZ1NreHh6V1YyRHYxOHl4RFJiRmFHZw?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-29T17:25:41+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
    "ticker": null
   },
   {
@@ -315,18 +327,6 @@
    "ticker": null
   },
   {
-   "title": "PepsiCo Trades at 17x Earnings, Below Its 21x Average. Is Freedom Broker Wrong to Downgrade It?",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ2NkdUVtMTExTGlQZEpIRGpMamJLeUV2cDQ3WDJxWFo0Xy1ia2F2OURfalFhajBwaVhBU2s3emRzTFNMNXQxUlBfTVp4VDdPYWlxV280Ry1mSW9WaTF6aEJTSnF2c2lTTEtkTmd1cF9aRFR5LWF3ZGlSTmVhamRpWm5xM2FnbEdFNFlkUTZxQ3NxSFljUVBQQTNXWEdrZG9tZTVyNW4zeTlERmc1dmtZb2I0VlB3dHB3b1N6bk0zMU9LTmEyU3hDbVR3QQ?oc=5",
-   "source": "TIKR",
-   "summary": "",
-   "published": "2026-12-29T13:30:00+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "BTIG Cuts Coinbase Price Target to $170 From $240, Maintains Buy Rating",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10UUtMMUtfRFd5aW94YlhqVHVDUTNZazNEaGhYNXd0UVh1ZTladGFPOGI3MklTX245ZHVpb1RVME5oYWt5VGlHYUVXQ09UTTU2MjdpQw?oc=5",
    "source": "bloomingbit",
@@ -423,6 +423,18 @@
    "ticker": null
   },
   {
+   "title": "Brink’s price target raised to $149 from $135 at Goldman Sachs",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMVIybFVhLUpzajJpaEk1REdDLUJXVjBKZWY0TWU5UTdwZUk5QlFzWW1wVzJ5N3d1TWptNE1LdGpueUY4TkgyVXhCelFjUDBwYXJaUlIwOHJvWWNPd1VFT0FXRWJKcHlIRzFlTE1NNjlRZ293WWJ1dUdOS2N0bmFpSm96M0s5VDRTWTlDYXl1S2FEaG1XUTdJUjVuY2gtWUFnTFZSYWoxRTcybFVsbkE?oc=5",
+   "source": "TipRanks",
+   "summary": "",
+   "published": "2026-12-29T11:05:09+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$149",
+   "ticker": null
+  },
+  {
    "title": "Mizuho raises Axalta Coating Systems price target to $44",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFVVenhQZmFwajR4YWlhYkJNTFd6UkJtSS12QjM3RjJRYWJpNDBVZnljSXlFYjJlT05odXF5WnZSR2ZZQjdJeG9NdW0tampnb01jSml6TjV1dUNKMGNhZzNHNEJCUzItTExwNlFlM3ZFcjhibzRRYjR2eUZKa01wY0pRRDhPZmhCeVlmUGJZN3BEd3dYUGVQWl93VnNIXy1NQktNOEFjdHlJZm9fbVE?oc=5",
    "source": "scanx.trade",
@@ -504,6 +516,30 @@
    "action": "Target raised",
    "rating": null,
    "target": "$121",
+   "ticker": null
+  },
+  {
+   "title": "B. Riley Securities lowers Ciena price target to $262, maintains Neutral",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWDFlZFM3LUFJV3dzNy12RnN6VWlDTTNqWDVHWHVRT0w5bENvbzNYVnk5V0hFZENQeXZicHM4b1A0eUcyY1hkUlg1dno5MnN4MmdOWkdkQ0NRVkZSMW4tXy1QajU2ZTl2VExkaFNka00zNFFjcy00TWwzUzVlaU1scm1FMkt1SzdHcFF5RzJBSjRKeTA1RUl0eTVsczl0T19KbVh1UkVlRDVBMzlpT2hGMmhGU3U1VnJJRFlwRWpwbmM?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-29T08:50:27+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": null,
+   "target": "$262",
+   "ticker": null
+  },
+  {
+   "title": "TD Cowen maintains Buy on Csquare, raises price target to $30",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMGhVUHRfUEVvbm5EaGQ3Z2kzTWIwZVNWbVdQZlhadW5FbGR4WmJOaXhMYy1ob1lVVFNTTkpzNGxIbnRadzJXdkQ1UnJaaURLLVB5dHFUMEJlenh4TE9CczN2VmVmOFRmOEZobWFJZndQUVVsa0FPZjl5Y3RLZElJcWR0UGYtVjkyMVQ3VnBVWWZfdEdLU3JESTNoS25HRHVWZDF2VXRuYXVFUUVJY1Yw?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-29T08:18:52+00:00",
+   "firm": "TD Cowen",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$30",
    "ticker": null
   },
   {
@@ -819,6 +855,18 @@
    "ticker": null
   },
   {
+   "title": "Morgan Stanley raises Steel Dynamics price target to $270",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOek1sSFgxai13Z2NyZjFmMTZwSEl0WUZjeHpGeWhSczhScWkzQUJPS25VcTQwOXJiUk9ES2lISDNQekEtX2tQU1ExeUdUcndfckZ0MmpoZm04MHpzOTlQaE4ycVFCRHJjOGRsdDJ2dWdweXBRamloOUZPVnlWQ3ZBRHJFMGhJdDJ1UXZVdF9FUjA3OE1ENEY1akQzdDRsWVVNcFJNZmxBOVU1bVFrVThZZnI4QzVIQQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-28T21:23:11+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$270",
+   "ticker": null
+  },
+  {
    "title": "Morgan Stanley downgrades Vornado Realty Trust to Underweight",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NoMXg5UTNaMXdBeFluSXZMSVBLbHdwTGdyZWRXUDhFWUVQMTl4dkxhajVLV2Y1WTZnVDduYlFXbTNwRVdXV25RQW4tejJ1ZzR2dVRDTk5idFFTcHhTZFJ4MFFNQlZuTnVKa1MxNHM3TGZxdlkwZWlhd0FtejVIeUJmbUppMXVyY1RzaHhHMjJCaDIyTjFVdXBDVTF3UmV0clIwTmxpZ2JXc0RKWldsZg?oc=5",
    "source": "scanx.trade",
@@ -840,18 +888,6 @@
    "action": "New coverage",
    "rating": "Outperform",
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "HC Wainwright & Co. maintains Kairos Pharma at Buy, raises price target to $21 from $12",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLW1zaGxRdlhJajd2NlhIRGUyMnByTDVxWUl1ZHVzRnV6UXBUWVprTzFrTkRqZ09HSDRZcjZSVUQ0eENSWVVWYjFCc0pPTDZWWi1zN3VHY2lQSnRNR1I4SnpkR2YwLVlMVU0ySmw3Tm1VbGZCS0xkWHBia21ZRks1akRaQy1NUGpqMFJXc284Y19vOGRhcVNNR2h6ZGhwOGY4blhEeHJWSHk4TlBMZEdtN21qNFhjbUw2RnJJc3ZkLVN4U1hmQ21DOEdPVjM4Yll4bERtTzRzZkYyMWM?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-28T20:15:18+00:00",
-   "firm": null,
-   "action": "Target raised",
-   "rating": "Buy",
-   "target": "$21",
    "ticker": null
   },
   {
@@ -1047,27 +1083,15 @@
    "ticker": null
   },
   {
-   "title": "Wells Fargo raises Cinemark Holdings price target to $42",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdXFrZmJVcG5Cc2lPdzBwejJwUFU0OFJKcnNmWUFwNDF0MDgzZ2NLalR5VTFjNkpOVzVHN1dpd0NlYmhpS210TGRhMWU5bzZ4VkVDTDNPcFdHMXgyeC0yc3hfYzNkZDRkMnU4WjR2LXNzck9MUGdHbHB3dFJieTlIeXV1THJIZHJ5NjJFdkNIQm5TQTFGRUVIQUZWVXpMdWs1SFhtakZNSFhWeUl3NlFIYlhR?oc=5",
+   "title": "Morgan Stanley lowers Huntington Bancshares price target to $18",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajliMTZqVUI4akstMjQyU25WMHpnakt0WXZmU0dKWndMZXNaUWRyQlUzbjBhd1N3LThHVXlINlpJekt4S05wUENpdkV5TGJqUjBSb0tRak1XT1pyb3JXdDd2QnFpODJzNVpXbkY3UDBnWnN0NTgycWdrZGRYXzdkRmtrZG1VWGdQUmREU3lLRmRJV01qbFA0WVZ2VnlTOGd1dGduUFRrM1A2NjkxcTVBY3ZhbEh5cTQ?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-28T15:48:36+00:00",
-   "firm": "Wells Fargo",
-   "action": "Target raised",
+   "published": "2026-12-28T15:47:43+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Target cut",
    "rating": null,
-   "target": "$42",
-   "ticker": null
-  },
-  {
-   "title": "Truist Securities maintains Buy on MGM Resorts, cuts target to $45",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc19NV0NoelFHMktFampMNWQ5TE1jZGstb29WREI2T2VhdzZSNkE1VmF1SXBLTGw4a0JDWXk2V0xBek5FVU96V1lPWDNIZVZCSGdVZlNINEdfWm01eHpDdk54ZUlBTjZNa21OZkRzMWExRVhyNzk1NlR3ejBJWkpfWTZ1ZUo3SFR5b2NuNTJtamdQSkxDUVRCRUNDb2QtVkZHUktNaEpkb2c5YWJvUWdRTTZudG5Xdw?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-28T15:48:30+00:00",
-   "firm": "Truist",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$45",
+   "target": "$18",
    "ticker": null
   },
   {
@@ -1143,6 +1167,18 @@
    "ticker": null
   },
   {
+   "title": "Rothschild & Co initiates Buy rating on Republic Services with $250 target",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOEk5V1F6U3BCQ0RWT3h0SGR1NW1wcEUtQXJaOEI1U0EzU0tld1lXZzB2MHlSTnJBdy1lY3hONENiYXlGRXMzaUJVTmdOUE40WU56bVh0YkUyTWdBdmQ0T3VmWEh0S1l2a1p3bVdaVUNTZGM1bjB2TlE4LVlDeDRVYnRDRV84V2k1bjRab3RaQjNSZTBpS1g2bGlDZ245MWpjLVBRMVIxMmZ6dmVraXR5RWRyVzBZMlNORmxWTzJEQzVrQ0RYMFE?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-28T14:46:16+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Buy",
+   "target": "$250",
+   "ticker": null
+  },
+  {
    "title": "Morgan Stanley maintains KB Home at Underweight, lowers price target to $33 from $37",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOY3UtMC1MRUxEcllCVE9NSF9ETjBVVlJuOUZHLWFjRzV3b1FmWDlycmc3LXRQakJNVGxzTG1DRkhQblZaYUZHOTFwbzN3X1NNa1lqc2NYcEVYR2x2OUVYTm1IXzkzUG5naGdtbGVLOGpaT3p3Y0VNNmwxV0JzMmNSaGEyam96T0g1SFJJZlZFOE1Qb1lVekltY19MRW8zalNza3FNZHZxRTVoU0VEMGVlNTM0Znh4WmI4SHhTMTFkYUNDRm81SG9SMFljUnNLS0h1RlplWnliUkZldms?oc=5",
    "source": "TradingView",
@@ -1200,18 +1236,6 @@
    "action": "Target raised",
    "rating": null,
    "target": "$185",
-   "ticker": null
-  },
-  {
-   "title": "Barclays lowers XPLR Infrastructure price target to $8, keeps Underweight",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLWVSNG9idEZRUVdOdWIycnNXczE3NFMzZkluNVVsMUMtaGhHUXFfa3QybGZnNkRNcWZkdUJYOWZhMHJGR0VJeDVOeG9VZGFUdnZiYXdxakp1NmdrNnVRRC1wX0NhZmtka0pRY2NXLXpJRjZaMnFVaHRQc0o0djZVM1doN05NSV90UmN4RjZxWkYxejdTVXdDSWlvb2hUVjMxTXNOby1ER3Y1Um5FcWp0OVpSUVlvX0FUWTIxRTFpRzQ?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-28T14:40:59+00:00",
-   "firm": "Barclays",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$8",
    "ticker": null
   },
   {
@@ -1299,18 +1323,6 @@
    "ticker": null
   },
   {
-   "title": "B. Riley lowers Cinemark price target to $35",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSHowYVFTS3pXSkY4VHZCVWU3WDhFLUt6QTE1Ym9sYkZ2MTRmNU1pbmstY1g5T2s5dDdKVWJ0LXdvSl9uZ1JzY19lblVhZWQxb1FDVDlSX1JpR1lhOTNsVUZxR3UwaDJiYUpKOWxkT2hsSDB0Ujd6dlAtT3FLQVZydDdoSDhRN0dEdERNS2poaTZBVWhCMVlJcTFLeDB6U1lEU29DQ1Y1WHlrUQ?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-28T14:21:10+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": "$35",
-   "ticker": null
-  },
-  {
    "title": "Truist Securities maintains Buy on AMETEK, raises price target to $336",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMndxbEFfQy1SVUI5enR5dkZ5U0lwZjFRZndtQWtKcGNlY3VnZGJBaXZtQVBvUmYxYy1FSXNsUkZ5VjRVN3JJRXVmNW4zQUZyTUpJQkFDZlA2aFUzUTRtelhqTE01SjJ5TEU4anY3WDhsRk9hX0RqWEVJZ1RSQzI5dU83ZzhGRHpkbUhDYUF4Mi03b1VqVHptT2lyRGZYWm9WS0JDR1NJOXJFRnd0cVctaEwyZTd0TnRFSjVrSTZmUlpNQnpV?oc=5",
    "source": "scanx.trade",
@@ -1320,18 +1332,6 @@
    "action": "Target raised",
    "rating": null,
    "target": "$336",
-   "ticker": null
-  },
-  {
-   "title": "SHEL Coverage Initiated by CICC at Outperform, PT $110",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTmtscHZLaFZDZ1FsUU9QRnFpd0NTOWZPX1R5RFJQLURMc1hMSFdKRV9CZmZ2Qk9yYW9SM2lEUjhnYWJqT3FGN2U1QTNvcGJ4ZDlFV2doaFBTQUhlUHFDdXJNQlB3QlI1MmpBdFhWbGswOWd3ZmtVdE5za0J5LWV6a18zYVJseFhXYmxMWUVSN3RXbkRmQXc?oc=5",
-   "source": "GuruFocus",
-   "summary": "",
-   "published": "2026-12-28T14:16:29+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": "Outperform",
-   "target": "$110",
    "ticker": null
   },
   {
@@ -1441,40 +1441,16 @@
    "rating": null,
    "target": null,
    "ticker": null
-  },
-  {
-   "title": "Bank of America Initiates Coverage of SS&C Technologies Stock",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02ZWhDb3A3dzg0Ml9OT01vbHV0ZUNMVnJWVEMtRWFXU2pEOWJPMk5GeEEyWkhHVVlkZVpsWFdaV1pGeE8zVWVsUXRVTE9KWV9zRzkxbFZIZkVFdw?oc=5",
-   "source": "TOKENPOST",
-   "summary": "",
-   "published": "2026-12-28T12:37:27+00:00",
-   "firm": "Bank of America",
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Chagee (NASDAQ:CHA) Upgraded to \"Outperform\" at CLSA",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGZKeURpTjU4dGR2RjVzWnVoMWpvcUxiY3JLeUFOTUZmUDlTRTNLXzJFT25RMTV3LUdVOHlidnA0UXZqVVoxa3FheDFxT3RoZzl0aUo4UGFmaDBWcEV1SGgyaTNBTHlRNndNckxOZXBDcTJhb1V5aGxNeTJpSTViUEFiLVoyYTRKTGc4RGZFaVlscDVNR2tJTmQyUUhyVU1rWVBxbklRQVAyXzlnODlR?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-28T12:15:42+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "CHA"
   }
  ],
  "consensus": [
   {
    "symbol": "AAPL",
-   "price": 343.23,
-   "change": -0.53,
-   "change_pct": -0.1542,
+   "price": 343.26,
+   "change": -0.5,
+   "change_pct": -0.1455,
    "prev_close": 343.76,
-   "as_of": "2026-12-29T20:14:27+00:00",
+   "as_of": "2026-12-29T20:19:40+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 12,
@@ -1490,11 +1466,11 @@
   },
   {
    "symbol": "MSFT",
-   "price": 461.56,
-   "change": -2.17,
-   "change_pct": -0.4679,
+   "price": 461.78,
+   "change": -1.95,
+   "change_pct": -0.4205,
    "prev_close": 463.73,
-   "as_of": "2026-12-29T20:14:27+00:00",
+   "as_of": "2026-12-29T20:19:40+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 22,
@@ -1510,11 +1486,11 @@
   },
   {
    "symbol": "NVDA",
-   "price": 139.88,
-   "change": -1.97,
-   "change_pct": -1.3888,
+   "price": 139.97,
+   "change": -1.88,
+   "change_pct": -1.3253,
    "prev_close": 141.85,
-   "as_of": "2026-12-29T20:14:27+00:00",
+   "as_of": "2026-12-29T20:20:03+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 21,
@@ -1530,11 +1506,11 @@
   },
   {
    "symbol": "AMZN",
-   "price": 273.64,
-   "change": -0.4,
-   "change_pct": -0.146,
+   "price": 273.72,
+   "change": -0.32,
+   "change_pct": -0.1168,
    "prev_close": 274.04,
-   "as_of": "2026-12-29T20:14:27+00:00",
+   "as_of": "2026-12-29T20:20:03+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 19,
@@ -1550,11 +1526,11 @@
   },
   {
    "symbol": "GOOGL",
-   "price": 285.75,
-   "change": -4.41,
-   "change_pct": -1.5199,
+   "price": 285.84,
+   "change": -4.32,
+   "change_pct": -1.4888,
    "prev_close": 290.16,
-   "as_of": "2026-12-29T20:14:26+00:00",
+   "as_of": "2026-12-29T20:20:03+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 20,
@@ -1570,11 +1546,11 @@
   },
   {
    "symbol": "META",
-   "price": 721.92,
-   "change": -7.19,
-   "change_pct": -0.9861,
+   "price": 722.32,
+   "change": -6.79,
+   "change_pct": -0.9313,
    "prev_close": 729.11,
-   "as_of": "2026-12-29T20:14:24+00:00",
+   "as_of": "2026-12-29T20:20:02+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 20,
@@ -1590,11 +1566,11 @@
   },
   {
    "symbol": "TSLA",
-   "price": 383.55,
-   "change": -2.28,
-   "change_pct": -0.5909,
+   "price": 383.91,
+   "change": -1.92,
+   "change_pct": -0.4976,
    "prev_close": 385.83,
-   "as_of": "2026-12-29T20:14:23+00:00",
+   "as_of": "2026-12-29T20:20:03+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 9,
@@ -1610,11 +1586,11 @@
   },
   {
    "symbol": "AVGO",
-   "price": 398.47,
-   "change": -5.65,
-   "change_pct": -1.3981,
+   "price": 398.6,
+   "change": -5.52,
+   "change_pct": -1.3659,
    "prev_close": 404.12,
-   "as_of": "2026-12-29T20:14:48+00:00",
+   "as_of": "2026-12-29T20:20:03+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 17,
@@ -1630,11 +1606,11 @@
   },
   {
    "symbol": "AMD",
-   "price": 477.03,
-   "change": -7.1,
-   "change_pct": -1.4665,
+   "price": 477.48,
+   "change": -6.65,
+   "change_pct": -1.3736,
    "prev_close": 484.13,
-   "as_of": "2026-12-29T20:14:47+00:00",
+   "as_of": "2026-12-29T20:20:03+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 17,
@@ -1650,11 +1626,11 @@
   },
   {
    "symbol": "JPM",
-   "price": 311.36,
-   "change": -0.06,
-   "change_pct": -0.0193,
+   "price": 311.45,
+   "change": 0.03,
+   "change_pct": 0.0096,
    "prev_close": 311.42,
-   "as_of": "2026-12-29T20:14:48+00:00",
+   "as_of": "2026-12-29T20:20:03+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 3,
@@ -1670,11 +1646,11 @@
   },
   {
    "symbol": "NFLX",
-   "price": 63.27,
-   "change": -1.33,
-   "change_pct": -2.0588,
+   "price": 63.19,
+   "change": -1.41,
+   "change_pct": -2.1827,
    "prev_close": 64.6,
-   "as_of": "2026-12-29T20:14:47+00:00",
+   "as_of": "2026-12-29T20:20:01+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 13,
@@ -1690,11 +1666,11 @@
   },
   {
    "symbol": "PLTR",
-   "price": 207.48,
-   "change": 0.66,
-   "change_pct": 0.3191,
+   "price": 207.76,
+   "change": 0.94,
+   "change_pct": 0.4545,
    "prev_close": 206.82,
-   "as_of": "2026-12-29T20:14:49+00:00",
+   "as_of": "2026-12-29T20:20:03+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 12,
@@ -1714,13 +1690,13 @@
    {
     "symbol": "AAPL",
     "name": "Apple Inc.",
-    "price": 343.23,
-    "today": -0.1542,
+    "price": 343.26,
+    "today": -0.1455,
     "high52": 360.83,
     "low52": 243.42,
     "as_of_close": "2026-12-29T18:07:38.173036+00:00",
     "week": 2.3419,
-    "month": -4.2701,
+    "month": -4.2617,
     "mtd": -2.3531,
     "m3": 2.9025,
     "ytd": 27.15,
@@ -1730,13 +1706,13 @@
    {
     "symbol": "MSFT",
     "name": "Microsoft Corporation",
-    "price": 461.56,
-    "today": -0.4679,
+    "price": 461.78,
+    "today": -0.4205,
     "high52": 559.15,
     "low52": 349.2,
     "as_of_close": "2026-12-29T18:07:38.173036+00:00",
     "week": 3.2025,
-    "month": -6.3488,
+    "month": -6.3041,
     "mtd": -4.2221,
     "m3": -6.286,
     "ytd": -3.5131,
@@ -1746,13 +1722,13 @@
    {
     "symbol": "NVDA",
     "name": "Nvidia Corp",
-    "price": 139.88,
-    "today": -1.3888,
+    "price": 139.97,
+    "today": -1.3253,
     "high52": 243.37,
     "low52": 118.25,
     "as_of_close": "2026-12-29T18:07:38.173036+00:00",
     "week": 0.432,
-    "month": -7.0503,
+    "month": -6.9905,
     "mtd": -7.0272,
     "m3": -36.8466,
     "ytd": -23.9517,
@@ -1762,13 +1738,13 @@
    {
     "symbol": "AMZN",
     "name": "Amazon.com Inc",
-    "price": 273.64,
-    "today": -0.146,
+    "price": 273.72,
+    "today": -0.1168,
     "high52": 287.2,
     "low52": 196,
     "as_of_close": "2026-12-29T18:07:38.173036+00:00",
     "week": 3.7181,
-    "month": 7.6814,
+    "month": 7.7129,
     "mtd": 5.979,
     "m3": 9.9567,
     "ytd": 18.7982,
@@ -1778,13 +1754,13 @@
    {
     "symbol": "GOOGL",
     "name": "Alphabet Inc.",
-    "price": 285.75,
-    "today": -1.5199,
+    "price": 285.84,
+    "today": -1.4888,
     "high52": 408.61,
     "low52": 259,
     "as_of_close": "2026-12-29T18:07:38.173036+00:00",
     "week": 3.6886,
-    "month": 3.9242,
+    "month": 3.9569,
     "mtd": -0.7623,
     "m3": -14.4439,
     "ytd": -6.4185,
@@ -1794,13 +1770,13 @@
    {
     "symbol": "META",
     "name": "Meta Platforms, Inc.",
-    "price": 721.92,
-    "today": -0.9861,
+    "price": 722.32,
+    "today": -0.9313,
     "high52": 779.8192,
     "low52": 520.26,
     "as_of_close": "2026-12-29T18:07:38.173036+00:00",
     "week": 3.429,
-    "month": 14.78,
+    "month": 14.8436,
     "mtd": 16.326,
     "m3": -5.2341,
     "ytd": 11.6348,
@@ -1810,13 +1786,13 @@
    {
     "symbol": "TSLA",
     "name": "Tesla Inc",
-    "price": 383.55,
-    "today": -0.5909,
+    "price": 383.91,
+    "today": -0.4976,
     "high52": 490.9,
     "low52": 297.38,
     "as_of_close": "2026-12-29T18:07:38.173036+00:00",
     "week": 0.0483,
-    "month": -4.1125,
+    "month": -4.0225,
     "mtd": -4.8848,
     "m3": 4.1223,
     "ytd": -12.4967,
@@ -1826,13 +1802,13 @@
    {
     "symbol": "AVGO",
     "name": "Broadcom Inc",
-    "price": 398.47,
-    "today": -1.3981,
+    "price": 398.6,
+    "today": -1.3659,
     "high52": 495,
     "low52": 278,
     "as_of_close": "2026-12-29T18:07:38.173036+00:00",
     "week": 1.8744,
-    "month": 27.5757,
+    "month": 27.6173,
     "mtd": 22.843,
     "m3": 13.7059,
     "ytd": 15.1055,
@@ -1842,13 +1818,13 @@
    {
     "symbol": "AMD",
     "name": "Advanced Micro Devices, Inc.",
-    "price": 477.03,
-    "today": -1.4665,
+    "price": 477.48,
+    "today": -1.3736,
     "high52": 658.52,
     "low52": 188.22,
     "as_of_close": "2026-12-29T18:07:38.173036+00:00",
     "week": -6.1891,
-    "month": 12.364,
+    "month": 12.47,
     "mtd": 12.4644,
     "m3": -23.5451,
     "ytd": 124.6451,
@@ -1858,13 +1834,13 @@
    {
     "symbol": "JPM",
     "name": "JPMorgan Chase & Co.",
-    "price": 311.36,
-    "today": -0.0193,
+    "price": 311.45,
+    "today": 0.0096,
     "high52": 366.5,
     "low52": 279.1,
     "as_of_close": "2026-12-29T18:07:38.173036+00:00",
     "week": 2.3896,
-    "month": -3.5918,
+    "month": -3.5639,
     "mtd": -3.3539,
     "m3": -7.9927,
     "ytd": -3.3269,
@@ -1874,13 +1850,13 @@
    {
     "symbol": "NFLX",
     "name": "Netflix, Inc.",
-    "price": 63.27,
-    "today": -2.0588,
+    "price": 63.19,
+    "today": -2.1827,
     "high52": 108.95,
     "low52": 56.56,
     "as_of_close": "2026-12-29T18:07:38.173036+00:00",
     "week": 6.5984,
-    "month": 3.8405,
+    "month": 3.7092,
     "mtd": 6.5119,
     "m3": -8.5471,
     "ytd": -30.0448,
@@ -1890,13 +1866,13 @@
    {
     "symbol": "PLTR",
     "name": "Palantir Technologies Inc.",
-    "price": 207.48,
-    "today": 0.3191,
+    "price": 207.76,
+    "today": 0.4545,
     "high52": 212.9399,
     "low52": 106.37,
     "as_of_close": "2026-12-29T18:07:38.173036+00:00",
     "week": 1.9093,
-    "month": 20.5088,
+    "month": 20.6714,
     "mtd": 23.6178,
     "m3": 8.0845,
     "ytd": 17.1083,
@@ -1908,13 +1884,13 @@
    {
     "symbol": "SPY",
     "name": null,
-    "price": 736.04,
-    "today": -0.3439,
+    "price": 736.21,
+    "today": -0.3209,
     "high52": 781.62,
     "low52": 629.28,
     "as_of_close": "2026-12-29T18:07:38.173036+00:00",
     "week": 1.7652,
-    "month": 1.06,
+    "month": 1.0833,
     "mtd": 0.9974,
     "m3": -3.5129,
     "ytd": 8.5509,
@@ -1924,13 +1900,13 @@
    {
     "symbol": "QQQ",
     "name": null,
-    "price": 674.23,
-    "today": -0.6542,
+    "price": 674.57,
+    "today": -0.6041,
     "high52": 762.86,
     "low52": 555.6,
     "as_of_close": "2026-12-29T18:07:38.173036+00:00",
     "week": 0.4337,
-    "month": 3.5699,
+    "month": 3.6222,
     "mtd": 3.4475,
     "m3": -8.1312,
     "ytd": 10.83,
@@ -3577,6 +3553,20 @@
     "published": "2026-12-29T15:56:36+00:00"
    },
    {
+    "title": "3 Beaten-Down Penny Auto Stocks of 2026 to Buy for 2027",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSEcyN05GSjZuaXBySGJwM3pTZXh5VkJoNWd1c0hULW9hOEhvLU9jMkJfZ2FQYTFDXzdJX2RLWmRqUVVnZ19PRVBkakE3MGQ5RkpfQ2pEWWg0Vk1VYVZRZjJwU2lwdGhaOG9yTElTVHFkaUFSSEI4NUpER1U2MDctXy1ibmVadWxrYWdBU0p6SUczRUxqaldzQmNVTEZXcm45S19QTU9WMDB0Q0JjS1hn?oc=5",
+    "source": "TradingView",
+    "summary": "",
+    "published": "2026-12-29T15:30:49+00:00"
+   },
+   {
+    "title": "Zacks.com featured highlights include Micron Technology, Cisco Systems and TD SYNNEX",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbktRNU4yNHpHbDhzUmVya1NPN1A0anpGcTBsNFhlRWJJT1B5Q1A5cXFkenZUTHgyeTRyRklJWmtLTFhhMTI2djFud2hMZGFpaHhlNEc0NzZMeFQteUx2MXBTZElPcDR6ajdNVmVmVzFMRHFrdWxJWWJfMmVTbl9VOWttNk1JbUtCWEVGNC1jcXAtczBBNFpSMmxxNlpJd3BscFlN?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-29T13:37:00+00:00"
+   },
+   {
     "title": "European stocks steady, US futures weaken as AI fears linger",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa3duSGU5cnNzUXBIV3VHSGg5ZzVBWUFlSmpqa0J3TnZsNzE3UkI3UlRTSTc5QmhQN3lSSDhybUhZWE5ESWZyZUJjSjE0OGdJV0NSU2lmRDRjMjVBaUxrd3VOZVVaS1Z2ZW9taG9YckNOSG1CLUJzNkwwb3AxRDR0SXY4S0psbkxFRDZ0blp3?oc=5",
     "source": "Yahoo Finance",
@@ -3589,13 +3579,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-29T12:03:19+00:00"
-   },
-   {
-    "title": "3 Beaten-Down Penny Auto Stocks of 2026 to Buy for 2027",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR0xhYW4xcENENTFwOFJqeVZoUG1fRWhEVVFkUFR4ZGFSLWJTNEM5UDJYOVlWcC12VlE4TmRLN0UyWEpfX005b09LRVJYZWFkdTFmQVBFbXR0ME1maS14MmgyakFQSWV3dGtSdi1hTWNjdXhWQWxzQmRwNzk5ZXV6WnRuTVcwWnBTRnBIU3dmM2tLd1hVWTh0am9zd0dmMGVLa0lMeHA3LURsUlJHQmZDUQ?oc=5",
-    "source": "TradingView",
-    "summary": "",
-    "published": "2026-12-29T11:39:00+00:00"
    },
    {
     "title": "What Is VoIP-Pal's RoamFini Service and When Could It Launch?",
@@ -3861,11 +3844,11 @@
    },
    {
     "symbol": "BRLS",
-    "price": 0.9461,
-    "change": 0.0221,
-    "change_pct": 2.3918,
+    "price": 0.9353,
+    "change": 0.0113,
+    "change_pct": 1.2229,
     "prev_close": 0.924,
-    "as_of": "2026-12-29T19:52:35+00:00",
+    "as_of": "2026-12-29T20:19:00+00:00",
     "mentions": {
      "count": 1,
      "headlines": [
@@ -3884,7 +3867,7 @@
     "change": 0.03,
     "change_pct": 0.6289,
     "prev_close": 4.77,
-    "as_of": "2026-12-29T20:14:49+00:00",
+    "as_of": "2026-12-29T20:20:02+00:00",
     "consensus": {
      "period": "2026-12-01",
      "strong_buy": 5,
