@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:37:29.019341+00:00",
+ "updated": "2026-12-30T04:42:28.278318+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -11,6 +11,18 @@
    "firm": null,
    "action": "New coverage",
    "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Brokerage calls today, December 30: Kotak downgrades Vinati Organics to Sell, JPMorgan backs Dixon after the HKC JV call-off, Avendus initiates Buy on Tata Motors CV",
+   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQR1RkUTc4ODRWRTNZV1lHUTBSaFc4YlVGakZYemVtR3hRcUVMc2dnaUpPY3RqWUtMdnYyLUQ1Yi1yOTV4aUg5U3k2ZnNMTDd3UnF4b011YU5hSm0zanRrTFhrR1MtU3ZDM1N1bDR3VmI5d0k4N1BNRnNUM3F6d2pOalk1WS1VLWdGWlVnV0k3bldCRHhnZUlXU3dZenZETGNrVTgyalNoM3pmUkR2WUNzcHBuTk5JZUZMSzZRa2ZsYUZ5dlZITzVHR3RWOUlwZ3dnME55SllDS3g0cjAwSzZDUXlpYnlfbXZIS1JUcFhFb1Y4RGlmQnMwYlBzYzlScDJqQmJaVHh1UVhjN3ZWU2pKVUphdE40YjRHNmhlaGkxQlpWeVFqRXd4Z1ZQRXozNGZlbXdOOElTRGNsbXRrWXpmTzZkazhFaGNY?oc=5",
+   "source": "Business Upturn",
+   "summary": "",
+   "published": "2026-12-30T03:30:22+00:00",
+   "firm": "JPMorgan",
+   "action": "Downgrade",
+   "rating": "Sell",
    "target": null,
    "ticker": null
   },
@@ -195,18 +207,6 @@
    "ticker": null
   },
   {
-   "title": "Freedom Broker upgrades American States Water to Buy, lifts target to $99",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUTJZV1RwRGh3dlhnbm9ZQmx5dm53c00zNHRSOFR3b3h4YnVydGc4bTl2OTdqeHFXcUJzS3U0bkRtOTdEc0FIYWp1NXZURFE2bnJ2WGJfUU92NmFYTkNLVzFPRUUtMnA4WW1jMzMwWHQwM2Z3UmxUNEZHLW55a1hYWXAyc3lCWV9MeDJsYXVxM29DUG9EdllYQU1RU3V5VnJHaXMxZFdjQzViV1dUaWZYV1JHdk04WThWU1NRNmhBYw?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T16:39:12+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": "Buy",
-   "target": "$99",
-   "ticker": null
-  },
-  {
    "title": "Freedom Broker maintains Optex Systems Hldgs at Buy, lowers price target to $11 from $15.90",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdmpLNUFWcjI4MTBoSHkzYTVrYTg0bC1NbXlqdk5MSFc0UzNkbU82dVg4elhXTnpRRUVUY0hOb3BVM2NtS0ZCSW5rQzI1QVk5UXZZX2U1ay1QdTdoLU9OMG52WFI5MVZuZ1M3NzZXaVpSdFJHRkVDaEhIbEF4Um45NjFnN1RRbWZlOU13LXgzM2JuNGZKVmVGQkY0Njk3amNqald6a08yUXlzbUEtblM0WXZMOGZSVDVxQno3RENIMURRRWNQQVJrVUlLdUxEaFdubXdmS0pydkdxM196b1AybHJYdzg?oc=5",
    "source": "TradingView",
@@ -255,6 +255,18 @@
    "ticker": "GNRC"
   },
   {
+   "title": "Unity Software (U) Upgraded to Strong Buy: Here's Why",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM0RKSDVEaXNQNUtVdC1jLW80LTZYOXNrOHZzNDliZGRvN1lsZEx1YnozTGlUM21PWE5aYUJEcUVaMDZ3T2tEZDlYaU9DeDE3YmU3Z1NKcnRQQm9rb00wY3VWM3hoUUZnQ3NlZmJMcEZoN21OeHd0VEFGcjMzYXBYdnBnWXlBSVRsNFg5WUdxMTNmU0hPSUdhUEdobHNYdw?oc=5",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "published": "2026-12-29T16:00:04+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": "Strong Buy",
+   "target": null,
+   "ticker": "U"
+  },
+  {
    "title": "Biogen (BIIB) Upgraded to Buy: Here's Why",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRzRuRjFpNHgycERwbjA2ZkJKUHZyeGEwZVlYS0ZWWEczMmt4aDdYc2pYUXExT1RRdWV1SHR1SmFpQVhwbE9JMzdZbjRaNlAzTFFsUjc5SGc3bTduWHk5LVJicHVTamJQQXhhTDRQWG1HYU9aZnhzYlZFSFBTY3RHaWQzZElWcnBsZVNNZS1lZXR5ekl5b0xaNTFYNA?oc=5",
    "source": "Yahoo Finance",
@@ -267,16 +279,16 @@
    "ticker": "BIIB"
   },
   {
-   "title": "Unity Software (U) Upgraded to Strong Buy: Here's Why",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM0RKSDVEaXNQNUtVdC1jLW80LTZYOXNrOHZzNDliZGRvN1lsZEx1YnozTGlUM21PWE5aYUJEcUVaMDZ3T2tEZDlYaU9DeDE3YmU3Z1NKcnRQQm9rb00wY3VWM3hoUUZnQ3NlZmJMcEZoN21OeHd0VEFGcjMzYXBYdnBnWXlBSVRsNFg5WUdxMTNmU0hPSUdhUEdobHNYdw?oc=5",
+   "title": "All You Need to Know About BellRing Brands (BRBR) Rating Upgrade to Buy",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdk0xQ28xSnhBOXRoRU9uQ1lWS3FsSnZ0NHJDaDBmaE1tVUxIMGRkOENnWklDa2tGUGl3a0szZy1UMmVVYUFxMWp3ZjVzZUlpaGlQbm16OE9KRmhkTlFkVzF1UE4zWXI3SUZiakdveEtiUlYxMWQ4dW1RZnI3YmdfV3lUWFVWWEk2bHlGTy1ya2hXNEphdndCZmhfRzloZw?oc=5",
    "source": "Yahoo Finance",
    "summary": "",
-   "published": "2026-12-29T16:00:04+00:00",
+   "published": "2026-12-29T16:00:03+00:00",
    "firm": null,
    "action": "Upgrade",
-   "rating": "Strong Buy",
+   "rating": "Buy",
    "target": null,
-   "ticker": "U"
+   "ticker": "BRBR"
   },
   {
    "title": "Algonquin Power & Utilities (AQN) Upgraded to Buy: Here's What You Should Know",
@@ -327,15 +339,15 @@
    "ticker": null
   },
   {
-   "title": "Chime downgraded to Hold from Buy at Texas Capital",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLVVDRGtwak0tYTNXZkNZUkE2TEY1Q20tNS1LYi1BalZvNG52VmFtTzVHZzVmMVNNZEptN0JqVmtJVWIxSldtQThYd21LYU16Nm8tUzMxRE9DdGVOX25VOEtYR2Uwd2xDenNxRmJhUVAwWWk2ZW5jVW9jY19hMkNnWGh3MGc1NDVNTU1mRkk5TUt5YTJFSFVRbmRpVEM2d2hxSUE?oc=5",
-   "source": "TipRanks",
+   "title": "Piper Sandler maintains Overweight on Alphabet, cuts price target to $342",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX1ByY1k4X1liblFKYWVVM213NV9KQVFQZm5lSHR1S1VJUHVJTFVEclNtOHJoRnZ2SWdiSFpiU0xNSlhyT1hvUFd1UzJiV2Rwd0dSRlFla0tScjVjY1NNVHlMcy1OeTRETHBpdERYem9tYWFuc2l5Qmt6STZFRkN6eGNTc1U4RXFodXk3VlhLem1sdnFJUTA5UjNEYkNIOHkzR0Nzd1JRX0djbjBwQVlOTUMzMFdiWGJqTVdzNnBQSUFMcDlVdVZoUw?oc=5",
+   "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-29T15:10:36+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Hold",
-   "target": null,
+   "published": "2026-12-29T14:45:55+00:00",
+   "firm": "Piper Sandler",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$342",
    "ticker": null
   },
   {
@@ -385,6 +397,18 @@
    "rating": "Hold",
    "target": null,
    "ticker": "NBIS"
+  },
+  {
+   "title": "Keybanc keeps Overweight on CenterPoint Energy, cuts price target to $46",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcTl1Tkh1ZDdUTVJhSmZLcEUwSlF2QndPM1FJc1E0eEowcEZScVhPTFh0UFJMODNHUXlHWGxDRl9ZTU5qY3hnckV2Vy1QQS1Kdmt3bVNTazJOck9rSWdGQVl4M25sazFxTEo1ZHFWUDI5RW02UVdDN2FkMmR5WmZIdnVIUXVpSXcxLVUwLW1NSnhyOE16X3NuQWU1WktZY09kWmpYdFQtSktUUmEwVGdCN2oxRmU3SnlubWV3d3R0YXRkMGktTkNPaWZUM3NpV0U?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-29T13:46:46+00:00",
+   "firm": "KeyBanc",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$46",
+   "ticker": null
   },
   {
    "title": "TD Cowen maintains ExxonMobil Holdings at Buy, lowers price target to $189 from $193",
@@ -447,6 +471,18 @@
    "ticker": null
   },
   {
+   "title": "Cantor Fitzgerald lowers Global Net Lease price target to $9",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTnk5a2hQeWVwcVZRenBEM1J5Sk9VNlc4bndQZ3VIZXk4VmRFRTBEaFlVOHQyTUFoc0d6c3Awd19WWGVULTllanJVeHJfOGx6VjZCR1lPSWkzdFN4TUVlcWxMdjJ1VDhkdF9wUko2cVBXYlc4dy1mN0lkcngwcmU4djRoUlVoVFdSYm91QnNCeTNlbWhZLVRnZks2MnRkcklwendmRFFWQmJ2UldhbkJDaElkNA?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-29T12:47:25+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": null,
+   "target": "$9",
+   "ticker": null
+  },
+  {
    "title": "Who Upgrades Into Their Own Ceiling?",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZEFFUXNVY0YwbU9VWkJyei0wZ1VWRG9rek1ibW81bzBobWFEMTFGaldsVVJqN3doVS0zNUlpcy1QU3FyWHhKYTFvX0ZsOGFiZjZqZ3JhdDJib1M5dnpLVGRmT2hiU1lUSm1SUm9kRFRZRnN6RnZBcGk5OFhvRlNhVzlYZ0JuVWVXMmVldEl4Q2k5QUlnWWVjOFh2bzNja2FrejFz?oc=5",
    "source": "Quantisnow",
@@ -492,6 +528,18 @@
    "action": "Target cut",
    "rating": null,
    "target": "$170",
+   "ticker": null
+  },
+  {
+   "title": "KBW raises OFG Bancorp price target to $57",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONXdlQlpiNHVna21mZ0ljNG4zTlFEMlByaHRiV3ZPSE9qbEpKVW11eVRKT3ZEVDBVRXZwaEk3NnkxQnlSMGI1dlBxVDdBVGtha0dkOVVsUzlwUnVkdXZPejdvdFdNNy03bWRnRjNKRDZlaVFjdjJCYUI4QWZ6NS0zN1pQaEgzbHc4RVlUUldDSE1PVmZERVgxVm5ZTFA3cVZzZ1NVVVQ3U0Q?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-29T11:16:21+00:00",
+   "firm": null,
+   "action": "Target raised",
+   "rating": null,
+   "target": "$57",
    "ticker": null
   },
   {
@@ -591,42 +639,6 @@
    "ticker": null
   },
   {
-   "title": "B. Riley Securities lowers Ciena price target to $262, maintains Neutral",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWDFlZFM3LUFJV3dzNy12RnN6VWlDTTNqWDVHWHVRT0w5bENvbzNYVnk5V0hFZENQeXZicHM4b1A0eUcyY1hkUlg1dno5MnN4MmdOWkdkQ0NRVkZSMW4tXy1QajU2ZTl2VExkaFNka00zNFFjcy00TWwzUzVlaU1scm1FMkt1SzdHcFF5RzJBSjRKeTA1RUl0eTVsczl0T19KbVh1UkVlRDVBMzlpT2hGMmhGU3U1VnJJRFlwRWpwbmM?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T08:50:27+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": "$262",
-   "ticker": null
-  },
-  {
-   "title": "Wells Fargo downgrades Gilead Sciences to Equal-Weight, keeps $190 target",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORll4eEJabFRGU2tGc1drNkpod3JlUk0yYXpoSkNqRTZ2am9jWG8wVWs5R2VLWEJaT3RGb1V2OHhWbDhKc2dPM3FScGhqOFZRTmI4cDVCSFp1Z2lnb2ZGTnlWV3Bvbi1JTDlreGszMDAxUHBUdmlrYjFReXduVEF5YXhNV1VCbU9maEp5VnZoWnRXcURmSGY1Rm4tZGFaVEhpanMySUhXZGlxSmJhRXNuX0xnaERoS21zYnN4Vm9STnRJR3M?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T08:17:29+00:00",
-   "firm": "Wells Fargo",
-   "action": "Downgrade",
-   "rating": "Equal-weight",
-   "target": "$190",
-   "ticker": null
-  },
-  {
-   "title": "Cantor Fitzgerald Maintains Overweight on Core Scientific, Cuts Target to $21",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd3RVSFRwTWI2LVBiVWtLYW5IUWR3WnhZanNmcjVtZWtGa2k5RUJGbzJhclVENUEzLUlYS0tzTk1yY2s1NFg1cmhPcGFLa2Radzg5MjFWX0dub3dtdElNSVlkRDdHeXcyTDZTNXdsRGhsTVc3dXZyYTAxcnR1V0hqVHhWYzE5TUpZUk9ENVJxOW1WRklTbDF2SFNXaHdjR08wNDZxN2hCT21fYlppUFpJYkx2SVNHU1lLU1JRRU1TWW4tZw?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T08:14:26+00:00",
-   "firm": null,
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$21",
-   "ticker": null
-  },
-  {
    "title": "HSBC cuts SolarEdge price target to $20 on tariff and supply chain risks",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQUFWWlhfYWIyNmwzTGg3WUkyeGNHd0EtTWl1UXJQY2RmZDU2VWZKbkFXaE1Zb0kxTGdyVGVhMnFJWjlFZUVTc1hpaUFzN2JaeUhFYmdCSThoOXRHTEFuLW5GZE1SMURMZEpWcnkzdUhySlZJYVZsVDU3bThfb1NkSVNyaVdwc1BVek1kMGhTQmpubXVCbVpBU1ljTVRhZWM?oc=5",
    "source": "PrimeXBT",
@@ -636,18 +648,6 @@
    "action": "Target cut",
    "rating": null,
    "target": "$20",
-   "ticker": null
-  },
-  {
-   "title": "Key facts: Dave's bid opposed by 17 attorneys general; StoneX cuts target, keeps Buy",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSjVCZW9hb2R2MWVVUVRxVHpycGtNbFptdVJ3cWN5ekdoWUFmT3Vlb2laaVU1TzN5cVBtdklGVVotUzNyUUk0RHVqUTdzU1dLVkllU2tDZXhUc015a0xpdnV1VUZaZ1Y2WnpOdC10VktQb2lPTng4UEpRcnh6MGNadF9EU0pXR2tBaFlHXy1wS0x6RWZ1N2lzTTI0bGdxenp1S24wdDZYMWg1LUh2UVNfOHAzQmFVT0VVNHZ6aEVsWG9yRW56eVRXTGl6OEktcnQxbm9HNjBQUDVKWG8?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-29T08:00:00+00:00",
-   "firm": null,
-   "action": "Reiterated",
-   "rating": null,
-   "target": null,
    "ticker": null
   },
   {
@@ -675,6 +675,18 @@
    "ticker": null
   },
   {
+   "title": "Morgan Stanley maintains Underweight on Virgin Galactic, cuts target to $1.75",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUUxvaWhzSDZFbDNCbW00a2ZxdlJNVUVHSTJ0Tm92QVdvamw3czV5aGRCUmhiQ2V5RnpSRmxSamFGZ19QZTNHWGZ4aWpiYzRBc2hUaHBBX2drZEdiclpMN0dkLXdQcnBpQ1Fkd3hMa3RpRzVuRFNVTlJfUXoyRE1OQVJMWDUyYnRrZWJnLUk0dGlqUC1hbTBxcVJhQWs0aVBmWXdRcm8wZWswZDVNMnFhZFJucS1OUFE?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-29T04:18:47+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$1.75",
+   "ticker": null
+  },
+  {
    "title": "Mizuho initiates coverage on RTX with Neutral rating, $205 target",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTnhZcjEtZmF5bmNsYzZmQkU5R3dnZi1nNldGM3N0NHF5MS1UZF9SRm1WdTkySGNVbVdrcndwU1FUUmFkN0lSNmMwRms1cUdOOUVCbnFNTTkwM2FsMWllQ1dHM2NSMmJsY3dwdDJsd2p1OTdnbDRxYnhsODgyZnJEUG1Zb2lyOE9DQ3lNaWh4Q0ZWcmROQnFBOTU2REZabDFCWnhEdWdTRklRaVRmTHBKTVlR?oc=5",
    "source": "scanx.trade",
@@ -687,6 +699,18 @@
    "ticker": null
   },
   {
+   "title": "UBS and Truist lower Comstock Resources price targets",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaEFtU3Y1a2pnNHpxTDA5a3F3TnVJOXRybGZPdmg0Ti1iQ2JHOGhobHdVaUlaNHlGUFY4SkltMWlyZC1rVUxNWkhHdGhSN3hFa0tIZjVEVFNFd2dPbnZPRXY2WDVROVkzMUhlaGhZWlpNU3ZobmdHb09Zell0MzhzX3JZbkxUZzJPazZtbzdLWjVVZXJpMVFacm5HTVZ2ZndBV3JsdEpEem1Ea1BrYWNzQUZrZFlBdw?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-29T02:17:45+00:00",
+   "firm": "UBS",
+   "action": "Target cut",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Morgan Stanley raises Diamondback Energy price target to $222",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZFpiNjAxSHh0aEtybExqWVRycFoyTHNpUDJKS213ZmZBWTZ3ZWNQTHhaQ245dUZ2c3VzdVNhYUNmLWRBeW1IR1h5RDRvLWxzUTBraThRMVBsNFZLRndJenMxUkw2bXdBTC1pTXBKanFSMEhKa1AzcllvNVFzTEU5cmJaSjRtT2FiNFk0WWRfbDBWMTlnRmdMbERtZHAtcDV6c3I5TzVyajNzYmpWTThseWJDUUc?oc=5",
    "source": "scanx.trade",
@@ -696,6 +720,18 @@
    "action": "Target raised",
    "rating": null,
    "target": "$222",
+   "ticker": null
+  },
+  {
+   "title": "JP Morgan lowers Sportradar Group price target to $12",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVY2NE5vTGZoTGVWYXdaZlRPaURQamZvLWlzRWlLZE9NU0ZwRlp2SWRNRUhzWE5LaGx0dlNyNXJFR0taY2ZhcTZHcGNtbDRHYjVPRTdWc3JlUHptMlNZbEpJTUQ5UXR4VlA1RlNpVnlCUTNHUUtvWDV5UHVvb3BZbGlpbmstV0gzNmlRYVpzYm9taUdGb1ZVRzkxU1Z1MWhXYU9RdnV1TXE1Zw?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-29T01:48:19+00:00",
+   "firm": "JPMorgan",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$12",
    "ticker": null
   },
   {
@@ -720,6 +756,18 @@
    "action": "Target cut",
    "rating": null,
    "target": "$59",
+   "ticker": null
+  },
+  {
+   "title": "Barclays lowers Claritev price target to $36, maintains Overweight",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbm5VMElsQ0txdVFXSXBQc3RPbXNfaVVsNGc0djJkcVdnQVN2S3pDRlRiT01Va1J0UnpFZENzRXZJWjRBdjFBYktwcm02cHBIMmoxQ1lUOFV1RGEyX3V6d0FLTUlIX1FNcjdwOHIxN3lEcmR2LU1PdHplMVFadl9ES2pMMzhqaS1VcW83cXRsZkdIeUt4YXctdEdnZ0Iwand3QnFFSjdCdzRaWlpRZ1ZRUkJYdzFyUmFpQS1mS2tPWGFOVjg?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-29T00:35:46+00:00",
+   "firm": "Barclays",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$36",
    "ticker": null
   },
   {
@@ -831,18 +879,6 @@
    "ticker": null
   },
   {
-   "title": "KPIT Technologies Faces Analyst Downgrades as Revenue Outlook Remains Muted",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjM5Undzbkd3aWd1ZzRYN3dqOVBOT0dOTjJNNm1VVjJ4YVFqZTI5b3dIUVh6dnJBWDRoX3VaU085QVNhNlVVUEJTOHVjM3ZObXd0azV3Nk5hN2d1b1FGR3ZwcENGeHAwMUVEVUR3bTc0MENTM1VlT3FpRzJYNDRMcTFFUTVwcF9hWm9GbVE1RDg3dDhEV3NuOC1zMkpLN2ZIY3NtX2VlUmoxTVhCeXVF?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-28T22:10:44+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Morgan Stanley downgrades Vornado Realty Trust to Underweight",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NoMXg5UTNaMXdBeFluSXZMSVBLbHdwTGdyZWRXUDhFWUVQMTl4dkxhajVLV2Y1WTZnVDduYlFXbTNwRVdXV25RQW4tejJ1ZzR2dVRDTk5idFFTcHhTZFJ4MFFNQlZuTnVKa1MxNHM3TGZxdlkwZWlhd0FtejVIeUJmbUppMXVyY1RzaHhHMjJCaDIyTjFVdXBDVTF3UmV0clIwTmxpZ2JXc0RKWldsZg?oc=5",
    "source": "scanx.trade",
@@ -951,6 +987,18 @@
    "ticker": null
   },
   {
+   "title": "PepsiCo stock rating downgraded to Hold by Freedom Broker on GLP-1 headwinds",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV2JxaG0zbjVZQ2ZmcXdRSFhSWEhkZHMtZmhkZFNyZGlmN3UzeGY3dWRvbGtDZUFRUG5rQTBYWUxDWU1fLWpxTTlZZUdBajNhX3lvRjhNa0xseUlDTXZ5WEhLRTctT2Q4czJvQk5lZW9QQnJKR2hfV3p0RGdQT0d2X3V6R0R6aWtBYjV2MDFTTDlHYmNPdTU4V2VET2JHS3VyeUFFUEZjX0FmaG5lOVNqMGpNVmMzZENKUk5lVExxN29TMkFFVEZvUmRMMnlkRlZucWc?oc=5",
+   "source": "Investing.com India",
+   "summary": "",
+   "published": "2026-12-28T17:32:37+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Hold",
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Citigroup downgrades Universal Display to Sell, cuts price target to $71",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV2FPMEo5YW00Zlk2MTc3SmN1blY1eTlLeUV6RE42TnNLcjlEYXRjSV9NTFIydzNrZ3pBTHZkTUdfUk1qTVcyM29VRTdKdVM3eUJkdkIzU0lZaVI2M2ltY3A3RG5tVTdIclVlQmtvaXRhYlZCeXFQTG9KVWtORENVaXNpSDdVdXpSNHNYaG02WDNGek8xcXc0NVRuSkFMb3U5S0M4X2tkbDY3WVhva3JIVmw1Z2pIdUw4MHJ3cldB?oc=5",
    "source": "scanx.trade",
@@ -1043,18 +1091,6 @@
    "firm": "RBC",
    "action": "Downgrade",
    "rating": "Sector Perform",
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "PepsiCo stock rating downgraded to Hold by Freedom Broker on GLP-1 headwinds",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObFNOV1NndDRGbDhfVFl0SjFRODVDTHBva2xJY2NjbWNOTFU0SkpERGdYbGdhLVVibTZGSnFaT1kyZngwamhXbDF5OXppQXd1WFlJTF9udzBOOWVRLWp6Y3BWb0w0dmhRUUdmSkRtZW1EVUw1WV92N0hSZFNNNk9USTVmV0pNTTZ2aXJGX0hKMEpoVEVyZlU1clJJZzB3YjJYQmRWTGVlX1ZBa3Zfb2hGY1BNakJuMTR0QW95c0hzWHQ0Nk5YNGpyX0w3ek1KaHVp?oc=5",
-   "source": "Investing",
-   "summary": "",
-   "published": "2026-12-28T16:06:17+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Hold",
    "target": null,
    "ticker": null
   },
@@ -1152,18 +1188,6 @@
    "action": "Target raised",
    "rating": "Underweight",
    "target": "$11",
-   "ticker": null
-  },
-  {
-   "title": "Rothschild & Co initiates Buy rating on Republic Services with $250 target",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOEk5V1F6U3BCQ0RWT3h0SGR1NW1wcEUtQXJaOEI1U0EzU0tld1lXZzB2MHlSTnJBdy1lY3hONENiYXlGRXMzaUJVTmdOUE40WU56bVh0YkUyTWdBdmQ0T3VmWEh0S1l2a1p3bVdaVUNTZGM1bjB2TlE4LVlDeDRVYnRDRV84V2k1bjRab3RaQjNSZTBpS1g2bGlDZ245MWpjLVBRMVIxMmZ6dmVraXR5RWRyVzBZMlNORmxWTzJEQzVrQ0RYMFE?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-28T14:46:16+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": "Buy",
-   "target": "$250",
    "ticker": null
   },
   {
@@ -3522,13 +3546,6 @@
  "penny": {
   "news": [
    {
-    "title": "What's on the Radar as Great Northern Minerals (ASX:GNM) Shares Gain 7%?",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbmkxeGJPczBrTVNfZGZPTHgzNjJPbkwxTHV2Sk9CdDNqckRDaE5icjB0MXZVeW5TV3BoNzV3NndYSU9qMmVzWUJlOW91ZnhkR0VFTWFKRUZobWlUV002MlFJTFpxcUplX3V3ZE81OEhBM2phbTNmRVBiSnhwS2dsTFlpcGF1RFY0M1BqZ0lfdmxFUkRaWGhaSTZ4U3FTMjFLaHRDNE9zTkduVTQ?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-30T01:50:00+00:00"
-   },
-   {
     "title": "What Should Investors Know as Koba Resources (ASX:KOB) Shares Rise 7% This Wednesday?",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaHI5Q0g5UjMxRGlMTDk5Rk9rd0M2WlR2Qmo2T0pLRzBxQkhzNlVxZzVITGxMTVRhZ3A4LXNWZHREOVFSMGJWV3NFdGJKYnA3ZjVkS1QwOU5kX0FhSkNFVERoTXpSSnU0c3J4WGZCanFuRGh5RV9VZmhPWXpFOHByR2trYWNHYk42dFo3cURPaDFONkRHSXg4aXhGZ2MxNFRRa0tIeHJxZTBuMG9pdGpnOWtDOTBOX1hfajJla053?oc=5",
     "source": "Kalkine",
@@ -3634,6 +3651,13 @@
     "published": "2026-12-29T15:56:36+00:00"
    },
    {
+    "title": "3 Beaten-Down Penny Auto Stocks of 2026 to Buy for 2027",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSEcyN05GSjZuaXBySGJwM3pTZXh5VkJoNWd1c0hULW9hOEhvLU9jMkJfZ2FQYTFDXzdJX2RLWmRqUVVnZ19PRVBkakE3MGQ5RkpfQ2pEWWg0Vk1VYVZRZjJwU2lwdGhaOG9yTElTVHFkaUFSSEI4NUpER1U2MDctXy1ibmVadWxrYWdBU0p6SUczRUxqaldzQmNVTEZXcm45S19QTU9WMDB0Q0JjS1hn?oc=5",
+    "source": "TradingView",
+    "summary": "",
+    "published": "2026-12-29T15:30:49+00:00"
+   },
+   {
     "title": "OpenAI Could Own $77 Billion of AMD for Almost Nothing",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMTdnU3ZnVWxGWFJkVjdnQzJtVmdnTDVCY0tCZG5vRmhRS3ZFQVh6cnRrdjE4WDR1U1EzX3pDTnlCQXgweGxWVlhiMTRjRDBINEo0Ylh6a3ZWSHdBSUxsMjktbEtRRERLRlUyaEhMdnFPcjFGR1BkeG95WUZCODlrelFfdzRFbGhrYTJRZTA0QjZRNVdta3Jr?oc=5",
     "source": "Yahoo Finance",
@@ -3655,13 +3679,6 @@
     "published": "2026-12-29T12:03:19+00:00"
    },
    {
-    "title": "3 Beaten-Down Penny Auto Stocks of 2026 to Buy for 2027",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTWpNLU5vMVl3enR0cXpIWDFFemFnZ2JMY3RieTRlOTdmVmNhQXJWWmZvOU9ZYzA5aFExRGpIUVNnLXVDUU05eExUOEpzOEZVY3hpMGgxUkQ2MXFUbGhRbUZ6RlZISlBBN0x3R29kQ2lEZWlPMDk1bUpiX2FSUVI2ZGlMNjRRVkYwWmdrY1U4YTRNMnBHRXpUTmFIaEQ?oc=5",
-    "source": "Zacks Investment Research",
-    "summary": "",
-    "published": "2026-12-29T11:45:49+00:00"
-   },
-   {
     "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORDI5OVBrSXAwOUxOSk9SVzNoUjlmMThQQldLNnZtT3I5aHpqQWFMVDFUVVJodFdLWlVncGJuN2FBbi1tMzcya3U0SXNtdE4wV3ZKZWUwMDVHVGZQNFZmcWRyMXJYOHNCaFVsdWZPd01LX1EwMV9OaWNjUXc5Mk9uMGJ2a2hIZnVVVGk3TGE0UkY1dDdxX2lV?oc=5",
     "source": "Yahoo Finance",
@@ -3674,13 +3691,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-29T01:55:43+00:00"
-   },
-   {
-    "title": "META_TITLE_QUOTE",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05aDRFNl9rZklZTE1CUjY0T0loQkVxcEI4TUxpLUN6b2N3b2J5WHBXYzQ3NHRuOGtqY2FfdnkzM0ZNUnhIeVI5anRwM2ZCQQ?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-29T02:55:28+00:00"
    },
    {
     "title": "Could Rare Earth Stocks Become the Next Big AI Trade in 2027?",
@@ -3793,6 +3803,13 @@
     "source": "Free Malaysia Today",
     "summary": "",
     "published": "2026-12-28T10:48:00+00:00"
+   },
+   {
+    "title": "Jim Cramer’s Wife Kept Asking What Happens if She Outlives Him. At 65, He Cut His Stocks in Half. Her Question Is a Warning for a 67-Year-Old With $2 Million",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWF9VY0ZvdEVNXzFfSmhycW5BN2ozbF8tLVpxcmYzSTJQN3ZzSVZLSFhfWURWOFpRVk41TXZacTRvNUd4TTlDNUU3SU9zTDFCbDFESlJEQW9kUm9xXzlBNkM3SmlUaGhHM3JFTVc0bVNFWFlXMEFaQ1E1Q2FIQWkxNkdHQkxWcmFMb0tINUJhS3RWcjlTVEtz?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-28T10:12:00+00:00"
    },
    {
     "title": "Ng Min Lin-linked stocks XL Holdings, MAG Holdings plunges; Ecomate rebounds",
