@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:54:01.107283+00:00",
+ "updated": "2026-12-30T01:59:12.540409+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -879,6 +879,18 @@
    "ticker": null
   },
   {
+   "title": "Morgan Stanley raises Steel Dynamics price target to $270",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOek1sSFgxai13Z2NyZjFmMTZwSEl0WUZjeHpGeWhSczhScWkzQUJPS25VcTQwOXJiUk9ES2lISDNQekEtX2tQU1ExeUdUcndfckZ0MmpoZm04MHpzOTlQaE4ycVFCRHJjOGRsdDJ2dWdweXBRamloOUZPVnlWQ3ZBRHJFMGhJdDJ1UXZVdF9FUjA3OE1ENEY1akQzdDRsWVVNcFJNZmxBOVU1bVFrVThZZnI4QzVIQQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-28T21:23:11+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$270",
+   "ticker": null
+  },
+  {
    "title": "Morgan Stanley downgrades Vornado Realty Trust to Underweight",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NoMXg5UTNaMXdBeFluSXZMSVBLbHdwTGdyZWRXUDhFWUVQMTl4dkxhajVLV2Y1WTZnVDduYlFXbTNwRVdXV25RQW4tejJ1ZzR2dVRDTk5idFFTcHhTZFJ4MFFNQlZuTnVKa1MxNHM3TGZxdlkwZWlhd0FtejVIeUJmbUppMXVyY1RzaHhHMjJCaDIyTjFVdXBDVTF3UmV0clIwTmxpZ2JXc0RKWldsZg?oc=5",
    "source": "scanx.trade",
@@ -1429,18 +1441,6 @@
    "rating": "Outperform",
    "target": "$5",
    "ticker": null
-  },
-  {
-   "title": "CICC Research Initiates Coverage on Shell (NYSE:SHEL)",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRUExNVV3bE0zQXdQbk13NGpiSGpxMEdBblVpYkZIWHNkVFZUY01oRWthdG5Geml2c1JyVDlUQktWSjFhYTdLVG8zNmotcU1ySUY4QWtsMmpVVi1VY0RCQldNd2NldjgzTDU4dWdJWlNMYzlDVHdJMmphWm1DU3o1X20wU0tRWVJ0c2t0ZnBBQloya0xwa1hrNzN5N1hNbWVmM1lSNlBZQ0dpbFZ6Rjc4QnQ5WQ?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-28T13:21:52+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": "SHEL"
   }
  ],
  "consensus": [
@@ -3558,6 +3558,20 @@
  "penny": {
   "news": [
    {
+    "title": "Which ASX Penny Stocks Are Bucking Wednesday's Downward Market Trend?",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOHVOamFZaDZGMTkxRXZjZXUxeDZUYjRTVjRxYmRVY0g3Tk9oWURKaXdPbTdLZjE0QmRXc3kyVXRJOUc0Tzg1QXo0RWhZU0RVTWFfSXpRU3FndnBnajZROURkZkFyUncwRl9VMlE3NHVRcXJfTkZfa185NGdBX0h1ZS05OUFUWnlaODltcHlMQ09iWXY3Vmt4M0dWR21fQ3V4Y0hvbXlZcGY5NlM0?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-30T01:40:00+00:00"
+   },
+   {
+    "title": "Which ASX Small-Cap Stocks Are Moving Higher This Wednesday?",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOURGM012cFRGcVVfMXVleG1GdW5kSk9vT3FXX1Z2UWxkaWltVmZ5a2FLZFh1WTVFZ3hZNGNRVVdKNDNqNktPTGszbFVMVlVfLU52Z2trX3Vhb2FwRlowR2M5UFRJcGJKRHVXb0I0VXVuVEplNjBuaVlBc0htT3k0RHpoVk9WQWo1Z2VlY0NGR1NEYVBOVWRXV19YNzVFcUdxWmc?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-30T01:40:00+00:00"
+   },
+   {
     "title": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ3dGMEs0WUI5SkNrUTFZanFWc092Vm8wdlcxX0FzMzRBSXZEbFpqMm0yTV8wcUpVTjJGeS1fSVZvRVk2Ni1vSEstbU1DN2FYYVh5UjN2RjdTMVp0aDZhN2MxLVh0QmtIdFNlbmpmQjhRRHJYWGJJdUU1Szd1TlJDaU1QRHJPUUhhZUZTWmVmNG0?oc=5",
     "source": "Yahoo Finance",
@@ -3822,20 +3836,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-27T20:33:15+00:00"
-   },
-   {
-    "title": "South Korean penny stocks: 280 of 302 companies that consolidated shares to avoid delisting saw share prices fall",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uQl83UFZIMms3bWRqVG9mMlVZTEF0a1A4bEpCa05YUFZFSTB3cWI5amxBWWFhaUttVFJ0T3ZTQVJpQTlRU0tMd1d0VUZvZVZucVJqeHg5S29zMUlZVkFaMTFfZ1pTMXlDWjdXdUJib2kxekhpVHc?oc=5",
-    "source": "BigGo Finance",
-    "summary": "",
-    "published": "2026-12-27T19:50:26+00:00"
-   },
-   {
-    "title": "2 Magnificent Stocks to Buy Hand Over Fist for 2027",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZzJsOTRQZndHTWYwdWpIUXhZdmoxdDJqNWV0ZUgzMkN1MnZSSE1FbXNxSnI2N2dqeTJqVjAyT1NoLWxZT1h5S2NMSVhOeGRUSkpXY1VZYVFkNjNRdElDYkR5aDBiTWJKeFZkMHo4RlRvejNkbktVaV9ha0w1R3ZjZ05jVHVUaEsyQW9OSGY3bnphX0J4dndISFVn?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-27T17:35:02+00:00"
    }
   ],
   "stocks": [
