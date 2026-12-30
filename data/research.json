@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:28:25.212945+00:00",
+ "updated": "2026-12-30T03:33:43.540570+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -25,6 +25,18 @@
    "rating": null,
    "target": "$16",
    "ticker": null
+  },
+  {
+   "title": "GLJ Research Keeps Their Sell Rating on SolarEdge Technologies (SEDG)",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS01iWlhRS1hqQmFkVEpiSjhIcnpYeVpLTEs1SC1nbFYxamNiY1I0b2xUdFlhM0VMbkEzU1o0OEpSUGVhRFB1LXptVHRFUFJGS29HUUhqTXdwc2o5YUF6NEhpN3hmVXRUc1NKV1hmTUxpaWRKc0U5a01JOHNUUjhELVM2TUlYTlQ2UzZpanVGY3lzcVhUQ2hHWWFMaHRndlJGb0wyVFg5eTR3VXBEVVc3bHBpejNwM00zbGJ5VHRNbmRpQXE5bUVxMmhXc0xhM0VVRVl4N3VvM1lXXzVEZktMOS1B?oc=5",
+   "source": "The Globe and Mail",
+   "summary": "",
+   "published": "2026-12-29T21:38:56+00:00",
+   "firm": null,
+   "action": "Reiterated",
+   "rating": "Sell",
+   "target": null,
+   "ticker": "SEDG"
   },
   {
    "title": "BTIG Cuts Coinbase (COIN) Stock Price Target for 2027 by Nearly 30%",
@@ -231,6 +243,18 @@
    "ticker": "GNRC"
   },
   {
+   "title": "Unity Software (U) Upgraded to Strong Buy: Here's Why",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM0RKSDVEaXNQNUtVdC1jLW80LTZYOXNrOHZzNDliZGRvN1lsZEx1YnozTGlUM21PWE5aYUJEcUVaMDZ3T2tEZDlYaU9DeDE3YmU3Z1NKcnRQQm9rb00wY3VWM3hoUUZnQ3NlZmJMcEZoN21OeHd0VEFGcjMzYXBYdnBnWXlBSVRsNFg5WUdxMTNmU0hPSUdhUEdobHNYdw?oc=5",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "published": "2026-12-29T16:00:04+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": "Strong Buy",
+   "target": null,
+   "ticker": "U"
+  },
+  {
    "title": "Biogen (BIIB) Upgraded to Buy: Here's Why",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRzRuRjFpNHgycERwbjA2ZkJKUHZyeGEwZVlYS0ZWWEczMmt4aDdYc2pYUXExT1RRdWV1SHR1SmFpQVhwbE9JMzdZbjRaNlAzTFFsUjc5SGc3bTduWHk5LVJicHVTamJQQXhhTDRQWG1HYU9aZnhzYlZFSFBTY3RHaWQzZElWcnBsZVNNZS1lZXR5ekl5b0xaNTFYNA?oc=5",
    "source": "Yahoo Finance",
@@ -243,16 +267,16 @@
    "ticker": "BIIB"
   },
   {
-   "title": "Unity Software (U) Upgraded to Strong Buy: Here's Why",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM0RKSDVEaXNQNUtVdC1jLW80LTZYOXNrOHZzNDliZGRvN1lsZEx1YnozTGlUM21PWE5aYUJEcUVaMDZ3T2tEZDlYaU9DeDE3YmU3Z1NKcnRQQm9rb00wY3VWM3hoUUZnQ3NlZmJMcEZoN21OeHd0VEFGcjMzYXBYdnBnWXlBSVRsNFg5WUdxMTNmU0hPSUdhUEdobHNYdw?oc=5",
+   "title": "All You Need to Know About BellRing Brands (BRBR) Rating Upgrade to Buy",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdk0xQ28xSnhBOXRoRU9uQ1lWS3FsSnZ0NHJDaDBmaE1tVUxIMGRkOENnWklDa2tGUGl3a0szZy1UMmVVYUFxMWp3ZjVzZUlpaGlQbm16OE9KRmhkTlFkVzF1UE4zWXI3SUZiakdveEtiUlYxMWQ4dW1RZnI3YmdfV3lUWFVWWEk2bHlGTy1ya2hXNEphdndCZmhfRzloZw?oc=5",
    "source": "Yahoo Finance",
    "summary": "",
-   "published": "2026-12-29T16:00:04+00:00",
+   "published": "2026-12-29T16:00:03+00:00",
    "firm": null,
    "action": "Upgrade",
-   "rating": "Strong Buy",
+   "rating": "Buy",
    "target": null,
-   "ticker": "U"
+   "ticker": "BRBR"
   },
   {
    "title": "Algonquin Power & Utilities (AQN) Upgraded to Buy: Here's What You Should Know",
@@ -495,30 +519,6 @@
    "ticker": null
   },
   {
-   "title": "KBW raises OFG Bancorp price target to $57",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONXdlQlpiNHVna21mZ0ljNG4zTlFEMlByaHRiV3ZPSE9qbEpKVW11eVRKT3ZEVDBVRXZwaEk3NnkxQnlSMGI1dlBxVDdBVGtha0dkOVVsUzlwUnVkdXZPejdvdFdNNy03bWRnRjNKRDZlaVFjdjJCYUI4QWZ6NS0zN1pQaEgzbHc4RVlUUldDSE1PVmZERVgxVm5ZTFA3cVZzZ1NVVVQ3U0Q?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T11:16:21+00:00",
-   "firm": null,
-   "action": "Target raised",
-   "rating": null,
-   "target": "$57",
-   "ticker": null
-  },
-  {
-   "title": "Brink’s price target raised to $149 from $135 at Goldman Sachs",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMVIybFVhLUpzajJpaEk1REdDLUJXVjBKZWY0TWU5UTdwZUk5QlFzWW1wVzJ5N3d1TWptNE1LdGpueUY4TkgyVXhCelFjUDBwYXJaUlIwOHJvWWNPd1VFT0FXRWJKcHlIRzFlTE1NNjlRZ293WWJ1dUdOS2N0bmFpSm96M0s5VDRTWTlDYXl1S2FEaG1XUTdJUjVuY2gtWUFnTFZSYWoxRTcybFVsbkE?oc=5",
-   "source": "TipRanks",
-   "summary": "",
-   "published": "2026-12-29T11:05:09+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$149",
-   "ticker": null
-  },
-  {
    "title": "Mizuho raises Axalta Coating Systems price target to $44",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFVVenhQZmFwajR4YWlhYkJNTFd6UkJtSS12QjM3RjJRYWJpNDBVZnljSXlFYjJlT05odXF5WnZSR2ZZQjdJeG9NdW0tampnb01jSml6TjV1dUNKMGNhZzNHNEJCUzItTExwNlFlM3ZFcjhibzRRYjR2eUZKa01wY0pRRDhPZmhCeVlmUGJZN3BEd3dYUGVQWl93VnNIXy1NQktNOEFjdHlJZm9fbVE?oc=5",
    "source": "scanx.trade",
@@ -627,6 +627,18 @@
    "ticker": null
   },
   {
+   "title": "Emkay upgrades IndiGo shares to Buy. These 4 forces could power the stock to Rs 6,900 target price",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZFZNQ1NsckdqRUsyZTlJblBJblZSNUlVTmNSMzBvbi1FUExYejhIdi01eklqeEZhMVRWazJEX1kyU3ZGSXhhajFldllLcGZuaGpZUTBHYWNwTEg0WE1SZ0NObjBEVmppQ1lOWnlRWHNuSUtiT1ItNjR2WTJFTkdCMGFSejRCUHpnYlRJOWdIb3NTYWdzUk96QTFmcEZYc1NkZVpucEoyUDVHZWQtOHdJbXFRVHVEeTc2ZlJGNGJhVGhrai1OTnZBdlhVTXZFcVNQZGcxcjRILTR6andUZ1VtbEJhNmZEVGNXWC1zYk1aTmQtVDZOU0tKempsczg3MTjSAYQCQVVfeXFMUDNCekVVUGdKY3BSQjBrWlVfX2tsWW5iM2NPRVNId0VpTVdXdGM2WHRBQzlLcEptT3B1N2Vsd08xRHF1NzVkeGJZbENVamxvRF84VGZSYzN1ZE5pa0wxQkF2blAtWTItQ3FnY0hoVzNvTWZCaHNINzdkelJscDJFSGlDVXdBaHVZRUlmY2xTM2RVX0E3SmJWSjZSejlvaldJZHFlXzF0VTNPaUFfUWZsNXE2ejVHNnN0czVCTGpWcmFrQ2dSX3Q2SjdGQWhiVGt0NFAtNF9Bb2xXUnludWFxZjI0OTd6NzdCU1dLdDZQNHJ5c2x5SmdwUGEzaTZhUnoxNnZrWTE?oc=5",
+   "source": "The Economic Times",
+   "summary": "",
+   "published": "2026-12-29T07:30:48+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": "Buy",
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Truist Securities raises OrthoPediatrics price target to $20",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONm5JR3Z4NTVWRlRlcTNSUVQzYlk4VjF6ZTAtSXZZemN6anhIcEpVcWQzbElHYWVOck0zSTQxZk5ZT3R5c0twckU1bnItM3dDR0M4ZXZONUlLd0l2Rmg1RTEyTGtuZFJkS1N0LVFnZTBUUHNTU3RycFpmM1E0c04xLUNHTTMtWGpnVEZMaUdZWVRWX05nN3BPUlhwdE53SmMyUGlIZC1UY3IySXhwVnZScWVfZXBCb01qX0JwclVrNHU?oc=5",
    "source": "scanx.trade",
@@ -675,18 +687,6 @@
    "ticker": null
   },
   {
-   "title": "Coromandel stock: PL Capital starts coverage on December 24, 2026",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOU90Wi0xdlJRRkhOamZpeVdrQnBFZ3V2UEhMNlhVMVc1TE9HTURQd2tjMVg2a1YwNnZzMG54eXFWdkg0eDRJQU1fc3dZeUJkaFdqQVR5YTdUMTlaZnZGWEFJRWlJQVJxSXJZanIxdmhDM0xlLXhRcmNPNEtNa25XRmVyREhKUlBuaXVxTzhqaE9lNFdFc05hTjk3dGhGVDdzdG04QVFPSld4U1NEV1NIb0ZfTm45QzJKeGRwdjZscw?oc=5",
-   "source": "AD HOC NEWS",
-   "summary": "",
-   "published": "2026-12-29T02:01:33+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "JP Morgan lowers Sportradar Group price target to $12",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVY2NE5vTGZoTGVWYXdaZlRPaURQamZvLWlzRWlLZE9NU0ZwRlp2SWRNRUhzWE5LaGx0dlNyNXJFR0taY2ZhcTZHcGNtbDRHYjVPRTdWc3JlUHptMlNZbEpJTUQ5UXR4VlA1RlNpVnlCUTNHUUtvWDV5UHVvb3BZbGlpbmstV0gzNmlRYVpzYm9taUdGb1ZVRzkxU1Z1MWhXYU9RdnV1TXE1Zw?oc=5",
    "source": "scanx.trade",
@@ -708,18 +708,6 @@
    "action": "Target raised",
    "rating": null,
    "target": "$201",
-   "ticker": null
-  },
-  {
-   "title": "Cloudflare Stock Hits 52-Week High as AI Deal and Analyst Upgrades Drive Rally",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYV9oTkZUSXFESVFXdjV4Vlp2TEE4cEc4S3pESWdyUTVJT3lzR25pNTY0YjhEMVVCS1BJUFd1TUg1OWFXNkJ2dkx4Nk4yeXhsZ2gwV3dtZ0thOE9UMlMtcm1oSjhudHlvT3dLU1l3UlphWjVFVjF5Mmg4QmpibkdyblVyc3dvWkhXM1c2YllBdGxfTVdIRzZwampmSXFaNzQ5bGEzbnY2b19BZEpBOGE5OVpVSmJnZ0g3bTBB?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T01:44:03+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
    "ticker": null
   },
   {
@@ -1428,42 +1416,6 @@
    "action": "Target raised",
    "rating": null,
    "target": "$34.08",
-   "ticker": null
-  },
-  {
-   "title": "AEVEX Corp. Stock 12‑Month Price Target Raised to $23.4, Implies 21% Upside",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZWRhMTM3ZlBKQlZBX1VJZHFDTzZob3cxNXY2RTZoa04xY1JNRldXWjJ3eFFHWENqUGxhYW8xd1piczcxRndaR01YVlF5ZkhudXdWOVFyaVhabFlXUi1hbllmcmZEeTN4V1VCYTNGMGNYa1NZUV9RNmczS0tfS3U4MENydjJXYXhVZHNQTHpDdVdLM2dMNzh5SHNySWJLZGZqeTBnbEtELVFCc0ZINFh2ZWtNNUJCMmd0RTJvU3otNEFmZjhNWE5TSEdTWm9PUQ?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-28T13:20:00+00:00",
-   "firm": null,
-   "action": "Target raised",
-   "rating": null,
-   "target": "$23.4",
-   "ticker": null
-  },
-  {
-   "title": "Hippo (NYSE:HIPO) Downgraded by Texas Capital Securities to Hold",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZVBzTnBjSWRTOFZHSUlNNDQySTlpNklCbFBHaGVxLTJTdlZ4eUtJZ1ZLeDJmQV9zU0F6VE1EMHluQnZsTi1WV0lhM3JpZUxmejFVeDUzYV9DUmY5S05ieWNFTi1kcDBuSEsxNEVjal9zdjdBbU5xaUhEejU2Vkg2SS1PSXVJRWdQQlhEMy04cjNjMDRtdFJxRW5heFZNUmY3bUc3NGNxMDNHS2Y0RnRLZWh0aDhqTTcwbGFraEdVWDNlUQ?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-28T13:13:52+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Hold",
-   "target": null,
-   "ticker": "HIPO"
-  },
-  {
-   "title": "Wedbush initiates coverage of Alaunos Therapeutics at Outperform, sets price target at $3.67",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVmE2T1FPaW1VQnIxMS1IeW5jYjkyUS0tY3BXRkFleThOSU1nd25QS2xfY3dRakNfUGZOZWlyZ0ZKQlhva2IwVjFwYU1PNnFmN0owcEFvZWx5VFN1V29LVEhHcEVwcEI2eDl4b2x5T0Q5Umwxdi0wYjYtdXdjY2hzMDRVVU5yWjlZdHhnQnZFd04tRUlQT3VDZWktam1Xb2FRbDhPRGxPZHNtZXRsM0F1TnRscmRRMnRzWUJpVUtDdmx2WnQ4ZDlNRmJfdERIYnhMajE2dmlULWpvYm9EdUJwOWFYS3prUFE?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-28T13:07:33+00:00",
-   "firm": "Wedbush",
-   "action": "New coverage",
-   "rating": "Outperform",
-   "target": "$3.67",
    "ticker": null
   }
  ],
@@ -3769,6 +3721,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-28T17:35:01+00:00"
+   },
+   {
+    "title": "4 Tech Stocks That More Than Doubled in 2026 to Add to Your Portfolio",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVXB3QjBfSXVNUXZQb2lnQ2t6c09qRURrRXF6MEw0S201cTl5WHBDNUJCT2lCbjFlX3FPVERfT0phMjNHSkVZVVE0YkJicHJyREhYZlFQN2JDWU9aNlJvd0xuUWFsa3FiVm0xR2pTNEdqRnB2SjNEWG9ObHUzdmE4dXliYnRKeEN1dGNjVWxOQ3MxWjZjNVE?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-28T15:34:00+00:00"
    },
    {
     "title": "Retire on Dividends Alone: The 4 ‘Forever’ Stocks Boomers Are Quietly Hoarding",
