@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:44:51.938639+00:00",
+ "updated": "2026-12-30T13:50:07.492359+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -12,6 +12,18 @@
    "action": "Target raised",
    "rating": null,
    "target": "$425",
+   "ticker": null
+  },
+  {
+   "title": "Freedom Broker initiates Treace Medical stock with Hold, $5 target",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYnRaOG5NUk5QXzVVYUYzTmxyMkgtZ09UU1Z0bGc4elVLLUQ5RGhONW04MzVCRjVhRndodHZVcWViR0QtYm94LWctaXZNY2U1T2R2N0gzbzdOUXJlaTdTSU8wYU4tVzBieXJOdm1rdGdmSmFoSWJMdVl6ckZJR1c1RWEycmlod00xTjd6LUd6QjVPM2ZQREJUWnF1UTJOSEJVaDliX3BydGV4aU5JZ214aWc0d2pfX2VQb2lPMEw0bGJtdw?oc=5",
+   "source": "Investing",
+   "summary": "",
+   "published": "2026-12-30T13:32:35+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": null,
+   "target": "$5",
    "ticker": null
   },
   {
@@ -36,18 +48,6 @@
    "action": "New coverage",
    "rating": "Buy",
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Freedom Broker initiates Treace Medical stock with Hold, $5 target By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZk1rbDljZElOdmloMExZNC1MRnloV2dLV1dIeWlYbkU1bG82c1dpUHZDZXFSVEx3NnJkOU1YdG9hNmNaOG1hcm84NEVRZHNSM05idVZfUXZrNzdSR0pveTJJc1hPVUJlaHoxS0dUNll0QVc0cmJXRWxMQUhYb3dPbHE4UnZ0OVh0WEpCR21vUWc5RFdwOU83bkwtbjRIeFM0ZTY4ZmNKZGxyTFJvc2wwTnp3SHhOdWpHNkVscWU2U0dWTDA?oc=5",
-   "source": "Investing.com India",
-   "summary": "",
-   "published": "2026-12-30T13:05:45+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": "$5",
    "ticker": null
   },
   {
@@ -531,30 +531,6 @@
    "ticker": "NNOX"
   },
   {
-   "title": "Oppenheimer maintains Outperform on Kyntra Bio, cuts price target to $30",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOem1XcW1WalF0dE1xZ29FVklHQWt1SVQ5QTAzZGd1SHgwU2hBcERXVUxOVV94Sk1VNWFxSVp1aUxheV91VG45d2xwbnlHeTlIMEpqMXRiVERiTGo4bkdzMnV1R0JraUYtUWc0YmhqXzR5XzdUaVY0UktYT2J5aWFZNFZBQU9hUHdQTThSWlVRaWtPSmpSemxTWnZNSDgyaGZodUN3czBBbjYtc3NXUGY2VkZWU0Z6cGVLOE1SZ0F3?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T02:02:06+00:00",
-   "firm": "Oppenheimer",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$30",
-   "ticker": null
-  },
-  {
-   "title": "Morgan Stanley lowers XPLR Infrastructure price target to $9",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXRQbEhOY2NoTEpQVkozdmpoeXBOcGlzdWdZRzhIRjdDeFQ0VklvQVNUc1JXWGw4Q1g3MFNDc2RvWWtLdEFEY2hXM3dsemJBYTgxeXY4MnQxaVBQYm1yY1FoalFJU2dxUFlqdGd1NUJ5U2RlckJxTkpQQ0tfVFlOMWw5RktGNk9mQnFsTVc3d1g3aXVTdHpHNkMyQVNMb2JsanB4U2tHbVVzWVZ1VG85cw?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T01:46:36+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$9",
-   "ticker": null
-  },
-  {
    "title": "Wells Fargo lowers National Health Investors price target to $65",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObTV2T1NkSzE1R1E4YXFpaGhtVUpWSi1PWTlXb2h0SVpTVGVlUWJybmZnQVRqN2YyLXFUdklpaDZBOXBlZFRIdE5uZFVCNm5QTWZFelRKZFFIX2tSMDZPWTgtLVBfM0V1RldXakt2ZUQ2U25SMlV2YjFxZmtBUlV2TWR6MWhzcmp0MmxxMUVvVHJUNzRHZk1Dc0E3cnFOdk9kRjVYQzMtYmx2R0J1X0szTGdOYmtNTFE5?oc=5",
    "source": "scanx.trade",
@@ -567,15 +543,15 @@
    "ticker": null
   },
   {
-   "title": "Morgan Stanley lowers Public Service Enterprise price target to $85",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTzVxaVlJV0J3Q2hzbF9KR2JWQ3NCOEJtc2lHV0VJZExOOFR5MlJLR09faEI3ZWV0M1psX1oycTlIczNHZ0FQQ05YX0E2WFphVzF5UnJIa3h4MGJuTHVHRjhrS1NEYUFmc2JZckVfRkt0WUpDZzRvb0hPRlVKaTlsb1p0RmlyVXBIUndQR3lmTFA1WllaSUtLcjJtSGltcWUxN0FKQWM3cXgyeDhNaWpTRDlNUGZkVDNHOE90VA?oc=5",
+   "title": "JP Morgan lowers MGM Resorts price target to $42, keeps overweight",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ0sxT1FjWTBEd3NLczE5d1BzXzV4WnpnNjBZWFpHN3dqbnAyLWZBeGdUZVQyc1dYbUl2WkhsQnQ5aWtjMng1b2xISzg3WXoxSDFTbTJpYkQ3V2Z2eDBtN0hWM1dLQmt3d3czZG16amdmZXA0SkJZSnRXaU9yc2VVUUE3TmlVZnUwRGEtei15OEhRbGdnbG1pMXdVMjNYcmxKblNoNVZBSnp2czl0WlpxSW51ME5teUlVNGc?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-30T00:48:59+00:00",
-   "firm": "Morgan Stanley",
+   "published": "2026-12-30T01:16:42+00:00",
+   "firm": "JPMorgan",
    "action": "Target cut",
    "rating": null,
-   "target": "$85",
+   "target": "$42",
    "ticker": null
   },
   {
@@ -672,6 +648,18 @@
    "action": "Target raised",
    "rating": null,
    "target": "$194",
+   "ticker": null
+  },
+  {
+   "title": "Kiwoom Lifts E-Mart Price Target to 96,000 Won on Subsidiary Recovery",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nTnNwMFZYWk1OeXhuaTVMdVhpYXVFcVZyaHlOUHZSLVhrT094MURMRXV4NVBaOS0xZ3NNUzFLWW9xWTdYWEQ2dE1pbF9fb1JlWDA2b3h2SXRSSDYwbmRqX1d4amVDMjk3cEx0UHQ2Y0NYMVN6Tmc?oc=5",
+   "source": "BigGo Finance",
+   "summary": "",
+   "published": "2026-12-29T23:25:00+00:00",
+   "firm": null,
+   "action": "Target raised",
+   "rating": null,
+   "target": null,
    "ticker": null
   },
   {
@@ -1069,18 +1057,6 @@
    "rating": "Hold",
    "target": null,
    "ticker": "NBIS"
-  },
-  {
-   "title": "Kosmos Energy (NYSE:KOS) Coverage Initiated by Analysts at Barclays",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbzB3eWNGWWpiVUh0cFJsMEtHNEExY2MwNDdoSzRZOHhvczVlQ2J4em42aENCZGkxMkRqVzllVTlPa1BSZmlVemFkSnMxVm9sdDV3bWVNamxicnVBaXFVYWV0X2ZXWlZLNXBwdmVuZlNmVEZKZkR6Q19WVkhITk9FMXdvR3BlMENWbGQtTGdrbTFlUmFNU2tGLXNhUV91SUstdVNVWVdaSW9qSnhfYlAwbU1FWEp4a2IxOFQ5ZHZfM3pSb1U3WXc?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-29T13:09:59+00:00",
-   "firm": "Barclays",
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": "KOS"
   },
   {
    "title": "Citigroup Q4FY26 Results: Analysts cut targets, Oppenheimer upgrades",
@@ -3702,6 +3678,20 @@
     "published": "2026-12-30T03:31:00+00:00"
    },
    {
+    "title": "What's on the Radar as Great Northern Minerals (ASX:GNM) Shares Gain 7%?",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbmkxeGJPczBrTVNfZGZPTHgzNjJPbkwxTHV2Sk9CdDNqckRDaE5icjB0MXZVeW5TV3BoNzV3NndYSU9qMmVzWUJlOW91ZnhkR0VFTWFKRUZobWlUV002MlFJTFpxcUplX3V3ZE81OEhBM2phbTNmRVBiSnhwS2dsTFlpcGF1RFY0M1BqZ0lfdmxFUkRaWGhaSTZ4U3FTMjFLaHRDNE9zTkduVTQ?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-30T01:50:00+00:00"
+   },
+   {
+    "title": "What Should Investors Know as Koba Resources (ASX:KOB) Shares Rise 7% This Wednesday?",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaHI5Q0g5UjMxRGlMTDk5Rk9rd0M2WlR2Qmo2T0pLRzBxQkhzNlVxZzVITGxMTVRhZ3A4LXNWZHREOVFSMGJWV3NFdGJKYnA3ZjVkS1QwOU5kX0FhSkNFVERoTXpSSnU0c3J4WGZCanFuRGh5RV9VZmhPWXpFOHByR2trYWNHYk42dFo3cURPaDFONkRHSXg4aXhGZ2MxNFRRa0tIeHJxZTBuMG9pdGpnOWtDOTBOX1hfajJla053?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-30T01:50:00+00:00"
+   },
+   {
     "title": "How Has Algorhythm Holdings (NASDAQ:RIME) Changed Its Convertible Debt?",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFVUM0VFRG1xRUg3MmNuYWxvenRoUm5SdTU2cHM2UVR0aktUSFUzMUNzWmZIb0c3S2F1T2NXWl81VEVJc1VXcG5ObV82blRMQ3lBSDZ0UHhaMXVuVEk5VU9OeU1kd2lxQmxIcnI5TDU5WU1fWkxWSVVYbXMwY3U0cldyRUJKY3Y2U19Gb2wxTVhCVjVYUkVuZ0tnVk14VW5RNHY2a2ptYmU2OTht?oc=5",
     "source": "Kalkine",
@@ -3763,13 +3753,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-29T21:50:02+00:00"
-   },
-   {
-    "title": "META_TITLE_SECTORS",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3RUYzYUthOFRSQ2hwbTY2dWpnN1BWRFBqZDhuQWJfZUUxMm9oZHRTV0I3NkxpV0VWaFBDYWhGVWlndXN3U2pQVG1vR2k4ZFdHTzBLVXBYcjJDM051eExucVExUWFnb2F6dXdUbFY1enZSc0ZvWkRxMEtTQQ?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-29T19:44:03+00:00"
    },
    {
     "title": "5 Memory Stocks Are Down 39% to 70% From Their Highs. Which Is the Best Buy Now?",
@@ -3854,13 +3837,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-28T20:45:55+00:00"
-   },
-   {
-    "title": "Defense stocks little changed after US strikes Havana",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM2xicGVJYTZBZ3NZNXVTSmVETS1NLTl0eERKTUtDRUJjcXBsYnBLYkxlNVBKaUsyQV9LdnBiTDhROG9DRHJ3Q21hZGlZQ2ptUlMxWGtZWHBURFZhVVJlSDVScllkZFNieGtKOGJFamJpdWVEbnVHZDB1X3FTSEx6anZwc2dMTzRlTDZEYVpueWNDQUlkMGROYzBQSDdyaHg5cjlsOTlXQUZ5cjE3ZEZYdU0zbktDaDJD?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-28T17:50:20+00:00"
    },
    {
     "title": "What Makes Butterfly Network (BFLY) a Strong Bet?",
