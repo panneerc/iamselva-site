@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:29:49.407909+00:00",
+ "updated": "2026-12-30T15:35:30.575939+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -469,18 +469,6 @@
    "rating": null,
    "target": null,
    "ticker": "CROX"
-  },
-  {
-   "title": "Citi downgrades Mitsui Chemicals stock rating on JSR deal concerns By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTGU2ZmpoRFVmNmxfd3FCOU9FYlJQMzRmUmF2T0RuS2Y4bWprTnpvNzI0a3BRMi1tSzRMa2RTN0hzT1EtWk50cFMyT2JKNTZGMmpTOFR6VnRsS2pZWF9CM1lVbTYxbUt4ZE9aTV94T1BPSlU4eE9Raks4NHllZzk0bjZ2ZTYzZExtMXlNYWozcW9MNHFpcGJiemw4eVpVTDFYU2lFMEpqenpoTlQzT3BiVVJfRkw5aUVCczF6WEFIQXJLVTZGcnc?oc=5",
-   "source": "Investing.com South Africa",
-   "summary": "",
-   "published": "2026-12-30T11:37:12+00:00",
-   "firm": "Citi",
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
   },
   {
    "title": "StoneX downgrades Palo Alto Networks to Hold on ‘demanding valuation’",
@@ -1446,11 +1434,11 @@
  "consensus": [
   {
    "symbol": "AAPL",
-   "price": 341.75,
-   "change": -1.65,
-   "change_pct": -0.4805,
+   "price": 341.27,
+   "change": -2.13,
+   "change_pct": -0.6203,
    "prev_close": 343.4,
-   "as_of": "2026-12-30T15:29:50+00:00",
+   "as_of": "2026-12-30T15:35:51+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 12,
@@ -1466,11 +1454,11 @@
   },
   {
    "symbol": "MSFT",
-   "price": 466.14,
-   "change": 4.3,
-   "change_pct": 0.9311,
+   "price": 464.88,
+   "change": 3.04,
+   "change_pct": 0.6582,
    "prev_close": 461.84,
-   "as_of": "2026-12-30T15:29:50+00:00",
+   "as_of": "2026-12-30T15:35:51+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 22,
@@ -1486,11 +1474,11 @@
   },
   {
    "symbol": "NVDA",
-   "price": 137.92,
-   "change": -2.19,
-   "change_pct": -1.5631,
+   "price": 137.79,
+   "change": -2.32,
+   "change_pct": -1.6558,
    "prev_close": 140.11,
-   "as_of": "2026-12-30T15:29:50+00:00",
+   "as_of": "2026-12-30T15:35:51+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 21,
@@ -1506,11 +1494,11 @@
   },
   {
    "symbol": "AMZN",
-   "price": 274.72,
-   "change": 0.73,
-   "change_pct": 0.2664,
+   "price": 274.42,
+   "change": 0.43,
+   "change_pct": 0.1569,
    "prev_close": 273.99,
-   "as_of": "2026-12-30T15:29:50+00:00",
+   "as_of": "2026-12-30T15:35:51+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 19,
@@ -1526,11 +1514,11 @@
   },
   {
    "symbol": "GOOGL",
-   "price": 283.39,
-   "change": -2.16,
-   "change_pct": -0.7564,
+   "price": 282.78,
+   "change": -2.77,
+   "change_pct": -0.9701,
    "prev_close": 285.55,
-   "as_of": "2026-12-30T15:30:12+00:00",
+   "as_of": "2026-12-30T15:35:51+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 20,
@@ -1546,11 +1534,11 @@
   },
   {
    "symbol": "META",
-   "price": 712.77,
-   "change": -9.3,
-   "change_pct": -1.288,
+   "price": 711.74,
+   "change": -10.33,
+   "change_pct": -1.4306,
    "prev_close": 722.07,
-   "as_of": "2026-12-30T15:30:11+00:00",
+   "as_of": "2026-12-30T15:35:51+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 20,
@@ -1566,11 +1554,11 @@
   },
   {
    "symbol": "TSLA",
-   "price": 386.6,
-   "change": 2.36,
-   "change_pct": 0.6142,
+   "price": 384.7,
+   "change": 0.46,
+   "change_pct": 0.1197,
    "prev_close": 384.24,
-   "as_of": "2026-12-30T15:30:12+00:00",
+   "as_of": "2026-12-30T15:35:51+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 9,
@@ -1586,11 +1574,11 @@
   },
   {
    "symbol": "AVGO",
-   "price": 398.8,
-   "change": 0.82,
-   "change_pct": 0.206,
+   "price": 398.44,
+   "change": 0.46,
+   "change_pct": 0.1156,
    "prev_close": 397.98,
-   "as_of": "2026-12-30T15:30:12+00:00",
+   "as_of": "2026-12-30T15:35:51+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 17,
@@ -1606,11 +1594,11 @@
   },
   {
    "symbol": "AMD",
-   "price": 482.25,
-   "change": 5.3,
-   "change_pct": 1.1112,
+   "price": 480.06,
+   "change": 3.11,
+   "change_pct": 0.6521,
    "prev_close": 476.95,
-   "as_of": "2026-12-30T15:30:12+00:00",
+   "as_of": "2026-12-30T15:35:51+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 17,
@@ -1626,11 +1614,11 @@
   },
   {
    "symbol": "JPM",
-   "price": 310.34,
-   "change": -0.85,
-   "change_pct": -0.2731,
+   "price": 309.99,
+   "change": -1.2,
+   "change_pct": -0.3856,
    "prev_close": 311.19,
-   "as_of": "2026-12-30T15:30:05+00:00",
+   "as_of": "2026-12-30T15:35:51+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 3,
@@ -1646,11 +1634,11 @@
   },
   {
    "symbol": "NFLX",
-   "price": 62.5,
-   "change": -0.53,
-   "change_pct": -0.8409,
+   "price": 62.46,
+   "change": -0.57,
+   "change_pct": -0.9043,
    "prev_close": 63.03,
-   "as_of": "2026-12-30T15:30:12+00:00",
+   "as_of": "2026-12-30T15:35:50+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 13,
@@ -1666,11 +1654,11 @@
   },
   {
    "symbol": "PLTR",
-   "price": 214.22,
-   "change": 5.69,
-   "change_pct": 2.7286,
+   "price": 214.81,
+   "change": 6.28,
+   "change_pct": 3.0116,
    "prev_close": 208.53,
-   "as_of": "2026-12-30T15:30:11+00:00",
+   "as_of": "2026-12-30T15:35:48+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 12,
@@ -1690,13 +1678,13 @@
    {
     "symbol": "AAPL",
     "name": "Apple Inc.",
-    "price": 341.75,
-    "today": -0.4805,
+    "price": 341.27,
+    "today": -0.6203,
     "high52": 360.83,
     "low52": 243.42,
     "as_of_close": "2026-12-30T12:46:57.105308+00:00",
     "week": 0.5117,
-    "month": -3.4605,
+    "month": -3.596,
     "mtd": -2.8927,
     "m3": 0.7887,
     "ytd": 26.4474,
@@ -1706,13 +1694,13 @@
    {
     "symbol": "MSFT",
     "name": "Microsoft Corporation",
-    "price": 466.14,
-    "today": 0.9311,
+    "price": 464.88,
+    "today": 0.6582,
     "high52": 559.15,
     "low52": 349.2,
     "as_of_close": "2026-12-30T12:46:57.105308+00:00",
     "week": 1.0834,
-    "month": -4.3227,
+    "month": -4.5813,
     "mtd": -4.8173,
     "m3": -10.1594,
     "ytd": -4.1127,
@@ -1722,13 +1710,13 @@
    {
     "symbol": "NVDA",
     "name": "Nvidia Corp",
-    "price": 137.92,
-    "today": -1.5631,
+    "price": 137.79,
+    "today": -1.6558,
     "high52": 243.37,
     "low52": 118.25,
     "as_of_close": "2026-12-30T12:46:57.105308+00:00",
     "week": 0.2899,
-    "month": -9.5903,
+    "month": -9.6755,
     "mtd": -7.0141,
     "m3": -36.9752,
     "ytd": -23.941,
@@ -1738,13 +1726,13 @@
    {
     "symbol": "AMZN",
     "name": "Amazon.com Inc",
-    "price": 274.72,
-    "today": 0.2664,
+    "price": 274.42,
+    "today": 0.1569,
     "high52": 287.2,
     "low52": 196,
     "as_of_close": "2026-12-30T12:46:57.105308+00:00",
     "week": 1.6393,
-    "month": 6.1761,
+    "month": 6.0601,
     "mtd": 5.9133,
     "m3": 9.7609,
     "ytd": 18.7245,
@@ -1754,13 +1742,13 @@
    {
     "symbol": "GOOGL",
     "name": "Alphabet Inc.",
-    "price": 283.39,
-    "today": -0.7564,
+    "price": 282.78,
+    "today": -0.9701,
     "high52": 408.61,
     "low52": 259,
     "as_of_close": "2026-12-30T12:46:57.105308+00:00",
     "week": 0,
-    "month": -3.9877,
+    "month": -4.1943,
     "mtd": -1.694,
     "m3": -15.6315,
     "ytd": -7.2971,
@@ -1770,13 +1758,13 @@
    {
     "symbol": "META",
     "name": "Meta Platforms, Inc.",
-    "price": 712.77,
-    "today": -1.288,
+    "price": 711.74,
+    "today": -1.4306,
     "high52": 779.8192,
     "low52": 520.26,
     "as_of_close": "2026-12-30T12:46:57.105308+00:00",
     "week": 0.9163,
-    "month": 12.5184,
+    "month": 12.3558,
     "mtd": 15.0978,
     "m3": -3,
     "ytd": 10.4561,
@@ -1786,13 +1774,13 @@
    {
     "symbol": "TSLA",
     "name": "Tesla Inc",
-    "price": 386.6,
-    "today": 0.6142,
+    "price": 384.7,
+    "today": 0.1197,
     "high52": 489.09,
     "low52": 297.38,
     "as_of_close": "2026-12-30T12:46:57.105308+00:00",
     "week": -1.4583,
-    "month": -6.5574,
+    "month": -7.0167,
     "mtd": -6.7435,
     "m3": 3.6871,
     "ytd": -14.2066,
@@ -1802,13 +1790,13 @@
    {
     "symbol": "AVGO",
     "name": "Broadcom Inc",
-    "price": 398.8,
-    "today": 0.206,
+    "price": 398.44,
+    "today": 0.1156,
     "high52": 495,
     "low52": 278,
     "as_of_close": "2026-12-30T12:46:57.105308+00:00",
     "week": 1.0831,
-    "month": 22.9726,
+    "month": 22.8615,
     "mtd": 24.613,
     "m3": 14.5432,
     "ytd": 16.7639,
@@ -1818,13 +1806,13 @@
    {
     "symbol": "AMD",
     "name": "Advanced Micro Devices, Inc.",
-    "price": 482.25,
-    "today": 1.1112,
+    "price": 480.06,
+    "today": 0.6521,
     "high52": 658.52,
     "low52": 188.22,
     "as_of_close": "2026-12-30T12:46:57.105308+00:00",
     "week": -4.1213,
-    "month": 12.7332,
+    "month": 12.2212,
     "mtd": 13.1727,
     "m3": -23.2307,
     "ytd": 126.06,
@@ -1834,13 +1822,13 @@
    {
     "symbol": "JPM",
     "name": "JPMorgan Chase & Co.",
-    "price": 310.34,
-    "today": -0.2731,
+    "price": 309.99,
+    "today": -0.3856,
     "high52": 366.5,
     "low52": 279.1,
     "as_of_close": "2026-12-30T12:46:57.105308+00:00",
     "week": 1.7945,
-    "month": -3.7138,
+    "month": -3.8224,
     "mtd": -3.3787,
     "m3": -9.2229,
     "ytd": -3.3517,
@@ -1850,13 +1838,13 @@
    {
     "symbol": "NFLX",
     "name": "Netflix, Inc.",
-    "price": 62.5,
-    "today": -0.8409,
+    "price": 62.46,
+    "today": -0.9043,
     "high52": 108.95,
     "low52": 56.56,
     "as_of_close": "2026-12-30T12:46:57.105308+00:00",
     "week": 2.4259,
-    "month": 1.494,
+    "month": 1.429,
     "mtd": 4.9042,
     "m3": -9.1995,
     "ytd": -31.1007,
@@ -1866,13 +1854,13 @@
    {
     "symbol": "PLTR",
     "name": "Palantir Technologies Inc.",
-    "price": 214.22,
-    "today": 2.7286,
+    "price": 214.81,
+    "today": 3.0116,
     "high52": 212.9399,
     "low52": 106.37,
     "as_of_close": "2026-12-30T12:46:57.105308+00:00",
     "week": -0.1063,
-    "month": 27.2166,
+    "month": 27.567,
     "mtd": 22.822,
     "m3": 9.042,
     "ytd": 16.3544,
@@ -1884,13 +1872,13 @@
    {
     "symbol": "SPY",
     "name": null,
-    "price": 735.27,
-    "today": -0.1358,
+    "price": 734.5,
+    "today": -0.2404,
     "high52": 781.62,
     "low52": 629.28,
     "as_of_close": "2026-12-30T12:46:57.105308+00:00",
     "week": 0.9706,
-    "month": 0.3206,
+    "month": 0.2156,
     "mtd": 0.7723,
     "m3": -4.2484,
     "ytd": 8.3089,
@@ -1900,13 +1888,13 @@
    {
     "symbol": "QQQ",
     "name": null,
-    "price": 675.36,
-    "today": 0.0949,
+    "price": 673.73,
+    "today": -0.1467,
     "high52": 762.86,
     "low52": 555.6,
     "as_of_close": "2026-12-30T12:46:57.105308+00:00",
     "week": 0.1003,
-    "month": 2.6149,
+    "month": 2.3672,
     "mtd": 3.1178,
     "m3": -8.8422,
     "ytd": 10.4768,
@@ -3559,10 +3547,17 @@
   "news": [
    {
     "title": "Top 3 penny stocks to buy in 2027: Icahn Enterprises, Plug Power, Grab Holdings",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalVxNXY1WnRyYUNuLThCVGhRaV85VEtNYWJMcTFNdHFzekQ2T2Vqbkl3eVpNQndReTNhNmVIUzdRMklTT1U3azlZZ28zWi1EcF82NEpfUjdXeWhCZ0c5SWQzeElYdVd2RHI2dUlkZlZZU3ZiemJlOXpIVndPRm1FanJxQ2s5cWdZOExSZDN2Smh2T21heExrS3ZaSmQ2V1g1b0VWWXNGSk02Y0NYME12WlBpMTE1Zw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY01EMm9nOUsxRC1ZWnkxajRTaHF0c0NwLVlJYWM1dDh5QTdPZWhPLWdoQnhTSWpQYXBOVzBpcFVkaGRnaFF6NmQ2cnJNWGVfUy1tVjRKMThRcDlMMnNEYjR5QTk5cnBFZDFlazZPeXU5bEtnY2FGdHhTWkdvSldMYV9GR2FjZzBXWTZZekZxSGZPLVZoSTBBQlhoT3NLREZablZ4Q2VGM1BaWUdVQ3ZVSUwzMmNQZw?oc=5",
     "source": "Invezz",
     "summary": "",
-    "published": "2026-12-30T15:16:28+00:00"
+    "published": "2026-12-30T15:30:26+00:00"
+   },
+   {
+    "title": "Prediction: This Magnificent Seven Stock Will Beat the Market in 2027",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeHRsYmR6a2RPcHdfdFFWeUF3RFpBUkZuSTM2NnRKWEVONnNoM2ctTW9PbUtPQ1lQa05MUHBDdko1eTFrekdaVl92azVZWlJkRXVISU5IWXIzV1NqQllBaWFuWnhDZ3NSR0tTOENPX2s1VmlPTUx4YnUxakhrdTk3UHNYMnprSUJSRVdadm1Kc1BFbVBwWEpTckZPcS1Qbll0a1d6NHo1UQ?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T14:20:02+00:00"
    },
    {
     "title": "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight",
@@ -3579,11 +3574,11 @@
     "published": "2026-12-30T12:24:51+00:00"
    },
    {
-    "title": "Most stocks rise as traders weigh AI outlook, Cuba and Fed",
+    "title": "Stocks rise in thin trading ahead of Fed minutes",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ1VZc0F3a2ZUZldiV3VyVU5WNjVsclBiVUZzazU0anhtTWxWQmllMW5mMEY2MnpZT1hiNGpzOVI2TmhsZGVNbTdrQ0tycUhhaGlZWXJQRGIwN1lhcnF3QU5zMjk5UjlUMkZQeE90NW50M1ZGcVlwMzFyTUUzQkRIMV9tdElVQXo3X0k1Nm9ONmFWLXVKMkNUVFdFWTJQV3RRM29aM0hfUQ?oc=5",
     "source": "Yahoo Finance",
     "summary": "",
-    "published": "2026-12-30T08:39:20+00:00"
+    "published": "2026-12-30T11:44:30+00:00"
    },
    {
     "title": "President Donald Trump's 3 Largest Stock Holdings: The 2 Stocks I'd Buy and 1 I'd Hold",
@@ -3733,6 +3728,13 @@
     "published": "2026-12-29T12:20:00+00:00"
    },
    {
+    "title": "8 Best Performing Media Stocks In India December 2026",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeWF1S0tRX3I4ZWU5UnRrN2NUclhwaG5sejh0TmxQQXM2WlFvZzEtUjdsVEVZRW50cmI3cXFZV19MNk1iSU00UG12UGVYak9PM3NkdkduZHUzVGRCNmVBdFNuWlQxZ2dmZjlIY0RRekdiNC1yYURrbkhONE1sVEZxSWdYdlctTmNK?oc=5",
+    "source": "Samco",
+    "summary": "",
+    "published": "2026-12-29T06:51:10+00:00"
+   },
+   {
     "title": "Top 65 Stocks Under 10 Rupees To Buy In December 2026 | High Potential Picks",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT1dZQkxqZDg4WDlxOC1qd0FfVUNDNlBuWDBzUmdnX2FXbF93ZXZveHY2OTBpV05sM3pKSE9NV0diRmlBYWk1cEx0cVVRenpEd05tOVhXeHViZl9saWRYSk1pWHk3YjFWbGVWSGdjc21OQkg1elhwT1Z3NEZGaXdXU3RNczI?oc=5",
     "source": "Samco",
@@ -3822,20 +3824,6 @@
     "source": "The Edge Malaysia",
     "summary": "",
     "published": "2026-12-28T12:03:26+00:00"
-   },
-   {
-    "title": "Why Is Borealis Foods (NASDAQ:BRLS) Up 59% Pre-Market With Other Penny Stocks?",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTBHOFJPREhuMlRiMVpWdW9Dc3pNMWFaVHc4Q2hIWlZZMWJ3T1BPR2N6RDN1RzhYYzF3aFRrOUl4WUQ4NlN1bFd6M2hhdGVQam1BN2dZb0ZHSFZHTlJzRktHcGFhOTNjUGNIcU45TzZCeUp2YlVKYmhaTERoSllQZGN3VFVLU21Na2xIa1o2VFYwTkdoeUxJZmV5OG5UZ3hrWWMwZVhRbkFTVEQ5ZENleQ?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-28T11:53:00+00:00"
-   },
-   {
-    "title": "US Strike On Cuba Weighs On Stocks — NVDA, SMCI, MSFT, SKHY In Focus",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTBmWWhfWFRpcjRhaEJCV1lrRU1DZTlxU0tDUVBIOVIwUUJMbW14RmJHQ0ZUd1B0T0gxRG1idzNuU2J1bVE0bFUzZzNWb2ZaM3k2cHo2UjZTcHhRczFlWFpMYXdaR1lWcFJNdHQ0cU9VNHFZeW1sR0xFWjdETzJzSGNOb3c4UXVjRVlyMU13NVVMNE1jdWQ3LQ?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-28T11:19:29+00:00"
    }
   ],
   "stocks": [
@@ -3870,25 +3858,6 @@
        "title": "What Sent BitVentures (NASDAQ:BVC) Up 19.9% in Tuesday's Penny Stock Rally?",
        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTndqblZaaVpldEFSQVRkUkNCd2U0R0ViS0Y3cUoxVHM3V0FnS0tfNmdJM1hiUDRjb1VfeVRZVzVGaUltVlJlMC1nWUpZR0h4NWMxVW14bmdXNFIxWm1OLTFsMW9yUHc5TFpua291dDU2Y1cxckhsbzE0MVZJdjhhWDktU0RWbzZHYUxyTUdMZl9jSW9lUTBlalNvWFZxOFNESlRvQURPMnM?oc=5",
        "source": "kalkine.ca"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "BRLS",
-    "price": 0.8011,
-    "change": -0.1384,
-    "change_pct": -14.7312,
-    "prev_close": 0.9395,
-    "as_of": "2026-12-30T15:28:00+00:00",
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "Why Is Borealis Foods (NASDAQ:BRLS) Up 59% Pre-Market With Other Penny Stocks?",
-       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTBHOFJPREhuMlRiMVpWdW9Dc3pNMWFaVHc4Q2hIWlZZMWJ3T1BPR2N6RDN1RzhYYzF3aFRrOUl4WUQ4NlN1bFd6M2hhdGVQam1BN2dZb0ZHSFZHTlJzRktHcGFhOTNjUGNIcU45TzZCeUp2YlVKYmhaTERoSllQZGN3VFVLU21Na2xIa1o2VFYwTkdoeUxJZmV5OG5UZ3hrWWMwZVhRbkFTVEQ5ZENleQ?oc=5",
-       "source": "kalkine"
       }
      ]
     },
