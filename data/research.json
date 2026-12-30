@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:30:36.462682+00:00",
+ "updated": "2026-12-30T02:35:55.118069+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -94,6 +94,18 @@
    "published": "2026-12-29T17:25:41+00:00",
    "firm": null,
    "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "BTIG cuts Coinbase price target by nearly a third after crypto exchange hack",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdjRHWVhmMk1faXg5QkgyXzNKWG0zOWd3N2VWdzU1a3dtNWFLR1NVSUJuVGhiQThvajljbmFjYWpqNTg4Q2dKLUVURkpZaElGLVVfQUdWem9FUk9TdWhYLU1VMHA3QzBzSDhJTEMxclRjendpMkdHOGQ4a0gtRXFGSHdRckdDWjZLXzRIbjZyS2pSeGUwR2Nia2dsTnNYZFlYOUl2MzZHWUZ1a0Z5?oc=5",
+   "source": "Oninvest",
+   "summary": "",
+   "published": "2026-12-29T17:25:34+00:00",
+   "firm": null,
+   "action": "Target cut",
    "rating": null,
    "target": null,
    "ticker": null
@@ -219,18 +231,6 @@
    "ticker": "GNRC"
   },
   {
-   "title": "Biogen (BIIB) Upgraded to Buy: Here's Why",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRzRuRjFpNHgycERwbjA2ZkJKUHZyeGEwZVlYS0ZWWEczMmt4aDdYc2pYUXExT1RRdWV1SHR1SmFpQVhwbE9JMzdZbjRaNlAzTFFsUjc5SGc3bTduWHk5LVJicHVTamJQQXhhTDRQWG1HYU9aZnhzYlZFSFBTY3RHaWQzZElWcnBsZVNNZS1lZXR5ekl5b0xaNTFYNA?oc=5",
-   "source": "Yahoo Finance",
-   "summary": "",
-   "published": "2026-12-29T16:00:04+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": "Buy",
-   "target": null,
-   "ticker": "BIIB"
-  },
-  {
    "title": "Unity Software (U) Upgraded to Strong Buy: Here's Why",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM0RKSDVEaXNQNUtVdC1jLW80LTZYOXNrOHZzNDliZGRvN1lsZEx1YnozTGlUM21PWE5aYUJEcUVaMDZ3T2tEZDlYaU9DeDE3YmU3Z1NKcnRQQm9rb00wY3VWM3hoUUZnQ3NlZmJMcEZoN21OeHd0VEFGcjMzYXBYdnBnWXlBSVRsNFg5WUdxMTNmU0hPSUdhUEdobHNYdw?oc=5",
    "source": "Yahoo Finance",
@@ -241,6 +241,18 @@
    "rating": "Strong Buy",
    "target": null,
    "ticker": "U"
+  },
+  {
+   "title": "Biogen (BIIB) Upgraded to Buy: Here's Why",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRzRuRjFpNHgycERwbjA2ZkJKUHZyeGEwZVlYS0ZWWEczMmt4aDdYc2pYUXExT1RRdWV1SHR1SmFpQVhwbE9JMzdZbjRaNlAzTFFsUjc5SGc3bTduWHk5LVJicHVTamJQQXhhTDRQWG1HYU9aZnhzYlZFSFBTY3RHaWQzZElWcnBsZVNNZS1lZXR5ekl5b0xaNTFYNA?oc=5",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "published": "2026-12-29T16:00:04+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": "Buy",
+   "target": null,
+   "ticker": "BIIB"
   },
   {
    "title": "Algonquin Power & Utilities (AQN) Upgraded to Buy: Here's What You Should Know",
@@ -351,15 +363,15 @@
    "ticker": "NBIS"
   },
   {
-   "title": "Cantor Fitzgerald lowers Camden Property Trust price target to $101",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0FkdHRtVzU1MlRJdlVDT3hVUjF3eXNrenpoX0F3NDJMTHctbTl4UGxNVmZGUE5iOGFic2ozRGpnUk1ydmtqazVueWRwWmU4MGs3Z1pmdkZFaDlsYTd1V21JNjFsN0paUjRPZE1kbFF0ajh0MnUwckxXTERGcHFpRDBHU1pOazlweWhaN2RBV2J6bzQzX3gwaGZMLWVLR09aZURFbGhwV3VWWW1fUkR1LUNfVTVVWHlQRndWQQ?oc=5",
+   "title": "Keybanc keeps Overweight on CenterPoint Energy, cuts price target to $46",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcTl1Tkh1ZDdUTVJhSmZLcEUwSlF2QndPM1FJc1E0eEowcEZScVhPTFh0UFJMODNHUXlHWGxDRl9ZTU5qY3hnckV2Vy1QQS1Kdmt3bVNTazJOck9rSWdGQVl4M25sazFxTEo1ZHFWUDI5RW02UVdDN2FkMmR5WmZIdnVIUXVpSXcxLVUwLW1NSnhyOE16X3NuQWU1WktZY09kWmpYdFQtSktUUmEwVGdCN2oxRmU3SnlubWV3d3R0YXRkMGktTkNPaWZUM3NpV0U?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-29T13:46:02+00:00",
-   "firm": null,
+   "published": "2026-12-29T13:46:46+00:00",
+   "firm": "KeyBanc",
    "action": "Target cut",
    "rating": null,
-   "target": "$101",
+   "target": "$46",
    "ticker": null
   },
   {
@@ -639,42 +651,6 @@
    "ticker": null
   },
   {
-   "title": "B. Riley reiterates buy on Cohu, raises price target to $62",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOUZSNlU0OGVrTEk2VkJCQXJ1MWp3U2FUZTZJYjRpSUxwQXhyalJ6UERldUs4Z1RZdWE2UkdQaWJ2XzZxVzdsMkJ1X2c4ZTdIYlFQTmVhQWxhX05YMUc3SEEzMy1UVlhaRmMwQ1Niamc4UEZHbFQtVEpCbWtTX0pqOU5jNXl5WlpQcEIxZXYzeEI4ckNyUFM2eUdpak9uRVdHRUt3UVFKWQ?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T06:46:10+00:00",
-   "firm": null,
-   "action": "Target raised",
-   "rating": null,
-   "target": "$62",
-   "ticker": null
-  },
-  {
-   "title": "BofA Securities maintains Buy on NetEase, cuts price target to $163",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWTJIVkVqbzF3ZzgyeDhfRGQwVTNwMFVGVlFEd0pteW1PYkVqNFhXY3ZLRmhQTlFMWG8tbjhFcEdNX04xM0lWQWZpc1FFTHlBZmFUUGVNVUtkOUJWbTJmMENzRXVPUGtXeHBLaTViRGV1Umk0eFBJUXY0NWlHQjM1VGlOZWJXdUpEVWUyaUtuNnhWUEU2UnpTQTRvNDhSRk5VUGpsRXVNYld4TlVmamhoQ2ZDcGNpbnM?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T07:17:20+00:00",
-   "firm": "Bank of America",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$163",
-   "ticker": null
-  },
-  {
-   "title": "Truist Securities raises OrthoPediatrics price target to $20",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONm5JR3Z4NTVWRlRlcTNSUVQzYlk4VjF6ZTAtSXZZemN6anhIcEpVcWQzbElHYWVOck0zSTQxZk5ZT3R5c0twckU1bnItM3dDR0M4ZXZONUlLd0l2Rmg1RTEyTGtuZFJkS1N0LVFnZTBUUHNTU3RycFpmM1E0c04xLUNHTTMtWGpnVEZMaUdZWVRWX05nN3BPUlhwdE53SmMyUGlIZC1UY3IySXhwVnZScWVfZXBCb01qX0JwclVrNHU?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T06:47:01+00:00",
-   "firm": "Truist",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$20",
-   "ticker": null
-  },
-  {
    "title": "BTC Could Surge to $80,000 by Year-End: Quantum-Resistant Upgrades and Fed Policy Dynamics",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02VkVya0EyV1ZzNXJHemxDTjlCS2pfM1hObmUxZWQ0MTlBcTYteHRKNk53U0dKMlY5YUR2d1lUMGVWcWxTWmdndjBPSU5tSDNneGVGRW5RbGhTTXltZkpOYk1mTlhTMzF6d3lkSjBQZWc2S2ttOURncnhkLUxEQQ?oc=5",
    "source": "Moomoo",
@@ -891,15 +867,15 @@
    "ticker": null
   },
   {
-   "title": "KPIT Technologies Faces Analyst Downgrades as Revenue Outlook Remains Muted",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjM5Undzbkd3aWd1ZzRYN3dqOVBOT0dOTjJNNm1VVjJ4YVFqZTI5b3dIUVh6dnJBWDRoX3VaU085QVNhNlVVUEJTOHVjM3ZObXd0azV3Nk5hN2d1b1FGR3ZwcENGeHAwMUVEVUR3bTc0MENTM1VlT3FpRzJYNDRMcTFFUTVwcF9hWm9GbVE1RDg3dDhEV3NuOC1zMkpLN2ZIY3NtX2VlUmoxTVhCeXVF?oc=5",
+   "title": "Morgan Stanley raises Steel Dynamics price target to $270",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOek1sSFgxai13Z2NyZjFmMTZwSEl0WUZjeHpGeWhSczhScWkzQUJPS25VcTQwOXJiUk9ES2lISDNQekEtX2tQU1ExeUdUcndfckZ0MmpoZm04MHpzOTlQaE4ycVFCRHJjOGRsdDJ2dWdweXBRamloOUZPVnlWQ3ZBRHJFMGhJdDJ1UXZVdF9FUjA3OE1ENEY1akQzdDRsWVVNcFJNZmxBOVU1bVFrVThZZnI4QzVIQQ?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-28T22:10:44+00:00",
-   "firm": null,
-   "action": "Downgrade",
+   "published": "2026-12-28T21:23:11+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Target raised",
    "rating": null,
-   "target": null,
+   "target": "$270",
    "ticker": null
   },
   {
@@ -1465,6 +1441,42 @@
    "rating": null,
    "target": null,
    "ticker": "SHEL"
+  },
+  {
+   "title": "StandardAero, Inc. Stock 12‑Month Price Target Raised to $34.08, Implies 18% Upside",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeERlNjdaTGJRYmRZVDlfbENVeWZtWVNvQW1tc2V4eFhGS0xyd2daS25feURpN2plN2ZTT3l5bEZ6RXBoQXBqRVdrUWJqc0ZiT0JHOXBhQkk1T2pCckdhbFlxb01IQzVoOThJdzBrd3R5b3h2SWVGYnpBRmlvcU5fVUlYbjNoOE96QlV3aTJqNWJpY01UbUlZakRGNnNBMThMcHVXanlGN3pCOTNyakVTc1p2SXc5NEhpVkFHM2dMNFFVN3ZTWGxYVFNBU1B3NXY5cjVMeDFvOA?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-28T13:20:00+00:00",
+   "firm": null,
+   "action": "Target raised",
+   "rating": null,
+   "target": "$34.08",
+   "ticker": null
+  },
+  {
+   "title": "AEVEX Corp. Stock 12‑Month Price Target Raised to $23.4, Implies 21% Upside",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZWRhMTM3ZlBKQlZBX1VJZHFDTzZob3cxNXY2RTZoa04xY1JNRldXWjJ3eFFHWENqUGxhYW8xd1piczcxRndaR01YVlF5ZkhudXdWOVFyaVhabFlXUi1hbllmcmZEeTN4V1VCYTNGMGNYa1NZUV9RNmczS0tfS3U4MENydjJXYXhVZHNQTHpDdVdLM2dMNzh5SHNySWJLZGZqeTBnbEtELVFCc0ZINFh2ZWtNNUJCMmd0RTJvU3otNEFmZjhNWE5TSEdTWm9PUQ?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-28T13:20:00+00:00",
+   "firm": null,
+   "action": "Target raised",
+   "rating": null,
+   "target": "$23.4",
+   "ticker": null
+  },
+  {
+   "title": "Hippo (NYSE:HIPO) Downgraded by Texas Capital Securities to Hold",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZVBzTnBjSWRTOFZHSUlNNDQySTlpNklCbFBHaGVxLTJTdlZ4eUtJZ1ZLeDJmQV9zU0F6VE1EMHluQnZsTi1WV0lhM3JpZUxmejFVeDUzYV9DUmY5S05ieWNFTi1kcDBuSEsxNEVjal9zdjdBbU5xaUhEejU2Vkg2SS1PSXVJRWdQQlhEMy04cjNjMDRtdFJxRW5heFZNUmY3bUc3NGNxMDNHS2Y0RnRLZWh0aDhqTTcwbGFraEdVWDNlUQ?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-28T13:13:52+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Hold",
+   "target": null,
+   "ticker": "HIPO"
   }
  ],
  "consensus": [
@@ -3589,13 +3601,6 @@
     "published": "2026-12-30T01:40:00+00:00"
    },
    {
-    "title": "Which ASX Small-Cap Stocks Are Moving Higher This Wednesday?",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOURGM012cFRGcVVfMXVleG1GdW5kSk9vT3FXX1Z2UWxkaWltVmZ5a2FLZFh1WTVFZ3hZNGNRVVdKNDNqNktPTGszbFVMVlVfLU52Z2trX3Vhb2FwRlowR2M5UFRJcGJKRHVXb0I0VXVuVEplNjBuaVlBc0htT3k0RHpoVk9WQWo1Z2VlY0NGR1NEYVBOVWRXV19YNzVFcUdxWmc?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-30T01:40:00+00:00"
-   },
-   {
     "title": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ3dGMEs0WUI5SkNrUTFZanFWc092Vm8wdlcxX0FzMzRBSXZEbFpqMm0yTV8wcUpVTjJGeS1fSVZvRVk2Ni1vSEstbU1DN2FYYVh5UjN2RjdTMVp0aDZhN2MxLVh0QmtIdFNlbmpmQjhRRHJYWGJJdUU1Szd1TlJDaU1QRHJPUUhhZUZTWmVmNG0?oc=5",
     "source": "Yahoo Finance",
@@ -3673,11 +3678,11 @@
     "published": "2026-12-29T10:09:58+00:00"
    },
    {
-    "title": "Sandisk Stock Has Lost About 70% Since June. History Says How Many Years Memory and Storage Stocks Take to Recover.",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWmxuZXZpaEN5NUctMzdpZzVFS3VqSGFkQnBVeHNvUTdqZm02NjRtdFZNTDFtMzlKMkNPSGd2UkxoMmtNOHB4T0Z0dHdJU1lJZ2RoRU5CVUY2WmJQVVJBNm9JcVhuMUFMaXFjZWRacUxqdk95UTEtOW1HZ2ZDRnJZM1RvTXpLR3g1NjR2V2ZXOGQxbG9xV1pN?oc=5",
+    "title": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOGVBS1lBS1RNTHVsX1Bva1ZJeUpNY0doQl90RFRzU2hmZWZCMkpsUzRaaWRhQVFUWGRZcXQ1RU5CR1JUWVo0R3dHZ1N4OERtVG1BLXBrOTVoSHA4N1pqdTA2TnNKZVV2a1R0SHpheW1IOWc2cm9wRkRkSm4xNlF3ck91Vk5MVm42NGF5QkxkOS1NMHdZamFMT01rS2pZZjdq?oc=5",
     "source": "Yahoo Finance",
     "summary": "",
-    "published": "2026-12-29T09:16:02+00:00"
+    "published": "2026-12-29T05:20:00+00:00"
    },
    {
     "title": "What Does the Shift to HMR Referrals Mean for Careteq (ASX:CTQ)?",
