@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:01:36.961450+00:00",
+ "updated": "2026-12-30T01:07:36.360819+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -111,15 +111,39 @@
    "ticker": null
   },
   {
-   "title": "Wells Fargo maintains Overweight on Cisco Systems, cuts target to $130",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNXzNWT21sajlEVi1pbkhjN3huaXdZX0JmTUZaNVg0TjRUdGxVT1VOZXA5S0UxYmphaFllb2lId0pQSXJfN0R0MW91Y0N4RUdNMmE5QmtsMXFrMTFuZTE2QnRHczh2Q016eEExclR6RkVnNEFuYy1WZTRPTExxWVhSV3piY3piZi11M25Tb2ZXU1VXTndfbnhGY2pGNk5Od3BKSWxTTllrMlRqTUUyaHllTjludHlWLXZjOUI4?oc=5",
-   "source": "scanx.trade",
+   "title": "MediciNova downgraded by Roth Capital with a new price target",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRDcxcW13ZjU5WTUyXzR4bkVrTExzd0FHMHdPOGdiT1N4TWRZNk1rSDNFUVE3UVd3T0dPU1lLT3V5ZndNajlKUHBXVG5ZUVBma2xrT2NMa1JQa1NDMEl4WUZfTS12cTVVd1RzbUF5cFZlTi1DX2pxOWVWMllJRkZGRUdXWmhNZHZSMkhTckp5S29UVFc4Njh3ZHdzRThJODlHVGc3OHF3Yw?oc=5",
+   "source": "Quantisnow",
    "summary": "",
-   "published": "2026-12-29T16:51:44+00:00",
-   "firm": "Wells Fargo",
-   "action": "Reiterated",
+   "published": "2026-12-29T17:04:48+00:00",
+   "firm": null,
+   "action": "Downgrade",
    "rating": null,
-   "target": "$130",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Canadian Tire: this analyst just downgraded the stock",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV044eXpDNmZJQU1uV3BjWFRlQzVFcE1zcW50eWpVeDVvV2s1Nm1NRE5HZm84U2ZRb2lXbktlOF9RdmotWWNqelExOFN5REN4N09HQkpCNU1rd0pSeVY3VHIxT3VkckR2RmMtS1V3WGRvLWFZaXctTG54Mkt6b3RaYWlQT21VZUVvTERqZUVHX3ZRZUQ4WXc?oc=5",
+   "source": "Cantech Letter",
+   "summary": "",
+   "published": "2026-12-29T16:54:41+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "MNOV Downgraded by Maxim Group to Hold",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVVpjcW1Ub3dDYmNFbXdvdjE2RlFoSEU4eDBuQVBPZ2F1X0tYYVJFcmtlaFdDUzZuTE9UNnpwbW5ZclJISTc5a0NCdlV4NHY3UVoyRU9hOWNDam93aUZtWXJEcEd0ZlFBZkpVd05jc2FSX2VTZTBhVnRDdmk2WTEwS01Ddw?oc=5",
+   "source": "GuruFocus",
+   "summary": "",
+   "published": "2026-12-29T16:53:20+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Hold",
+   "target": null,
    "ticker": null
   },
   {
@@ -315,6 +339,18 @@
    "ticker": null
   },
   {
+   "title": "Keybanc keeps Overweight on CenterPoint Energy, cuts price target to $46",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcTl1Tkh1ZDdUTVJhSmZLcEUwSlF2QndPM1FJc1E0eEowcEZScVhPTFh0UFJMODNHUXlHWGxDRl9ZTU5qY3hnckV2Vy1QQS1Kdmt3bVNTazJOck9rSWdGQVl4M25sazFxTEo1ZHFWUDI5RW02UVdDN2FkMmR5WmZIdnVIUXVpSXcxLVUwLW1NSnhyOE16X3NuQWU1WktZY09kWmpYdFQtSktUUmEwVGdCN2oxRmU3SnlubWV3d3R0YXRkMGktTkNPaWZUM3NpV0U?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-29T13:46:46+00:00",
+   "firm": "KeyBanc",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$46",
+   "ticker": null
+  },
+  {
    "title": "TD Cowen maintains ExxonMobil Holdings at Buy, lowers price target to $189 from $193",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc0J2N1gxZm9zdFlSdWhQU1RVa295bUFmS3RPMjltLWJ0Wk1KT1lQWTdyTmVfZDRuOVlLb3B2OXA1YVVrcmV4U05qWDNlZWNsMC04Vm5MNktlOUp3TjFxWkZuX0VfclRudk45UUpvelZxdmc3bUlNdWlHWFpNdG9zT0NXdHd6Qlp6YVltcWtEQ2lzOFZkcVlmRVFFblh1ZWJJT2Z0U0U2MnNoT283Zk9ab2tBc21FTGNheDB2ekpWdGFQbHJWeDNsQXhlYWtfNUdEODgtRWFrX2NwZ2s?oc=5",
    "source": "TradingView",
@@ -432,18 +468,6 @@
    "action": "Target cut",
    "rating": null,
    "target": "$170",
-   "ticker": null
-  },
-  {
-   "title": "KBW raises OFG Bancorp price target to $57",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONXdlQlpiNHVna21mZ0ljNG4zTlFEMlByaHRiV3ZPSE9qbEpKVW11eVRKT3ZEVDBVRXZwaEk3NnkxQnlSMGI1dlBxVDdBVGtha0dkOVVsUzlwUnVkdXZPejdvdFdNNy03bWRnRjNKRDZlaVFjdjJCYUI4QWZ6NS0zN1pQaEgzbHc4RVlUUldDSE1PVmZERVgxVm5ZTFA3cVZzZ1NVVVQ3U0Q?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T11:16:21+00:00",
-   "firm": null,
-   "action": "Target raised",
-   "rating": null,
-   "target": "$57",
    "ticker": null
   },
   {
@@ -579,15 +603,15 @@
    "ticker": null
   },
   {
-   "title": "B. Riley reiterates buy on Cohu, raises price target to $62",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOUZSNlU0OGVrTEk2VkJCQXJ1MWp3U2FUZTZJYjRpSUxwQXhyalJ6UERldUs4Z1RZdWE2UkdQaWJ2XzZxVzdsMkJ1X2c4ZTdIYlFQTmVhQWxhX05YMUc3SEEzMy1UVlhaRmMwQ1Niamc4UEZHbFQtVEpCbWtTX0pqOU5jNXl5WlpQcEIxZXYzeEI4ckNyUFM2eUdpak9uRVdHRUt3UVFKWQ?oc=5",
+   "title": "Truist Securities raises OrthoPediatrics price target to $20",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONm5JR3Z4NTVWRlRlcTNSUVQzYlk4VjF6ZTAtSXZZemN6anhIcEpVcWQzbElHYWVOck0zSTQxZk5ZT3R5c0twckU1bnItM3dDR0M4ZXZONUlLd0l2Rmg1RTEyTGtuZFJkS1N0LVFnZTBUUHNTU3RycFpmM1E0c04xLUNHTTMtWGpnVEZMaUdZWVRWX05nN3BPUlhwdE53SmMyUGlIZC1UY3IySXhwVnZScWVfZXBCb01qX0JwclVrNHU?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-29T06:46:10+00:00",
-   "firm": null,
+   "published": "2026-12-29T06:47:01+00:00",
+   "firm": "Truist",
    "action": "Target raised",
    "rating": null,
-   "target": "$62",
+   "target": "$20",
    "ticker": null
   },
   {
@@ -627,27 +651,15 @@
    "ticker": null
   },
   {
-   "title": "Wells Fargo upgrades Marsh to Overweight, raises price target to $235",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHZzZEkzcGJGT1prWUQ2aUs5ZDdTeGFyQU5mQURNOVlJSUFsR2ZkX3d4Q2loTjgzeVdfX0xDRTlzNTc2T1FDajh5ZnRLUFoxeWZQNTlidjkzb2thY2JMUFF5WlpPX2hhVWtaS0ZzV2Q1MDQtNTZKWGQ3U000SG9maUxhWTBNSnRuQUstcERoRmNCa2J6RHlVbklBZjYyaG5PS25kNW51NGlOUDdRYnZaYWg4dGI?oc=5",
+   "title": "Wells Fargo lowers National Health Investors price target to $65",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObTV2T1NkSzE1R1E4YXFpaGhtVUpWSi1PWTlXb2h0SVpTVGVlUWJybmZnQVRqN2YyLXFUdklpaDZBOXBlZFRIdE5uZFVCNm5QTWZFelRKZFFIX2tSMDZPWTgtLVBfM0V1RldXakt2ZUQ2U25SMlV2YjFxZmtBUlV2TWR6MWhzcmp0MmxxMUVvVHJUNzRHZk1Dc0E3cnFOdk9kRjVYQzMtYmx2R0J1X0szTGdOYmtNTFE5?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-29T02:17:04+00:00",
+   "published": "2026-12-29T02:16:33+00:00",
    "firm": "Wells Fargo",
-   "action": "Upgrade",
-   "rating": "Overweight",
-   "target": "$235",
-   "ticker": null
-  },
-  {
-   "title": "Coromandel stock: PL Capital starts coverage on December 24, 2026",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOU90Wi0xdlJRRkhOamZpeVdrQnBFZ3V2UEhMNlhVMVc1TE9HTURQd2tjMVg2a1YwNnZzMG54eXFWdkg0eDRJQU1fc3dZeUJkaFdqQVR5YTdUMTlaZnZGWEFJRWlJQVJxSXJZanIxdmhDM0xlLXhRcmNPNEtNa25XRmVyREhKUlBuaXVxTzhqaE9lNFdFc05hTjk3dGhGVDdzdG04QVFPSld4U1NEV1NIb0ZfTm45QzJKeGRwdjZscw?oc=5",
-   "source": "AD HOC NEWS",
-   "summary": "",
-   "published": "2026-12-29T02:01:33+00:00",
-   "firm": null,
-   "action": "New coverage",
+   "action": "Target cut",
    "rating": null,
-   "target": null,
+   "target": "$65",
    "ticker": null
   },
   {
@@ -708,18 +720,6 @@
    "action": "Target cut",
    "rating": null,
    "target": "$36",
-   "ticker": null
-  },
-  {
-   "title": "HPE Stock Jumps After Morgan Stanley Upgrade — Analyst Admits ‘We’ve Been On The Wrong Side’ Of The Enterprise Hardware Trade",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUDhZSHp3bUxuVHdwU0xyUy1zRkUxRUtSbjNTNW0wbG5aTFNVcDBHc2lJMS1KSmVTS3RGNUEyUlBVNEU2RUR0THp0TlU1Wk12cmMxWFppODdZeEppdHBGRjZmbUg2ZEJlYlpSaEIwb3VGVlRCMFhpS0tYTGttTnFHY29GdVo4YmxEbW9CTFAwbzhpWU5ZZTYzOFVvVU8tZE8tWUNlSUtlWERlWHh1LVNTR1NrNG5OdFVUT21jaE81UmlCOUtNNWF2emNJdjZLTTlF?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2026-12-29T00:25:10+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
    "ticker": null
   },
   {
@@ -816,6 +816,30 @@
    "action": "New coverage",
    "rating": "Buy",
    "target": "$12",
+   "ticker": null
+  },
+  {
+   "title": "KPIT Technologies Faces Analyst Downgrades as Revenue Outlook Remains Muted",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjM5Undzbkd3aWd1ZzRYN3dqOVBOT0dOTjJNNm1VVjJ4YVFqZTI5b3dIUVh6dnJBWDRoX3VaU085QVNhNlVVUEJTOHVjM3ZObXd0azV3Nk5hN2d1b1FGR3ZwcENGeHAwMUVEVUR3bTc0MENTM1VlT3FpRzJYNDRMcTFFUTVwcF9hWm9GbVE1RDg3dDhEV3NuOC1zMkpLN2ZIY3NtX2VlUmoxTVhCeXVF?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-28T22:10:44+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Morgan Stanley raises Steel Dynamics price target to $270",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOek1sSFgxai13Z2NyZjFmMTZwSEl0WUZjeHpGeWhSczhScWkzQUJPS25VcTQwOXJiUk9ES2lISDNQekEtX2tQU1ExeUdUcndfckZ0MmpoZm04MHpzOTlQaE4ycVFCRHJjOGRsdDJ2dWdweXBRamloOUZPVnlWQ3ZBRHJFMGhJdDJ1UXZVdF9FUjA3OE1ENEY1akQzdDRsWVVNcFJNZmxBOVU1bVFrVThZZnI4QzVIQQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-28T21:23:11+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$270",
    "ticker": null
   },
   {
@@ -1200,246 +1224,6 @@
    "action": "Target raised",
    "rating": null,
    "target": "$23.4",
-   "ticker": null
-  },
-  {
-   "title": "Wedbush initiates coverage of Alaunos Therapeutics at Outperform, sets price target at $3.67",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVmE2T1FPaW1VQnIxMS1IeW5jYjkyUS0tY3BXRkFleThOSU1nd25QS2xfY3dRakNfUGZOZWlyZ0ZKQlhva2IwVjFwYU1PNnFmN0owcEFvZWx5VFN1V29LVEhHcEVwcEI2eDl4b2x5T0Q5Umwxdi0wYjYtdXdjY2hzMDRVVU5yWjlZdHhnQnZFd04tRUlQT3VDZWktam1Xb2FRbDhPRGxPZHNtZXRsM0F1TnRscmRRMnRzWUJpVUtDdmx2WnQ4ZDlNRmJfdERIYnhMajE2dmlULWpvYm9EdUJwOWFYS3prUFE?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-28T13:07:33+00:00",
-   "firm": "Wedbush",
-   "action": "New coverage",
-   "rating": "Outperform",
-   "target": "$3.67",
-   "ticker": null
-  },
-  {
-   "title": "CICC initiates coverage of Shell at Outperform, sets price target at $110",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdUM3WkpYSzBRajh6eDB4eTA4aHRpNS1DRTBkc1B2cDVvWUJ2ZUhXY3hRRFF4a3pMcjJKaS14OWMtMFRTbF9HSUsyMnJuSl83LUE0QTNSOWRZc29XcFZNWjR5N2tPSnJwbDBYOW81cGF4NDQ3eDNvVDcxYlhrU0RFVjliZmcwZURJODdOMTZ2V0VjVmo1aXg3aGJCcGRUX0h4eXk5bUhKa1g3c3RTUno4YUJ6b3hTdXZCekZ0RTRXYzZiMlhybHpLcl9zZDY3dw?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-28T13:05:29+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": "Outperform",
-   "target": "$110",
-   "ticker": null
-  },
-  {
-   "title": "Wedbush initiates Alaunos Therapeutics stock with Outperform on PAH pipeline",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMGR2NTM4aFJRUGdCNy1obWtXUHVRTXVIZFg5VEVqVG1RTlRjcHVfNXdDdDBjY3FJMmd0QnFaaHA0b3ZONzFLTGhmdF9SS1lEcEtaZXNqN0o4SktpV0ZFTUJWaEJBWXRXYTZTNGNLXzBCYjIya2p0Z3ZNZC04YjRFbHhTSzh0aFpIcDgyUGlyaEY5SlR5SjROX3loa1BfbW1tcU15ZF9Kekt6b2dGMHFwVTN6SGF3T01rWkNUTlg3cGJjeDhrTkRydzBwOV9qOTFVaGc?oc=5",
-   "source": "Investing",
-   "summary": "",
-   "published": "2026-12-28T12:48:38+00:00",
-   "firm": "Wedbush",
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Bank of America Initiates Coverage of SS&C Technologies Stock",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02ZWhDb3A3dzg0Ml9OT01vbHV0ZUNMVnJWVEMtRWFXU2pEOWJPMk5GeEEyWkhHVVlkZVpsWFdaV1pGeE8zVWVsUXRVTE9KWV9zRzkxbFZIZkVFdw?oc=5",
-   "source": "TOKENPOST",
-   "summary": "",
-   "published": "2026-12-28T12:37:27+00:00",
-   "firm": "Bank of America",
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Chagee (NASDAQ:CHA) Upgraded to \"Outperform\" at CLSA",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGZKeURpTjU4dGR2RjVzWnVoMWpvcUxiY3JLeUFOTUZmUDlTRTNLXzJFT25RMTV3LUdVOHlidnA0UXZqVVoxa3FheDFxT3RoZzl0aUo4UGFmaDBWcEV1SGgyaTNBTHlRNndNckxOZXBDcTJhb1V5aGxNeTJpSTViUEFiLVoyYTRKTGc4RGZFaVlscDVNR2tJTmQyUUhyVU1rWVBxbklRQVAyXzlnODlR?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-28T12:15:42+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "CHA"
-  },
-  {
-   "title": "Guggenheim reiterates Vertex stock Buy rating ahead of key trial readout",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUG5xUFdVR2pYaElMYWRWWGpjdGEyLXp6SEx2eVBRaWdadV9MUTNGWWVjYldSSVpDWE0yUy0tZmd2YU9BU3M1OEUxellrVHNLNWpYbW1WSFM4M3hITjdITGtOdkFBNDhEUmJIOFdDZWlqTVlkSFBTWFM2UnEyR3Vvc1BKMFg2VXVFY2gxUVFKUWJRbWU1MTFOcDRsNTU3SmNUQlN4cFdsUGVzWFg1STY2Rm53M2pGT0NlUjR3ejJWbzk1aXpoSTY1ZW1vcVdzQQ?oc=5",
-   "source": "Investing.com Nigeria",
-   "summary": "",
-   "published": "2026-12-28T11:51:15+00:00",
-   "firm": null,
-   "action": "Reiterated",
-   "rating": "Buy",
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Arch Capital Group (NASDAQ:ACGL) Upgraded at Weiss Ratings",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR1ZWQkFCcVdCb0Z5TlFWS0Z2T19mRDRuNjN3NUFmZFRoQkFOd1dhWWYwemlTQmZMbTVCWE04Z20tTlY1SWRyTlI1dks5amJ2Z0lGcUpubTdDc2t4RVZIY0Z2eHlJd1BfX21HQ3hTX2VCNlY2VkFQU2tkVEx1NEFsdlpDMzdfVmZQODRMY0YzTHIxRXRmd3ZIcU0ta3JncHlGdkdsN01xZnVuYUJodXA1N1hYYWtCOUEwSlE?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-28T11:17:31+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "ACGL"
-  },
-  {
-   "title": "LPL Financial (NASDAQ:LPLA) Stock Rating Upgraded by Weiss Ratings",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTkx2ZVdoMW1EWXdib0FvZ1VqN1ZPMjJzeThwdlptWFZqRFZRYzF6UkEyaUlDZWNNTDRfTVg0SVk5eWU3VmhmV3RZUTF1M1ZyV3FHejNrR0JzeDFrQzRDNGxpSHF6VU9TYWhKSUxvRFdPcGZBb1ZnQVc5YlloYjl1LU9sUkRqRFduXzBGZUY2OEx4cUJaa3laSjlXZGl1ZHpGb3pOdWVCMm5pZjVLemRNVUNVYUZhV2dGVVhIa0N2aVdkMC16?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-28T11:17:30+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "LPLA"
-  },
-  {
-   "title": "Planet Fitness (NYSE:PLNT) Upgraded to Hold (C-) at Weiss Ratings",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONC1MYVdqQVNhUkdPR2pGY05uNWY5TzZjZmsxamxXTHIzbktVTFRLQjFFYmRMd3RIMXMzZElMS2xPVGNiMVltcEh6Sjlid2pCWDhZUlFHTGF3WVZaVE5ieEhnT1RKS0hraUVVN2pWREsxbEhjTzVnTnVCMVg1Qm5GQU9WempFOFN2cnVHT2NxRWFCbVM5MWc3Y3ZGd3NITTJFSkNBNmdFVm9IRmVSWHJSQXRqcGxaLW5seTk5ZUZnVQ?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-28T11:17:30+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": "Hold",
-   "target": null,
-   "ticker": "PLNT"
-  },
-  {
-   "title": "Ubiquiti (NYSE:UI) Upgraded at Weiss Ratings",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcnJ0ajZESGdoTmhUcGJ5ZjBMRXRvcm40MmNBYlBPM3VrSGZxVk1QYW16eUV6WTRsOUVQMXhlVnVkUXJUTTJNWkhUQnYteW5XVmZmWmZVQWRVREp3OVB3OU1OSV9Ud2doN2k5MmRnYmxWSm9nZjUtV2tBdDhaZFVrQkItUlJDUEV5MU9LbVphc0VCUkREQ0J4TU9yOXU4dWhwbDJ4SkFjcw?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-28T11:17:29+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "UI"
-  },
-  {
-   "title": "Morgan Stanley raises Clorox price target to $94, keeps equal-weight",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2RUQU5RcElhVG5XUVhkQmFNSnZVZlVJNmRTTS1MLXNKMnF4WlZOcUhrbndSOFJfMVF0ZVlheFY1QlhZU3l5bldCbmRlRjZiejVhZVBHYjdZYUxNUWlha0UxUUhablotVXl3RWlPUl9pbGhKdXBGYmZrNlphSEZfZGZ3dEF4WFlZTzFRN0xMNk1KRWFkWTViZ2dYbXFKR2VTeFVuSDY4b3JMd2dBVlpkUnB1VUNrVGxKeThNQw?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-28T11:04:12+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$94",
-   "ticker": null
-  },
-  {
-   "title": "Weekly Recap: Target sales rise and outlook is raised and Goldman cuts price target",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVVJV3RtcnZKWnkzT1JaSmdlZTZob0xpYVJvZ3hVS29idmZzRk5hZGxBTWl6R0J4ZS1EcG1YdTEyN2Y4eXV5RmxQNi1mWWpDQnI4dy1jM0VDTExiTldqbHpab1hiRzg3OXByajN6Umt3R0dGMXphYzE0elpLREFlc3JZTjk4c3NWdkpYY1J4b3ByY09qeXRnTnNkN3YtdDk4eUo4WmFsNHYzUE5EbDBVV18ySkczUjNjaURjUUp2bHBhcUlZYmpydkZKVzhnUmpRc04wUEdLWEgxWmhW?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-28T11:00:00+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Target raised",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Weekly Recap: HCWB files up to $100 million offering registration and Maxim cuts price target",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWGdGdUtPZFJlamdPaVhPVnVwMENxRWpia00tYmJaU2tRUGtEcFFoc01tOExoNUFjYWdESnZzbUVCeHVUUUgtSmhGWk81TTBVOUNmcXlLNVRWSEZack1EMUVPRUlNMHZQNmJNcDZJRW1ISXpvckxjZTJlUWpqR2k1WkJqZjRxRno1RGwxZXB1Rnp6TXhHbVlLaTVJNFhaTWRDXzVrRWVjZUJ6MGM1anp5QUZwZEZQRnVSODc4UVFzT1d3SW1BMDVmLTRfd0syUU9JZ2gtSkIzS2p3S0FWSUhTSmhRX3RIaUtJ?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-28T11:00:00+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": "$100",
-   "ticker": null
-  },
-  {
-   "title": "Weekly Recap: M&T Bank sets January 19 earnings date and price target cut to $210",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZzJzMG5FYjNJSnRIYW5rQW5yWW1sRnJSNk9ENlE2bDBidkdsaVVrdHV1VUctY3ZFc3RCWWxMQnk1RmlrU3l5ZG1PekR6NENtUEFmOHRhOWFfb2FPVl82WlU2X0l1SzVpdkF2cGlzMWRlbHVUSGVld1h5cTRJVG9mdkRxc1E3Qjd1YUVBcUsyckdvSnZleXpqaWl0VnN0akFpUEY5cWRpeXg5eEVxOGdneWJLT1JWRlN3STdkaDJuYnp1dlNOeFVMYmVhbVpNdGtaU21paVpNSl8?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-28T11:00:00+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": "$210",
-   "ticker": null
-  },
-  {
-   "title": "Weekly Recap: Duos Technologies closes $50M financing and price target cut to $5",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVnp0UkVZZzlyTjl5dV9rOVRVdXg0aTBtZlcxVUtqR2d0NkRITjZIakZuT2V0eUk1dThoeDV3Z21pZDZkX0ZGbVA4V2t3MVR1NmtpUUhlODRQV1N6eXBQNWtXaE1veEF1TGQwZFplNnltc29uemhEblhyWUQ3YWlkX3lQNzVpQk1hRG1BcExTNDNzekh5RUY4S0N2ZHlMc1hhbzVZNXVFUVBHcnJsYkRQMmVCN3BEbTQ3TXVrdnZKa2c1X2xfUm84UjlfRGFBdzJxZGt2VWln?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-28T11:00:00+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": "$5",
-   "ticker": null
-  },
-  {
-   "title": "Weekly Recap: AIDX's 1-for-20 reverse split approved and Maxim cuts price target",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWHpaT005OWQwLXUtaXBaTEwwN2VXNE5kdUZfNi1XZXNoUWtLdWV6YUFpUFZEMW81SHhxNkJFdF9SZlluWElDVVBSLWdHekMtM0NtSmhiczdhRGxNSTRnZWVWb2tGVk54LWVOSzJyaXdPUzg5QUVjOFY5Y3hHR0xCQ251bXhUVXkycTY4T2dpcHQ0czZSRkZrT1k5RjJCMU9rYUlKSTdNUWlad0x4aHVJeDNHS0x3dThxdTNleWV1eTg5VXd1WDNSTWNVVFVaWDNkZDNEenFSbmY?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-28T11:00:00+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Stock picks: FSM Global initiates coverage of Wee Hur Holdings with ‘buy’ rating",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcFpUeUZORXZRWkJtZHpqTWhEUThGM2ZIc2ZCb2VQMXFFUEgtd0FMaXhYQ0M4R3E4SjVrWUxVaTNUXzdyOU5lX2E1cG0zSl9NdW1jUlVtMFh6dHF5aGRodnBrWTA5am9UNk9TS1R3N29SRjlQT2o1aVhJR2pUQ2hRNDh5QXA4QldlZElCd2lpVFR4WDFicUZVb3ZPaERGTFhGSmVCLU43R0dyZEtXMEZjLWRscW1wUHc?oc=5",
-   "source": "联合早报",
-   "summary": "",
-   "published": "2026-12-28T10:56:10+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "JP Morgan raises Halozyme price target to $79 after strong Q3 results",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUWtrYzlabnhoU2FCZUpTSkVaWVR4aDBmcWd0dTI1UVhjN2psV3pGQmJkSjIyd1NrNkcxbzFzVWFSc3g2Q2NNWnBCbl9aaUY2Vk5wMUdBbjVjb25JdGRiWWNNLU5zXzRFWjBkenBYUzNsTXM4ZGl0VDlwYjlTRVNXNnUzd3NnZVdrVVdRM2Q2TWxnNUhlTDlYRS1jS3ZhcEptLXkzSE9USGR1eVdRSXdaQQ?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-28T10:54:06+00:00",
-   "firm": "JPMorgan",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$79",
-   "ticker": null
-  },
-  {
-   "title": "Erste Group upgrades Broadcom stock rating to Buy on AI growth",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRzJ6Vml2UGZjT1REWm1IQjZrd2ZBbmVfbktKSHhLa3dxSHNQX1pqZlZ4UjRPaGxRbG1sWDFtYXNwRHVxbjI0NGVRQU1XV2xWbVFuNGpXSzloNzVtNGNFV1dvU2Y5VlB3cVNtRTFoaGoxUlpvdDRwbHJWajRsSElWYzMwYTUyUi1JRllIeG9yWWRfd0QyU0Rxci16NXhKeWJSY09qT08xblp4ZFk3QzRvWWg3Q1pDMkowTHNwUkZaQQ?oc=5",
-   "source": "Investing",
-   "summary": "",
-   "published": "2026-12-28T10:12:16+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": "Buy",
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Will Profit Outlook Upgrade Change Greggs Stock Narrative",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSi10cElFQ3kydDBqYkJUMUZPdXVPQjI5cHI0RDFkWnF3VVdVWUtXaDN0NjdJSDRWMkk3OHYtVUlIb2ZLaUc2V3BHTXpVbVVQczJjV1BrZmRwb0lyeWRqOW5MTWl4ZTNlZTFHS1BGdU1KVkhpTGcxaGlQNDNfZndnVGhFRVZKQXg4dldsaGFNVVlXSVladjh3bEFEVmVsajB4NkNhYjZtcE41UFA2QTlwVl9RMHFiZDE2ZUxVaFdiN1VYeGhzZkl0bGlxb191Z0k?oc=5",
-   "source": "Simply Wall St",
-   "summary": "",
-   "published": "2026-12-28T10:07:17+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
    "ticker": null
   }
  ],
@@ -3600,6 +3384,13 @@
     "source": "Samco",
     "summary": "",
     "published": "2026-12-29T06:50:53+00:00"
+   },
+   {
+    "title": "META_TITLE_QUOTE",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05aDRFNl9rZklZTE1CUjY0T0loQkVxcEI4TUxpLUN6b2N3b2J5WHBXYzQ3NHRuOGtqY2FfdnkzM0ZNUnhIeVI5anRwM2ZCQQ?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-29T06:44:40+00:00"
    },
    {
     "title": "What Does the Shift to HMR Referrals Mean for Careteq (ASX:CTQ)?",
