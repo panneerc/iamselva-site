@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:49:48.573162+00:00",
+ "updated": "2026-12-30T19:55:34.933931+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -267,6 +267,18 @@
    "ticker": null
   },
   {
+   "title": "Stifel raises Supernus Pharmaceuticals stock price target to $42 on Indivior merger",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOUc2dDd4QjNwbzhBTTQzSEpQdF9ZdEhZT25nY3N6S3Y2M1lYYXZOMTdLTEw2RFdLTFNUQ283RlJ2dXMxbUxRS0NBV29UTVdTcDhTVkVCSHZnMHk3WmhBNE9xeXRxOTB1U1NFSEVWUkJTSVV0NXJuamZjWjVFejcyY3U3b1haWWhTbzdJaFgxS01uV0Y3ZTJsSXFmUlcyZ2lTZjBoWExfenhVejdJZTZ5QlFZa05hbkZaSXRqYXJvaWRQNnR2MVE0M01hR1VKMEVydEVOYmRrNVBaQQ?oc=5",
+   "source": "Investing",
+   "summary": "",
+   "published": "2026-12-30T14:18:26+00:00",
+   "firm": "Stifel",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$42",
+   "ticker": null
+  },
+  {
    "title": "MNOV Downgraded to Hold After MN-166 ALS Trial Miss",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdnpJcUJ0LXh4aGY4SXAtMmVqUmV2Q1VYWS1GLUEzcmhfb2p2Q05PdXZjMF85OUpDMkNnVlVfcGdYQ2pUaTBMTU1LX0xFVkFCZlozNGFtSmlEZVdtTloyWVFHWjd2SG4wdzEwWGhtZURUbDBkMVdTd1E1NUYtWjk5cC1rTEJNazVfdjFuWHJqSWdHbTg?oc=5",
    "source": "GuruFocus",
@@ -312,18 +324,6 @@
    "action": "New coverage",
    "rating": "Buy",
    "target": "$31",
-   "ticker": null
-  },
-  {
-   "title": "Stifel raises Supernus Pharmaceuticals stock price target to $42 on Indivior merger",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdjMyVGNlRk1uTE90MjlNSVBSNGhvVDRZMWVGVloxZ2dsQ3k1Q2ZCOGp5TFQxa3ZuWnE0MGNNeV84dFdVSmtIOXZaV2VQUVlxMC1XMkdEMjdoM1kwQUJBRkpmcG9VSXgzZTNrSjNNd0FROUwtWFF2dUtxemZhNktBYkQzS2FUWjd6RS1jVHNHd0hqazdLa3RkUkZCTnh1ZWxnRTFqSzhOdF9SUFVFMWw5M19jS0l1UXVDeTNzX0hHTHE5OW0tS1BaVEtaRTdyZ3lYOFNwTGRkWFRfUlU?oc=5",
-   "source": "Investing.com UK",
-   "summary": "",
-   "published": "2026-12-30T14:00:00+00:00",
-   "firm": "Stifel",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$42",
    "ticker": null
   },
   {
@@ -1434,11 +1434,11 @@
  "consensus": [
   {
    "symbol": "AAPL",
-   "price": 338.68,
-   "change": -4.72,
-   "change_pct": -1.3745,
+   "price": 338.71,
+   "change": -4.69,
+   "change_pct": -1.3658,
    "prev_close": 343.4,
-   "as_of": "2026-12-30T19:49:47+00:00",
+   "as_of": "2026-12-30T19:55:49+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 12,
@@ -1454,11 +1454,11 @@
   },
   {
    "symbol": "MSFT",
-   "price": 459.27,
-   "change": -2.57,
-   "change_pct": -0.5565,
+   "price": 459.74,
+   "change": -2.1,
+   "change_pct": -0.4547,
    "prev_close": 461.84,
-   "as_of": "2026-12-30T19:50:10+00:00",
+   "as_of": "2026-12-30T19:55:46+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 22,
@@ -1474,11 +1474,11 @@
   },
   {
    "symbol": "NVDA",
-   "price": 136.03,
-   "change": -4.08,
-   "change_pct": -2.912,
+   "price": 136.07,
+   "change": -4.04,
+   "change_pct": -2.8834,
    "prev_close": 140.11,
-   "as_of": "2026-12-30T19:50:10+00:00",
+   "as_of": "2026-12-30T19:55:50+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 21,
@@ -1494,11 +1494,11 @@
   },
   {
    "symbol": "AMZN",
-   "price": 270.79,
-   "change": -3.2,
-   "change_pct": -1.1679,
+   "price": 270.88,
+   "change": -3.11,
+   "change_pct": -1.1351,
    "prev_close": 273.99,
-   "as_of": "2026-12-30T19:50:10+00:00",
+   "as_of": "2026-12-30T19:55:50+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 19,
@@ -1514,11 +1514,11 @@
   },
   {
    "symbol": "GOOGL",
-   "price": 281.05,
-   "change": -4.5,
-   "change_pct": -1.5759,
+   "price": 281.12,
+   "change": -4.43,
+   "change_pct": -1.5514,
    "prev_close": 285.55,
-   "as_of": "2026-12-30T19:50:10+00:00",
+   "as_of": "2026-12-30T19:55:49+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 20,
@@ -1534,11 +1534,11 @@
   },
   {
    "symbol": "META",
-   "price": 700.31,
-   "change": -21.76,
-   "change_pct": -3.0136,
+   "price": 701.79,
+   "change": -20.28,
+   "change_pct": -2.8086,
    "prev_close": 722.07,
-   "as_of": "2026-12-30T19:50:07+00:00",
+   "as_of": "2026-12-30T19:55:50+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 20,
@@ -1554,11 +1554,11 @@
   },
   {
    "symbol": "TSLA",
-   "price": 383.94,
-   "change": -0.3,
-   "change_pct": -0.0781,
+   "price": 384.86,
+   "change": 0.62,
+   "change_pct": 0.1614,
    "prev_close": 384.24,
-   "as_of": "2026-12-30T19:50:10+00:00",
+   "as_of": "2026-12-30T19:55:49+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 9,
@@ -1574,11 +1574,11 @@
   },
   {
    "symbol": "AVGO",
-   "price": 392.45,
-   "change": -5.53,
-   "change_pct": -1.3895,
+   "price": 392.61,
+   "change": -5.37,
+   "change_pct": -1.3493,
    "prev_close": 397.98,
-   "as_of": "2026-12-30T19:50:10+00:00",
+   "as_of": "2026-12-30T19:55:48+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 17,
@@ -1594,11 +1594,11 @@
   },
   {
    "symbol": "AMD",
-   "price": 471.95,
-   "change": -5,
-   "change_pct": -1.0483,
+   "price": 472.26,
+   "change": -4.69,
+   "change_pct": -0.9833,
    "prev_close": 476.95,
-   "as_of": "2026-12-30T19:50:10+00:00",
+   "as_of": "2026-12-30T19:55:50+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 17,
@@ -1614,11 +1614,11 @@
   },
   {
    "symbol": "JPM",
-   "price": 308.14,
-   "change": -3.05,
-   "change_pct": -0.9801,
+   "price": 308.1,
+   "change": -3.09,
+   "change_pct": -0.993,
    "prev_close": 311.19,
-   "as_of": "2026-12-30T19:50:10+00:00",
+   "as_of": "2026-12-30T19:55:47+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 3,
@@ -1634,11 +1634,11 @@
   },
   {
    "symbol": "NFLX",
-   "price": 62.46,
-   "change": -0.57,
-   "change_pct": -0.9043,
+   "price": 62.39,
+   "change": -0.64,
+   "change_pct": -1.0154,
    "prev_close": 63.03,
-   "as_of": "2026-12-30T19:50:10+00:00",
+   "as_of": "2026-12-30T19:56:11+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 13,
@@ -1654,11 +1654,11 @@
   },
   {
    "symbol": "PLTR",
-   "price": 209.89,
-   "change": 1.36,
-   "change_pct": 0.6522,
+   "price": 209.86,
+   "change": 1.33,
+   "change_pct": 0.6378,
    "prev_close": 208.53,
-   "as_of": "2026-12-30T19:50:09+00:00",
+   "as_of": "2026-12-30T19:56:11+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 12,
@@ -1678,13 +1678,13 @@
    {
     "symbol": "AAPL",
     "name": "Apple Inc.",
-    "price": 338.68,
-    "today": -1.3745,
+    "price": 338.71,
+    "today": -1.3658,
     "high52": 360.83,
     "low52": 243.42,
     "as_of_close": "2026-12-30T19:05:36.763932+00:00",
     "week": 0.5117,
-    "month": -4.3277,
+    "month": -4.3192,
     "mtd": -2.8927,
     "m3": 0.7887,
     "ytd": 26.4474,
@@ -1694,13 +1694,13 @@
    {
     "symbol": "MSFT",
     "name": "Microsoft Corporation",
-    "price": 459.27,
-    "today": -0.5565,
+    "price": 459.74,
+    "today": -0.4547,
     "high52": 559.15,
     "low52": 349.2,
     "as_of_close": "2026-12-30T19:05:36.763932+00:00",
     "week": 1.0834,
-    "month": -5.7328,
+    "month": -5.6363,
     "mtd": -4.8173,
     "m3": -10.1594,
     "ytd": -4.1127,
@@ -1710,13 +1710,13 @@
    {
     "symbol": "NVDA",
     "name": "Nvidia Corp",
-    "price": 136.03,
-    "today": -2.912,
+    "price": 136.07,
+    "today": -2.8834,
     "high52": 243.37,
     "low52": 118.25,
     "as_of_close": "2026-12-30T19:05:36.763932+00:00",
     "week": 0.2899,
-    "month": -10.8292,
+    "month": -10.803,
     "mtd": -7.0141,
     "m3": -36.9752,
     "ytd": -23.941,
@@ -1726,13 +1726,13 @@
    {
     "symbol": "AMZN",
     "name": "Amazon.com Inc",
-    "price": 270.79,
-    "today": -1.1679,
+    "price": 270.88,
+    "today": -1.1351,
     "high52": 287.2,
     "low52": 196,
     "as_of_close": "2026-12-30T19:05:36.763932+00:00",
     "week": 1.6393,
-    "month": 4.6572,
+    "month": 4.692,
     "mtd": 5.9133,
     "m3": 9.7609,
     "ytd": 18.7245,
@@ -1742,13 +1742,13 @@
    {
     "symbol": "GOOGL",
     "name": "Alphabet Inc.",
-    "price": 281.05,
-    "today": -1.5759,
+    "price": 281.12,
+    "today": -1.5514,
     "high52": 408.61,
     "low52": 259,
     "as_of_close": "2026-12-30T19:05:36.763932+00:00",
     "week": 0,
-    "month": -4.7805,
+    "month": -4.7567,
     "mtd": -1.694,
     "m3": -15.6315,
     "ytd": -7.2971,
@@ -1758,13 +1758,13 @@
    {
     "symbol": "META",
     "name": "Meta Platforms, Inc.",
-    "price": 700.31,
-    "today": -3.0136,
+    "price": 701.79,
+    "today": -2.8086,
     "high52": 779.8192,
     "low52": 520.26,
     "as_of_close": "2026-12-30T19:05:36.763932+00:00",
     "week": 0.9163,
-    "month": 10.5514,
+    "month": 10.785,
     "mtd": 15.0978,
     "m3": -3,
     "ytd": 10.4561,
@@ -1774,13 +1774,13 @@
    {
     "symbol": "TSLA",
     "name": "Tesla Inc",
-    "price": 383.94,
-    "today": -0.0781,
+    "price": 384.86,
+    "today": 0.1614,
     "high52": 489.09,
     "low52": 297.38,
     "as_of_close": "2026-12-30T19:05:36.763932+00:00",
     "week": -1.4583,
-    "month": -7.2003,
+    "month": -6.978,
     "mtd": -6.7435,
     "m3": 3.6871,
     "ytd": -14.2066,
@@ -1790,13 +1790,13 @@
    {
     "symbol": "AVGO",
     "name": "Broadcom Inc",
-    "price": 392.45,
-    "today": -1.3895,
+    "price": 392.61,
+    "today": -1.3493,
     "high52": 495,
     "low52": 278,
     "as_of_close": "2026-12-30T19:05:36.763932+00:00",
     "week": 1.0831,
-    "month": 21.0145,
+    "month": 21.0638,
     "mtd": 24.613,
     "m3": 14.5432,
     "ytd": 16.7639,
@@ -1806,13 +1806,13 @@
    {
     "symbol": "AMD",
     "name": "Advanced Micro Devices, Inc.",
-    "price": 471.95,
-    "today": -1.0483,
+    "price": 472.26,
+    "today": -0.9833,
     "high52": 658.52,
     "low52": 188.22,
     "as_of_close": "2026-12-30T19:05:36.763932+00:00",
     "week": -4.1213,
-    "month": 10.3254,
+    "month": 10.3979,
     "mtd": 13.1727,
     "m3": -23.2307,
     "ytd": 126.06,
@@ -1822,13 +1822,13 @@
    {
     "symbol": "JPM",
     "name": "JPMorgan Chase & Co.",
-    "price": 308.14,
-    "today": -0.9801,
+    "price": 308.1,
+    "today": -0.993,
     "high52": 366.5,
     "low52": 279.1,
     "as_of_close": "2026-12-30T19:05:36.763932+00:00",
     "week": 1.7945,
-    "month": -4.3964,
+    "month": -4.4088,
     "mtd": -3.3787,
     "m3": -9.2229,
     "ytd": -3.3517,
@@ -1838,13 +1838,13 @@
    {
     "symbol": "NFLX",
     "name": "Netflix, Inc.",
-    "price": 62.46,
-    "today": -0.9043,
+    "price": 62.39,
+    "today": -1.0154,
     "high52": 108.95,
     "low52": 56.56,
     "as_of_close": "2026-12-30T19:05:36.763932+00:00",
     "week": 2.4259,
-    "month": 1.429,
+    "month": 1.3154,
     "mtd": 4.9042,
     "m3": -9.1995,
     "ytd": -31.1007,
@@ -1854,13 +1854,13 @@
    {
     "symbol": "PLTR",
     "name": "Palantir Technologies Inc.",
-    "price": 209.89,
-    "today": 0.6522,
+    "price": 209.86,
+    "today": 0.6378,
     "high52": 212.9399,
     "low52": 106.37,
     "as_of_close": "2026-12-30T19:05:36.763932+00:00",
     "week": -0.1063,
-    "month": 24.6452,
+    "month": 24.6274,
     "mtd": 22.822,
     "m3": 9.042,
     "ytd": 16.3544,
@@ -1872,13 +1872,13 @@
    {
     "symbol": "SPY",
     "name": null,
-    "price": 728.2,
-    "today": -1.0961,
+    "price": 728.32,
+    "today": -1.0798,
     "high52": 781.62,
     "low52": 629.28,
     "as_of_close": "2026-12-30T19:05:36.763932+00:00",
     "week": 0.9706,
-    "month": -0.644,
+    "month": -0.6276,
     "mtd": 0.7723,
     "m3": -4.2484,
     "ytd": 8.3089,
@@ -1888,13 +1888,13 @@
    {
     "symbol": "QQQ",
     "name": null,
-    "price": 667.18,
-    "today": -1.1175,
+    "price": 667.5,
+    "today": -1.0701,
     "high52": 762.86,
     "low52": 555.6,
     "as_of_close": "2026-12-30T19:05:36.763932+00:00",
     "week": 0.1003,
-    "month": 1.372,
+    "month": 1.4206,
     "mtd": 3.1178,
     "m3": -8.8422,
     "ytd": 10.4768,
@@ -3644,32 +3644,25 @@
     "published": "2026-12-30T07:20:02+00:00"
    },
    {
-    "title": "Top 10 52-Week Low Shares To Buy In India December 2026",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RSERnMHJOMFZWbERwRE04WjRzYjNoYUxBQVJONTZSNGJsX01zRlhkUlN2ZlE2aEdCcDBRTm8xM09tajQ5Z1lvWlZxWUNEdWVxSFI4NWtURkg0UWNQaXBjVHBhSUtjYUtzWlZOZDFtc2czLXUyTnpoQw?oc=5",
-    "source": "Samco",
+    "title": "Red Sky Energy (ASX:ROG) Awaits Stimulation Work at Three Yarrow Gas Wells",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM2tRZmhpbXpkcDVDUTEzYzgwSmVCWkJwSjh1RUFwOUFhd1kwZlBjbDFwdzVLVWZpTi1mZHpfTkhnZzdWTmJTZXFCMlJEV3NXalVlUV9iRGtTamdMSjFLdVB4TFRMUmhyUTJtOER6RW5vZlY4cjhEVDJVRFBWRjN0NmU2R0FBYXpnNzN3ZUs4Q01oMnhqaFF0NWVQZUJyYW5IcUdfSURBRHR1T2FmaTRaOE1B?oc=5",
+    "source": "Kalkine",
     "summary": "",
-    "published": "2026-12-30T06:51:29+00:00"
+    "published": "2026-12-30T05:32:00+00:00"
    },
    {
-    "title": "10 Best Multibagger Stocks In India December 2026 For Long-Term Gains",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGdFZFhpaFkweTJIZkp6MVhnbkFLLTJ6dDcyXzh2b3JoeHNxOTQ3UTE3czZsdm40MWZNamFscmVhN1o1UTItVTc2OW9DY0I0UHk4aEdyRTNjbUFHSEZ3bXpzUHd0WWpVeldPemJWVHVicnJpYVVmN0c2SjMtVEVQTDlsVDR4NG1qV0Y2SndKNmh4SE1CV2c?oc=5",
-    "source": "Samco",
+    "title": "Helios Energy (ASX:HE8) Seeks a Partner for Its Next Presidio Wells",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeTEwWFB4cjZpUGtHTFJqYVQ1dUlCcTB4STlVR0pLSnZHRmN1N3ZnRjFWU2diSlBkNUM0WHdVSjlUSjlybDRDNTl3cG40M1JfcGVvX0hncGJZQ3lzNGNOSXVhS1dhLWpOZ1d6R2JaVzBhX1dhMFNieE1RNkY5RU5zVllHeWJoZkt2QzlZalh0cEVpem5ndGxUcFZlMTJxNVliUUxxZ2hiMFk?oc=5",
+    "source": "Kalkine",
     "summary": "",
-    "published": "2026-12-30T06:51:28+00:00"
+    "published": "2026-12-30T05:32:00+00:00"
    },
    {
-    "title": "20 Best Stocks Under 50 Rs In India December 2026 For High Returns",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92U3Fjd2lHOGFGOGZCWE1YTDJpVmo0TktIVk5LUkx5NkE2R3B5M0Y5VjBmZWRYS25aNjB3SlhWMVFVUVNrRVZQX3YzM2FiOHg4b0FhN3kwY1dkejdFWWtFd0dNNlEtRVh4TjNLQnVzRFJWa1ZO?oc=5",
-    "source": "Samco",
+    "title": "Prominence Energy (ASX:PRM) Puts Numbers on Its South Australian Hydrogen Targets",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTDFNYWFIQ0VBcHVNckxDSndtakZaY2FVQUlkcTJBLVlxeDJ5eHlWLUlZMllzSlYzb1p0VFNQWTZpbEx4alA5dEZrQjVHVkJvWXYyVFY3QVJCaHlNWFUwMENzdlBVZXYzX2lSdWx4S21NdXBfVkpIbWNLYkpFMkhBdUtNdGVReVMtaV90WkFtdU96VFhHZDJJZWNtU081SHFTMlNKel9DVnlXZld6QVY2dmdMaEdTc0RfeEtF?oc=5",
+    "source": "Kalkine",
     "summary": "",
-    "published": "2026-12-30T06:51:23+00:00"
-   },
-   {
-    "title": "Top 14 Pharma Stocks To Buy In India December 2026",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSmxaNUxpT2wtdzdBOEMwZ18tbzhmM3NVOXN1RXlaTy1wR1N2SmZRb0RKSlZPSUpvRnhxaTlHQnBpYXV5X2RhNHNlYnEtYjctblphSkpUbWJHRDRoRWZwY3ZXMmMwRlBYZWR2TFhMcUhHU0lOd19VVmY4a0pxYUF2djNyOWp0TE9Rc0E?oc=5",
-    "source": "Samco",
-    "summary": "",
-    "published": "2026-12-30T06:51:12+00:00"
+    "published": "2026-12-30T05:32:00+00:00"
    },
    {
     "title": "5 Stocks I Like More Than Nvidia for 2027",
@@ -3691,6 +3684,20 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-30T03:31:00+00:00"
+   },
+   {
+    "title": "How Has Algorhythm Holdings (NASDAQ:RIME) Changed Its Convertible Debt?",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFVUM0VFRG1xRUg3MmNuYWxvenRoUm5SdTU2cHM2UVR0aktUSFUzMUNzWmZIb0c3S2F1T2NXWl81VEVJc1VXcG5ObV82blRMQ3lBSDZ0UHhaMXVuVEk5VU9OeU1kd2lxQmxIcnI5TDU5WU1fWkxWSVVYbXMwY3U0cldyRUJKY3Y2U19Gb2wxTVhCVjVYUkVuZ0tnVk14VW5RNHY2a2ptYmU2OTht?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-30T01:48:00+00:00"
+   },
+   {
+    "title": "How Long Does Locafy (NASDAQ:LCFY) Have to Meet the Minimum Bid Price Rule?",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHBBSkVqRnBXQl9PVm5pOWN0X3c4ZjZkQ2ZvSENIYkFGNHNTa1FSeVppbDRqODNGTGZaRnZNTGVjbnRseGVCem11SFROTTZaZzNSUUxYajA3bDRkdkVQdG5FU09QRzVtajY3cW03eHBqQm1mUmlvTjI3Z3pNWHNFZlNfUDJIX0lwSGJsc0ZoOUdZODJhQUtQNks2TXlGdC1UUEpmdDNVbUlJTHJzaXdyLV9n?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-30T01:48:00+00:00"
    },
    {
     "title": "Which ASX Penny Stocks Are Bucking Wednesday's Downward Market Trend?",
@@ -3716,6 +3723,13 @@
    {
     "title": "What's Worth Knowing as Blackstone Minerals (ASX:BSX) Shares Climb 13% Today?",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT1VKcnEwVW44YTZJYXdScnFfYzRoWFJyWjl0d1d4SlBlMWl4TjdfZ2h5YWNyOUFvWjhCWFdBb1NhWE9fVmQtN2ZBVlNsNmdvQnpiZ3ItT0V2SjhFZnoyWFVnVTdXdk1Gd1FSWjVoY09ZcDJhTGxTY29nbEZNRGNnUjdOcTA0aktLbjk3RFlJYUZVR1k0OUJzZWlMNXRiRVdXWk84YnVBaGVOdTRKVTYyOVJR?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-30T01:40:00+00:00"
+   },
+   {
+    "title": "What's in Focus as Arrow Minerals (ASX:AMD) Shares Advance 9% Today?",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSVBGOXk1WElKX3FBd1drUm5KZ1FIaEZYVEJxYUh1MHQwRTVnZW94ckNNVllCT183a3VmOEEwalRPLUJqWUZuTGR4YmtENjV6VmF6QVE5OG5lQ0V4QnV4WlNKNzFfMGVHZUR2RndNVzRJOW1vS01qcGVPeU9yUzFwUDhwYlBMNm5jM1NvWGVpdmd4Tmo3QkFmSG1scXIwM2RleDVCQktB?oc=5",
     "source": "Kalkine",
     "summary": "",
     "published": "2026-12-30T01:40:00+00:00"
@@ -3791,25 +3805,18 @@
     "published": "2026-12-29T12:08:26+00:00"
    },
    {
-    "title": "8 Best Performing Media Stocks In India December 2026",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeWF1S0tRX3I4ZWU5UnRrN2NUclhwaG5sejh0TmxQQXM2WlFvZzEtUjdsVEVZRW50cmI3cXFZV19MNk1iSU00UG12UGVYak9PM3NkdkduZHUzVGRCNmVBdFNuWlQxZ2dmZjlIY0RRekdiNC1yYURrbkhONE1sVEZxSWdYdlctTmNK?oc=5",
-    "source": "Samco",
+    "title": "What Is VoIP-Pal's RoamFini Service and When Could It Launch?",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONnNiaFVUeEFXY2tlVGt3SXliLW96MlRwQ1NpWExHR2FZUnlDRjZaQVFpQmJKa2E0RXM3dWdKUUlVdTlTal9WZDRhSndfS3ZCX0tCY0RNcWE2U0o4d0hENVhsblFjQ2xCdFIySjc3ejhVSEZpei0tRGJyMzNNLW9YZ2hidnZwSmcxLU1NSDZmOWtNVFQyMGxjY0ROdHU1OENuSXc?oc=5",
+    "source": "Kalkine",
     "summary": "",
-    "published": "2026-12-29T06:51:10+00:00"
+    "published": "2026-12-29T10:30:00+00:00"
    },
    {
-    "title": "Top 65 Stocks Under 10 Rupees To Buy In December 2026 | High Potential Picks",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT1dZQkxqZDg4WDlxOC1qd0FfVUNDNlBuWDBzUmdnX2FXbF93ZXZveHY2OTBpV05sM3pKSE9NV0diRmlBYWk1cEx0cVVRenpEd05tOVhXeHViZl9saWRYSk1pWHk3YjFWbGVWSGdjc21OQkg1elhwT1Z3NEZGaXdXU3RNczI?oc=5",
-    "source": "Samco",
+    "title": "How Will BioScience Health Innovations Use Its Completed $250,000 Research Funding?",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU21CRXd2c0JxRGJlY2tiWlB3RDlLb2RZTWNPSG1vZ1g4STdEazVPZ2lESU9EcGdPM1RFLWJJX2RZZzVSQ1hXaUJxRHRUZ1pXZVpmY2xVOUZEOV9HaEtYUG11UjJaWUxITkx3UmJyNml5MDczcUZsbm80S2RKeE9Jbko5bnlMajRualBORUx6dlo3WHFIU211TE1Qenh6bFp3SVo4aVEyQXdDR205RURzb25QaVVIZ3dETnh4ZmdR?oc=5",
+    "source": "Kalkine",
     "summary": "",
-    "published": "2026-12-29T06:51:01+00:00"
-   },
-   {
-    "title": "Top 10 Adani Shares List To Watch Out For In December 2026",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX0Q3dWt1S3V1MkNyMU9rZlJoWU5uY053WXNyb2JTQi0yTTAxTnJiYmFOb2RYcEF5NFFYMzFjS0RSVjBWYmxfTFJHNUFOc2MybXl2cXR3dXJZbDdodUZiTUdXTmw4VGJSMDl6VHM1QXp0QUNCZmdJNldGLW5CWWRJVWNnSFk?oc=5",
-    "source": "Samco",
-    "summary": "",
-    "published": "2026-12-29T06:50:54+00:00"
+    "published": "2026-12-29T10:30:00+00:00"
    },
    {
     "title": "3 Dividend Stocks Retirees Can Count On in Any Market",
@@ -3817,13 +3824,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-29T03:20:00+00:00"
-   },
-   {
-    "title": "Best Stocks Under $10 • Charts Updated Daily",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Kd2ZrYXlrUDZyWnM4MnUzM3BLQ25obDVaUnljRTNNTHBVeXFsR2wwdEtaTjFyY01ocWRvSzYxQ3JZTVZWbFlXMXdCNUR5RnF5dXo4b3VqT0tOQQ?oc=5",
-    "source": "Benzinga",
-    "summary": "",
-    "published": "2026-12-28T21:00:00+00:00"
    }
   ],
   "stocks": [
@@ -3858,6 +3858,56 @@
        "title": "What Sent BitVentures (NASDAQ:BVC) Up 19.9% in Tuesday's Penny Stock Rally?",
        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTndqblZaaVpldEFSQVRkUkNCd2U0R0ViS0Y3cUoxVHM3V0FnS0tfNmdJM1hiUDRjb1VfeVRZVzVGaUltVlJlMC1nWUpZR0h4NWMxVW14bmdXNFIxWm1OLTFsMW9yUHc5TFpua291dDU2Y1cxckhsbzE0MVZJdjhhWDktU0RWbzZHYUxyTUdMZl9jSW9lUTBlalNvWFZxOFNESlRvQURPMnM?oc=5",
        "source": "kalkine.ca"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
+    "symbol": "RIME",
+    "price": 0.052,
+    "change": -0.008,
+    "change_pct": -13.3333,
+    "prev_close": 0.06,
+    "as_of": "2026-12-30T19:56:08+00:00",
+    "consensus": {
+     "period": "2026-12-01",
+     "strong_buy": 2,
+     "buy": 4,
+     "hold": 1,
+     "sell": 0,
+     "strong_sell": 0,
+     "score": 1.14,
+     "verdict": "Buy",
+     "prev_score": 1.14,
+     "trend": "flat"
+    },
+    "mentions": {
+     "count": 1,
+     "headlines": [
+      {
+       "title": "How Has Algorhythm Holdings (NASDAQ:RIME) Changed Its Convertible Debt?",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFVUM0VFRG1xRUg3MmNuYWxvenRoUm5SdTU2cHM2UVR0aktUSFUzMUNzWmZIb0c3S2F1T2NXWl81VEVJc1VXcG5ObV82blRMQ3lBSDZ0UHhaMXVuVEk5VU9OeU1kd2lxQmxIcnI5TDU5WU1fWkxWSVVYbXMwY3U0cldyRUJKY3Y2U19Gb2wxTVhCVjVYUkVuZ0tnVk14VW5RNHY2a2ptYmU2OTht?oc=5",
+       "source": "Kalkine"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
+    "symbol": "LCFY",
+    "price": 0.536,
+    "change": -0.0039,
+    "change_pct": -0.7224,
+    "prev_close": 0.5399,
+    "as_of": "2026-12-30T19:04:04+00:00",
+    "mentions": {
+     "count": 1,
+     "headlines": [
+      {
+       "title": "How Long Does Locafy (NASDAQ:LCFY) Have to Meet the Minimum Bid Price Rule?",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHBBSkVqRnBXQl9PVm5pOWN0X3c4ZjZkQ2ZvSENIYkFGNHNTa1FSeVppbDRqODNGTGZaRnZNTGVjbnRseGVCem11SFROTTZaZzNSUUxYajA3bDRkdkVQdG5FU09QRzVtajY3cW03eHBqQm1mUmlvTjI3Z3pNWHNFZlNfUDJIX0lwSGJsc0ZoOUdZODJhQUtQNks2TXlGdC1UUEpmdDNVbUlJTHJzaXdyLV9n?oc=5",
+       "source": "Kalkine"
       }
      ]
     },
