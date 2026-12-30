@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:18:19.836993+00:00",
+ "updated": "2026-12-30T05:23:42.633515+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -687,18 +687,6 @@
    "ticker": null
   },
   {
-   "title": "Morgan Stanley maintains Underweight on Virgin Galactic, cuts target to $1.75",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUUxvaWhzSDZFbDNCbW00a2ZxdlJNVUVHSTJ0Tm92QVdvamw3czV5aGRCUmhiQ2V5RnpSRmxSamFGZ19QZTNHWGZ4aWpiYzRBc2hUaHBBX2drZEdiclpMN0dkLXdQcnBpQ1Fkd3hMa3RpRzVuRFNVTlJfUXoyRE1OQVJMWDUyYnRrZWJnLUk0dGlqUC1hbTBxcVJhQWs0aVBmWXdRcm8wZWswZDVNMnFhZFJucS1OUFE?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T04:18:47+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$1.75",
-   "ticker": null
-  },
-  {
    "title": "Mizuho initiates coverage on RTX with Neutral rating, $205 target",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTnhZcjEtZmF5bmNsYzZmQkU5R3dnZi1nNldGM3N0NHF5MS1UZF9SRm1WdTkySGNVbVdrcndwU1FUUmFkN0lSNmMwRms1cUdOOUVCbnFNTTkwM2FsMWllQ1dHM2NSMmJsY3dwdDJsd2p1OTdnbDRxYnhsODgyZnJEUG1Zb2lyOE9DQ3lNaWh4Q0ZWcmROQnFBOTU2REZabDFCWnhEdWdTRklRaVRmTHBKTVlR?oc=5",
    "source": "scanx.trade",
@@ -876,6 +864,18 @@
    "action": "New coverage",
    "rating": "Buy",
    "target": "$12",
+   "ticker": null
+  },
+  {
+   "title": "Morgan Stanley raises Steel Dynamics price target to $270",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOek1sSFgxai13Z2NyZjFmMTZwSEl0WUZjeHpGeWhSczhScWkzQUJPS25VcTQwOXJiUk9ES2lISDNQekEtX2tQU1ExeUdUcndfckZ0MmpoZm04MHpzOTlQaE4ycVFCRHJjOGRsdDJ2dWdweXBRamloOUZPVnlWQ3ZBRHJFMGhJdDJ1UXZVdF9FUjA3OE1ENEY1akQzdDRsWVVNcFJNZmxBOVU1bVFrVThZZnI4QzVIQQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-28T21:23:11+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$270",
    "ticker": null
   },
   {
@@ -1441,6 +1441,18 @@
    "rating": null,
    "target": null,
    "ticker": "SHEL"
+  },
+  {
+   "title": "StandardAero, Inc. Stock 12‑Month Price Target Raised to $34.08, Implies 18% Upside",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeERlNjdaTGJRYmRZVDlfbENVeWZtWVNvQW1tc2V4eFhGS0xyd2daS25feURpN2plN2ZTT3l5bEZ6RXBoQXBqRVdrUWJqc0ZiT0JHOXBhQkk1T2pCckdhbFlxb01IQzVoOThJdzBrd3R5b3h2SWVGYnpBRmlvcU5fVUlYbjNoOE96QlV3aTJqNWJpY01UbUlZakRGNnNBMThMcHVXanlGN3pCOTNyakVTc1p2SXc5NEhpVkFHM2dMNFFVN3ZTWGxYVFNBU1B3NXY5cjVMeDFvOA?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-28T13:20:00+00:00",
+   "firm": null,
+   "action": "Target raised",
+   "rating": null,
+   "target": "$34.08",
+   "ticker": null
   }
  ],
  "consensus": [
@@ -2182,7 +2194,7 @@
   }
  },
  "earnings": {
-  "fetched": "2026-12-30T01:22:29.680788+00:00",
+  "fetched": "2026-12-30T05:23:42.633515+00:00",
   "from": "2026-12-30",
   "to": "2027-01-13",
   "days": [
@@ -3698,11 +3710,11 @@
     "published": "2026-12-29T12:03:19+00:00"
    },
    {
-    "title": "3 Beaten-Down Penny Auto Stocks of 2026 to Buy for 2027",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTWpNLU5vMVl3enR0cXpIWDFFemFnZ2JMY3RieTRlOTdmVmNhQXJWWmZvOU9ZYzA5aFExRGpIUVNnLXVDUU05eExUOEpzOEZVY3hpMGgxUkQ2MXFUbGhRbUZ6RlZISlBBN0x3R29kQ2lEZWlPMDk1bUpiX2FSUVI2ZGlMNjRRVkYwWmdrY1U4YTRNMnBHRXpUTmFIaEQ?oc=5",
-    "source": "Zacks Investment Research",
+    "title": "What Is VoIP-Pal's RoamFini Service and When Could It Launch?",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONnNiaFVUeEFXY2tlVGt3SXliLW96MlRwQ1NpWExHR2FZUnlDRjZaQVFpQmJKa2E0RXM3dWdKUUlVdTlTal9WZDRhSndfS3ZCX0tCY0RNcWE2U0o4d0hENVhsblFjQ2xCdFIySjc3ejhVSEZpei0tRGJyMzNNLW9YZ2hidnZwSmcxLU1NSDZmOWtNVFQyMGxjY0ROdHU1OENuSXc?oc=5",
+    "source": "Kalkine",
     "summary": "",
-    "published": "2026-12-29T11:45:49+00:00"
+    "published": "2026-12-29T10:30:00+00:00"
    },
    {
     "title": "How Will BioScience Health Innovations Use Its Completed $250,000 Research Funding?",
@@ -3710,6 +3722,13 @@
     "source": "Kalkine",
     "summary": "",
     "published": "2026-12-29T10:30:00+00:00"
+   },
+   {
+    "title": "World shares advance despite losses in US technology stocks after strikes on Cuba",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTlEZ05OeGJUTFpvdzhRdXpsQWhUMWF4RnlpRV9fSjM3M2RPMEtMSTJtamZFazBHYndnX2pEZUdWbmNpbVNKdHAyNElScFFqWDlZQXBlRzg1TFI2N1JhTDktQ0pjaUM5RjczTEp4T2ZnT2FkVkc5Mm5GUWQwOFR2T05rRTVqbW1xck5oaU5ETEtOSlYydzRLbDdydHBUTm00Q3M4VDAybGJsakk?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-29T04:17:00+00:00"
    },
    {
     "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
