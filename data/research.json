@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:22:44.630237+00:00",
+ "updated": "2026-12-31T23:27:57.396554+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -396,6 +396,18 @@
    "action": "Target raised",
    "rating": "Buy",
    "target": "$115",
+   "ticker": null
+  },
+  {
+   "title": "Keybanc keeps Overweight on CenterPoint Energy, cuts price target to $46",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcTl1Tkh1ZDdUTVJhSmZLcEUwSlF2QndPM1FJc1E0eEowcEZScVhPTFh0UFJMODNHUXlHWGxDRl9ZTU5qY3hnckV2Vy1QQS1Kdmt3bVNTazJOck9rSWdGQVl4M25sazFxTEo1ZHFWUDI5RW02UVdDN2FkMmR5WmZIdnVIUXVpSXcxLVUwLW1NSnhyOE16X3NuQWU1WktZY09kWmpYdFQtSktUUmEwVGdCN2oxRmU3SnlubWV3d3R0YXRkMGktTkNPaWZUM3NpV0U?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-31T14:50:34+00:00",
+   "firm": "KeyBanc",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$46",
    "ticker": null
   },
   {
@@ -843,18 +855,6 @@
    "ticker": null
   },
   {
-   "title": "Morgan Stanley raises argenx price target to $1180, keeps overweight",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWnZiNUZUeGxobGVSR0F4SzYxSTFGekw3V0pQLTBJdk82NjB6LU1wV215N0psRGFQTnQ3SXN4NzB6Ny1RZ19XZEFRbEQ0M29zaFIxdlV2eERVZUkxRGlxc05ONjdqY1VSa3RSNmZ2RE5IeDYtQndKOVhxcC15Nmxibm1TNHNKbldEUHZienZLX2lyNE9GakFuLUJHNkVkMGJwRV9DZVd0UGJTSGtQaUpIaEhQSWRmV0RTd0x4Nw?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T17:48:18+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$1180",
-   "ticker": null
-  },
-  {
    "title": "B of A Securities downgrades SailPoint to Neutral, keeps target at $16",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZllVMHZwLXQyaDJNZ1ItVHZ0YURIdU9veDBob05wQ0JxZk9aaUZXVWlMZl9iRGxUVU82UXZHQi1vOGxTczVudXNtQzZsSi1WS1gtR29ETnZldElZelpZMzBIZDlKdGRXRXo5V1JoaDU1MGVtQVhvWklnU1lkdndDOHpndW5fQXozeVBCQ0VXYUhzNGM2bl82SkNnRjluZk9VcTJFeWE5aWE0UWF3ZWE4ZDY0QktRbUo3NUxPeW9wbkdyZ2hpWllvZ2dOeU4?oc=5",
    "source": "scanx.trade",
@@ -1167,6 +1167,18 @@
    "ticker": "CROX"
   },
   {
+   "title": "Citi downgrades Mitsui Chemicals stock rating on JSR deal concerns By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTGU2ZmpoRFVmNmxfd3FCOU9FYlJQMzRmUmF2T0RuS2Y4bWprTnpvNzI0a3BRMi1tSzRMa2RTN0hzT1EtWk50cFMyT2JKNTZGMmpTOFR6VnRsS2pZWF9CM1lVbTYxbUt4ZE9aTV94T1BPSlU4eE9Raks4NHllZzk0bjZ2ZTYzZExtMXlNYWozcW9MNHFpcGJiemw4eVpVTDFYU2lFMEpqenpoTlQzT3BiVVJfRkw5aUVCczF6WEFIQXJLVTZGcnc?oc=5",
+   "source": "Investing.com South Africa",
+   "summary": "",
+   "published": "2026-12-30T11:37:12+00:00",
+   "firm": "Citi",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "StoneX downgrades Palo Alto Networks to Hold on ‘demanding valuation’",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTGdVWEYwc25SQ3BkWDhWdUNDLWNleGdlTkxUZ2hwRjRuMGxUVE5qTnozRW1acjBNeFN1S1FQYm1ESDBWMTc1c2pGOVBRd29LVGp1RldVZjN3T2tnZzlpUkxTaHRUOWtRMTFkc1BYUnNrRHhneGozbkQ4VkI1NWJzVHZBT3lrbGRrVWtkZUI1ckd6U3JobGhkLWVoR0NnbW54ZmhNTlhZaURRakZ6RnY5Z2tEaXl2eHRm?oc=5",
    "source": "TipRanks",
@@ -1415,30 +1427,6 @@
    "firm": null,
    "action": "New coverage",
    "rating": "Positive",
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Goldman Sachs raised its Brink’s price target t...",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWd0NVFHNnltZ1llZjVxMXJUMEdURXFxbFBUNm8tZDFFeFZmMkJpekxjY1I0WWNGNW5CTEstNEozWDZCazh3MWFhcFQ0a1RLSWNYM3QtVmswUllZMmoxM0xoeFVhLUZveUlEcmdFMHRUV2V5dDV3VlRMQzVwUXYtRERUdEc4ZzI5b2c5NHZScm5JN1UybU5ERA?oc=5",
-   "source": "Pluang",
-   "summary": "",
-   "published": "2026-12-30T00:25:00+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Target raised",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Truist and Morgan Stanley raise Viper Energy price targets to $53 and $47",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdk10UU5XTlg1LXJ4b1I3REV5TXNVSC1ScGRqLWpaRXJlUEpfRWM3bGlXanR3dVppVkljbWgzTDJWMXN4VzdJdVMyUHFrSGxuUmVZcW5fWlFqalB1a0Nob2o1c25nN2ZPZXJiMXcyTUNudEx5SHRUWGdYX0JFSVBrOGlFWTBJcU5ZNWFEMUJ5ZUh3VHdmOHNVT3lvckRIY3p0NWt1T3Y3VzlrUFBwMDZR?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T20:21:00+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Target raised",
-   "rating": null,
    "target": null,
    "ticker": null
   }
@@ -3634,13 +3622,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-31T19:17:03+00:00"
-   },
-   {
-    "title": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
-    "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBBTy1pM1poaEROWTVTNDVTYVdvTDZEWmM1VDhGdlUzWW1OUXNvQ3RmZTVZQ3BGVlhvbTlWNFNhUQ?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-31T18:37:16+00:00"
    },
    {
     "title": "Why Is Penny Stock Meiwu Technology (WNW) Up 472% Today?",
