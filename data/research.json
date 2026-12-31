@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:10:43.213137+00:00",
+ "updated": "2026-12-31T21:16:03.072296+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -375,18 +375,6 @@
    "ticker": null
   },
   {
-   "title": "This Bunge Global Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Thursday",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQU2UwY1BiRnU0QWZrcHVYRTlLcE16bk5RV2hETGI0SU9nSFgzcmNILXY2S3gtUjJ6QWJta1drZWdURkk5QWM5R1NZWjk3UEZWZzNwbzVJZXA1V3BTWmdoS0l1WGJ2Mm9GdkI1eWh2V3NmcWNpR3JFSkdLeGFKXzFWWjhRaloyRVZMbm9QTUxUWXNaSkp0UzJ0M3l3RDRkWjZXYkxON3lMY0pDNmVjczM3RXFMcE1rc2dmcUFQLTBIM1l2MElUeWxDS2NwcXZlLW1WSURqb1hoWUZvM0lFZHBxV0Fic2h6UzFtcm5Wb0pWQjJxbnhlVWExODJnSEFHZkFaSnc?oc=5",
-   "source": "Benzinga",
-   "summary": "",
-   "published": "2026-12-31T13:23:08+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Today's Analyst Rating | Citi Cuts Its Price Target Cut on U.S. Bancorp to $64, Citi Cuts Its Price Target Cut on Fifth Third Bancorp to $57",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQU85UjNleWhqT3MzMkhYWDFkMWh3ZWZ0SDB4bllqV1BlemZkOWRTeDNQYXFKZ3BrOWhoUTNpNlRhaWxOaldndnZyNjJ0RGM1cUtmVzdUWnBZMU1iSGxFUFFPM3dhb2RITlpjTUYtSVF0QzZXWmdUQUw4UVROQ1loSEVOZkpyOTRQVDdicUJMaThsUTZnM0tQdFpvSzZVdw?oc=5",
    "source": "Moomoo",
@@ -541,6 +529,18 @@
    "rating": null,
    "target": null,
    "ticker": "ADAM"
+  },
+  {
+   "title": "Freedom Broker initiates coverage of AVITA Medical at Buy, sets price target at $26",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVVVhMkdIU3E3WTZ0SHplbThiTGdKSmhrWVRMNFVNMjVKWElKVGoxQ1J0RFBwYWRGazg3a3NGVDF6b2NrdU9lcTRTVlJkblh1LWZBMUVvZ0lOSGVySWU4aUo4bTI3aVZqR01NWXlJQXFRODJxNWRDYkNuNmxYWHhJamxWOGZCMks1ZlM3RDZ5S3hFOG4wblB6TXdaazZuZ3FOYUhtMEgtbFZ1a2hEbWdLb2tiNVM4TV95OU9idWcyQUFyZE55dmQ4UkpfczZCMzJHSFdPalBkamNVeVk?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-31T11:53:15+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Buy",
+   "target": "$26",
+   "ticker": null
   },
   {
    "title": "Wells Fargo raises Crescent Energy price target to $22, keeps Overweight",
@@ -780,18 +780,6 @@
    "action": "New coverage",
    "rating": "Buy",
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "JP Morgan maintains Overweight on Welltower, raises price target to $273",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcDVFeG1aRUpTX3BPMXpHbUh5X3daNzFEUWdQaEpSaU1OMDdaQnhNQ05fM0piQUpsQnI5a3p1d2d2MFRaWmRFekRBQTNHOTV6ZktKS1JhQmpaaW4tREVjMkh5Zk1aanZCRzJkb0VhNDQ0VGV1WTdRZno0RW9GaDROYVk1aFRLSVE4NTBXODd2ZzRjWDYtU0VpWi12elZJbnYyZ0J0S2tzMGtLa0kwVllGTUlaYmNSclB4N1lxRlZ3?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T17:27:31+00:00",
-   "firm": "JPMorgan",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$273",
    "ticker": null
   },
   {
@@ -1239,18 +1227,6 @@
    "ticker": null
   },
   {
-   "title": "JP Morgan maintains Overweight on Maze Therapeutics, cuts target to $51",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNelZJWmIyNzhlX29yRVhfd09EcnBxa3MtT3k2SEVhOFRNRXNWclp5cFhCd3FwN0hnRXdkdmRIUEpBRl9xNDRIZ1J5WnQxc1dLWERSNmNyYnhVd0JOYTNvLU9VLUN6NFFaRHFycmR6RktoU2Nid1pNbkpNOUVsLWxURzMzNy1PdThXSVlGdzZ2WkpQM0ZZV0tfMnJvdWtndEo1dWxIOWJYNU51RC1ITHZwSFJtRjZQTW9pWDRuSg?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T03:06:27+00:00",
-   "firm": "JPMorgan",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$51",
-   "ticker": null
-  },
-  {
    "title": "Morgan Stanley raises Avis Budget price target to $120, keeps equal-weight",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZFo4cXhnWXgyTldPMENhRF9pcER1MmdMWnVSM1lXX0p5eGVBU0tURzJrelR1Q2JvVURIWEh6YmhyUVo5ekVqbVZxQzFkeFQxUjZic2dSQThDWF9aZU40RE52Tnk2LXZVMlQ3Y1hJYmZJS2VFS0hGODdkZm5RWVhORGZ3MnprTkgwOGwwaVlDRVZkUGRxREdSZ2d5R0lkTDlNZURueFZTWFpOS1pldnUzVGVXbFoyMjloWTl1R1RZazBwVjVuYy13bmFlVGxmUQ?oc=5",
    "source": "scanx.trade",
@@ -1538,9 +1514,9 @@
   },
   {
    "symbol": "GOOGL",
-   "price": 280.867,
-   "change": -1.183,
-   "change_pct": -0.4194,
+   "price": 281.25,
+   "change": -0.8,
+   "change_pct": -0.2836,
    "prev_close": 282.05,
    "as_of": "2026-12-31T21:00:00+00:00",
    "consensus": {
@@ -1766,13 +1742,13 @@
    {
     "symbol": "GOOGL",
     "name": "Alphabet Inc.",
-    "price": 280.867,
-    "today": -0.4194,
+    "price": 281.25,
+    "today": -0.2836,
     "high52": 408.61,
     "low52": 259,
     "as_of_close": "2026-12-31T20:13:25.754669+00:00",
     "week": -1.5073,
-    "month": -6.3699,
+    "month": -6.2422,
     "mtd": -3.2559,
     "m3": -16.6885,
     "ytd": -8.77,
