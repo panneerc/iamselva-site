@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:48:19.154901+00:00",
+ "updated": "2026-12-31T10:53:40.386215+00:00",
  "order": [
   "markets",
   "sports",
@@ -105,8 +105,8 @@
     },
     {
      "title": "Stock Market News for Dec 31, 2026",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oWVBfZzdzalYtUUZxVGdGdjhUV1ZDTXZwQTBfU3ZBbUNJMjdYX0lnOUF3M1RGR1cwTVNpZHlEbzNSYjYwUHB3T0t0U3BueWVMbk1jd1kxbFRfRjBTQm14VTN4dFM5cGNOUE1PQWV3?oc=5",
-     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFVKRWcyRmhlTVUtR1F2RDZHTmxuUlQyODlXdDlOZ1lsRE85OHBOUmFNUWt5Zk5kUXZsWXgxYmZhZUlqZDZjSTNOdGZQNEdoSkVyNmZnUkJKaElMOXowZTJVYzNqQ0hudy1WUXo2eUhmT1hSUjNLUkdkRVAwMFZkZUNLNTFaRHJ0dFh1ZHQwdG9hUnc?oc=5",
+     "source": "Yahoo Finance",
      "summary": "",
      "published": "2026-12-31T07:20:00+00:00"
     },
@@ -137,6 +137,13 @@
      "source": "Yahoo Finance",
      "summary": "",
      "published": "2026-12-31T05:44:40+00:00"
+    },
+    {
+     "title": "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027.",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeVpBMnRsYko3OVVYRjMyUzhUTTRWbWxhX1FsRDI0MFlBT3FZS1J1clBfZERHbEs4WXl6d3NEVDdRb2RmbkFSZzVRYVRCdWFDSUdPR3VlVXlUNDZvMWFHVGhrVEViaXl4alFvRXM0UEFTVmZLVEJSTXZMeGpDNVFCakxkeEhNb0NJbUR3WTIzY3BJaFN6WWhkTzNfYw?oc=5",
+     "source": "Yahoo Finance",
+     "summary": "",
+     "published": "2026-12-31T05:24:00+00:00"
     },
     {
      "title": "Gen Digital (GEN) Breaks New Ground With Shares at an All-Time High",
@@ -284,13 +291,6 @@
      "source": "Industry Odisha",
      "summary": "",
      "published": "2026-12-31T00:00:05+00:00"
-    },
-    {
-     "title": "Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWMtamhrSWV5TkdvcEUyTUJzS21fOFZqcEdOckJrblR0eTZpUkdwMVJ1WUhpOS1fSld2a01NUEVQZ1ExMnNSUmJDVmMzUUJiSklNREQ1cWtoU3JqTUUyMHlHYnRJSDByQzFUVm1CV3JvMGF2c29DSmdJN0tKeFozRVB1QUFNdm5UM0ZDUFRLNU1RemFvbmZPX21MY0dTbG9aMmhCZ2Q3eVQ?oc=5",
-     "source": "Yahoo Finance",
-     "summary": "",
-     "published": "2026-12-30T23:22:50+00:00"
     }
    ],
    "feeds_ok": 4,
@@ -299,6 +299,13 @@
   "sports": {
    "title": "Sports",
    "items": [
+    {
+     "title": "Ireland Cricket: Can Gary Wilson's side bridge 12-year gap in 2027?",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWU5oN3ZIVUJDS1JDZThxYTYwOThaeEVrOHJxZVZVTHFaME5yNjNrYzhyc1Q1RFk4T1NBWGE4QkM4Rml3aEh4dFRZUW50T1QwN1pmOWYyUExMWkpKVlA4RGJPVzNnZ0xXV3Jhd1NBTHdYTW9yVXZKWUdFMVprUGVSaVJsRjVKYnBILUlmSWdDSE5RTVlkWUhpMkpjUUlUTmxYdy04czQwNFZTZjJzM0ZaWXBLOWdOOWw3bXg4aWFmNkZHUEZjbzlnYTE5T3ZZOFRFeXp4T2pMZ1VuNnlHN2R5MTh6WmVoMWhjTE1hTWRFaUg?oc=5",
+     "source": "BBC Sport",
+     "summary": "",
+     "published": "2026-12-31T10:46:24+00:00"
+    },
     {
      "title": "Cricket: Ben Stokes hits his first half-century in the Big Bash League!",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWEpMejY2NnlNY3hrXy1fdWJDbEtJWGx0cVh2NTFOQ05GbTFQZFJGMVB3X1BYdjNONUxfNEJ3emgyMmdjMHo2eXJPQmJRcWVCTjJFR0llN3h5cE5zUlIzcTdLWEc5QU9pR3ZTUkFHTGZRVFI0Szk5QXViR2tNXzhHRHRjWEVwazhMbDQ2YWtTcnAzczAzQ1hLSEdqLVNZaHFqYUliVVhyUWhzM3ZjdDNtUlR2ekNfXzBE?oc=5",
@@ -312,6 +319,13 @@
      "source": "The Times of India",
      "summary": "",
      "published": "2026-12-31T10:38:00+00:00"
+    },
+    {
+     "title": "LA28: US women's cricket team fail to qualify for home Olympics",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdDU3VlZlNFh2T0JOc2J1WjJtY19VVFROTXBzWkJqNFJaQTVPR19yRF8wX3B6MG1HbE1rWG9Gb2hTRmtEN3hpSVlvd3pFZ3FYSUJtc0RmT1NIdG1HMTV5MWtHSTh5TGtsVmhfYUpZRVR4WEhhMTdwWl81RkhsU1dfVDdzZmtXMlR2VWtobzNTcXR4T2FMOGNwbXhxYy1oa3o4SjQ0Q0V0R2I0bENCMFJ6UGFfZ9IBtgFBVV95cUxPZHhMNmlaWXVaVlBZS3J1UWYxc29ObkFxeFNiSkM1cmo1YS1paTFPb0p4NWJnUDJ5Q3llUEJWWGpxUzhyc1ltVWFBbjBrWmpEZ185eVdYeGxOeGJPOG5QcGpETzZjLWdmNjVPenBEaUlYd25meld4NlNfY0RHSWM0bGNsS2RsbHVQc29KbUttMC1GWDQwU3BJM0JIX1h3bGIzVzV4b2pyTUpJT3pZeXlZd0lGcTBzZw?oc=5",
+     "source": "Rediff",
+     "summary": "",
+     "published": "2026-12-31T10:37:50+00:00"
     },
     {
      "title": "NFL Week 17 ATS picks: It’s time to zig while everyone else zags … right?",
@@ -447,6 +461,13 @@
      "published": "2026-12-31T08:52:27+00:00"
     },
     {
+     "title": "Milwaukee Bucks vs Atlanta Hawks Dec 31, 2026 Game Summary",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfa21jWFM4eU9rU09iRzREVGFVTU5xRmwzWmZTYmMtdTlNR2dzaHhfdmg0OG56Ym02YkJuWXBhbGhzc2Z1SWdQZjNjLW95OXVVa2hmanZrOWhMdw?oc=5",
+     "source": "NBA",
+     "summary": "",
+     "published": "2026-12-31T08:39:42+00:00"
+    },
+    {
      "title": "MLB Gameday live updates: Nayarit at Hermosillo game on 12/30/2026 free",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4aHJxX1FMZ0hmYjZQVThEdzVzbHcxV3ljMm9qNk5RZElkeVR6ZTRsSHd1Vl9oQWw4MWVOQXdnci1EaGZMbGFxZzctWlRCb1pqVnU4NE9EU0xZWkVyVGFhbkZBVnZIaktxWHZNQ0RVQVZ0TVdxVUE?oc=5",
      "source": "MLB",
@@ -461,11 +482,18 @@
      "published": "2026-12-31T08:30:16+00:00"
     },
     {
-     "title": "The top international cricket run-getters in 2026",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMHlNd3QwOEhESnlDUEhCRFB5ZXdpX1NLWmtsc1RjNF93NVk3bXBHR1kwM09wOWcxc01zSFhHSlZORjQ1cDl2em1uS1Q3TEhGdGRKRlg2QTJKS21DVFRCb1RsVHNUTDZRQXl6Y2l6MDhfMlk1R2l0NW02b0xzVjExV2djcktYZ2NKS0FOR0RiVm85V1U1dEIySnJsMA?oc=5",
-     "source": "ANI News",
+     "title": "Denver Nuggets vs Minnesota Timberwolves Dec 31, 2026 Game Summary",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ocU9zcjFFUlJ6WHlVVjRIUEt4dHhNN2VRZUNGd0pqSlVfRWpORTI5OU9VeU5fNS1HN3E1cF9lTklIVFYwWkhqSVZabHFIR3N2TDI2QmNHNmlZdw?oc=5",
+     "source": "NBA",
      "summary": "",
-     "published": "2026-12-31T08:30:00+00:00"
+     "published": "2026-12-31T08:29:37+00:00"
+    },
+    {
+     "title": "Asian Cricket Council Under-19s Asia Cup Photos",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU19MeC1PUDU5d1RoaXprYm8zNnBkcVpINnVwQzV3ZXFoNFMyMjdlNUZUZEo3LXd6REI5SnN5SlA2ZEx4V1ZBd0RnaXJPbkZfX0xVeWhDaWZWMVBab09YaVEyNGhOWm1BYXJYM2lPS2JpM3cxdldCSnVPeDBqcThrYmFldjFrQ3ZOQXltQm54ZkhYR1JIOHVJdEo3WFJNZ2ZweHdaTHZUaG9iZE0tZll3a19hWUVsSDVVSWl6MkhRd05jOU5kT25sQ3Vn?oc=5",
+     "source": "BCCI",
+     "summary": "",
+     "published": "2026-12-31T08:29:01+00:00"
     },
     {
      "title": "Transfer sagas and wonder kids - young players to watch in 2027",
@@ -550,34 +578,6 @@
      "source": "Rediff",
      "summary": "",
      "published": "2026-12-31T07:08:28+00:00"
-    },
-    {
-     "title": "Nathan Lyon ‘in the plans’ to tour India as Australia coach pleads for Smith to play on",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMzl3dHNHSHo2LVg3aFlVRzBQb2Nmc0REeVpkN1E0b0dNSEd3QWdaMHJfOFJEQjVNcVhMZ0o1MTljdnFwRzNJVGtQYnh4RjlaVkFIZmY4TmlpYmFHWmRHUE5XUzFrREVpVmk5YjBkVDFxQVpLRE1keklsbldsaTJWcHo4UW9YUGJCNk9ydnlmWVhMR2pUUklqWFZseUVrUHZkNWk0Y1U5aw?oc=5",
-     "source": "The Guardian",
-     "summary": "",
-     "published": "2026-12-31T07:00:00+00:00"
-    },
-    {
-     "title": "Children playing cricket pick up live hand grenade",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTktsTXdGR2N5cTdrSHNrRXYtNmVDeklSWWRFeVdNLU5uNzFHcVNHVVhzd0VKQXBqS0s1dXRFeWszVWVQdGx2S0lGbk84OFByT2RFdFk5dlBqRGNBTnJtM29UV2pXd2lCMndfaGNUeDZpckZPVWRaOUpqaGpyM3NXYXRZVmJhaEZGM2tGMUE1LVFMdmsyVkczdHBvcnZTaGk4OVE?oc=5",
-     "source": "The Hitavada",
-     "summary": "",
-     "published": "2026-12-31T06:57:26+00:00"
-    },
-    {
-     "title": "Test Cricket's Best Of 2026: No Bumrah! Who Made The Cut?",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMXJUSXBiOXZtODJzMFRNcFFwblRQR0RlelZhalEtQXBRUlIzdHpfRXNzTVlkRnlJWTFmTUp3cGNHRW10Z3d5ZW04YURxQWJnZmduWV9lSEx2RDQ1RkZCVkxPOEE4b2VobXBmNzdyOFdVZndWcU5DY2p0UHJvcGxmOHB0cTZfWWE2czljaU4zc3pfTkJCVlNSaWQzdUFmd0JhSnEyR3Q1MNIBqgFBVV95cUxPYVVWZ2swX3pKMXBWSk4zekk2NlAtYlBLanZXeWxOVV9hX3Fqcnp3aEhoZlZpSlhNS2twMEtPa1oybnNmekhBVk1MTURETkgwc3FQQ1ZQN1BaLVJqc0EwR05HbjRiT0tmTnlDcC1QM3VvTUtBWWZFYzhRanNScm50QkpjbXhmazd6aXpjamlxSDJtVHJrSmY1NnNHYmhMYzFKUEpSclhZczFMUQ?oc=5",
-     "source": "Rediff",
-     "summary": "",
-     "published": "2026-12-31T06:55:04+00:00"
-    },
-    {
-     "title": "Fantastic Finish: Warriors escape Rockets in thrilling fashion",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdE9zY184UFBBUWNDZHN2bXJacEk5QTFUQXA0RGd6dEVxTjFNc0o0ZWJVcnM0bkk0M2lwMko5MnZDY1lMejluck91b0cxRWhJb3ZfSmNyYVo1OU8xVHR3YlJHX3ZhekdaYk1XMmMwMWNFZUFnQVA2UGRuV3FQeWFaZFFKZWd0MmxTT1R0SHhxbGVsMWVTRm1pMA?oc=5",
-     "source": "NBA",
-     "summary": "",
-     "published": "2026-12-31T06:45:25+00:00"
     }
    ],
    "feeds_ok": 4,
@@ -601,6 +601,13 @@
      "published": "2026-12-31T10:00:00+00:00"
     },
     {
+     "title": "Fulham make Alvaro Arbeloa sack decision after Arsenal defeat",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaTdvMENzMHFfT2JCWGlILXhxUmdDcVl5RXRZeE1HSmRmMGJhQzdJYjVuT0wxYXlLU2NlYldSUWtRZ0k1Wm5xdF9VODFvV0p6THE0YnpPVmFRVzNCazNDVlBZaTFEVTNJam96am55M1Jvd3k2SjJuRHBETEg5a0NFbmk2LWozQXQ2WnlnamlSUDVxdTFOcDZWRnJhc05FbnBETWNvbA?oc=5",
+     "source": "London Evening Standard",
+     "summary": "",
+     "published": "2026-12-31T09:47:41+00:00"
+    },
+    {
      "title": "Myles Lewis-Skelly: Arsenal boss Mikel Arteta will not let England midfielder go in January despite lack of action",
      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWUQxRVhMWm5sMUMxYnRkUXpodHMyRVpfMEI2d3V0QTZFQjBvcVhRX0VpNEdRdmZYWHVtZXh4R0RDaWM2eDNzVnZ6VktaRTA4TDhLZEtKMThpNXVwYjZ5NmdBSTIwZWUzTmtlRDBkSGpWZlJMaUExNWdsMFpkUHJqWTZwZVdnejhRR0dMWTJwWWJoWkZUeENKRl8xd3NMb3ZnVEVna0NSMko4UHNXRl9iTGVuZEZwUlE3RWxzOU03dG1TeWN2ZXVFMTdablBma2s0dzdEcWhsWjRCaFVVWk9lZGptVWdObUhuVFRBYXdGdVdDMkRm?oc=5",
      "source": "Sky Sports",
@@ -615,18 +622,11 @@
      "published": "2026-12-31T09:31:50+00:00"
     },
     {
-     "title": "Arsenal get Nusa update as RB Leipzig ‘change transfer demands’",
+     "title": "Arsenal get Antonio Nusa update as RB Leipzig ‘change transfer demands’",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbExwd1dvZHZTOWNhUzdyQUtrN2hvRVEydW9jZURrWFVyMktPLUlHSHd6UEhCRzVRQjVkX2I4aXEwa05QQXpRUFJmcTdLVDZnQVJLX0Z2Rld3d2ZGaGdfVkgweW83Ml9LRU1LWlp2U2R3OEo5Y0tNaVdPdWRuWlp1QzNjN3NYZ1NoMlNtQUNHU00xTFdRZ3JSSQ?oc=5",
      "source": "London Evening Standard",
      "summary": "",
      "published": "2026-12-31T09:31:31+00:00"
-    },
-    {
-     "title": "Fulham make Alvaro Arbeloa sack decision after Arsenal defeat",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaTdvMENzMHFfT2JCWGlILXhxUmdDcVl5RXRZeE1HSmRmMGJhQzdJYjVuT0wxYXlLU2NlYldSUWtRZ0k1Wm5xdF9VODFvV0p6THE0YnpPVmFRVzNCazNDVlBZaTFEVTNJam96am55M1Jvd3k2SjJuRHBETEg5a0NFbmk2LWozQXQ2WnlnamlSUDVxdTFOcDZWRnJhc05FbnBETWNvbA?oc=5",
-     "source": "London Evening Standard",
-     "summary": "",
-     "published": "2026-12-31T09:24:17+00:00"
     },
     {
      "title": "Mikel Arteta gives new Myles Lewis-Skelly exit update after THIRD Arsenal snub",
@@ -843,7 +843,7 @@
      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNX2R0X3Ayclo5NkV0bkx2c1NUTG1WaVpkSjhtNURTS1VmM1dfa0FLOGhIWmloR0NpSUV0T2xadEZOSnVOd1ZVOFZobnpRWF9jY0trQ3U5Z1J3RldCZkpCZTBEdHJXcE9fSUd6UVROeDNER3BLM1Jadk5CZmxvRWZLOElManBSNy1tdktJZUJQUjFiRVYwTlhCa1MwUkE5dERBay14SmVnOVRtRVVCeUE4bXA5X0tsR253eXBmbkczVGNxTW8zQU9MVWVhZFpYQ0VfQjhKa2tRX3MtZEh0YkZJWlhtUlRPN29PT2xCUVBR?oc=5",
      "source": "Sky Sports",
      "summary": "",
-     "published": "2026-12-30T17:30:17+00:00"
+     "published": "2026-12-30T17:32:14+00:00"
     },
     {
      "title": "Can I watch Fulham vs Arsenal for FREE? Live stream details and TV guide as Cottagers host Premier League leaders",
@@ -1098,11 +1098,46 @@
    "title": "India",
    "items": [
     {
+     "title": "New Year celebrations LIVE: World rings in 2027",
+     "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+     "source": "India Latest News",
+     "summary": "While much of the world is still preparing for New Year’s Eve, Kiribati’s Kiritimati Island will become the first place to ring in 2027 when the clock strikes midnight at 10:00 UTC (3.30 p.m. IST)",
+     "published": "2026-12-31T10:50:34+00:00"
+    },
+    {
+     "title": "Karnataka 2026, a year in review",
+     "link": "https://www.thehindu.com/news/national/karnataka/karnataka-2026-a-year-in-review/article71835770.ece",
+     "source": "India Latest News",
+     "summary": "Here is a collection of year ender stories that look back at how 2026 unfolded for Karnataka.",
+     "published": "2026-12-31T10:50:09+00:00"
+    },
+    {
      "title": "Big decisions ahead in 2027 for Hyderabad Metro Rail expansion",
      "link": "https://www.thehindu.com/news/cities/Hyderabad/big-decisions-ahead-in-2027-for-hyderabad-metro-rail-expansion/article71875588.ece",
      "source": "India Latest News",
+     "summary": "The first package under HMR phase II covers five corridors with 44 stations. The second package involves four corridors.",
+     "published": "2026-12-31T10:48:54+00:00"
+    },
+    {
+     "title": "Andhra student found murdered in JNU hostel room; no weapon recovered, police probe circumstances",
+     "link": "https://www.thehindu.com/news/cities/Delhi/jnu-student-found-dead-with-head-injury-at-barak-hostel-police-probe-under-way/article71872087.ece",
+     "source": "India Latest News",
+     "summary": "Third-year B.Tech student Ravi was found dead with a head injury in Barak Hostel; students living in the same corridor say they heard no noise or disturbance, while ABVP protests and seeks a time-bound inquiry.",
+     "published": "2026-12-31T10:47:56+00:00"
+    },
+    {
+     "title": "Can Tamil Nadu really empower its village panchayats?",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQTNMSGw3b0tvMkhQUE1BMEx1VDVQdzJLeEZFYjM2bmV3Q194OHgwLWdoaDJGVFFlVkNobzFvWGJaVElGNmdmaFRJeElYMjZ1QXk2Nlc1a0hSdlV5aFdGNURTZ2oxSmNUT0tUZFVuUzdsT2dZOG1ycWFtZU4zNWtjWGJ5cUtGN3BaUkRReExkNWZxdlk?oc=5",
+     "source": "News Today",
      "summary": "",
-     "published": "2026-12-31T10:44:25+00:00"
+     "published": "2026-12-31T10:47:41+00:00"
+    },
+    {
+     "title": "Year in review 2026: A look back at the churn in State politics",
+     "link": "https://www.thehindu.com/news/national/year-in-review-2026-a-look-back-at-the-churn-in-state-politics/article71840395.ece",
+     "source": "India Latest News",
+     "summary": "As 2026 draws to a close, here is a collection of stories to look back at the key developments that defined the political trajectory across India’s States",
+     "published": "2026-12-31T10:47:31+00:00"
     },
     {
      "title": "Gandhi family can't be judge of constitutional propriety, BJP hits back at Rahul over delimitation claims",
@@ -1145,13 +1180,6 @@
      "source": "India Latest News",
      "summary": "India’s copper exports to the U.S. are relatively small, and refined copper makes up less than 0.5% of that amount",
      "published": "2026-12-31T10:35:44+00:00"
-    },
-    {
-     "title": "New Year celebrations LIVE: World rings in 2027",
-     "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-     "source": "India Latest News",
-     "summary": "While much of the world is still preparing for New Year’s Eve, Kiribati’s Kiritimati Island will become the first place to ring in 2027 when the clock strikes midnight at 10:00 UTC (3.30 p.m. IST)",
-     "published": "2026-12-31T10:35:04+00:00"
     },
     {
      "title": "Sitharaman releases special 'My Stamp' to mark golden jubilee of Indian Civil Accounts Service",
@@ -1348,34 +1376,6 @@
      "source": "India Latest News",
      "summary": "The walk was held between 7.30 p.m. and 9.30 p.m. Women from different parts of Bengaluru participated, checking the condition of the footpaths, cleanliness and lighting along the stretch.",
      "published": "2026-12-31T09:13:20+00:00"
-    },
-    {
-     "title": "Former MLA Selva Mohandas Pandian expelled from AIADMK",
-     "link": "https://www.thehindu.com/news/national/tamil-nadu/former-mla-selva-mohandas-pandian-expelled-from-aiadmk/article71875929.ece",
-     "source": "India Latest News",
-     "summary": "There were reports that he would join the ruling Tamilaga Vettri Kazhagam (TVK).",
-     "published": "2026-12-31T09:10:49+00:00"
-    },
-    {
-     "title": "Woman’s alertness helps Bengaluru police bust inter-State sextortion racket; three arrested",
-     "link": "https://www.thehindu.com/news/cities/bangalore/womans-alertness-helps-bengaluru-police-bust-inter-state-sextortion-racket-three-arrested/article71875906.ece",
-     "source": "India Latest News",
-     "summary": "When one of the victims went to his house, accompanied by an accused, to pick up the money, his wife grew suspicious and alerted the police through emergency helpline 112",
-     "published": "2026-12-31T09:10:33+00:00"
-    },
-    {
-     "title": "Oil prices up 5% after report that US is weighing new Iran strikes",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-     "source": "Reuters",
-     "summary": "",
-     "published": "2026-12-31T09:06:11+00:00"
-    },
-    {
-     "title": "Who are Jhon Arockiasamy and Vishnu Reddy? Tamil Nadu CM Vijay’s close aides appointed as Special Advisers",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZmZMc3NuU1kxV05ZNmVjY3VMXzB1ZG82eG1zaGVXSFBDbnd0MC1Xb1NjeE9FbnBYOGQxZ2xJSFFGREJmZGNodjA0V2x6eDNQSHZneGpLYmtsSWxrdm95YndEblcyTE83WUdvZkpmdjN1c2d1RnZYbnlaVnR4Q3NPS1hxWGFvRDJNYlNqaVliakphdnpOSC1IekRuaG5Tb2k2dlYydlVIVExqdjJsNzA1ZXZWY1ZCN2tidU0ycGhNcW5FMEhON0tUV2M2MjRqVFNrX2kwbnN0TkM2aTd6SzJUUThaam9SMHhxanFqX1NYcHd4d0XSAfgBQVVfeXFMTTZWS3MwLTEyVy1GRlkwLTNWY3pqbWx3NUJ4ay1CcHN4Y1JwWEhKUEMtNk0teUhHMWlIdmt6MXFGNzlQZWVwaXNGbDNCRXp0NWllTV9RMnU1QUpPZFhIUFRDc3dvMWQxRWdHU2FhT0FkbFFWM0dTWUVwMS1hTnYtTzlhc0dSV1U5eDg2bWtpX2M0VFB0X2Z5MkxEYjRsNVFrREYwR0hoeUFWQnVFUkNnZWFmYXluLTJpLTYtdHA0WEVZSElMUS11RmNWMFQ2WmRfNFF5WWVzYWJvQndQZktSd3VMNG44ZlpQQTZoQzJDNWZ4ZHMtTTBWR0w?oc=5",
-     "source": "Livemint",
-     "summary": "",
-     "published": "2026-12-31T09:03:38+00:00"
     }
    ],
    "feeds_ok": 3,
