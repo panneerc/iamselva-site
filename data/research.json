@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-31T08:17:34.556473+00:00",
+ "updated": "2026-12-31T08:22:38.668388+00:00",
  "finnhub": "ok",
  "analyst_moves": [
+  {
+   "title": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNEEwRVp0a2NjdFdZMHVWSlp5R3hLSkkxVVpWVjlTeF9mNnJNX08xbVcwUkJuYzdMeklkY3g1MnBNNjZoM0lIWWpVWHdycTBoMGUtbkJEQUFXY1laYTBJcUl1c2dGeVJqUThoS3pzVHh0RC1fVXpuSFVXSGdiTnE0aXBKY1NOcWJyd3NBT1VlcC1KS1Bza05QUEhyVlZRVVJWZmdQMnM4ODlXMThyQWZWUlM1ZkhwZ0h3RjFtRV9PbktpeHliZ3hRWjdJTGNPZVNkWTBUag?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-31T08:02:08+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
   {
    "title": "What BellRing Brands Shares Upgrades Means For Shareholders",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaHhHZHlFX0w2cjlOVnNfOVhoSU5lcmV6SllMN3R5eElScktWcXh4QXVfa05vX0tGU0hWZ1BmNlZJTFlpZklRc1R2bzNnOVBlVmJvSGZKajFQWWplUWh2akRnTHN1VzJtblNhWkVNSEhMTUJYdWQ0WEk0RTVCbVVvUDVqMWtVX1FkeGg2TUNZa1RNZHVxNXA1QnlITWtHbWhUd3RmNA?oc=5",
@@ -24,18 +36,6 @@
    "action": "Target cut",
    "rating": null,
    "target": "$57",
-   "ticker": null
-  },
-  {
-   "title": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdF9ScjRYd3FfWE1YbDJOSlJZMFVEUUl6RnJESlVjbDQwVmNyZFhUWHlRam0zRnNaNjNrdTBvd2M5STA4aEc2QnQ0NFlsYzJNQzVGZXpJSjlfdDc1eFJUTzVsY0hsalBVdldZWk85a1F3M2FoZC1NbVBFNmI1NW5wTVdYWlRtVmFuMkdjTW10LTZXMUJja2pFNjFhM2pwemd4WGR5c0gwZ2Y5NHNPTGptVmpKQlBwVDJuWllIY2FxN0dGRnpINVdPMnk5MXhScGJMN1dQcWZyRl8?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2026-12-31T02:36:27+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
    "ticker": null
   },
   {
@@ -111,6 +111,30 @@
    "ticker": "NTSK"
   },
   {
+   "title": "Morgan Stanley raises argenx price target to $1180, keeps overweight",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWnZiNUZUeGxobGVSR0F4SzYxSTFGekw3V0pQLTBJdk82NjB6LU1wV215N0psRGFQTnQ3SXN4NzB6Ny1RZ19XZEFRbEQ0M29zaFIxdlV2eERVZUkxRGlxc05ONjdqY1VSa3RSNmZ2RE5IeDYtQndKOVhxcC15Nmxibm1TNHNKbldEUHZienZLX2lyNE9GakFuLUJHNkVkMGJwRV9DZVd0UGJTSGtQaUpIaEhQSWRmV0RTd0x4Nw?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T17:48:18+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$1180",
+   "ticker": null
+  },
+  {
+   "title": "B of A Securities initiates coverage on Ring Energy with Buy rating",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMVFNbVo0SWpULThPanh4aDY4SzEzamdyTjhpdFZYaHlSLUphdF8zdGNPZXZhd0FhSTdQRkVEcEtSalBud3ItbGo1OVJ4MWlpT2R3SlZWZUZlWkFZVUw5WkVHT3BaX3d5WWxoMHByMGs5TFdLbVdBTHJJZXUyVTB4cEVqXzNaVXdqX2g1VkN6LTRIZHJGWmN5cHlYRDctWmo4N2hIM2ViQzJrVXNjUTVyYmFSSWxpbTlVVzAzbVlvdi12S2ZXZkMtWVVyUQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T17:46:32+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Buy",
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Freedom Broker initiates coverage of Cameco at Buy, sets price target at $81",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSzF0ZG1VNmFGWU5BVmd1ck5uRU1vOFVDalltU254MmVuaGZaZHhIQVhOY25INWotTkNRRkVZVVBBQm5JNEFUcTg0ZjhFZ0RqUHhCT2RkZjE1M1VEQmlkWElCSUdOSE1qTkZGejAyYlJYcGQyUzdLQVNZRU9WVm5wd1A5Z285RGZKQ0dpNC1aSHYydzlRdGRVVm1FMTN2YkYxNFdBTEV2TlpyQWc1YjBocVhrVTZaRG5YN1UxRDlXMFBaaS1QODkzVkotQVlCbFFVSEE?oc=5",
    "source": "TradingView",
@@ -132,18 +156,6 @@
    "action": "Target raised",
    "rating": "Buy",
    "target": "$228",
-   "ticker": null
-  },
-  {
-   "title": "BofA Securities raises Palo Alto Networks price target to $430",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWU0TURFdHFUZE02M2Z6VF9ESy13d1FYcTdWZ0ZvdmNmSERrY1lnT3ZBOVFzcGV2c2oyN3R5Ul83SlhoT0FqWEJGenNjc0tUNEpSNm1ycHRsTHdYVkZ3a0FXcnZSbGtncW9abFNqaUpUTGZyS19pMFg4RlFQZ0xLRFZvSDJ5UWJEMDk5dXpIZk9hc2hENWhsSHBtNUZfM2RZMmlsOUxmU0tQTENJTXBpbWpEUkYyZw?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T17:28:13+00:00",
-   "firm": "Bank of America",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$430",
    "ticker": null
   },
   {
@@ -204,18 +216,6 @@
    "action": "Target raised",
    "rating": "Buy",
    "target": "$300",
-   "ticker": null
-  },
-  {
-   "title": "JP Morgan lowers TPG RE Finance Trust price target to $8, keeps Overweight",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMUR0UHhTMWpVTk9aZG4xSExXaHlMVnJxbTlfTU5YMF9ST2NGak91bWMyTWk1WjFXRTdnMm1SamxGX0RMOV96b1N6cnh3QWl3dWh2d2p1VnB6ZWtRRFNzQzRQRVpIblhnbmdMbWJ6RlNjRzF1VGg5VUhHeGF1ZHRNVHM2Q1hmVWYwOFJpbG5zdmxPZ2RSdGl1NzlaeUZOSVI4NGN3dTlrdzdWcC16SHg4ZldkMzVnb2VncmlRa05SdUJuU1Yz?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T17:08:10+00:00",
-   "firm": "JPMorgan",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$8",
    "ticker": null
   },
   {
@@ -496,8 +496,8 @@
   },
   {
    "title": "This Kaiser Aluminum Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Wednesday",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPQlAxNVB4bFFOWGJ4dlhXcWN3dWFmRkVNX1VBNnVHLXNPcnFGVUpmQjRwZk5iM3ZQTTQydFNFcXh0WFBlbzJuMEVsNS1UNmpwTmVDTlE4Q3hTTWJoOGRtTHZFajhnRTNpZWJRSGpzX1JKVEJIQlZPWFJ6VThHdWhfLUtacHFNeERwM0lUaU00RzhyZGFmMGNEQ1ctdExudjRKUjc2QXc1M2dheHpvaXRwTnlXWF9rdlowZ3BNa1FfTXRKSDBhQ3hhSjZ4VE1XemZ1TG16OGZNOFBJR2ZFOHZrOG1sVDZmSnpTUzh5MHVDcTFVMlpsRTBvM3hyNDNaclo0U2pScm9lOA?oc=5",
-   "source": "Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWT01FVi1faThsNGZ1bHhZQjQ3eS1qVlhkSWdhQjVHQmVDUVBzLWFMXzc3Z0lZNW9EanJMckF5X2ZVOEJYd1RrNEktdkllY1JyY0E?oc=5",
+   "source": "Longbridge",
    "summary": "",
    "published": "2026-12-30T14:09:14+00:00",
    "firm": null,
@@ -819,6 +819,18 @@
    "ticker": null
   },
   {
+   "title": "Baird maintains Neutral on Nordson, lowers price target to $337",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcUJ3cDMxQzRlU1I4RTJaTU9pN0wwSWRMWDhsMllkaVBjZENYaDRwMkhMZmVHMmZmQWZFNDVYenVDb281RnpFS213dWpOeEE4dGxfN3h1TlNkUUYzbVY1QVA3ODFnTkRYYzNHRlowbmdqcnMxd0hPZGJPdjY4ejNRcVNaVkpubmtUNGJkeEZMZXVYTDQybmdQVV80dUZoYzVrOTF6VzduWl9TTlZMdUl3azN3?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T11:47:28+00:00",
+   "firm": "Baird",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$337",
+   "ticker": null
+  },
+  {
    "title": "BTIG raises Healthcare Realty stock price target to $24 from $22",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSnk3MEQ3Y3lTYzgwZG5NeE9NbVZMSjluU01DRXJLeFBLdU1Xa3h0dnZkQTVkbTYyV3prbjZJZUMwSldreUNIRmVnOU1qUm9MOTlIRURqSTRRLUpKTFJzSjdZa1NCc3NvbExYTUMwYXZ0NE9ieXRpVHZPQUdlZ01KSnBKb3l4aXB5M0JOQlFQZllDZHc4NWc5WTVjVTVNRE9Db0VWQ29kQjAyb01BQ1dXNWlGTUFibWZyTFlpUlIwaw?oc=5",
    "source": "Investing",
@@ -1071,30 +1083,6 @@
    "ticker": null
   },
   {
-   "title": "Truist Securities maintains Buy on AMETEK, raises price target to $336",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMndxbEFfQy1SVUI5enR5dkZ5U0lwZjFRZndtQWtKcGNlY3VnZGJBaXZtQVBvUmYxYy1FSXNsUkZ5VjRVN3JJRXVmNW4zQUZyTUpJQkFDZlA2aFUzUTRtelhqTE01SjJ5TEU4anY3WDhsRk9hX0RqWEVJZ1RSQzI5dU83ZzhGRHpkbUhDYUF4Mi03b1VqVHptT2lyRGZYWm9WS0JDR1NJOXJFRnd0cVctaEwyZTd0TnRFSjVrSTZmUlpNQnpV?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T04:38:46+00:00",
-   "firm": "Truist",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$336",
-   "ticker": null
-  },
-  {
-   "title": "Jefferies raises East West Bancorp price target to $160",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPME9fejdOMGFHN3ZubFUtd0c2dnVNdjZyOS1GRE5ZaGJNMHF3WlRvM2Zmbno0c0VYQzl0UmlBelhUNHpxMlZjOEJNVDR1QmZvN1Q4ZnNjc1UwUTJLUVZ4dFpPWVlWaFRHLTV1TVhqMFZTaUxnbUpVSHo3WTQzWmtkckN1MXRBdXJJNUVOaVktTnFqWjFHRlhJVC0xWm1jVEFEQ3ZUUXZBWXJXVThJ?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T04:32:41+00:00",
-   "firm": "Jefferies",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$160",
-   "ticker": null
-  },
-  {
    "title": "Macquarie downgrades DoubleDown Interactive to Neutral, cuts target",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORzR1UGNYUHFGTV9Vc1JWanRSLWVoMUdMaWktZU1RaXNwWTl6a09SVHNNcXNuMWRJMWRtWWhXTFhEaUR2WHNTNjUteHpPZ0hVTXpnNHZjcFU0cUlTbi1EbTFEQVBZRl9jNy1CWTFLd3pMV1MxaXotMm9sTVZ0NkpCdXp6RnpxNFV2MG15aDdXR1pBWFhuRzBvVDBzallIMjgyUjhpREtFYXJ5cDZxZjJxZUhENGdqVnFMdE16dzAzYVJxWTA?oc=5",
    "source": "scanx.trade",
@@ -1227,18 +1215,6 @@
    "ticker": null
   },
   {
-   "title": "JP Morgan cuts Array Digital Infrastructure target to $43, keeps Overweight",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRHVUUlJDNXpTMXI4MEZhd0JoQmU3RGdwT1dfMmIteE9CbmdBLWpLZFB4QkkzeHNsTVkxUTZZaVBVb1FCYUxzU1A4ME5ESmliZXlGNFRyMm52NGFjM0pfSGwtaGZ5Qjh0M1JUYW9DSzU3Um1tWVBMc1lXRmtfSEY5RlJkLXhacE5UTUJzWW5CTUphSWpwUG5nVXpfME8xaFB3UlYtRXFPZFlSb1V6RlMza0hIRlI2S2stU205cEpjS1Zjdw?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T00:55:34+00:00",
-   "firm": "JPMorgan",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$43",
-   "ticker": null
-  },
-  {
    "title": "Morgan Stanley lowers Public Service Enterprise price target to $85",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTzVxaVlJV0J3Q2hzbF9KR2JWQ3NCOEJtc2lHV0VJZExOOFR5MlJLR09faEI3ZWV0M1psX1oycTlIczNHZ0FQQ05YX0E2WFphVzF5UnJIa3h4MGJuTHVHRjhrS1NEYUFmc2JZckVfRkt0WUpDZzRvb0hPRlVKaTlsb1p0RmlyVXBIUndQR3lmTFA1WllaSUtLcjJtSGltcWUxN0FKQWM3cXgyeDhNaWpTRDlNUGZkVDNHOE90VA?oc=5",
    "source": "scanx.trade",
@@ -1359,18 +1335,6 @@
    "ticker": null
   },
   {
-   "title": "Goldman Sachs raises Science Applications Intl price target to $110",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZloxeFNGNVhlMVJXSnJFVGFJWUZtZDdlMXV2S0g0TXdKOFFiSUNVZjlybWxWVTBURzJRbU53MmwxT0lyZ01ETzYyQ0lvdzNrVjN6c2FUdzEwWkdZeW0xci1VcXFKRnZFckFMTU5fZkJyR0xrM1lwSHFPWjF3enRIYWFpZ3F6S0dOc2hPNWozZzI3Q19RR0otdzhOYVo4dnlUY2h1NjF5SFk2UkdkWVVkWmtUTGZqd3V6aXpsZQ?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T18:21:25+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$110",
-   "ticker": null
-  },
-  {
    "title": "Goldman Sachs maintains Brink's at Buy, raises price target to $149 from $135",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWW4yQmhzelBJS2RDOU5zRUZsOUZacV94WjVRVGZDS2UwUExvazVhMF9tOWVDbktvb0JDUUU0OGhBY0JsUzBhV1p1Z3RydGI3NVdyTl9zaE1GemVZbzFyZTBhZEktMFRrY1pselBVakV5TlFJRWJxU1h6RjFsWnpIcjlocDRMQVpCSHJsSVE3ODJTcWowVUl1YTVta2wzaEkzOXVlVS1oV09BVk45WUtyMzlTMURZVDA0MFlJRlhLR0lPbjBHV2lsWjNXUFBZYzlzY1E?oc=5",
    "source": "TradingView",
@@ -1380,18 +1344,6 @@
    "action": "Target raised",
    "rating": "Buy",
    "target": "$149",
-   "ticker": null
-  },
-  {
-   "title": "Piper Sandler keeps overweight on Liberty Energy, cuts target to $29",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRGVIaWowSG1UTjcyWFEzN2pHaHBHRkwtRXBacXZhT0VncmFYNi12TzJpWjhocEZNNGF1a2pLa3BMSHhmZ1BnU1BDUmo2dG1xcTVQRmxBTEgxWXREcFZTUXcyLVdQYmxUbmZYWnlhbXdXVEVJNzhYTms0VFplMnZIbW9WMFBUMHNBa3MyaFpsOU1DZFlnYV9JcWV2cG4xLVU1S0FvTDBEVjFlb05JM29mLVFpNE9lcW9HbWc?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T17:27:55+00:00",
-   "firm": "Piper Sandler",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$29",
    "ticker": null
   },
   {
@@ -1441,6 +1393,30 @@
    "rating": null,
    "target": "$14",
    "ticker": null
+  },
+  {
+   "title": "Freedom Broker upgrades American States Water to Buy, lifts target to $99",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUTJZV1RwRGh3dlhnbm9ZQmx5dm53c00zNHRSOFR3b3h4YnVydGc4bTl2OTdqeHFXcUJzS3U0bkRtOTdEc0FIYWp1NXZURFE2bnJ2WGJfUU92NmFYTkNLVzFPRUUtMnA4WW1jMzMwWHQwM2Z3UmxUNEZHLW55a1hYWXAyc3lCWV9MeDJsYXVxM29DUG9EdllYQU1RU3V5VnJHaXMxZFdjQzViV1dUaWZYV1JHdk04WThWU1NRNmhBYw?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-29T16:39:12+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": "Buy",
+   "target": "$99",
+   "ticker": null
+  },
+  {
+   "title": "Ecolab (ECL) Upgraded to Buy: Here's Why",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORTY5UUVQWENLTVowMnhic29jS3ZwT2lqVXVKUmNkaDdjZ3AyYWhNNHZVMno0em1ybWhzc1pNclFXV1VGVEFJLW9ILTdqc2tEQXFGNjNZbHdiQmNZd0pzSkIwamRuX3ZiSDVHeFkteDcybDkwLVZVTFBFd0xLNU5aQy00WHkyRUlHYnBCZzdPNWU2cXJ4NDdBM3Fn?oc=5",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "published": "2026-12-29T16:00:05+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": "Buy",
+   "target": null,
+   "ticker": "ECL"
   }
  ],
  "consensus": [
@@ -3780,7 +3756,7 @@
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3RUYzYUthOFRSQ2hwbTY2dWpnN1BWRFBqZDhuQWJfZUUxMm9oZHRTV0I3NkxpV0VWaFBDYWhGVWlndXN3U2pQVG1vR2k4ZFdHTzBLVXBYcjJDM051eExucVExUWFnb2F6dXdUbFY1enZSc0ZvWkRxMEtTQQ?oc=5",
     "source": "Yahoo Finance",
     "summary": "",
-    "published": "2026-12-30T06:35:59+00:00"
+    "published": "2026-12-30T05:35:52+00:00"
    },
    {
     "title": "5 Stocks I Like More Than Nvidia for 2027",
@@ -3900,13 +3876,6 @@
     "source": "Bloomberg",
     "summary": "",
     "published": "2026-12-29T17:10:29+00:00"
-   },
-   {
-    "title": "Penny Stocks in India 2026: NSE & BSE Penny Stocks List",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pLUlJV29ELU04NXVHNEFqWGZFNmlrN2tHU0VrUEJ1Z2E5RE5PZzNILXlpaWROaGRqR0pjN0Z4LUNrRERfWWszWHpYUGxCQjJfajF3cEVqVFlZcFRyU0N2Sg?oc=5",
-    "source": "Trade Brains Portal",
-    "summary": "",
-    "published": "2026-12-29T15:49:31+00:00"
    }
   ],
   "stocks": [
