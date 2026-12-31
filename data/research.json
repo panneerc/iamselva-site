@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:59:26.804659+00:00",
+ "updated": "2026-12-31T17:05:41.561678+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -1446,11 +1446,11 @@
  "consensus": [
   {
    "symbol": "AAPL",
-   "price": 336.38,
-   "change": -3.6,
-   "change_pct": -1.0589,
+   "price": 336.34,
+   "change": -3.64,
+   "change_pct": -1.0707,
    "prev_close": 339.98,
-   "as_of": "2026-12-31T16:59:27+00:00",
+   "as_of": "2026-12-31T17:07:48+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 12,
@@ -1466,11 +1466,11 @@
   },
   {
    "symbol": "MSFT",
-   "price": 455.26,
-   "change": -6.91,
-   "change_pct": -1.4951,
+   "price": 455.12,
+   "change": -7.05,
+   "change_pct": -1.5254,
    "prev_close": 462.17,
-   "as_of": "2026-12-31T16:59:27+00:00",
+   "as_of": "2026-12-31T17:07:48+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 22,
@@ -1486,11 +1486,11 @@
   },
   {
    "symbol": "NVDA",
-   "price": 134.95,
-   "change": -1.72,
-   "change_pct": -1.2585,
+   "price": 134.85,
+   "change": -1.82,
+   "change_pct": -1.3317,
    "prev_close": 136.67,
-   "as_of": "2026-12-31T16:59:27+00:00",
+   "as_of": "2026-12-31T17:07:48+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 21,
@@ -1506,11 +1506,11 @@
   },
   {
    "symbol": "AMZN",
-   "price": 268.11,
-   "change": -3.73,
-   "change_pct": -1.3721,
+   "price": 268.33,
+   "change": -3.51,
+   "change_pct": -1.2912,
    "prev_close": 271.84,
-   "as_of": "2026-12-31T16:59:27+00:00",
+   "as_of": "2026-12-31T17:07:48+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 19,
@@ -1526,11 +1526,11 @@
   },
   {
    "symbol": "GOOGL",
-   "price": 279.24,
-   "change": -2.81,
-   "change_pct": -0.9963,
+   "price": 279.09,
+   "change": -2.96,
+   "change_pct": -1.0495,
    "prev_close": 282.05,
-   "as_of": "2026-12-31T16:59:49+00:00",
+   "as_of": "2026-12-31T17:07:48+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 20,
@@ -1546,11 +1546,11 @@
   },
   {
    "symbol": "META",
-   "price": 695.88,
-   "change": -9.31,
-   "change_pct": -1.3202,
+   "price": 695.48,
+   "change": -9.71,
+   "change_pct": -1.3769,
    "prev_close": 705.19,
-   "as_of": "2026-12-31T16:59:48+00:00",
+   "as_of": "2026-12-31T17:08:10+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 20,
@@ -1566,11 +1566,11 @@
   },
   {
    "symbol": "TSLA",
-   "price": 387.2,
-   "change": -0.34,
-   "change_pct": -0.0877,
+   "price": 387.43,
+   "change": -0.11,
+   "change_pct": -0.0284,
    "prev_close": 387.54,
-   "as_of": "2026-12-31T16:59:50+00:00",
+   "as_of": "2026-12-31T17:08:12+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 9,
@@ -1586,11 +1586,11 @@
   },
   {
    "symbol": "AVGO",
-   "price": 386.36,
-   "change": -7.33,
-   "change_pct": -1.8619,
+   "price": 386.25,
+   "change": -7.44,
+   "change_pct": -1.8898,
    "prev_close": 393.69,
-   "as_of": "2026-12-31T16:59:50+00:00",
+   "as_of": "2026-12-31T17:08:09+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 17,
@@ -1606,11 +1606,11 @@
   },
   {
    "symbol": "AMD",
-   "price": 462.27,
-   "change": -10.78,
-   "change_pct": -2.2788,
+   "price": 462.36,
+   "change": -10.69,
+   "change_pct": -2.2598,
    "prev_close": 473.05,
-   "as_of": "2026-12-31T16:59:48+00:00",
+   "as_of": "2026-12-31T17:08:11+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 17,
@@ -1626,11 +1626,11 @@
   },
   {
    "symbol": "JPM",
-   "price": 305.37,
-   "change": -2.85,
-   "change_pct": -0.9247,
+   "price": 305.11,
+   "change": -3.11,
+   "change_pct": -1.009,
    "prev_close": 308.22,
-   "as_of": "2026-12-31T16:59:48+00:00",
+   "as_of": "2026-12-31T17:08:11+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 3,
@@ -1646,11 +1646,11 @@
   },
   {
    "symbol": "NFLX",
-   "price": 61.89,
-   "change": -0.39,
-   "change_pct": -0.6262,
+   "price": 61.84,
+   "change": -0.44,
+   "change_pct": -0.7065,
    "prev_close": 62.28,
-   "as_of": "2026-12-31T16:59:49+00:00",
+   "as_of": "2026-12-31T17:08:11+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 13,
@@ -1666,11 +1666,11 @@
   },
   {
    "symbol": "PLTR",
-   "price": 208.37,
-   "change": -4.55,
-   "change_pct": -2.137,
+   "price": 208.63,
+   "change": -4.29,
+   "change_pct": -2.0148,
    "prev_close": 212.92,
-   "as_of": "2026-12-31T16:59:49+00:00",
+   "as_of": "2026-12-31T17:08:11+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 12,
@@ -1690,13 +1690,13 @@
    {
     "symbol": "AAPL",
     "name": "Apple Inc.",
-    "price": 336.38,
-    "today": -1.0589,
+    "price": 336.34,
+    "today": -1.0707,
     "high52": 360.83,
     "low52": 243.42,
-    "as_of_close": "2026-12-31T16:59:26.804659+00:00",
+    "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": 0.5446,
-    "month": -4.2171,
+    "month": -4.2285,
     "mtd": -2.9944,
     "m3": 1.4775,
     "ytd": 26.315,
@@ -1706,13 +1706,13 @@
    {
     "symbol": "MSFT",
     "name": "Microsoft Corporation",
-    "price": 455.26,
-    "today": -1.4951,
+    "price": 455.12,
+    "today": -1.5254,
     "high52": 559.15,
     "low52": 349.2,
-    "as_of_close": "2026-12-31T16:59:26.804659+00:00",
+    "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": 0.6385,
-    "month": -4.2485,
+    "month": -4.278,
     "mtd": -5.2053,
     "m3": -9.3044,
     "ytd": -4.5035,
@@ -1722,13 +1722,13 @@
    {
     "symbol": "NVDA",
     "name": "Nvidia Corp",
-    "price": 134.95,
-    "today": -1.2585,
+    "price": 134.85,
+    "today": -1.3317,
     "high52": 243.37,
     "low52": 118.25,
-    "as_of_close": "2026-12-31T16:59:26.804659+00:00",
+    "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": 3.839,
-    "month": -13.8635,
+    "month": -13.9274,
     "mtd": -8.1547,
     "m3": -38.7792,
     "ytd": -24.874,
@@ -1738,13 +1738,13 @@
    {
     "symbol": "AMZN",
     "name": "Amazon.com Inc",
-    "price": 268.11,
-    "today": -1.3721,
+    "price": 268.33,
+    "today": -1.2912,
     "high52": 287.2,
     "low52": 196,
-    "as_of_close": "2026-12-31T16:59:26.804659+00:00",
+    "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": 0.4252,
-    "month": 2.1449,
+    "month": 2.2287,
     "mtd": 5.8939,
     "m3": 11.3102,
     "ytd": 18.7029,
@@ -1754,13 +1754,13 @@
    {
     "symbol": "GOOGL",
     "name": "Alphabet Inc.",
-    "price": 279.24,
-    "today": -0.9963,
+    "price": 279.09,
+    "today": -1.0495,
     "high52": 408.61,
     "low52": 259,
-    "as_of_close": "2026-12-31T16:59:26.804659+00:00",
+    "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": -1.5073,
-    "month": -6.9122,
+    "month": -6.9622,
     "mtd": -3.2559,
     "m3": -16.6885,
     "ytd": -8.77,
@@ -1770,13 +1770,13 @@
    {
     "symbol": "META",
     "name": "Meta Platforms, Inc.",
-    "price": 695.88,
-    "today": -1.3202,
+    "price": 695.48,
+    "today": -1.3769,
     "high52": 779.8192,
     "low52": 520.26,
-    "as_of_close": "2026-12-31T16:59:26.804659+00:00",
+    "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": -1.3619,
-    "month": 7.3939,
+    "month": 7.3321,
     "mtd": 13.9865,
     "m3": 0.9013,
     "ytd": 9.3896,
@@ -1786,13 +1786,13 @@
    {
     "symbol": "TSLA",
     "name": "Tesla Inc",
-    "price": 387.2,
-    "today": -0.0877,
+    "price": 387.43,
+    "today": -0.0284,
     "high52": 469.4,
     "low52": 297.38,
-    "as_of_close": "2026-12-31T16:59:26.804659+00:00",
+    "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": -2.0196,
-    "month": -8.7782,
+    "month": -8.724,
     "mtd": -7.1278,
     "m3": 7.4948,
     "ytd": -14.5602,
@@ -1802,13 +1802,13 @@
    {
     "symbol": "AVGO",
     "name": "Broadcom Inc",
-    "price": 386.36,
-    "today": -1.8619,
+    "price": 386.25,
+    "today": -1.8898,
     "high52": 495,
     "low52": 278,
-    "as_of_close": "2026-12-31T16:59:26.804659+00:00",
+    "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": 2.3243,
-    "month": 13.017,
+    "month": 12.9848,
     "mtd": 22.7197,
     "m3": 13.8484,
     "ytd": 14.9899,
@@ -1818,13 +1818,13 @@
    {
     "symbol": "AMD",
     "name": "Advanced Micro Devices, Inc.",
-    "price": 462.27,
-    "today": -2.2788,
+    "price": 462.36,
+    "today": -2.2598,
     "high52": 658.52,
     "low52": 188.22,
-    "as_of_close": "2026-12-31T16:59:26.804659+00:00",
+    "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": 0.2754,
-    "month": -0.3084,
+    "month": -0.289,
     "mtd": 11.4942,
     "m3": -21.5375,
     "ytd": 122.7073,
@@ -1834,13 +1834,13 @@
    {
     "symbol": "JPM",
     "name": "JPMorgan Chase & Co.",
-    "price": 305.37,
-    "today": -0.9247,
+    "price": 305.11,
+    "today": -1.009,
     "high52": 366.5,
     "low52": 279.1,
-    "as_of_close": "2026-12-31T16:59:26.804659+00:00",
+    "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": 1.2,
-    "month": -5.782,
+    "month": -5.8622,
     "mtd": -3.4501,
     "m3": -7.5463,
     "ytd": -3.4231,
@@ -1850,13 +1850,13 @@
    {
     "symbol": "NFLX",
     "name": "Netflix, Inc.",
-    "price": 61.89,
-    "today": -0.6262,
+    "price": 61.84,
+    "today": -0.7065,
     "high52": 108.95,
     "low52": 56.56,
-    "as_of_close": "2026-12-31T16:59:26.804659+00:00",
+    "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": -0.269,
-    "month": 1.4258,
+    "month": 1.3438,
     "mtd": 2.3547,
     "m3": -8.9557,
     "ytd": -32.7752,
@@ -1866,13 +1866,13 @@
    {
     "symbol": "PLTR",
     "name": "Palantir Technologies Inc.",
-    "price": 208.37,
-    "today": -2.137,
+    "price": 208.63,
+    "today": -2.0148,
     "high52": 212.9399,
     "low52": 106.37,
-    "as_of_close": "2026-12-31T16:59:26.804659+00:00",
+    "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": 1.3512,
-    "month": 15.4085,
+    "month": 15.5525,
     "mtd": 23.8375,
     "m3": 11.2279,
     "ytd": 17.3165,
@@ -1884,13 +1884,13 @@
    {
     "symbol": "SPY",
     "name": null,
-    "price": 721.38,
-    "today": -1.128,
+    "price": 721.34,
+    "today": -1.1335,
     "high52": 781.62,
     "low52": 629.28,
-    "as_of_close": "2026-12-31T16:59:26.804659+00:00",
+    "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": 1.0388,
-    "month": -2.3909,
+    "month": -2.3963,
     "mtd": 0.4571,
     "m3": -3.8322,
     "ytd": 7.9701,
@@ -1900,13 +1900,13 @@
    {
     "symbol": "QQQ",
     "name": null,
-    "price": 659.65,
-    "today": -1.4904,
+    "price": 659.82,
+    "today": -1.465,
     "high52": 762.86,
     "low52": 555.6,
-    "as_of_close": "2026-12-31T16:59:26.804659+00:00",
+    "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": 0.8264,
-    "month": -1.5462,
+    "month": -1.5209,
     "mtd": 2.5177,
     "m3": -8.3921,
     "ytd": 9.8338,
@@ -1917,7 +1917,7 @@
  },
  "_metric_cache": {
   "AAPL": {
-   "fetched": "2026-12-31T16:59:26.804659+00:00",
+   "fetched": "2026-12-31T17:05:41.561678+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 1.4775,
     "26WeekPriceReturnDaily": 24.8047,
@@ -1936,7 +1936,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "MSFT": {
-   "fetched": "2026-12-31T16:59:26.804659+00:00",
+   "fetched": "2026-12-31T17:05:41.561678+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -9.3044,
     "26WeekPriceReturnDaily": 30.8959,
@@ -1955,7 +1955,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "NVDA": {
-   "fetched": "2026-12-31T16:59:26.804659+00:00",
+   "fetched": "2026-12-31T17:05:41.561678+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -38.7792,
     "26WeekPriceReturnDaily": -28.4204,
@@ -1974,7 +1974,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "AMZN": {
-   "fetched": "2026-12-31T16:59:26.804659+00:00",
+   "fetched": "2026-12-31T17:05:41.561678+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 11.3102,
     "26WeekPriceReturnDaily": 20.6951,
@@ -1993,7 +1993,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "GOOGL": {
-   "fetched": "2026-12-31T16:59:26.804659+00:00",
+   "fetched": "2026-12-31T17:05:41.561678+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -16.6885,
     "26WeekPriceReturnDaily": -16.9212,
@@ -2012,7 +2012,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "META": {
-   "fetched": "2026-12-31T16:59:26.804659+00:00",
+   "fetched": "2026-12-31T17:05:41.561678+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 0.9013,
     "26WeekPriceReturnDaily": 33.0097,
@@ -2031,7 +2031,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "TSLA": {
-   "fetched": "2026-12-31T16:59:26.804659+00:00",
+   "fetched": "2026-12-31T17:05:41.561678+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 7.4948,
     "26WeekPriceReturnDaily": 2.4312,
@@ -2050,7 +2050,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "AVGO": {
-   "fetched": "2026-12-31T16:59:26.804659+00:00",
+   "fetched": "2026-12-31T17:05:41.561678+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 13.8484,
     "26WeekPriceReturnDaily": 5.0329,
@@ -2069,7 +2069,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "AMD": {
-   "fetched": "2026-12-31T16:59:26.804659+00:00",
+   "fetched": "2026-12-31T17:05:41.561678+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -21.5375,
     "26WeekPriceReturnDaily": -10.4437,
@@ -2088,7 +2088,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "JPM": {
-   "fetched": "2026-12-31T16:59:26.804659+00:00",
+   "fetched": "2026-12-31T17:05:41.561678+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -7.5463,
     "26WeekPriceReturnDaily": -7.1407,
@@ -2107,7 +2107,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "NFLX": {
-   "fetched": "2026-12-31T16:59:26.804659+00:00",
+   "fetched": "2026-12-31T17:05:41.561678+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -8.9557,
     "26WeekPriceReturnDaily": -11.1001,
@@ -2126,7 +2126,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "PLTR": {
-   "fetched": "2026-12-31T16:59:26.804659+00:00",
+   "fetched": "2026-12-31T17:05:41.561678+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 11.2279,
     "26WeekPriceReturnDaily": 94.3973,
@@ -2145,7 +2145,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "SPY": {
-   "fetched": "2026-12-31T16:59:26.804659+00:00",
+   "fetched": "2026-12-31T17:05:41.561678+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -3.8322,
     "26WeekPriceReturnDaily": 0.2683,
@@ -2163,7 +2163,7 @@
    "name_fetched": "2026-12-24T23:49:26.836112+00:00"
   },
   "QQQ": {
-   "fetched": "2026-12-31T16:59:26.804659+00:00",
+   "fetched": "2026-12-31T17:05:41.561678+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -8.3921,
     "26WeekPriceReturnDaily": -5.8153,
