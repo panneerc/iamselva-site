@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:46:41.888499+00:00",
+ "updated": "2026-12-31T22:51:47.549231+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -705,9 +705,9 @@
    "summary": "",
    "published": "2026-12-31T10:24:11+00:00",
    "firm": null,
-   "action": "Upgrade",
-   "rating": "Buy",
-   "target": "$3",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
    "ticker": null
   },
   {
@@ -1440,6 +1440,18 @@
    "action": "Target raised",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Goldman Sachs raises Science Applications Intl price target to $110",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZloxeFNGNVhlMVJXSnJFVGFJWUZtZDdlMXV2S0g0TXdKOFFiSUNVZjlybWxWVTBURzJRbU53MmwxT0lyZ01ETzYyQ0lvdzNrVjN6c2FUdzEwWkdZeW0xci1VcXFKRnZFckFMTU5fZkJyR0xrM1lwSHFPWjF3enRIYWFpZ3F6S0dOc2hPNWozZzI3Q19RR0otdzhOYVo4dnlUY2h1NjF5SFk2UkdkWVVkWmtUTGZqd3V6aXpsZQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-29T18:21:25+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$110",
    "ticker": null
   }
  ],
@@ -3818,6 +3830,13 @@
     "published": "2026-12-30T14:38:40+00:00"
    },
    {
+    "title": "ServiceNow, Salesforce, and Datadog: three SaaS stocks to watch in 2027",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZjZsVmE1TmNPQzJzbV81OG55TWJvdnR3R2EtUWNUS3V4NE53MVJ1eGRQWGZDX3hOWHRtU0Nlemk2NGlYeUliRU5ZbTJwbUJlaWIxVFVSc0VXN1I0NUh3T3FtWUtjeG1MdF83dEFuaFQ1cW9CY044a3JOc3Y3QjY5SDVKcWhGQTRDWWY0akg2TzFOc01JWTF4M3FTMG45YmhDYy1jUVlISV8?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T13:20:56+00:00"
+   },
+   {
     "title": "3 Magnificent Dividend Stocks Down as Much as 40% to Buy and Hold Forever",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNel9zQmNXVUtXWlozMzQ1NXpRZmxlMnNON0lVQk5sQWdocGw5ejBsOUdKbUlhNHZBSjdMVlhBN19LRm15UkJ1cW16Vkg0NTR3X2V5NHBXVE12N1BwTFZRVFU5QWdXb243RUFfUXh0RDlvcm0ta2pFai1wc3IxQlRzZm5NWWxacS0ydlRXZUI3bzAwT2Ztb1UxbnQ3enZvMG1s?oc=5",
     "source": "Yahoo Finance",
@@ -3897,20 +3916,6 @@
    {
     "title": "What Should Investors Know as Brazilian Critical Minerals (ASX:BCM) Shares Gain Nearly 11%?",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdnhtc3RmYnN0YjlYMTB1NlFhYmE3YWRrRVFrOVdvelJXQWZTU0U4M0lyTmFSNWplNUxmQjBxdlRwaERIeVIyYkdNNlJsaDFQR3RHdGVKSTFYREpUWGVnbEt1REVHdFRfVWNOdC1GaG04ZDJoNHdKMzgxRUZIR0FWWFNNOV84VFYzZ3RDN0ZveEE5WXJFOUtVN29PVENLYzFIWTNRbGtTVndVQm15MGx2UnBKRWd0bmE3SzBXVFl1dmc0d255WGc?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-30T01:40:00+00:00"
-   },
-   {
-    "title": "What's Worth Knowing as Blackstone Minerals (ASX:BSX) Shares Climb 13% Today?",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT1VKcnEwVW44YTZJYXdScnFfYzRoWFJyWjl0d1d4SlBlMWl4TjdfZ2h5YWNyOUFvWjhCWFdBb1NhWE9fVmQtN2ZBVlNsNmdvQnpiZ3ItT0V2SjhFZnoyWFVnVTdXdk1Gd1FSWjVoY09ZcDJhTGxTY29nbEZNRGNnUjdOcTA0aktLbjk3RFlJYUZVR1k0OUJzZWlMNXRiRVdXWk84YnVBaGVOdTRKVTYyOVJR?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-30T01:40:00+00:00"
-   },
-   {
-    "title": "Where Are Besra Gold (ASX:BEZ) Shares Trading After Gaining Nearly 11%?",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaTVaVHZ1M1lLWDZhV29CUi1QY1dQZmtveDU3WlYyeEhzUVFNeUNleDg5NGJVTW9YWnBUVllrc3owWmNlYXBwV2ZqbDJzSU1NR1ZsRVQyM2Q4Rk1zaDVDUlk5R3d3bnhfcElfX2J0d25VdlFVX1dPMUlvZHJZaXZnR3NJTVlOdmVRSFQ4NWQwWjZMWFhHWFl5SzBnV3p0QV9RZDZuRkdDcjc0N00?oc=5",
     "source": "Kalkine",
     "summary": "",
     "published": "2026-12-30T01:40:00+00:00"
