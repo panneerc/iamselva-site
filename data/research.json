@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:01:58.253090+00:00",
+ "updated": "2026-12-31T23:07:06.873301+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -80,6 +80,18 @@
    "source": "Quantisnow",
    "summary": "",
    "published": "2026-12-31T17:27:54+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Freedom Broker initiated coverage on Magnite with a new price target",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVUtrU3M0bjBkYy0wM21BYS1sRjVpUFhHNDdDc0VzSGZkNEVyc0tGa21qdnhGc3RBbXlNX2dwMjBJc2laUUtHal9wQlctTEVZRzEybjktYTRuN3VGQVRRMzk0WDhleTZxbThZcUYyLUluclU1U2xFQks3RHMxM2VEWXQ1RFJJcUNFVzI0VTZibjlQQVotUFpFQ1NMMW45UzhuVVBKdTA2Yw?oc=5",
+   "source": "Quantisnow",
+   "summary": "",
+   "published": "2026-12-31T17:20:15+00:00",
    "firm": null,
    "action": "New coverage",
    "rating": null,
@@ -577,18 +589,6 @@
    "rating": null,
    "target": null,
    "ticker": "ADAM"
-  },
-  {
-   "title": "Freedom Broker initiates coverage of AVITA Medical at Buy, sets price target at $26",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVVVhMkdIU3E3WTZ0SHplbThiTGdKSmhrWVRMNFVNMjVKWElKVGoxQ1J0RFBwYWRGazg3a3NGVDF6b2NrdU9lcTRTVlJkblh1LWZBMUVvZ0lOSGVySWU4aUo4bTI3aVZqR01NWXlJQXFRODJxNWRDYkNuNmxYWHhJamxWOGZCMks1ZlM3RDZ5S3hFOG4wblB6TXdaazZuZ3FOYUhtMEgtbFZ1a2hEbWdLb2tiNVM4TV95OU9idWcyQUFyZE55dmQ4UkpfczZCMzJHSFdPalBkamNVeVk?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-31T11:53:15+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": "Buy",
-   "target": "$26",
-   "ticker": null
   },
   {
    "title": "Wells Fargo raises Crescent Energy price target to $22, keeps Overweight",
@@ -1215,18 +1215,6 @@
    "ticker": "WYFI"
   },
   {
-   "title": "Nebius (NASDAQ:NBIS) Slips on the Nasdaq Composite After Cantor Fitzgerald Downgraded It to Neutral",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMDh0TXhyUHdKWXZ1LUYxaGpSZkFVcVV6WkN4QXZ2YmZfWnRyV0NMQWJPNUlFSHFYd3VRMXlXVXlqeHZCTnVkaTJNNWE3T3Q2ZGRpWFBJa1dFVkZhUmVweDVELUdpTXZhMEVLUTBfMHFyMVhYak0xUDh3Ym8tdXV5Ni0tM0I5b2ZzS251eUV3UGRfMjhMOGlEMS1CYkVWVUg0MGQ0aU5IRkU1TFJZRlRmaVhRcHZhRTJJMC15NWprXzJhaXdnRWJVcDV6V2lVR1hROHh3cG44Qng0SFg4c0RUR0QwY1FPWEtPcUxV?oc=5",
-   "source": "Kalkine Media",
-   "summary": "",
-   "published": "2026-12-30T09:24:00+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Neutral",
-   "target": null,
-   "ticker": "NBIS"
-  },
-  {
    "title": "Suncrete (NASDAQ:RMIX) Upgraded to \"Sell\" at Wall Street Zen",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcUplSU8ySHVLRzFrNFhQVjNwenZKRWVUa3ZxRDN2aTRBMEVSc09CSUFMVXh6X1BSdjRILWl0TVRMU0VSZ1JEdU53eHFWV3RTTHAtWVBwdGpnQnlHQ1pvd29fMDBBRjVtY0YzeUNtaVJtemxsZWthVFNmaGc5Y2hRWms0cmlrZ1VWcXpLRk9sS3JRY1ZSVXJzZURQQkFwMUpGTW1wcXR4M2Q4TDM1dTVJc1UtbXhHS2cwM0E?oc=5",
    "source": "MarketBeat",
@@ -1416,6 +1404,54 @@
    "action": "Target raised",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Goldman Sachs raises Science Applications Intl price target to $110",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZloxeFNGNVhlMVJXSnJFVGFJWUZtZDdlMXV2S0g0TXdKOFFiSUNVZjlybWxWVTBURzJRbU53MmwxT0lyZ01ETzYyQ0lvdzNrVjN6c2FUdzEwWkdZeW0xci1VcXFKRnZFckFMTU5fZkJyR0xrM1lwSHFPWjF3enRIYWFpZ3F6S0dOc2hPNWozZzI3Q19RR0otdzhOYVo4dnlUY2h1NjF5SFk2UkdkWVVkWmtUTGZqd3V6aXpsZQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-29T18:21:25+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$110",
+   "ticker": null
+  },
+  {
+   "title": "Lucid Price Target Slashed 82% at Stifel as Shares Sit at Record Low",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON01kWXVsM2V1RlBRZmtWM0YtcGNNbm0yaWFZQVZjMFRVTU83MGs5aHI2Q2k4WmVwWlV0bWNzSlZDcVIzNE1IZmhSTmNwdmhSYWtzWkJhbUVKOGY4VDFBRTBXNHlaVmd4bHlmOExyd01QbXE0WTg2MzR2UmdxVm1mQ1puNExrUTNMempPNVNQVEJXdE5pSE82RW5qbDhoejZacGtsalVB?oc=5",
+   "source": "eletric-vehicles",
+   "summary": "",
+   "published": "2026-12-29T17:37:59+00:00",
+   "firm": "Stifel",
+   "action": "Target cut",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Goldman Sachs maintains Brink's at Buy, raises price target to $149 from $135",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWW4yQmhzelBJS2RDOU5zRUZsOUZacV94WjVRVGZDS2UwUExvazVhMF9tOWVDbktvb0JDUUU0OGhBY0JsUzBhV1p1Z3RydGI3NVdyTl9zaE1GemVZbzFyZTBhZEktMFRrY1pselBVakV5TlFJRWJxU1h6RjFsWnpIcjlocDRMQVpCSHJsSVE3ODJTcWowVUl1YTVta2wzaEkzOXVlVS1oV09BVk45WUtyMzlTMURZVDA0MFlJRlhLR0lPbjBHV2lsWjNXUFBZYzlzY1E?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-29T17:29:28+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target raised",
+   "rating": "Buy",
+   "target": "$149",
+   "ticker": null
+  },
+  {
+   "title": "Piper Sandler keeps overweight on Liberty Energy, cuts target to $29",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRGVIaWowSG1UTjcyWFEzN2pHaHBHRkwtRXBacXZhT0VncmFYNi12TzJpWjhocEZNNGF1a2pLa3BMSHhmZ1BnU1BDUmo2dG1xcTVQRmxBTEgxWXREcFZTUXcyLVdQYmxUbmZYWnlhbXdXVEVJNzhYTms0VFplMnZIbW9WMFBUMHNBa3MyaFpsOU1DZFlnYV9JcWV2cG4xLVU1S0FvTDBEVjFlb05JM29mLVFpNE9lcW9HbWc?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-29T17:27:55+00:00",
+   "firm": "Piper Sandler",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$29",
    "ticker": null
   }
  ],
@@ -3778,13 +3814,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-30T14:38:40+00:00"
-   },
-   {
-    "title": "ServiceNow, Salesforce, and Datadog: three SaaS stocks to watch in 2027",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZjZsVmE1TmNPQzJzbV81OG55TWJvdnR3R2EtUWNUS3V4NE53MVJ1eGRQWGZDX3hOWHRtU0Nlemk2NGlYeUliRU5ZbTJwbUJlaWIxVFVSc0VXN1I0NUh3T3FtWUtjeG1MdF83dEFuaFQ1cW9CY044a3JOc3Y3QjY5SDVKcWhGQTRDWWY0akg2TzFOc01JWTF4M3FTMG45YmhDYy1jUVlISV8?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-30T13:20:56+00:00"
    },
    {
     "title": "3 Magnificent Dividend Stocks Down as Much as 40% to Buy and Hold Forever",
