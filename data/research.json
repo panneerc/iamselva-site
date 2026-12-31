@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:22:58.443143+00:00",
+ "updated": "2026-12-31T19:28:04.339058+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -771,6 +771,18 @@
    "ticker": null
   },
   {
+   "title": "B of A Securities downgrades SailPoint to Neutral, keeps target at $16",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZllVMHZwLXQyaDJNZ1ItVHZ0YURIdU9veDBob05wQ0JxZk9aaUZXVWlMZl9iRGxUVU82UXZHQi1vOGxTczVudXNtQzZsSi1WS1gtR29ETnZldElZelpZMzBIZDlKdGRXRXo5V1JoaDU1MGVtQVhvWklnU1lkdndDOHpndW5fQXozeVBCQ0VXYUhzNGM2bl82SkNnRjluZk9VcTJFeWE5aWE0UWF3ZWE4ZDY0QktRbUo3NUxPeW9wbkdyZ2hpWllvZ2dOeU4?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T17:47:27+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Neutral",
+   "target": "$16",
+   "ticker": null
+  },
+  {
    "title": "B of A Securities initiates coverage on Ring Energy with Buy rating",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMVFNbVo0SWpULThPanh4aDY4SzEzamdyTjhpdFZYaHlSLUphdF8zdGNPZXZhd0FhSTdQRkVEcEtSalBud3ItbGo1OVJ4MWlpT2R3SlZWZUZlWkFZVUw5WkVHT3BaX3d5WWxoMHByMGs5TFdLbVdBTHJJZXUyVTB4cEVqXzNaVXdqX2g1VkN6LTRIZHJGWmN5cHlYRDctWmo4N2hIM2ViQzJrVXNjUTVyYmFSSWxpbTlVVzAzbVlvdi12S2ZXZkMtWVVyUQ?oc=5",
    "source": "scanx.trade",
@@ -780,6 +792,18 @@
    "action": "New coverage",
    "rating": "Buy",
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "JP Morgan maintains Overweight on Welltower, raises price target to $273",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcDVFeG1aRUpTX3BPMXpHbUh5X3daNzFEUWdQaEpSaU1OMDdaQnhNQ05fM0piQUpsQnI5a3p1d2d2MFRaWmRFekRBQTNHOTV6ZktKS1JhQmpaaW4tREVjMkh5Zk1aanZCRzJkb0VhNDQ0VGV1WTdRZno0RW9GaDROYVk1aFRLSVE4NTBXODd2ZzRjWDYtU0VpWi12elZJbnYyZ0J0S2tzMGtLa0kwVllGTUlaYmNSclB4N1lxRlZ3?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T17:27:31+00:00",
+   "firm": "JPMorgan",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$273",
    "ticker": null
   },
   {
@@ -959,18 +983,6 @@
    "firm": null,
    "action": "Downgrade",
    "rating": "Hold",
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "This Kaiser Aluminum Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Wednesday",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWT01FVi1faThsNGZ1bHhZQjQ3eS1qVlhkSWdhQjVHQmVDUVBzLWFMXzc3Z0lZNW9EanJMckF5X2ZVOEJYd1RrNEktdkllY1JyY0E?oc=5",
-   "source": "Longbridge",
-   "summary": "",
-   "published": "2026-12-30T14:09:14+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
    "target": null,
    "ticker": null
   },
@@ -1434,11 +1446,11 @@
  "consensus": [
   {
    "symbol": "AAPL",
-   "price": 336.77,
-   "change": -3.21,
-   "change_pct": -0.9442,
+   "price": 336.79,
+   "change": -3.19,
+   "change_pct": -0.9383,
    "prev_close": 339.98,
-   "as_of": "2026-12-31T19:23:05+00:00",
+   "as_of": "2026-12-31T19:28:17+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 12,
@@ -1454,11 +1466,11 @@
   },
   {
    "symbol": "MSFT",
-   "price": 455.57,
-   "change": -6.6,
-   "change_pct": -1.428,
+   "price": 455.23,
+   "change": -6.94,
+   "change_pct": -1.5016,
    "prev_close": 462.17,
-   "as_of": "2026-12-31T19:23:03+00:00",
+   "as_of": "2026-12-31T19:28:18+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 22,
@@ -1474,11 +1486,11 @@
   },
   {
    "symbol": "NVDA",
-   "price": 134.29,
-   "change": -2.38,
-   "change_pct": -1.7414,
+   "price": 134.15,
+   "change": -2.52,
+   "change_pct": -1.8439,
    "prev_close": 136.67,
-   "as_of": "2026-12-31T19:23:04+00:00",
+   "as_of": "2026-12-31T19:28:19+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 21,
@@ -1494,11 +1506,11 @@
   },
   {
    "symbol": "AMZN",
-   "price": 269.37,
-   "change": -2.47,
-   "change_pct": -0.9086,
+   "price": 269.25,
+   "change": -2.59,
+   "change_pct": -0.9528,
    "prev_close": 271.84,
-   "as_of": "2026-12-31T19:23:05+00:00",
+   "as_of": "2026-12-31T19:28:18+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 19,
@@ -1514,11 +1526,11 @@
   },
   {
    "symbol": "GOOGL",
-   "price": 279.53,
-   "change": -2.52,
-   "change_pct": -0.8935,
+   "price": 279.7,
+   "change": -2.35,
+   "change_pct": -0.8332,
    "prev_close": 282.05,
-   "as_of": "2026-12-31T19:23:04+00:00",
+   "as_of": "2026-12-31T19:28:18+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 20,
@@ -1534,11 +1546,11 @@
   },
   {
    "symbol": "META",
-   "price": 697.25,
-   "change": -7.94,
-   "change_pct": -1.1259,
+   "price": 697.51,
+   "change": -7.68,
+   "change_pct": -1.0891,
    "prev_close": 705.19,
-   "as_of": "2026-12-31T19:23:03+00:00",
+   "as_of": "2026-12-31T19:28:18+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 20,
@@ -1554,11 +1566,11 @@
   },
   {
    "symbol": "TSLA",
-   "price": 387.75,
-   "change": 0.21,
-   "change_pct": 0.0542,
+   "price": 387.43,
+   "change": -0.11,
+   "change_pct": -0.0284,
    "prev_close": 387.54,
-   "as_of": "2026-12-31T19:23:05+00:00",
+   "as_of": "2026-12-31T19:28:17+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 9,
@@ -1574,11 +1586,11 @@
   },
   {
    "symbol": "AVGO",
-   "price": 387.4,
-   "change": -6.29,
-   "change_pct": -1.5977,
+   "price": 386.98,
+   "change": -6.71,
+   "change_pct": -1.7044,
    "prev_close": 393.69,
-   "as_of": "2026-12-31T19:23:05+00:00",
+   "as_of": "2026-12-31T19:28:18+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 17,
@@ -1594,11 +1606,11 @@
   },
   {
    "symbol": "AMD",
-   "price": 463.22,
-   "change": -9.83,
-   "change_pct": -2.078,
+   "price": 462.66,
+   "change": -10.39,
+   "change_pct": -2.1964,
    "prev_close": 473.05,
-   "as_of": "2026-12-31T19:23:05+00:00",
+   "as_of": "2026-12-31T19:28:18+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 17,
@@ -1614,11 +1626,11 @@
   },
   {
    "symbol": "JPM",
-   "price": 305.07,
-   "change": -3.15,
-   "change_pct": -1.022,
+   "price": 305.15,
+   "change": -3.07,
+   "change_pct": -0.996,
    "prev_close": 308.22,
-   "as_of": "2026-12-31T19:23:24+00:00",
+   "as_of": "2026-12-31T19:28:18+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 3,
@@ -1634,11 +1646,11 @@
   },
   {
    "symbol": "NFLX",
-   "price": 62.04,
-   "change": -0.24,
-   "change_pct": -0.3854,
+   "price": 62.06,
+   "change": -0.22,
+   "change_pct": -0.3532,
    "prev_close": 62.28,
-   "as_of": "2026-12-31T19:23:25+00:00",
+   "as_of": "2026-12-31T19:28:18+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 13,
@@ -1654,11 +1666,11 @@
   },
   {
    "symbol": "PLTR",
-   "price": 209.34,
-   "change": -3.58,
-   "change_pct": -1.6814,
+   "price": 209.3,
+   "change": -3.62,
+   "change_pct": -1.7002,
    "prev_close": 212.92,
-   "as_of": "2026-12-31T19:23:26+00:00",
+   "as_of": "2026-12-31T19:28:15+00:00",
    "consensus": {
     "period": "2026-12-01",
     "strong_buy": 12,
@@ -1678,13 +1690,13 @@
    {
     "symbol": "AAPL",
     "name": "Apple Inc.",
-    "price": 336.77,
-    "today": -0.9442,
+    "price": 336.79,
+    "today": -0.9383,
     "high52": 360.83,
     "low52": 243.42,
     "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": 0.5446,
-    "month": -4.106,
+    "month": -4.1003,
     "mtd": -2.9944,
     "m3": 1.4775,
     "ytd": 26.315,
@@ -1694,13 +1706,13 @@
    {
     "symbol": "MSFT",
     "name": "Microsoft Corporation",
-    "price": 455.57,
-    "today": -1.428,
+    "price": 455.23,
+    "today": -1.5016,
     "high52": 559.15,
     "low52": 349.2,
     "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": 0.6385,
-    "month": -4.1833,
+    "month": -4.2548,
     "mtd": -5.2053,
     "m3": -9.3044,
     "ytd": -4.5035,
@@ -1710,13 +1722,13 @@
    {
     "symbol": "NVDA",
     "name": "Nvidia Corp",
-    "price": 134.29,
-    "today": -1.7414,
+    "price": 134.15,
+    "today": -1.8439,
     "high52": 243.37,
     "low52": 118.25,
     "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": 3.839,
-    "month": -14.2848,
+    "month": -14.3742,
     "mtd": -8.1547,
     "m3": -38.7792,
     "ytd": -24.874,
@@ -1726,13 +1738,13 @@
    {
     "symbol": "AMZN",
     "name": "Amazon.com Inc",
-    "price": 269.37,
-    "today": -0.9086,
+    "price": 269.25,
+    "today": -0.9528,
     "high52": 287.2,
     "low52": 196,
     "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": 0.4252,
-    "month": 2.625,
+    "month": 2.5792,
     "mtd": 5.8939,
     "m3": 11.3102,
     "ytd": 18.7029,
@@ -1742,13 +1754,13 @@
    {
     "symbol": "GOOGL",
     "name": "Alphabet Inc.",
-    "price": 279.53,
-    "today": -0.8935,
+    "price": 279.7,
+    "today": -0.8332,
     "high52": 408.61,
     "low52": 259,
     "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": -1.5073,
-    "month": -6.8156,
+    "month": -6.7589,
     "mtd": -3.2559,
     "m3": -16.6885,
     "ytd": -8.77,
@@ -1758,13 +1770,13 @@
    {
     "symbol": "META",
     "name": "Meta Platforms, Inc.",
-    "price": 697.25,
-    "today": -1.1259,
+    "price": 697.51,
+    "today": -1.0891,
     "high52": 779.8192,
     "low52": 520.26,
     "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": -1.3619,
-    "month": 7.6053,
+    "month": 7.6454,
     "mtd": 13.9865,
     "m3": 0.9013,
     "ytd": 9.3896,
@@ -1774,13 +1786,13 @@
    {
     "symbol": "TSLA",
     "name": "Tesla Inc",
-    "price": 387.75,
-    "today": 0.0542,
+    "price": 387.43,
+    "today": -0.0284,
     "high52": 469.4,
     "low52": 297.38,
     "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": -2.0196,
-    "month": -8.6486,
+    "month": -8.724,
     "mtd": -7.1278,
     "m3": 7.4948,
     "ytd": -14.5602,
@@ -1790,13 +1802,13 @@
    {
     "symbol": "AVGO",
     "name": "Broadcom Inc",
-    "price": 387.4,
-    "today": -1.5977,
+    "price": 386.98,
+    "today": -1.7044,
     "high52": 495,
     "low52": 278,
     "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": 2.3243,
-    "month": 13.3212,
+    "month": 13.1984,
     "mtd": 22.7197,
     "m3": 13.8484,
     "ytd": 14.9899,
@@ -1806,13 +1818,13 @@
    {
     "symbol": "AMD",
     "name": "Advanced Micro Devices, Inc.",
-    "price": 463.22,
-    "today": -2.078,
+    "price": 462.66,
+    "today": -2.1964,
     "high52": 658.52,
     "low52": 188.22,
     "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": 0.2754,
-    "month": -0.1035,
+    "month": -0.2243,
     "mtd": 11.4942,
     "m3": -21.5375,
     "ytd": 122.7073,
@@ -1822,13 +1834,13 @@
    {
     "symbol": "JPM",
     "name": "JPMorgan Chase & Co.",
-    "price": 305.07,
-    "today": -1.022,
+    "price": 305.15,
+    "today": -0.996,
     "high52": 366.5,
     "low52": 279.1,
     "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": 1.2,
-    "month": -5.8745,
+    "month": -5.8499,
     "mtd": -3.4501,
     "m3": -7.5463,
     "ytd": -3.4231,
@@ -1838,13 +1850,13 @@
    {
     "symbol": "NFLX",
     "name": "Netflix, Inc.",
-    "price": 62.04,
-    "today": -0.3854,
+    "price": 62.06,
+    "today": -0.3532,
     "high52": 108.95,
     "low52": 56.56,
     "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": -0.269,
-    "month": 1.6716,
+    "month": 1.7044,
     "mtd": 2.3547,
     "m3": -8.9557,
     "ytd": -32.7752,
@@ -1854,13 +1866,13 @@
    {
     "symbol": "PLTR",
     "name": "Palantir Technologies Inc.",
-    "price": 209.34,
-    "today": -1.6814,
+    "price": 209.3,
+    "today": -1.7002,
     "high52": 212.9399,
     "low52": 106.37,
     "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": 1.3512,
-    "month": 15.9457,
+    "month": 15.9236,
     "mtd": 23.8375,
     "m3": 11.2279,
     "ytd": 17.3165,
@@ -1872,13 +1884,13 @@
    {
     "symbol": "SPY",
     "name": null,
-    "price": 721.41,
-    "today": -1.1239,
+    "price": 721.31,
+    "today": -1.1376,
     "high52": 781.62,
     "low52": 629.28,
     "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": 1.0388,
-    "month": -2.3868,
+    "month": -2.4004,
     "mtd": 0.4571,
     "m3": -3.8322,
     "ytd": 7.9701,
@@ -1888,13 +1900,13 @@
    {
     "symbol": "QQQ",
     "name": null,
-    "price": 660.34,
-    "today": -1.3873,
+    "price": 660.09,
+    "today": -1.4247,
     "high52": 762.86,
     "low52": 555.6,
     "as_of_close": "2026-12-31T17:05:41.561678+00:00",
     "week": 0.8264,
-    "month": -1.4433,
+    "month": -1.4806,
     "mtd": 2.5177,
     "m3": -8.3921,
     "ytd": 9.8338,
@@ -3652,6 +3664,13 @@
     "published": "2026-12-31T12:55:44+00:00"
    },
    {
+    "title": "Value Stocks Outperformed in 2026. Recent History Is Clear About What Happens Next in 2027.",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRkN6T1BpLWd3MG40WmljRGEydHhQVU50cDdNakVobFc1RXR5UGo5VmpFaHhMRXFkaU9lVFF0Wld2d2VlMFlKa3lWTGpfZlRock8zM2I3clU5WHp2czE3TnNkQVdVWFVjSDh1Z3lYc2g4VVc4dU85dDF6RkxhSjltNG5GNjlmSFlkX0xOWXh4WWJodGRvaGdPSjJQN01FUTYtUXNVRA?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-31T11:20:02+00:00"
+   },
+   {
     "title": "3 Stocks Under $10 With 10X Potential by 2035",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR09PVXY1SEhZU2ZKYTBwbnJVWUE2Z3FqbW9zVk5XM0xjTDZ2aWgwc2FxdXRpa3BnVHFLWGFPT1Y4Yzd0OGIyVFJabERkNm53VHVOV3V4RE5FaG1tYlBSNnpFSHE0M21vXzNZWVBUY29JSDZZRFFkTDlsOGVFMExfNFpFV2pERnRURTR3MEpZNGs?oc=5",
     "source": "The Motley Fool",
@@ -3680,6 +3699,20 @@
     "published": "2026-12-31T09:49:49+00:00"
    },
    {
+    "title": "Top 10 Adani Shares List To Watch Out For In December 2026",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX0Q3dWt1S3V1MkNyMU9rZlJoWU5uY053WXNyb2JTQi0yTTAxTnJiYmFOb2RYcEF5NFFYMzFjS0RSVjBWYmxfTFJHNUFOc2MybXl2cXR3dXJZbDdodUZiTUdXTmw4VGJSMDl6VHM1QXp0QUNCZmdJNldGLW5CWWRJVWNnSFk?oc=5",
+    "source": "Samco",
+    "summary": "",
+    "published": "2026-12-31T06:50:59+00:00"
+   },
+   {
+    "title": "Top 14 Pharma Stocks To Buy In India December 2026",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSmxaNUxpT2wtdzdBOEMwZ18tbzhmM3NVOXN1RXlaTy1wR1N2SmZRb0RKSlZPSUpvRnhxaTlHQnBpYXV5X2RhNHNlYnEtYjctblphSkpUbWJHRDRoRWZwY3ZXMmMwRlBYZWR2TFhMcUhHU0lOd19VVmY4a0pxYUF2djNyOWp0TE9Rc0E?oc=5",
+    "source": "Samco",
+    "summary": "",
+    "published": "2026-12-31T06:50:58+00:00"
+   },
+   {
     "title": "Global copper stocks soar as U.S. tariff decision lifts metal prices",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORGY1dVFtWVR6enVhTG90TEZlcEx5QzFIWjBjRXV3RUxJc2FsT3VtZEh5aVMySlcxcnkxWkNqUWFGWUY0aW1WQnVqMWpuY1E1aEVacEdhcDRBSjA5Q0kyNVZMcWs2RVd3SWRaM2JublBYSkx0eEM5M1hWQk5Calg2ZGFHWVAxOVFXemV6aWhqcHhTcWpHRlNBTGVLWlJtUklG?oc=5",
     "source": "Yahoo Finance",
@@ -3694,41 +3727,6 @@
     "published": "2026-12-31T05:20:00+00:00"
    },
    {
-    "title": "VanEck Reveals 6 Stocks To Watch For 2027",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaGZOOTg4ekRtb29nQVpnenFNTENhbjAxd21McUtfLU5ySDNsZ3kyQ1BTX3BqM1JwZTd1QlRkd0VQcmFvODEwZkZvMkhCYnZXRHZQVWduUFVaUnZ3d0dfQzJ5UmQ5TEx4ZW9IaFBfcWhhWW14eGU4NV9oMzlQSFdyb24tQzZzU0Vzd2lsY0pnaGtQT1U1RmpXbTdB?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-31T05:00:00+00:00"
-   },
-   {
-    "title": "How Did Haoxin Holdings (NASDAQ:HXHX) Return to Nasdaq Bid Price Compliance?",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQlI0LTVzeTVWR01KcmpoZnBWdXVfSUg5Z2plZHZleDVTNEN3RzB1VjRsa1RpVmZoaE9ZQmp5dGxFWUtGdTJrcHdIZHUtN2FsTTd3UTh5Z2QzVHJzOTFPN2VPTVVIMS1XcDE4TFVaYVFnVG50V3lKZGFoXzd1WjJHWFZ1OUwydVBRNG9aX2dTcmwzbjRjZ0JZRDVURVFyMDNISXU3bnFDa2ZRMTk1WHZIQ0Rraw?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-31T02:35:00+00:00"
-   },
-   {
-    "title": "What Are the Two Nasdaq Compliance Deadlines Facing Zhibao Technology (NASDAQ:ZBAO)?",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObThrS3ZtQnc0QkMtOHRfNm54bTdQZUt4SFJTYzBVeUpESnhPaGNoX25hTEtPTDZJSDZIN21Mb05IMXdORnV4alpQYTh4MUpEMTZNcTRHSFkxV1Ztb0dYYTVpQ0xyUGdvSXJOcTRCYktrUzZVNktrdGtoYnBWbzdTa3ZVNEZTQ2RfQTN2aVRZeXJtUTFQSFNHS0VzNHdWQWlvZm4zUTF2UVRqa20yaHNZalFSRVdxemNaOXdFUzV3?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-31T02:35:00+00:00"
-   },
-   {
-    "title": "How Is 3 E Network (NASDAQ:MASK) Funding Its Maskmeta Unit With a HK$10 Million Note?",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNm9sd05ucUtSaXRSc1NOY3ZuTTBRb1NVRTdNRmpTblUybGlGZl9ESFRCVkVtWS1JV0lYeFpNaWRHb2JzZngtM2d2eU5jMDJqU2h0MGRpeEtQMlF3UFFKQ0hNXy1LM0FrNDVLUTFERW9NYWcweHVHNTdyVkw2dkhwRk85WWJRalpycWZ3Wlh3NVJGTmg0Z3JTMjlVUHBWVEptcVo0cC12dFpxYlk2b0Y0NGczejE2YndLcllYc2xn?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-31T02:35:00+00:00"
-   },
-   {
-    "title": "China SXT Pharmaceuticals (NASDAQ:SXTC) Announces Share Consolidation",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUUF2VXNQdTRFclNscmF0VjlDTWFSNVlFUzRaMS0ycTNWZnFtbHVoUFFDc282WU5aQk1JNW92NTNUYXRpTEZzenJGMEVuTHFTdDB5NnlhcGhUaDJXSURyWGdRZFpoMl8tM0pKdm5ackg2YUZKWDFldy1tS0tOd2dRU3pXYTYwUHl5RFQ5VV9wTmU1TWhIM1h3X3BWVEt5dEhyUVVfNUtxSkJFT1k?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-31T02:35:00+00:00"
-   },
-   {
     "title": "An Investor Agreed to Pay 245% Above Market for This Penny Stock",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSWJtMHJkWEdJdC1Hcm9sU1ZxMlVMNWJISktGS1JjQ01ZTy1WTDVoUEZVcW1SMUVqajJ1NkRlUVVvTWtNUEFuOTI0NWZwRjl5TXZUZlNtU0hzYi1hY2FxcnowQ0RiRjhRTnQtUERZX2NwcXlVV0ppRnNSOEdhY0FfVlJzY0JKVy1pY0hSLU5LTENnOUItM3NyMWZONkxVY200TWVVcVRWVjI4alU?oc=5",
     "source": "24/7 Wall St.",
@@ -3741,6 +3739,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-30T19:38:12+00:00"
+   },
+   {
+    "title": "AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUk93VzRPeW1LMkZsaE1qRnZxTkZqU2p6TDJiTU12NzRwUmJjbUl4VFcxdktoR01BdDRjazRhSHg3amRORUtFa01aV3RIajU1YUw1V1NKcjVhLTNSWkNtWXRxbk9ub0Z6UVF5OTJZQmRxWTRyUUFBT0k4cUotTzJhYzViVTVobGQ2NjZ3U3BQZU9MN28xa19JMlJOMXQ1Y0VBR05QWFN6Ul9HTm5WbUdCZ3VrRHR2Qmk1SnVoLVhLMXhJemxqaHc?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T19:11:55+00:00"
    },
    {
     "title": "Berkshire Sold These 5 Stocks After Warren Buffett Stepped Down as CEO. Each Beat Its 22.73% Return",
@@ -3813,25 +3818,32 @@
     "published": "2026-12-30T07:16:00+00:00"
    },
    {
-    "title": "Red Sky Energy (ASX:ROG) Awaits Stimulation Work at Three Yarrow Gas Wells",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM2tRZmhpbXpkcDVDUTEzYzgwSmVCWkJwSjh1RUFwOUFhd1kwZlBjbDFwdzVLVWZpTi1mZHpfTkhnZzdWTmJTZXFCMlJEV3NXalVlUV9iRGtTamdMSjFLdVB4TFRMUmhyUTJtOER6RW5vZlY4cjhEVDJVRFBWRjN0NmU2R0FBYXpnNzN3ZUs4Q01oMnhqaFF0NWVQZUJyYW5IcUdfSURBRHR1T2FmaTRaOE1B?oc=5",
-    "source": "Kalkine",
+    "title": "Top 10 52-Week Low Shares To Buy In India December 2026",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RSERnMHJOMFZWbERwRE04WjRzYjNoYUxBQVJONTZSNGJsX01zRlhkUlN2ZlE2aEdCcDBRTm8xM09tajQ5Z1lvWlZxWUNEdWVxSFI4NWtURkg0UWNQaXBjVHBhSUtjYUtzWlZOZDFtc2czLXUyTnpoQw?oc=5",
+    "source": "Samco",
     "summary": "",
-    "published": "2026-12-30T05:32:00+00:00"
+    "published": "2026-12-30T06:51:29+00:00"
    },
    {
-    "title": "Helios Energy (ASX:HE8) Seeks a Partner for Its Next Presidio Wells",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeTEwWFB4cjZpUGtHTFJqYVQ1dUlCcTB4STlVR0pLSnZHRmN1N3ZnRjFWU2diSlBkNUM0WHdVSjlUSjlybDRDNTl3cG40M1JfcGVvX0hncGJZQ3lzNGNOSXVhS1dhLWpOZ1d6R2JaVzBhX1dhMFNieE1RNkY5RU5zVllHeWJoZkt2QzlZalh0cEVpem5ndGxUcFZlMTJxNVliUUxxZ2hiMFk?oc=5",
-    "source": "Kalkine",
+    "title": "10 Best Multibagger Stocks In India December 2026 For Long-Term Gains",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGdFZFhpaFkweTJIZkp6MVhnbkFLLTJ6dDcyXzh2b3JoeHNxOTQ3UTE3czZsdm40MWZNamFscmVhN1o1UTItVTc2OW9DY0I0UHk4aEdyRTNjbUFHSEZ3bXpzUHd0WWpVeldPemJWVHVicnJpYVVmN0c2SjMtVEVQTDlsVDR4NG1qV0Y2SndKNmh4SE1CV2c?oc=5",
+    "source": "Samco",
     "summary": "",
-    "published": "2026-12-30T05:32:00+00:00"
+    "published": "2026-12-30T06:51:28+00:00"
    },
    {
-    "title": "Prominence Energy (ASX:PRM) Puts Numbers on Its South Australian Hydrogen Targets",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTDFNYWFIQ0VBcHVNckxDSndtakZaY2FVQUlkcTJBLVlxeDJ5eHlWLUlZMllzSlYzb1p0VFNQWTZpbEx4alA5dEZrQjVHVkJvWXYyVFY3QVJCaHlNWFUwMENzdlBVZXYzX2lSdWx4S21NdXBfVkpIbWNLYkpFMkhBdUtNdGVReVMtaV90WkFtdU96VFhHZDJJZWNtU081SHFTMlNKel9DVnlXZld6QVY2dmdMaEdTc0RfeEtF?oc=5",
-    "source": "Kalkine",
+    "title": "87 Best Penny Stocks Under 5 Rs In India For December 2026",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PSmVSdUMzUGJ2a2FCM2hiSjZvSTNWbzBPSnc5UTlKTjRfbHlyZU9nc2hkamlpbnkxUlF6RlJjNUFjLThGdDdqZ2Q0QVpPMTVIVUV3WmIzZVYxTTJNbXRiMkpXcXhmcFNpb0NnOXRQaWFZU2c?oc=5",
+    "source": "Samco",
     "summary": "",
-    "published": "2026-12-30T05:32:00+00:00"
+    "published": "2026-12-30T06:51:27+00:00"
+   },
+   {
+    "title": "20 Best Stocks Under 50 Rs In India December 2026 For High Returns",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92U3Fjd2lHOGFGOGZCWE1YTDJpVmo0TktIVk5LUkx5NkE2R3B5M0Y5VjBmZWRYS25aNjB3SlhWMVFVUVNrRVZQX3YzM2FiOHg4b0FhN3kwY1dkejdFWWtFd0dNNlEtRVh4TjNLQnVzRFJWa1ZO?oc=5",
+    "source": "Samco",
+    "summary": "",
+    "published": "2026-12-30T06:51:23+00:00"
    },
    {
     "title": "5 Stocks I Like More Than Nvidia for 2027",
@@ -3846,20 +3858,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-30T03:31:00+00:00"
-   },
-   {
-    "title": "How Has Algorhythm Holdings (NASDAQ:RIME) Changed Its Convertible Debt?",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFVUM0VFRG1xRUg3MmNuYWxvenRoUm5SdTU2cHM2UVR0aktUSFUzMUNzWmZIb0c3S2F1T2NXWl81VEVJc1VXcG5ObV82blRMQ3lBSDZ0UHhaMXVuVEk5VU9OeU1kd2lxQmxIcnI5TDU5WU1fWkxWSVVYbXMwY3U0cldyRUJKY3Y2U19Gb2wxTVhCVjVYUkVuZ0tnVk14VW5RNHY2a2ptYmU2OTht?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-30T01:48:00+00:00"
-   },
-   {
-    "title": "How Long Does Locafy (NASDAQ:LCFY) Have to Meet the Minimum Bid Price Rule?",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHBBSkVqRnBXQl9PVm5pOWN0X3c4ZjZkQ2ZvSENIYkFGNHNTa1FSeVppbDRqODNGTGZaRnZNTGVjbnRseGVCem11SFROTTZaZzNSUUxYajA3bDRkdkVQdG5FU09QRzVtajY3cW03eHBqQm1mUmlvTjI3Z3pNWHNFZlNfUDJIX0lwSGJsc0ZoOUdZODJhQUtQNks2TXlGdC1UUEpmdDNVbUlJTHJzaXdyLV9n?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-30T01:48:00+00:00"
    },
    {
     "title": "Which ASX Penny Stocks Are Bucking Wednesday's Downward Market Trend?",
@@ -3909,143 +3907,9 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-29T21:50:02+00:00"
-   },
-   {
-    "title": "Best Penny Stocks for Today (Charts Updated Daily)",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNLW1sdldSNFMycDkzTFYwQUpNWElvT1FlYnBpTkFFY2V6d2pfRkM2ZnF3U1FIdXNieDFCSjhSVXJyOG9EYkd3RXVjM1BRb0p2YWVtcmpkQWFjTk9x?oc=5",
-    "source": "Benzinga",
-    "summary": "",
-    "published": "2026-12-29T21:00:00+00:00"
    }
   ],
-  "stocks": [
-   {
-    "symbol": "HXHX",
-    "price": 1.71,
-    "change": -0.0944,
-    "change_pct": -5.2317,
-    "prev_close": 1.8044,
-    "as_of": "2026-12-31T18:40:16+00:00",
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "How Did Haoxin Holdings (NASDAQ:HXHX) Return to Nasdaq Bid Price Compliance?",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQlI0LTVzeTVWR01KcmpoZnBWdXVfSUg5Z2plZHZleDVTNEN3RzB1VjRsa1RpVmZoaE9ZQmp5dGxFWUtGdTJrcHdIZHUtN2FsTTd3UTh5Z2QzVHJzOTFPN2VPTVVIMS1XcDE4TFVaYVFnVG50V3lKZGFoXzd1WjJHWFZ1OUwydVBRNG9aX2dTcmwzbjRjZ0JZRDVURVFyMDNISXU3bnFDa2ZRMTk1WHZIQ0Rraw?oc=5",
-       "source": "Kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "ZBAO",
-    "price": 2.42,
-    "change": -0.51,
-    "change_pct": -17.4061,
-    "prev_close": 2.93,
-    "as_of": "2026-12-31T19:16:37+00:00",
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "What Are the Two Nasdaq Compliance Deadlines Facing Zhibao Technology (NASDAQ:ZBAO)?",
-       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObThrS3ZtQnc0QkMtOHRfNm54bTdQZUt4SFJTYzBVeUpESnhPaGNoX25hTEtPTDZJSDZIN21Mb05IMXdORnV4alpQYTh4MUpEMTZNcTRHSFkxV1Ztb0dYYTVpQ0xyUGdvSXJOcTRCYktrUzZVNktrdGtoYnBWbzdTa3ZVNEZTQ2RfQTN2aVRZeXJtUTFQSFNHS0VzNHdWQWlvZm4zUTF2UVRqa20yaHNZalFSRVdxemNaOXdFUzV3?oc=5",
-       "source": "Kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "MASK",
-    "price": 1.25,
-    "change": 0,
-    "change_pct": 0,
-    "prev_close": 1.25,
-    "as_of": "2026-12-31T18:09:58+00:00",
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "How Is 3 E Network (NASDAQ:MASK) Funding Its Maskmeta Unit With a HK$10 Million Note?",
-       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNm9sd05ucUtSaXRSc1NOY3ZuTTBRb1NVRTdNRmpTblUybGlGZl9ESFRCVkVtWS1JV0lYeFpNaWRHb2JzZngtM2d2eU5jMDJqU2h0MGRpeEtQMlF3UFFKQ0hNXy1LM0FrNDVLUTFERW9NYWcweHVHNTdyVkw2dkhwRk85WWJRalpycWZ3Wlh3NVJGTmg0Z3JTMjlVUHBWVEptcVo0cC12dFpxYlk2b0Y0NGczejE2YndLcllYc2xn?oc=5",
-       "source": "Kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "SXTC",
-    "price": 0.4822,
-    "change": -0.0178,
-    "change_pct": -3.56,
-    "prev_close": 0.5,
-    "as_of": "2026-12-31T19:16:12+00:00",
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "China SXT Pharmaceuticals (NASDAQ:SXTC) Announces Share Consolidation",
-       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUUF2VXNQdTRFclNscmF0VjlDTWFSNVlFUzRaMS0ycTNWZnFtbHVoUFFDc282WU5aQk1JNW92NTNUYXRpTEZzenJGMEVuTHFTdDB5NnlhcGhUaDJXSURyWGdRZFpoMl8tM0pKdm5ackg2YUZKWDFldy1tS0tOd2dRU3pXYTYwUHl5RFQ5VV9wTmU1TWhIM1h3X3BWVEt5dEhyUVVfNUtxSkJFT1k?oc=5",
-       "source": "Kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "RIME",
-    "price": 0.0493,
-    "change": -0.0047,
-    "change_pct": -8.7037,
-    "prev_close": 0.054,
-    "as_of": "2026-12-31T19:17:15+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 2,
-     "buy": 4,
-     "hold": 1,
-     "sell": 0,
-     "strong_sell": 0,
-     "score": 1.14,
-     "verdict": "Buy",
-     "prev_score": 1.14,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "How Has Algorhythm Holdings (NASDAQ:RIME) Changed Its Convertible Debt?",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFVUM0VFRG1xRUg3MmNuYWxvenRoUm5SdTU2cHM2UVR0aktUSFUzMUNzWmZIb0c3S2F1T2NXWl81VEVJc1VXcG5ObV82blRMQ3lBSDZ0UHhaMXVuVEk5VU9OeU1kd2lxQmxIcnI5TDU5WU1fWkxWSVVYbXMwY3U0cldyRUJKY3Y2U19Gb2wxTVhCVjVYUkVuZ0tnVk14VW5RNHY2a2ptYmU2OTht?oc=5",
-       "source": "Kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "LCFY",
-    "price": 0.5051,
-    "change": -0.0304,
-    "change_pct": -5.6769,
-    "prev_close": 0.5355,
-    "as_of": "2026-12-31T19:14:50+00:00",
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "How Long Does Locafy (NASDAQ:LCFY) Have to Meet the Minimum Bid Price Rule?",
-       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHBBSkVqRnBXQl9PVm5pOWN0X3c4ZjZkQ2ZvSENIYkFGNHNTa1FSeVppbDRqODNGTGZaRnZNTGVjbnRseGVCem11SFROTTZaZzNSUUxYajA3bDRkdkVQdG5FU09QRzVtajY3cW03eHBqQm1mUmlvTjI3Z3pNWHNFZlNfUDJIX0lwSGJsc0ZoOUdZODJhQUtQNks2TXlGdC1UUEpmdDNVbUlJTHJzaXdyLV9n?oc=5",
-       "source": "Kalkine"
-      }
-     ]
-    },
-    "watch": false
-   }
-  ],
+  "stocks": [],
   "max_price": 5
  },
  "_rec_cache": {
