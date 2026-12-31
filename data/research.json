@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:08:32.141586+00:00",
+ "updated": "2026-12-31T13:13:58.019870+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -323,6 +323,18 @@
    "firm": "Goldman Sachs",
    "action": "Upgrade",
    "rating": "Buy",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "British American Tobacco p.l.c. Stock 12‑Month Price Target Raised to GBX 5,276.36, Implies 16% Upside",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQ0hXNjVHdkR2d0FpNlFoTWoxcUV1bVhfeEkza1g5eHhmdTdEazlsOWZqNklodUtkMFpGSUYwZFFJanZ4V1dERWV1UnhBcG5PbFVQNy1Cd3NyX2ptcUZ1YWVWMFJMc0p5UEVORnNiNlhaanVFTF9keDRuWHl5R2Mwd3l5WGxjQjAxLWUxUDBfRGJlN3BfUGc2b0JIXzl1RkkwTjNrSGFJTXU5Y0JWSEpZVVE5endTbi1jcjZzbUNHdnZBd210RjdhSUdGVWdBMFNrT1BveGl3SXdIck5NSl83bmdKZ1l6dDVORklxdE1VbkVmd00?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-30T19:20:00+00:00",
+   "firm": null,
+   "action": "Target raised",
+   "rating": null,
    "target": null,
    "ticker": null
   },
@@ -759,18 +771,6 @@
    "ticker": null
   },
   {
-   "title": "HC Wainwright & Co. maintains BioStem Technologies at Buy, lowers price target to $3 from $7",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZHpEa25MVTlRTU9rQ0hBbExRdG5KRDRaR01FMmIydXlMazNSbXIyUTY1cXNONERkbzZWMWQ0U1VSSUFkQy1jLURPZWFmSWdKaElDeDJkRVNobS0wbFFqN3dfVDRVLTNfOEI5SkJaUE5sc3VqVl9UVHhIYUgwbHZvNnR4Q2RuOG52UFY5VldUVVM2amFoZ3ZzQnhoYkppY1U1UTZIYmRRLXFZVWV0UU9IWnZsclR5Mk0xNXk2bEtYZEgxSEpuWDlzeE96VHd0WnBQRFJKaWhrRFlOOUtFaXB0SW5n?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-30T14:46:15+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": "Buy",
-   "target": "$3",
-   "ticker": null
-  },
-  {
    "title": "Palo Alto, GE Vernova downgraded: Wall Street's top analyst calls",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU2FRc29xZm45M3E4WGFxSEV6NDBMNlFkN1B2Ri1RMnJEckRMOEpPblpKM3h5OW5MUUhSZHNIU1A5S1o1ekZ3QklXbENCVUd1WU1QMEpEaGVodUhXTjM3SWhOZ044N3dXSTc4LXhXLTJaYXc0RlRkR1gxdHNPd0FmSlRrNnlJQTVLVDA0UnZERmJXZEtQdFdWX0RjVkRBWngzU3FyZUk2eFVQNVk?oc=5",
    "source": "Yahoo Finance",
@@ -780,6 +780,18 @@
    "action": "Downgrade",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Stifel raises Supernus Pharmaceuticals stock price target to $42 on Indivior merger",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOUc2dDd4QjNwbzhBTTQzSEpQdF9ZdEhZT25nY3N6S3Y2M1lYYXZOMTdLTEw2RFdLTFNUQ283RlJ2dXMxbUxRS0NBV29UTVdTcDhTVkVCSHZnMHk3WmhBNE9xeXRxOTB1U1NFSEVWUkJTSVV0NXJuamZjWjVFejcyY3U3b1haWWhTbzdJaFgxS01uV0Y3ZTJsSXFmUlcyZ2lTZjBoWExfenhVejdJZTZ5QlFZa05hbkZaSXRqYXJvaWRQNnR2MVE0M01hR1VKMEVydEVOYmRrNVBaQQ?oc=5",
+   "source": "Investing",
+   "summary": "",
+   "published": "2026-12-30T14:18:26+00:00",
+   "firm": "Stifel",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$42",
    "ticker": null
   },
   {
@@ -828,18 +840,6 @@
    "action": "New coverage",
    "rating": "Buy",
    "target": "$31",
-   "ticker": null
-  },
-  {
-   "title": "Stifel raises Supernus Pharmaceuticals stock price target to $42 on Indivior merger",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdjMyVGNlRk1uTE90MjlNSVBSNGhvVDRZMWVGVloxZ2dsQ3k1Q2ZCOGp5TFQxa3ZuWnE0MGNNeV84dFdVSmtIOXZaV2VQUVlxMC1XMkdEMjdoM1kwQUJBRkpmcG9VSXgzZTNrSjNNd0FROUwtWFF2dUtxemZhNktBYkQzS2FUWjd6RS1jVHNHd0hqazdLa3RkUkZCTnh1ZWxnRTFqSzhOdF9SUFVFMWw5M19jS0l1UXVDeTNzX0hHTHE5OW0tS1BaVEtaRTdyZ3lYOFNwTGRkWFRfUlU?oc=5",
-   "source": "Investing.com UK",
-   "summary": "",
-   "published": "2026-12-30T14:00:00+00:00",
-   "firm": "Stifel",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$42",
    "ticker": null
   },
   {
@@ -900,18 +900,6 @@
    "action": "New coverage",
    "rating": null,
    "target": "$5",
-   "ticker": null
-  },
-  {
-   "title": "H.C. Wainwright cuts BioStem stock price target to $3 on Catalyze deal",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGszOFNRNVkyZ1BvQXJFbzlLbFY2SXBLaFZhdkVFNDNwMWZaQkhlQUY1WjR5UVNIRGR1SEltYVNqczJyaThtRjl6LXhDS2dMeGF0MzQ4QVVDX3RrU3g4QkU0V1lKdnVCcnRiMlYxVFNZZGgzNUc3Vk1DRV95NnRpVDRoWU9WLUFtU0xWRGgwcE94MXItbzF5OWd3TS1JcENfRnJucGtFX0w1VjFZb3FaUWZ0c0ItMTRaWjZ3cWpUbVpZbEp0Z1E?oc=5",
-   "source": "Investing",
-   "summary": "",
-   "published": "2026-12-30T13:12:39+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": "$3",
    "ticker": null
   },
   {
@@ -1441,6 +1429,54 @@
    "rating": null,
    "target": "$75",
    "ticker": null
+  },
+  {
+   "title": "Susquehanna initiates coverage on Atlanta Braves Holdings with Positive rating",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPemRWdXl3S3Bid2tSWkhMOEVTbnh1Z0lYaVFKUkozaTk4YUNLWENGYXM0N0ZQQVJYVFdoUzhpOXB4Vm9IUXNHNWFHVEhxaWsxd1FqOEVFa2pSWUpjV3gtRTcyeV9WZWNZd2ZUUDNrLXBpajdLbzhUaFdsbkJPYWMwcTlQZ0o2TG9zQzU0Tkw4RjluUm81Z0pUNWNqMW9ZbEdDYkFQVGVlMzRzbFBaeFFoN1lmaWVBeGRfQmFvOS0ydmZ0MnAwRVE?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T00:35:40+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Positive",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Goldman Sachs raised its Brink’s price target t...",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWd0NVFHNnltZ1llZjVxMXJUMEdURXFxbFBUNm8tZDFFeFZmMkJpekxjY1I0WWNGNW5CTEstNEozWDZCazh3MWFhcFQ0a1RLSWNYM3QtVmswUllZMmoxM0xoeFVhLUZveUlEcmdFMHRUV2V5dDV3VlRMQzVwUXYtRERUdEc4ZzI5b2c5NHZScm5JN1UybU5ERA?oc=5",
+   "source": "Pluang",
+   "summary": "",
+   "published": "2026-12-30T00:25:00+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target raised",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "JP Morgan raises United Therapeutics price target to $710",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMHhoWkNoOFhjT2ZEM1l1V1dRNXRRcnZaNGV1ZExseHZXUWVrNTNicFZSQkdVZkNFdmFKaFo3SGo4VVc1WFNCLUQwdkJoNk5iaEpyNkVadmhxOWMwNUNjTWFvcnhXY0VENW16bDVNdnAzRUZ5dzluMUZ4NUpjMzYzSlI4bTc0WnhtVmRjZFJ2RWdzVFc3MkpjaEJQUld0cU1pZUR5SVpMVTg1MVpXZE5R?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-29T23:41:17+00:00",
+   "firm": "JPMorgan",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$710",
+   "ticker": null
+  },
+  {
+   "title": "GLJ Research Keeps Their Sell Rating on SolarEdge Technologies (SEDG)",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS01iWlhRS1hqQmFkVEpiSjhIcnpYeVpLTEs1SC1nbFYxamNiY1I0b2xUdFlhM0VMbkEzU1o0OEpSUGVhRFB1LXptVHRFUFJGS29HUUhqTXdwc2o5YUF6NEhpN3hmVXRUc1NKV1hmTUxpaWRKc0U5a01JOHNUUjhELVM2TUlYTlQ2UzZpanVGY3lzcVhUQ2hHWWFMaHRndlJGb0wyVFg5eTR3VXBEVVc3bHBpejNwM00zbGJ5VHRNbmRpQXE5bUVxMmhXc0xhM0VVRVl4N3VvM1lXXzVEZktMOS1B?oc=5",
+   "source": "The Globe and Mail",
+   "summary": "",
+   "published": "2026-12-29T21:38:56+00:00",
+   "firm": null,
+   "action": "Reiterated",
+   "rating": "Sell",
+   "target": null,
+   "ticker": "SEDG"
   }
  ],
  "consensus": [
@@ -3902,11 +3938,11 @@
     "published": "2026-12-29T21:00:00+00:00"
    },
    {
-    "title": "BitVentures (NASDAQ:BVC) Surges 19.9%: Is Bitcoin Behind Tuesday's Penny Stock Run?",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORFNUWFc3VVRKZEJiY2std195Y0d0R2ZUdGtGdUcyMVBnSGJOaG1xMndTbkJfX3otOWFmQnlTWm9YWDdGWUNCNHYwUW1MMTNYYmdHWmxyOFBPc19WWXo0YmpVSWJxbzMwVjF1T01heGYtNkRZTWpxSkZTRTJlZGlQaW9OaDhpaGJxU2dPSnpjMDRNeFJjNHlhdHZhSWRLNDVhVmtfNUFsTTFnMWJzUmhqV0tSVzhzU2c?oc=5",
-    "source": "Kalkine",
+    "title": "5 Memory Stocks Are Down 39% to 70% From Their Highs. Which Is the Best Buy Now?",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSndSbERzbHZrTzl6aVhteW9NTzhTaTZWcEh4MDZsYXFNdGd2OVN2YmxVaG05OWIwTHZCbUxJUHRCdmNTR3oxcVd6Q3kyM284NXFmZDRoX0lGaUFfMEJoZzh5VVVXVkRZWGlHVXFvQmxqdjBLYXFZQjFUVWIwanpyclpqRkZEbXFyVTJPWjlJeEZVQQ?oc=5",
+    "source": "Yahoo Finance",
     "summary": "",
-    "published": "2026-12-29T18:23:00+00:00"
+    "published": "2026-12-29T19:08:29+00:00"
    }
   ],
   "stocks": [
@@ -3954,37 +3990,6 @@
       {
        "title": "How Has Algorhythm Holdings (NASDAQ:RIME) Changed Its Convertible Debt?",
        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFVUM0VFRG1xRUg3MmNuYWxvenRoUm5SdTU2cHM2UVR0aktUSFUzMUNzWmZIb0c3S2F1T2NXWl81VEVJc1VXcG5ObV82blRMQ3lBSDZ0UHhaMXVuVEk5VU9OeU1kd2lxQmxIcnI5TDU5WU1fWkxWSVVYbXMwY3U0cldyRUJKY3Y2U19Gb2wxTVhCVjVYUkVuZ0tnVk14VW5RNHY2a2ptYmU2OTht?oc=5",
-       "source": "Kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "BVC",
-    "price": 3.92,
-    "change": 0.4339,
-    "change_pct": 12.4466,
-    "prev_close": 3.4861,
-    "as_of": "2026-12-30T21:00:00+00:00",
-    "consensus": {
-     "period": "2025-03-01",
-     "strong_buy": 1,
-     "buy": 3,
-     "hold": 1,
-     "sell": 0,
-     "strong_sell": 0,
-     "score": 1.0,
-     "verdict": "Buy",
-     "prev_score": 1.0,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "BitVentures (NASDAQ:BVC) Surges 19.9%: Is Bitcoin Behind Tuesday's Penny Stock Run?",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORFNUWFc3VVRKZEJiY2std195Y0d0R2ZUdGtGdUcyMVBnSGJOaG1xMndTbkJfX3otOWFmQnlTWm9YWDdGWUNCNHYwUW1MMTNYYmdHWmxyOFBPc19WWXo0YmpVSWJxbzMwVjF1T01heGYtNkRZTWpxSkZTRTJlZGlQaW9OaDhpaGJxU2dPSnpjMDRNeFJjNHlhdHZhSWRLNDVhVmtfNUFsTTFnMWJzUmhqV0tSVzhzU2c?oc=5",
        "source": "Kalkine"
       }
      ]
