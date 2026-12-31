@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:47:24.498994+00:00",
+ "updated": "2026-12-31T03:52:20.000937+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -48,6 +48,18 @@
    "action": "Upgrade",
    "rating": "Buy",
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "CCJ Coverage Initiated by Freedom Broker at Buy, PT $81",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX25OeVA2Yktzc19DOU94eVFyT051T3NmcUZDSHI3RGhSNUNjUlFQTlVBWlhVMDlHTkh6Z0FQS2pYbXJSYk5qeS0tUllKRk9tNExXcUFhNHN3VzRrV2hVaWQ4TEZMX1pLNmdjVjQtdmFpQjVFUGJESmVwZlBua3dVZUpWakhCRWt6RW50SzI4eEJWWnRsbDd3?oc=5",
+   "source": "GuruFocus",
+   "summary": "",
+   "published": "2026-12-30T18:22:11+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Buy",
+   "target": "$81",
    "ticker": null
   },
   {
@@ -132,18 +144,6 @@
    "action": "Target raised",
    "rating": "Buy",
    "target": "$300",
-   "ticker": null
-  },
-  {
-   "title": "Scotiabank raises Freeport-McMoRan price target to $77",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMElHRDFCRWlOUDNFT0NDRmZLNVNVRUtFek9LR0JibUN2c0lIcW9DN09vWk5oTEhzQlJPaFNORVhndXBmenhaQm5fMi14MUVaZk1jcHhTTDJMZmF3c3JxNzJDNEtBX1B1ZGx5eXRjN3VybGR5dTZERjBQWXFSLU14dEhQajFMTUs3azVwa3REM2w0QUI5ZnJPdWZmak9GTzlBcGs5Sk13UkxRZ3J4Y2dMNS11Y3FpTmVm?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T17:06:31+00:00",
-   "firm": null,
-   "action": "Target raised",
-   "rating": null,
-   "target": "$77",
    "ticker": null
   },
   {
@@ -592,10 +592,10 @@
   },
   {
    "title": "Freedom Broker initiates Shoulder Innovations stock with Buy rating By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaUxiY3N0S0tLeGIzQkR4bGloS1ZPS3pzTUdXdzlteUtuZWZNcUNWcUxIZ3FrTmowNlNKSm53RElrbm9MRlRnaUc1cFRERURhTUUwVFctU3FucUp3d1B2NjE2VGZMakhkUlY0NlVtOWk4cFhKZjdzNWJXSWhoUmx2R0xnOThvUktBMmhHWjlQSFoybXh4ZmJsRllxMzZaQ0RqZjQ4bktNd3BrRWQxNzRaYU5Ld05FR1cxYTRTMG5PdHc3MzVVaHZZ?oc=5",
-   "source": "Investing.com UK",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb2NTMU00TktXd1ZCRDctbk5CQVVYVWxvalA1QjhTQWUtVXJrYVl4MFFSOU5ONW5KNmVsdkV0VEwtTGtBeFRmMkpwcEZsNFc1anVrTWFFRlVEc0xlNTg0UktaRGlGNF9SOWl6Q2VwZVMxVzRWSmg2UWhqeFQ3OVhNZHkwSTNpdktnamRLS3ZncG9YNFVUZXRGQ21GbWFEcTJHMnpBRlcxRFdaT0lmb1Z3TkNRaG1yaDBQRzRHaDlSVzVtUXExaTJv?oc=5",
+   "source": "Investing.com India",
    "summary": "",
-   "published": "2026-12-30T13:02:00+00:00",
+   "published": "2026-12-30T13:09:20+00:00",
    "firm": null,
    "action": "New coverage",
    "rating": "Buy",
@@ -1143,15 +1143,15 @@
    "ticker": null
   },
   {
-   "title": "Freedom Broker lowers RGC Resources price target to $22, maintains Hold",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOVhMc2laYTk0RGxycmlwNE56aVZBaDJ0TlVYRmxNZ0VULThSZVJSbUlZcURpaWtiVFR1cjZnQkRrUmVza00zMVQ2bERocjV5RGpUbXg4SEJhMUxIeDUzdmM0NWtSUjlzZnZMMmtBaWUwbFNqbDZpMnA0Uk9HRkpIQlhTUnhNMTBtSk80alBNcl9rTnlUUm9sbFlDbEVaYlFjUWpLMDU2Z0Zsa1VKSTc0czIwcmp1dXBYMl9QMTlNXzg?oc=5",
+   "title": "TD Cowen maintains Sell rating on Navient Holdings, cuts price target to $8",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOEFLaUNxZ3A3Zk5Ra05HbmtDdlZNSTNnUzQ5a1B6T3pudE9Nemd1cS1QZUZSYzA5VVhIS2IzQW5RRjRtcUlBUk94VFUxeXQ5WENuU3pfLTZpTjlHaEtTVnd5WU9YT3FYblYzdW5HRTM3MTZOSjVybHJ3VVA2OHRGMW9FaGxOSjFQeWZ5MF93d1BIVno0LTRjbXBPR1lhV2lIMEZlQUJuVkVsWGxOMWpHTnE3YTBtV0doQkwyaUtOMDBjZw?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-30T04:18:11+00:00",
-   "firm": null,
+   "published": "2026-12-30T04:18:31+00:00",
+   "firm": "TD Cowen",
    "action": "Target cut",
-   "rating": null,
-   "target": "$22",
+   "rating": "Sell",
+   "target": "$8",
    "ticker": null
   },
   {
@@ -1176,18 +1176,6 @@
    "action": "Target cut",
    "rating": null,
    "target": "$160",
-   "ticker": null
-  },
-  {
-   "title": "Wall Street Cuts Micron MU Stock Price Target as Chinese Memory Rival Gains Ground",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWURDVlBLbG1LakZzZ0dHN2tlbU9FQXJHQUpHVGpmZ29CMEdreHNXLVc1Ni04R21CcmhLN3pBVDRTLTVJVUZSMXM5M2RYdTdtNEozQkV4TTJDMlBXVkU0TGRIMk1XMVk3UkpFd2YyektTSzNmN3c4QnZGUGJQUTJzcGROSkQ1NnBHYVdsWlFQNnI2c0RvSmNGa0l1VFEtd2w5WkNTU3pJSkpaRmdLMU5GTGRlWWpvUFlhcWhPbmlZdGNDME0?oc=5",
-   "source": "FXLeaders",
-   "summary": "",
-   "published": "2026-12-30T03:49:26+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": null,
    "ticker": null
   },
   {
@@ -1260,18 +1248,6 @@
    "action": "Target cut",
    "rating": null,
    "target": "$9",
-   "ticker": null
-  },
-  {
-   "title": "JP Morgan lowers MGM Resorts price target to $42, keeps overweight",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ0sxT1FjWTBEd3NLczE5d1BzXzV4WnpnNjBZWFpHN3dqbnAyLWZBeGdUZVQyc1dYbUl2WkhsQnQ5aWtjMng1b2xISzg3WXoxSDFTbTJpYkQ3V2Z2eDBtN0hWM1dLQmt3d3czZG16amdmZXA0SkJZSnRXaU9yc2VVUUE3TmlVZnUwRGEtei15OEhRbGdnbG1pMXdVMjNYcmxKblNoNVZBSnp2czl0WlpxSW51ME5teUlVNGc?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T01:16:42+00:00",
-   "firm": "JPMorgan",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$42",
    "ticker": null
   },
   {
@@ -1357,6 +1333,18 @@
    "rating": null,
    "target": "$710",
    "ticker": null
+  },
+  {
+   "title": "Nebius Group (NASDAQ:NBIS) Stock Price Down 2.9% Following Analyst Downgrade",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdkxDNmVha2E3ejJSOUkycjRSOWZmMnBRU280OGlaS3hxczFaUDdfOWVyNlN6UTU3eDRicVZRdVl3Z3hycUpFdGlnS1RwR2swWUhlUnJpTnJMMmV4N0ZLNVhDZUZFaTk1YjlWVE1YZmdUbGVfNXlwcDBHd2o2dVNpT19mYzhLbFBPdmpjQlZZVDk3V1VpeEc5cnRYY212a01mM1VnRjF6WnlQZmZudU1ac3NxU29QckpWS056YmpnOTdOaG0tNUpMcEczRmk?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-29T22:19:39+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "NBIS"
   },
   {
    "title": "GLJ Research Keeps Their Sell Rating on SolarEdge Technologies (SEDG)",
@@ -3825,6 +3813,13 @@
     "published": "2026-12-30T01:40:00+00:00"
    },
    {
+    "title": "Wall Street ends lower on SpaceX and hawkish Fed minutes, Santa rally under threat",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZktPVS10SDFCXzdTY252bWFwUmIzTjRDZkJza0JfODV3aXBkamlXdDZyRW91dGRZVjBmSTk5Nm01UWg3TFVDRE1TN0pON3RfeTJ5WHJiWDJ2dVcxb0NvWmU3NjdPVXd2cEJNQU1oT0lsTU5WZkpCTmdVTWZEUGt3SGV5VUFnRnk2YkNzbURaSkhELUVzd2c?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T00:35:00+00:00"
+   },
+   {
     "title": "3 of My Favorite AI Stocks for 2027",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ3dvUDFXcF9wRy1kU1JaaWVvOTNTaWg1TDBxOVQydW1hek5ieEw3Wllxa19uUmpOZ0syR29kS2ttOFdhczJuUDI0NVRwbERjOTFiVjhMZGdIbUVRM1B4aU0zLXllVGctajBZdC1PbXZodjh1eVdNQmNVcFlRaHNaUm5BaXphVmk0bTgwdDFRTHRaOV9I?oc=5",
     "source": "Yahoo Finance",
@@ -3844,13 +3839,6 @@
     "source": "Kalkine",
     "summary": "",
     "published": "2026-12-29T18:23:00+00:00"
-   },
-   {
-    "title": "Why Are GoPro (NASDAQ:GPRO) Shares Up 25.86% With a Merger Vote Looming?",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGl3M3VvQUV3Wk4tMFI5ck93eVdOMXRKTEVTc0pLRGhEYUlQcGpSeVhicW1tSmhvTzIzLWVGQmtsb3p5Z1ItaDFVb0plZHZDNmU5eDNVQzVvT25keW5tMUx4MTc3a0FwY0RqazhZU0lGakVOYW9Rc3F1SUs1ZnpuVV8yVHBZVjR6OFVHRnR5N2JXaW1TR21kLTBNOXI4WWs4NHlYZGJRZnNKeFk?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-29T18:22:00+00:00"
    },
    {
     "title": "What Sent BitVentures (NASDAQ:BVC) Up 19.9% in Tuesday's Penny Stock Rally?",
@@ -3941,37 +3929,6 @@
        "title": "What Sent BitVentures (NASDAQ:BVC) Up 19.9% in Tuesday's Penny Stock Rally?",
        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTndqblZaaVpldEFSQVRkUkNCd2U0R0ViS0Y3cUoxVHM3V0FnS0tfNmdJM1hiUDRjb1VfeVRZVzVGaUltVlJlMC1nWUpZR0h4NWMxVW14bmdXNFIxWm1OLTFsMW9yUHc5TFpua291dDU2Y1cxckhsbzE0MVZJdjhhWDktU0RWbzZHYUxyTUdMZl9jSW9lUTBlalNvWFZxOFNESlRvQURPMnM?oc=5",
        "source": "kalkine.ca"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "GPRO",
-    "price": 0.7534,
-    "change": -0.0258,
-    "change_pct": -3.3111,
-    "prev_close": 0.7792,
-    "as_of": "2026-12-30T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 0,
-     "buy": 0,
-     "hold": 2,
-     "sell": 2,
-     "strong_sell": 2,
-     "score": -1.0,
-     "verdict": "Sell",
-     "prev_score": -1.0,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "Why Are GoPro (NASDAQ:GPRO) Shares Up 25.86% With a Merger Vote Looming?",
-       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGl3M3VvQUV3Wk4tMFI5ck93eVdOMXRKTEVTc0pLRGhEYUlQcGpSeVhicW1tSmhvTzIzLWVGQmtsb3p5Z1ItaDFVb0plZHZDNmU5eDNVQzVvT25keW5tMUx4MTc3a0FwY0RqazhZU0lGakVOYW9Rc3F1SUs1ZnpuVV8yVHBZVjR6OFVHRnR5N2JXaW1TR21kLTBNOXI4WWs4NHlYZGJRZnNKeFk?oc=5",
-       "source": "Kalkine"
       }
      ]
     },
