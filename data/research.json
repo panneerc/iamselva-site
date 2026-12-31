@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:00:25.069917+00:00",
+ "updated": "2026-12-31T12:06:25.854351+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -147,18 +147,6 @@
    "ticker": null
   },
   {
-   "title": "Palo Alto Networks Stock Climbs to Record High Despite Rare StoneX Downgrade",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcEJXZ2Z0Q2hFUzVfLWtZeEMwR1YxN3ItMk8xZ1czSlNteEM0WXVLWWZYcTFJT0pNSWhVaHl0UFdPalhhSG1aZndnaUw4eEVyc2VoSDNTbmNwdDhtUFVQVjF6WGlaRWVISEgtUXQzTEs4cHJ0X0FCa1BnQ09LRnBibnBUZnkzNlNGT21rdW9OQUJfWTA1dE0tdE5tWno?oc=5",
-   "source": "Yahoo Finance",
-   "summary": "",
-   "published": "2026-12-30T22:55:56+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "UPS Slips After Nine-Day Rally as JPMorgan Downgrades",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX0VYS1hpX1UxenY5ejl4SHlaejZ3eXhRRTNJSWUydFJzdVo1NS0zeWpoLTBPNjRvV2VXREtqaUpkTGVOYjNwUkRtTjFuamVwNnF3RlRRdU9rN2ttdkJXNVB2a2NMazYwVGZ2Rm9QQWNQTFBzbU41WHJVZEdJZm9KZHM1Z1poc1g0Y2h4YVFsT0hCLUV3bGc?oc=5",
    "source": "GuruFocus",
@@ -202,6 +190,18 @@
    "published": "2026-12-30T18:16:56+00:00",
    "firm": null,
    "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Datadog's 43% Annual Gain Leads Software Stocks; Morningstar Downgrades Rating, Warns AI Agents May Erode Pricing Power",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wcFRnMWxLSm1ZYy1kSkVLNGtVVTR2STJtTk9teGVDMmVIbjFoR21pbHBmMHh0WmxfRUJpbzhSVzZIT3pZNzc2ZWpiekRWRi1WRGFDSGc1NzJvZjNlaHVGeE0wdWhkRV80VlpNTlZQQ1NlSTluMVE?oc=5",
+   "source": "BigGo Finance",
+   "summary": "",
+   "published": "2026-12-30T18:16:00+00:00",
+   "firm": "Morningstar",
+   "action": "Downgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -267,30 +267,6 @@
    "ticker": null
   },
   {
-   "title": "BofA Securities raises Palo Alto Networks price target to $430",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWU0TURFdHFUZE02M2Z6VF9ESy13d1FYcTdWZ0ZvdmNmSERrY1lnT3ZBOVFzcGV2c2oyN3R5Ul83SlhoT0FqWEJGenNjc0tUNEpSNm1ycHRsTHdYVkZ3a0FXcnZSbGtncW9abFNqaUpUTGZyS19pMFg4RlFQZ0xLRFZvSDJ5UWJEMDk5dXpIZk9hc2hENWhsSHBtNUZfM2RZMmlsOUxmU0tQTENJTXBpbWpEUkYyZw?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T17:28:13+00:00",
-   "firm": "Bank of America",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$430",
-   "ticker": null
-  },
-  {
-   "title": "JP Morgan maintains Overweight on Welltower, raises price target to $273",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcDVFeG1aRUpTX3BPMXpHbUh5X3daNzFEUWdQaEpSaU1OMDdaQnhNQ05fM0piQUpsQnI5a3p1d2d2MFRaWmRFekRBQTNHOTV6ZktKS1JhQmpaaW4tREVjMkh5Zk1aanZCRzJkb0VhNDQ0VGV1WTdRZno0RW9GaDROYVk1aFRLSVE4NTBXODd2ZzRjWDYtU0VpWi12elZJbnYyZ0J0S2tzMGtLa0kwVllGTUlaYmNSclB4N1lxRlZ3?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T17:27:31+00:00",
-   "firm": "JPMorgan",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$273",
-   "ticker": null
-  },
-  {
    "title": "Citigroup maintains Buy on Veeco Instruments, cuts price target to $55",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU25QUmdheHpCV1FhM01WRzFZci1fOGRwN25uX2p2cktyUExfZkRDMFF5UVF1R3B2RHY5ZEZxY1hFR0Q2UWJmRkhrZnRlX19oUzFuWEZCenRmamE5WGZ3YW9pLVhyeG1xYjl3VDYyb2Zmemg2UGxyYmxkbWdoYlVUN3BWWWowVzVpSjlEVEp4UVlKRksyVXIwOENhTU5DaFdXQ09uQndvTFBWVVQ1a3FoRmJMQlpCYlg5VVR3?oc=5",
    "source": "scanx.trade",
@@ -348,18 +324,6 @@
    "action": "Target raised",
    "rating": "Buy",
    "target": "$300",
-   "ticker": null
-  },
-  {
-   "title": "JP Morgan lowers TPG RE Finance Trust price target to $8, keeps Overweight",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMUR0UHhTMWpVTk9aZG4xSExXaHlMVnJxbTlfTU5YMF9ST2NGak91bWMyTWk1WjFXRTdnMm1SamxGX0RMOV96b1N6cnh3QWl3dWh2d2p1VnB6ZWtRRFNzQzRQRVpIblhnbmdMbWJ6RlNjRzF1VGg5VUhHeGF1ZHRNVHM2Q1hmVWYwOFJpbG5zdmxPZ2RSdGl1NzlaeUZOSVI4NGN3dTlrdzdWcC16SHg4ZldkMzVnb2VncmlRa05SdUJuU1Yz?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T17:08:10+00:00",
-   "firm": "JPMorgan",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$8",
    "ticker": null
   },
   {
@@ -591,6 +555,18 @@
    "ticker": null
   },
   {
+   "title": "MIRA Downgraded by Maxim Group to Hold, PT Not Disclosed",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0VUb2RRREZNWVIyLUxjeTU5RWhzZkVXWHdDQVNzeUotY1ZhWDd5SW15T1hOMFZ6RHQtWGRzUDZjTWNrQjBVbzFEM0pOYmxuTlg4VjBCUUxBOUs3d19mTzI5VjRyenVuTEpNZ3g1VDUwbS1DUmhkR0VSdUhKUnh6R1RQUEJSNE9qUFozYlBZdEFWcTBxSHZ4bmhn?oc=5",
+   "source": "GuruFocus",
+   "summary": "",
+   "published": "2026-12-30T14:54:43+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Hold",
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "HC Wainwright & Co. maintains BioStem Technologies at Buy, lowers price target to $3 from $7",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZHpEa25MVTlRTU9rQ0hBbExRdG5KRDRaR01FMmIydXlMazNSbXIyUTY1cXNONERkbzZWMWQ0U1VSSUFkQy1jLURPZWFmSWdKaElDeDJkRVNobS0wbFFqN3dfVDRVLTNfOEI5SkJaUE5sc3VqVl9UVHhIYUgwbHZvNnR4Q2RuOG52UFY5VldUVVM2amFoZ3ZzQnhoYkppY1U1UTZIYmRRLXFZVWV0UU9IWnZsclR5Mk0xNXk2bEtYZEgxSEpuWDlzeE96VHd0WnBQRFJKaWhrRFlOOUtFaXB0SW5n?oc=5",
    "source": "TradingView",
@@ -622,14 +598,14 @@
    "published": "2026-12-30T14:12:35+00:00",
    "firm": null,
    "action": "Downgrade",
-   "rating": null,
+   "rating": "Hold",
    "target": null,
    "ticker": null
   },
   {
    "title": "This Kaiser Aluminum Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Wednesday",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWT01FVi1faThsNGZ1bHhZQjQ3eS1qVlhkSWdhQjVHQmVDUVBzLWFMXzc3Z0lZNW9EanJMckF5X2ZVOEJYd1RrNEktdkllY1JyY0E?oc=5",
-   "source": "Longbridge",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPQlAxNVB4bFFOWGJ4dlhXcWN3dWFmRkVNX1VBNnVHLXNPcnFGVUpmQjRwZk5iM3ZQTTQydFNFcXh0WFBlbzJuMEVsNS1UNmpwTmVDTlE4Q3hTTWJoOGRtTHZFajhnRTNpZWJRSGpzX1JKVEJIQlZPWFJ6VThHdWhfLUtacHFNeERwM0lUaU00RzhyZGFmMGNEQ1ctdExudjRKUjc2QXc1M2dheHpvaXRwTnlXWF9rdlowZ3BNa1FfTXRKSDBhQ3hhSjZ4VE1XemZ1TG16OGZNOFBJR2ZFOHZrOG1sVDZmSnpTUzh5MHVDcTFVMlpsRTBvM3hyNDNaclo0U2pScm9lOA?oc=5",
+   "source": "Benzinga",
    "summary": "",
    "published": "2026-12-30T14:09:14+00:00",
    "firm": null,
@@ -688,10 +664,10 @@
   },
   {
    "title": "Stifel lowers Altimmune stock price target to $17 from $20 on trial timeline",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa3VSM3NMbnp5ZHcyYTZDY1Y4TU5lQ3NTNlZCYWxoVmlSV1lHMFhjZm9OSF9hY3dPTDFuQ3JfblFUMlAxWHBqWWpndWRZdWl6VWcweXdfS0pBT1NiUW91UGxmem03OE02dHdHZHlMem5PaWNSSEZjdGw3TURrWWhveXNUZ1o0dktkeTdDZUhPS2VoWnh4OU1FWFhlcG9STXFMS0VKOGtCVHZvV01PMmc5UmNIeXYwZjlNVmtvbmJCa2tpTUJSMlRCUzVocE5TR2Jp?oc=5",
-   "source": "Investing.com Canada",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQnVZS29QM2hVcjdOMzhMWlNBdTRxanE0cUIxdmN6LU9DaDZMUGlBR0Y2Q2hxT1JWVkVrX05pb1dmRFI0cU1uQ0pzcWRaczV2RlFJdlpWUjZ0TVAwLWdZV2xrSG5mcS1pbW1aakFZYTZuZ3VHam1oT2RZaEhYLWFJMUIwZXR3Y3dRZllaMWdRbFVtXy00LUFsYVBKVmFNYk1zMXMtUkFiem96QnNoa3lwbG1EaUNHeE5qX1hMWXJudDZhcmU1MVpjNjc2dTVEOUk?oc=5",
+   "source": "Investing",
    "summary": "",
-   "published": "2026-12-30T13:58:39+00:00",
+   "published": "2026-12-30T13:59:13+00:00",
    "firm": "Stifel",
    "action": "Target cut",
    "rating": null,
@@ -735,18 +711,6 @@
    "ticker": null
   },
   {
-   "title": "Tronox Holdings: I Overlooked Leverage (Downgrade)",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQi1zdUxrTmkxNVJ5ejBramFiVUV3R1pfMXZVdUtnN3RTclN3VjN4UExzNjNuYml1NzA3WU9LejdxUXBWcUtrMEdMWEhMcmdNNkNZeEk3dEUxV0R1N0xmSUpzbkFyaWowU25JdFpKcmp2VDU2OXFJUkJNR3VwZjRHVWRnMA?oc=5",
-   "source": "Seeking Alpha",
-   "summary": "",
-   "published": "2026-12-30T13:28:05+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "H.C. Wainwright cuts BioStem stock price target to $3 on Catalyze deal",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGszOFNRNVkyZ1BvQXJFbzlLbFY2SXBLaFZhdkVFNDNwMWZaQkhlQUY1WjR5UVNIRGR1SEltYVNqczJyaThtRjl6LXhDS2dMeGF0MzQ4QVVDX3RrU3g4QkU0V1lKdnVCcnRiMlYxVFNZZGgzNUc3Vk1DRV95NnRpVDRoWU9WLUFtU0xWRGgwcE94MXItbzF5OWd3TS1JcENfRnJucGtFX0w1VjFZb3FaUWZ0c0ItMTRaWjZ3cWpUbVpZbEp0Z1E?oc=5",
    "source": "Investing",
@@ -759,8 +723,32 @@
    "ticker": null
   },
   {
-   "title": "Freedom Broker initiated coverage on Shoulder Innovations with a new price target",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUGVMU29wbmJVUVBRSjV2Rzk3Z2lhVTc2UzU1OUVVTHpGS1lCcy1ueVNuS0lhLWZZV3RoSkcxOXdSNTZ5XzNFLW9JT24xN2VXXy1jZzRkUlAtZFdjRmx5V3hTdE5JSF9VajRSX2xWeFh2cnJGbTVXT1FxWkgtT3Jtd3VIZlNPV0JuU294bWN4VmtmRnlwR1VhdHlNMzJla3M5eW01NWRSY1F2dDhva0trQg?oc=5",
+   "title": "PANW Stock Hits Record High In Premarket — StoneX Downgrades Shares Over Capital Allocation Strategy",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTTVsaVpNRll0WEJ3WEYycjlKRWw0eDZha2hnYW0xOW8xeXBRR0ZlUjFxQVJoZG1Gd0syTUpURlpBelUyQlVPQWkyaHNqc1JEY1laV3BFMGo3bzFwbVlmbXZMT3cxdGlfbnI3S0EydWNTREd1TzFRZ2dNV1A5eHpCOG0wbzF1YmpDeHo2d0dmellZTXpvVy1uUi1MTmhfZVBqTFd5ZkY3NlV1ckhxTllNTGRpb2FmOUEwUGFXRDhmVnJXYjNwUk1LdWpmNVVEZGtDZExmSkxDMjNXcVJsMXVkQU9YT2FkRmEzRERaX1BjYw?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-30T13:10:39+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Freedom Broker initiates Shoulder Innovations stock with Buy rating By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb2NTMU00TktXd1ZCRDctbk5CQVVYVWxvalA1QjhTQWUtVXJrYVl4MFFSOU5ONW5KNmVsdkV0VEwtTGtBeFRmMkpwcEZsNFc1anVrTWFFRlVEc0xlNTg0UktaRGlGNF9SOWl6Q2VwZVMxVzRWSmg2UWhqeFQ3OVhNZHkwSTNpdktnamRLS3ZncG9YNFVUZXRGQ21GbWFEcTJHMnpBRlcxRFdaT0lmb1Z3TkNRaG1yaDBQRzRHaDlSVzVtUXExaTJv?oc=5",
+   "source": "Investing.com India",
+   "summary": "",
+   "published": "2026-12-30T13:09:20+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Buy",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Freedom Broker initiated coverage on SI-BONE with a new price target",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZnp5UUxKX2RfaVJRNVBwOWRIUk40bVN6UEdDQS1aVEs3dmF4bDRabjRYX2cxOUlLdnZPaTBFNnFsYWZxRE9fNG9udG4wNG4zN3VwanlaZEhKSW1VWEJBUE5TMjI1anpOLWFNQU1ZUk5QS1VFX0VaWF9JcmEtQWI3b0IzTWx4Y3NaNDJQVUhhbmJqNnVGWUxVOVRrdDU0aERiNGJ3Y0l3UQ?oc=5",
    "source": "Quantisnow",
    "summary": "",
    "published": "2026-12-30T13:00:13+00:00",
@@ -771,8 +759,8 @@
    "ticker": null
   },
   {
-   "title": "Freedom Broker initiated coverage on SI-BONE with a new price target",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZnp5UUxKX2RfaVJRNVBwOWRIUk40bVN6UEdDQS1aVEs3dmF4bDRabjRYX2cxOUlLdnZPaTBFNnFsYWZxRE9fNG9udG4wNG4zN3VwanlaZEhKSW1VWEJBUE5TMjI1anpOLWFNQU1ZUk5QS1VFX0VaWF9JcmEtQWI3b0IzTWx4Y3NaNDJQVUhhbmJqNnVGWUxVOVRrdDU0aERiNGJ3Y0l3UQ?oc=5",
+   "title": "Freedom Broker initiated coverage on Shoulder Innovations with a new price target",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUGVMU29wbmJVUVBRSjV2Rzk3Z2lhVTc2UzU1OUVVTHpGS1lCcy1ueVNuS0lhLWZZV3RoSkcxOXdSNTZ5XzNFLW9JT24xN2VXXy1jZzRkUlAtZFdjRmx5V3hTdE5JSF9VajRSX2xWeFh2cnJGbTVXT1FxWkgtT3Jtd3VIZlNPV0JuU294bWN4VmtmRnlwR1VhdHlNMzJla3M5eW01NWRSY1F2dDhva0trQg?oc=5",
    "source": "Quantisnow",
    "summary": "",
    "published": "2026-12-30T13:00:13+00:00",
@@ -1119,18 +1107,6 @@
    "ticker": "RMIX"
   },
   {
-   "title": "Alphabet: The December Rally Does Not Fix The Per-Share Math (Downgrade To Hold)",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSXpIUzJKd3AybTlZSHE3WDlfX19ORXViX3dkdkFnV2RJVkpxdE5Pbm9Xa1Y2QUN6UHpCUGYwdWw0eXctRks3UktVSDh6b1BmaHlsSEdSamQxWXBhTXpsbVJoZll2d1JtY1dJR1d1aVFDSy1ENFhaNUlFd3hxdjBRN0xIa0RMczNKTWpLMnJGMThEbjM0YnBJUk1WOTVsVWpJNUlkM0tIYW5lek1Nek5oellFbGpkUDk2T2c?oc=5",
-   "source": "Seeking Alpha",
-   "summary": "",
-   "published": "2026-12-30T05:58:13+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Hold",
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "four upgrades, one denominator",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONHI1WXFVT3dBSlBkd2F1WWcwVV9ubXlvMDQ1SUlsWXpTaDdKQUl3NjA1YnpWVGtMMVdzNFNZQjlfbVZWS1JhWS1wY0Z3dk1BV1p0SHk3b0tCZGpRLVI1SkpwTE03M1lFQjhZX0tMdTYyUHc2UXF0WFh2VVdzbVFlYXh4OTdMVzI2N0laRWtPaw?oc=5",
    "source": "Quantisnow",
@@ -1140,18 +1116,6 @@
    "action": "Upgrade",
    "rating": null,
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Truist Securities maintains Buy on AMETEK, raises price target to $336",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMndxbEFfQy1SVUI5enR5dkZ5U0lwZjFRZndtQWtKcGNlY3VnZGJBaXZtQVBvUmYxYy1FSXNsUkZ5VjRVN3JJRXVmNW4zQUZyTUpJQkFDZlA2aFUzUTRtelhqTE01SjJ5TEU4anY3WDhsRk9hX0RqWEVJZ1RSQzI5dU83ZzhGRHpkbUhDYUF4Mi03b1VqVHptT2lyRGZYWm9WS0JDR1NJOXJFRnd0cVctaEwyZTd0TnRFSjVrSTZmUlpNQnpV?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T04:38:46+00:00",
-   "firm": "Truist",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$336",
    "ticker": null
   },
   {
@@ -1176,6 +1140,18 @@
    "action": "Downgrade",
    "rating": "Neutral",
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "TD Cowen reiterates Buy on Applied Materials, holds $500 price target",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUDRiT0JrZHBlTU9EeDJuOGJzdmJWckdyMUFORTVvb0RicVVlTC1EbTdhT1ZCX1kzc1I5Y1lKZ3BvVnpEWU9UM3IzVHlnRFJKM1I4ZjFrQkg1dUxYWEFNZGpJMXZWWTNrTElYN25HSkMyVmRCVDhEOGhlYTFDczI3WklNeVRyTlBwY1hKdTFHZWpFQkItRUdLaG5pcWRLaHNHQ3lJRC1QMDhsc0hKWGpHUDhJbU5iaTNsSnlqWXd3?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T04:19:32+00:00",
+   "firm": "TD Cowen",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$500",
    "ticker": null
   },
   {
@@ -1263,16 +1239,16 @@
    "ticker": null
   },
   {
-   "title": "JP Morgan raises Walt Disney price target to $140, keeps Overweight",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1dsM0N5RXZjME0zWEFLVHU1b1p0WTlZSGZvdE9LYnN4S0l2OURMX1NFMndFM2pfbUo0TUI0MGZxU3J4WlZ0c3hJTWktVEVGanRhNVlUWDNaa3EtTXozNlJ2alkzU0p1YjFnMzlUcWd5T1MtVFVhWUNjZFpqNXB1bkR3QUc0SHRjNnFLdGVQMWoxYml2cHhCaDI1RGVHRFVNNXVYdXlpUlZ2N0FBSHVTMFlQcnlYaElrTWo4?oc=5",
-   "source": "scanx.trade",
+   "title": "Ladenburg Thalmann & Co. downgrades Nano-X Imaging (NNOX) to a Hold",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOLU4taWNYbWNjUXFNcXJYMGVHLXJWUnBHYXotZ05RLWY2WnM5b1E4RkZtNWpNUk9JWEZBcm11eXd3ZF9vRnVVVXR3Sk43aXVWSnFULV93dndqbHdmUkUxSndXbjRzUjN2aFUwSWhMSnZWZC01RndsQ0l6TF9fQ05xV3BLeU80dWx1dE5uVGtjV1BPMk9uVEFMUm5BbGZDUEJPUHNYc3lnaE9BZE5QV2U0T0I1c2xjYUQwVjlJdFdHdjkzX1AxRXlVZTF4YXB5M2Z4ODM2Y25PUjg1ZURMWkRjWA?oc=5",
+   "source": "The Globe and Mail",
    "summary": "",
-   "published": "2026-12-30T02:10:08+00:00",
-   "firm": "JPMorgan",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$140",
-   "ticker": null
+   "published": "2026-12-30T02:14:00+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Hold",
+   "target": null,
+   "ticker": "NNOX"
   },
   {
    "title": "JP Morgan raises Walt Disney price target to $140, keeps Overweight",
@@ -1359,18 +1335,6 @@
    "ticker": null
   },
   {
-   "title": "Wells Fargo maintains Overweight on Huntington Bancshares, cuts PT to $16",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2UyUFBmZGJJZkRoY2djR0ZFMUgzNzNzaXk1R213Q09QQ2htcVBYN1B4SVFiZmhXZ1RNX3UxWERPb2phemRiMU1QVGVEWFVCWkszMHpIUUJYa3ZMR1N2RWRYcDhLckZQdE54MkxpZ3J5QXR0aGxhTngyZFozVGhtN2IwTWR3NDlNYkN5UV9nbG91Mjg1RkdSWF9sWV9vdUgtb1VGSkZQOURsMTRnSTJNcHpma2pJX0t1V0paQlBaNA?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T00:38:06+00:00",
-   "firm": "Wells Fargo",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$16",
-   "ticker": null
-  },
-  {
    "title": "Susquehanna initiates coverage on Atlanta Braves Holdings with Positive rating",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPemRWdXl3S3Bid2tSWkhMOEVTbnh1Z0lYaVFKUkozaTk4YUNLWENGYXM0N0ZQQVJYVFdoUzhpOXB4Vm9IUXNHNWFHVEhxaWsxd1FqOEVFa2pSWUpjV3gtRTcyeV9WZWNZd2ZUUDNrLXBpajdLbzhUaFdsbkJPYWMwcTlQZ0o2TG9zQzU0Tkw4RjluUm81Z0pUNWNqMW9ZbEdDYkFQVGVlMzRzbFBaeFFoN1lmaWVBeGRfQmFvOS0ydmZ0MnAwRVE?oc=5",
    "source": "scanx.trade",
@@ -1427,19 +1391,43 @@
    "firm": "Morgan Stanley",
    "action": "Target raised",
    "rating": null,
-   "target": null,
+   "target": "$110",
    "ticker": null
   },
   {
-   "title": "ALAUNOS THERAPEUTICS, INC. : WEDBUSH INITIATES COVERAGE WITH OUTPERFORM RATING; TARGET PRICE $3.67",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhdGxqSzltbkVpT0RZVnlBX090S1dkYU1WaWNpTng1Z1hrTGJEZnlDc2FjeDFvNDFMVDR4U3RGQmVwc1dBNXRwZDNzMXBjZ2ZocTF5S1l2aUc?oc=5",
-   "source": "Webull",
+   "title": "Goldman Sachs maintains Brink's at Buy, raises price target to $149 from $135",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWW4yQmhzelBJS2RDOU5zRUZsOUZacV94WjVRVGZDS2UwUExvazVhMF9tOWVDbktvb0JDUUU0OGhBY0JsUzBhV1p1Z3RydGI3NVdyTl9zaE1GemVZbzFyZTBhZEktMFRrY1pselBVakV5TlFJRWJxU1h6RjFsWnpIcjlocDRMQVpCSHJsSVE3ODJTcWowVUl1YTVta2wzaEkzOXVlVS1oV09BVk45WUtyMzlTMURZVDA0MFlJRlhLR0lPbjBHV2lsWjNXUFBZYzlzY1E?oc=5",
+   "source": "TradingView",
    "summary": "",
-   "published": "2026-12-29T18:23:57+00:00",
-   "firm": "Wedbush",
-   "action": "New coverage",
-   "rating": "Outperform",
-   "target": "$3.67",
+   "published": "2026-12-29T17:29:28+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target raised",
+   "rating": "Buy",
+   "target": "$149",
+   "ticker": null
+  },
+  {
+   "title": "Piper Sandler keeps overweight on Liberty Energy, cuts target to $29",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRGVIaWowSG1UTjcyWFEzN2pHaHBHRkwtRXBacXZhT0VncmFYNi12TzJpWjhocEZNNGF1a2pLa3BMSHhmZ1BnU1BDUmo2dG1xcTVQRmxBTEgxWXREcFZTUXcyLVdQYmxUbmZYWnlhbXdXVEVJNzhYTms0VFplMnZIbW9WMFBUMHNBa3MyaFpsOU1DZFlnYV9JcWV2cG4xLVU1S0FvTDBEVjFlb05JM29mLVFpNE9lcW9HbWc?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-29T17:27:55+00:00",
+   "firm": "Piper Sandler",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$29",
+   "ticker": null
+  },
+  {
+   "title": "Freedom Capital Downgrades PepsiCo as Weight-Loss Drug Use Grows",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUmdXcFBNdExWemhGa1VqajJveGswcFZtcm9McVVDWndyTmgwQVVDaVdqYkVUbUdBS2ZPbjMtdjY0aV81dE9jOV9qM0Y2bDM1aVlMMTZfTzF0UkVDR2tyc0pXQjRhRloyMWxZMFhYSk9DdXJ6ZkRsZDNwbG00YjdzSndGdDUtVGliSXpGdjU3RjlJWkFGVDBzdDBIX0F4NEo5cHZuOHlTX1F1b3JUZ1NreHh6V1YyRHYxOHl4RFJiRmFHZw?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-29T17:25:41+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
    "ticker": null
   }
  ],
@@ -3643,11 +3631,95 @@
     "published": "2026-12-31T10:31:00+00:00"
    },
    {
+    "title": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa245aVI0Tll2VE5hVkFyU280enRzcnZKQUZTa3BIQXMtTUwwWUx0SG9UQkhITWZWMUVjNHRSS2ktanBtUGJNYjBHSHVYdjJyQjNxb2NnWUxlMXR4Y2dndkpzeXBqaS1FZUJmWjlzNjNHN2EzZDdEQm9zdlZ5TnFmSFpWdGNSaXNBS1dhSGlyM08yNGFqRktoMzl2eHEwYjNHZEdNekRiYw?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-31T10:07:39+00:00"
+   },
+   {
+    "title": "META_TITLE_SECTORS",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3RUYzYUthOFRSQ2hwbTY2dWpnN1BWRFBqZDhuQWJfZUUxMm9oZHRTV0I3NkxpV0VWaFBDYWhGVWlndXN3U2pQVG1vR2k4ZFdHTzBLVXBYcjJDM051eExucVExUWFnb2F6dXdUbFY1enZSc0ZvWkRxMEtTQQ?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-31T09:46:33+00:00"
+   },
+   {
+    "title": "Global copper stocks soar as U.S. tariff decision lifts metal prices",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORGY1dVFtWVR6enVhTG90TEZlcEx5QzFIWjBjRXV3RUxJc2FsT3VtZEh5aVMySlcxcnkxWkNqUWFGWUY0aW1WQnVqMWpuY1E1aEVacEdhcDRBSjA5Q0kyNVZMcWs2RVd3SWRaM2JublBYSkx0eEM5M1hWQk5Calg2ZGFHWVAxOVFXemV6aWhqcHhTcWpHRlNBTGVLWlJtUklG?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-31T06:02:00+00:00"
+   },
+   {
+    "title": "VanEck Reveals 6 Stocks To Watch For 2027",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaGZOOTg4ekRtb29nQVpnenFNTENhbjAxd21McUtfLU5ySDNsZ3kyQ1BTX3BqM1JwZTd1QlRkd0VQcmFvODEwZkZvMkhCYnZXRHZQVWduUFVaUnZ3d0dfQzJ5UmQ5TEx4ZW9IaFBfcWhhWW14eGU4NV9oMzlQSFdyb24tQzZzU0Vzd2lsY0pnaGtQT1U1RmpXbTdB?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-31T05:00:00+00:00"
+   },
+   {
+    "title": "Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjdPbTdkX2RDeGdNNUttWS1oMTJMVC1RZ2Vsd2s1eVRQOHhSVzA4Z3hZWmpuZkdOeUpIM25qU3BSbGF3eFkzbHJpOUFDbEg2ajBHX3NFa1JvY1FoaU44SzJLNHI3dHo2aVNCQ3ozZnhocndMTThZSXBUamg1akRzWDFEN1VyZjUwWGZOWlItSDVIUEdv?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T22:35:28+00:00"
+   },
+   {
+    "title": "Why Cybersecurity Stocks Okta, CrowdStrike and Palo Alto Are Climbing Wednesday, and What Wall Street Sees Next",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRi0xdlJSX2hGaE1uVUQwLUtvelVRMkw0YXlkRURzMFR4WWNJd2tjVloxMzZwQkxxY2FRbFZiZXVDcG1Obm1rZG5xZWwzaXNCY2NISFRBQUJ6Um5LQkZPMzlZS28wSHVSTHlUSEI0YWZNVHg2U2NySFJWaTVheXF4ZU9GS0dCVV9iWXU4QnI1X193NFVpVnRrWUltWkJjaTgyTldNM2otWEg1Zw?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T21:04:18+00:00"
+   },
+   {
     "title": "An Investor Agreed to Pay 245% Above Market for This Penny Stock",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSWJtMHJkWEdJdC1Hcm9sU1ZxMlVMNWJISktGS1JjQ01ZTy1WTDVoUEZVcW1SMUVqajJ1NkRlUVVvTWtNUEFuOTI0NWZwRjl5TXZUZlNtU0hzYi1hY2FxcnowQ0RiRjhRTnQtUERZX2NwcXlVV0ppRnNSOEdhY0FfVlJzY0JKVy1pY0hSLU5LTENnOUItM3NyMWZONkxVY200TWVVcVRWVjI4alU?oc=5",
     "source": "24/7 Wall St.",
     "summary": "",
     "published": "2026-12-30T21:02:00+00:00"
+   },
+   {
+    "title": "Billionaires Quietly Loaded Up on These 5 Stocks Before the Sell-Off",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSXNqdlpQV3B4NVcySkVRLVdzTW1saTloSFo5a01UWjJhaU9peVJOellkd2g5MzRHOU51VGlSRkZLOHlKMmg3a1E2SllGRF9aY3ZfLXpQYnlzLUE2MG45anljYkJ2cjBpRDV6LU1rMkhKZi1JYmRQMHM3WWx2dVhSUkFzVDJUVXdVYlFzVDctaTJUMHVLeVRxWDRHTld0YUNFNFFV?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T20:42:05+00:00"
+   },
+   {
+    "title": "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcmxnMnBlR1ZYZ2VmVmFlWmIxY1J6R3dycjNEUmFYc2R3bDdqd1lpaDNwVTVKRU5aRnE5OHBoeVY5eXl6dmtiUk5nZkUwR25Lc0FUaEhwZVFqTldhYnNPMmNQTkFNODZKZlE1RlNmU2t2OVZyTE9lcHZLc3RVcTJTLVcxRnlCS0d6ZWU3dFNGZmdUc1lWNDUyRHgyUmpGbzg?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T20:32:27+00:00"
+   },
+   {
+    "title": "5 Mega-Cap Stocks Hedge Funds Are Piling Into Ahead of 2027",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaF9hZzhUNUxYeGVuaDNJR0dOUV9RZjBfQzdGX256WnZqc3NNXzBYODFwanJRT1psVnF2SU5NM3k1X044RWh0Wlh2dEdFeS1XTlNPQlA5VmI5R012MXBzUGtpRVZJcHZnVXFNVFdlZkU4RUphV1Jqa3BLMmlBZlo0U3E4cWF1VkZ6SU1QSGcxMk9yZw?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T20:25:33+00:00"
+   },
+   {
+    "title": "5 Stocks From Warren Buffett’s Final Portfolio as CEO That Beat Coca-Cola on Dividend Growth",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMEExZllxTGN6UGhNbllxU3lUdHZCSHV5NWJRS0Q3S05CTkdZc0VzTENYc0ZNOG1wcmgyQy1Sc0wwZXB0Umt4RXlxTGxlYTBvNkNiaFhhTUtWRG4yUXo4ZFNVYk0yc3QwNlhvdm15Mld0SzR2MFV4ek8tOV9QeXdOM2E1aXNHWmFXNXVnTnUxRG91bS1uSmoyRGdR?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T19:38:12+00:00"
+   },
+   {
+    "title": "Berkshire Sold These 5 Stocks After Warren Buffett Stepped Down as CEO. Each Beat Its 22.73% Return",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY3VpaXhDaDVJYng2Zld0WFZ3dG9La2oxcXpLWTJRa2R0OVEtX1FVanh4N0JqZkJfMUJ6R29vQmZUNFVNOHZyZWZVQ25OUFUxRF9iNHdTcnc3ZlNBUWpxejlvekhKWmdlSGhYOWNDTDRjUDJDb1ZvTjRxbWVkVHdLcERzdnV5TjZHMzJuWWFPRndIVy1uZUI2SDNXcw?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T19:05:21+00:00"
+   },
+   {
+    "title": "Want $1,000 a Month In Passive Income? These 3 Dividend Stocks Could Get You There for Less Than $115,000",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR296eGtaY25HdU5mbk8zVHYtLS1CdzBucnUzcDNneVdDRjhkY1VObWpuUUNEVEVHSWxRVXZkbWNOTnRPTEhIX3RhYmhnOW5FdHRWQ3R4X2JsUkhyQTNSQ0hyMFhNZTFLeGVMWWd6UUUyUnJMY2JFVGN3eTFvcHJkTjdsdUdzc0dxNmtWVTJMekVnekU?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T18:47:28+00:00"
    },
    {
     "title": "Penny Stock Lucid Had A Disasterous Year",
@@ -3657,11 +3729,165 @@
     "published": "2026-12-30T16:53:56+00:00"
    },
    {
-    "title": "Best Penny Stocks for Today (Charts Updated Daily)",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNLW1sdldSNFMycDkzTFYwQUpNWElvT1FlYnBpTkFFY2V6d2pfRkM2ZnF3U1FIdXNieDFCSjhSVXJyOG9EYkd3RXVjM1BRb0p2YWVtcmpkQWFjTk9x?oc=5",
-    "source": "Benzinga",
+    "title": "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMjJ3Z0pndzFtWnFPT3cyVldGQndxUUpLN2pFVTAwUXpSRFN0TUF2Z0k4UW5oTlhPbXBCb2tScFJqa0tISlBQbkdMZ2NIR1pmWE5zM1BQZEthSi10NmJvczFvSzI3dHdILXJyWFp0Q0RsbWEycnZIU1cxX1EwS1dQbXhtRlcteDRCdHZUMURjTTktb2FmWTU2djZ2UjFwdTRmOGNZSjlHbWdiUFUwSmtlQ1M1ZmctQVQyQVpTMWZvdWhOSVEyOFQybnp3?oc=5",
+    "source": "Yahoo Finance",
     "summary": "",
-    "published": "2026-12-29T21:00:00+00:00"
+    "published": "2026-12-30T16:53:42+00:00"
+   },
+   {
+    "title": "Trump Media Stock Is Sliding 8% Today and Has Lost 87% This Year. Could DJT Become a Sub-$1 Stock in 2027?",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb3hFSjZMY0hoVnNzcGRIQXpVSGtGbDJBeXJHY1U0QW5sb1AyOUlfMXdJVmF4QTJwaXctaTdMaDRfYUlQUm5sY2dBSzBqdzRVY243OVJaUzdNQ3ROQlBLdkNSeFcyblFZWkdhaWZzRjdyVWZTS1lULTlzeG55QmNpNjJPXzJ2UTVfdmJwVzUxYWdFams5QUpj?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T16:05:27+00:00"
+   },
+   {
+    "title": "Top 3 penny stocks to buy in 2027: Icahn Enterprises, Plug Power, Grab Holdings",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRi1xZ0swR1BuNXRHRXdJZ2RCbnZHWTNsV2dGNE1nRUV3TEo2UnFralg4XzRDZkozcWFkaHRPYlNJTHBaNHZVUkRab1pIbkd4WDV1LW9uOTRpcy11aDYwSlRxM0VuZEZSSHFPalVub3I3TlpGbGF3enBSN2paZ0NaWXdESG1mdERSbU81Q1V2SlZKRWFsYTNKVEZVUGllem1vVmlvN3dmTUo2QWZ0VTFRYWlvRnJIVmMxU2hxTVl3TThEOXlKaExuenFPVWp2Zw?oc=5",
+    "source": "TradingView",
+    "summary": "",
+    "published": "2026-12-30T15:03:01+00:00"
+   },
+   {
+    "title": "4 cybersecurity stocks to buy in the sector’s new golden age",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWdNbk5mbk5GRWFGb2lsSWVYSkJEM1VlSndNWFd3S1Y4X2twejJjbFpyMEVsSEVqYXBwRHZkYllkamQwM0JTNkJuUnViUE03cXRCNDhnYm9lS1oyVDdzaFowQUktUFRjS0ZGd242YkJZaTFaU0FsQjFhWjUxczNjQ2h5WVpKRUVtYWlIUk5fVlpsTmNUOTZhZWxR?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T12:52:07+00:00"
+   },
+   {
+    "title": "4 Beaten-Down Tech Stocks Set to Bounce Back in 2027",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYW5qbWU2c3kxaVJDNF9qanNvU1RMN3Fpb3VZUmFEMU53Q2VzSDV2VHhwNWJ4SWNFNUgxbWZyWlZJZ1FHa3ZYOG5WY0k3REpWdFh2eVJOUFBHS2JuOUlaWGMxUVJpTUUyZXd6eHVPVUhYU0FCUF94TkktN0VpeUN0OThwWlBsZnhtaTFUZzBnNA?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T12:41:00+00:00"
+   },
+   {
+    "title": "Cybersecurity stocks rise premarket as AI-driven attacks escalate",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd0czRnAzbE45SFJDR2dQbjY4U1RKZ05KM3dHazRDcE9scEtRYTRjNjdUY1l6TTJCeHIyZk9YSkJmVWdya2gyYVZsZ0lWaWJLY04zNjlHUW1kQTJUNVVlcjU2cXI0dDYyV2lfX1hmbXVqQTl0T2JveTlpanA4czRYaS0tTWxFbld5MFhXMUhjb19xdHZINXp3SVhnUmJEemxIMk9wSWJn?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T12:24:51+00:00"
+   },
+   {
+    "title": "President Donald Trump's 3 Largest Stock Holdings: The 2 Stocks I'd Buy and 1 I'd Hold",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZm15WmlRcmt2WGxRczlOSzFIMEV5VkZIOU9ONzNPVlV2Y01WbHVhZTdSa3RORTE5MGFaRVpPaWR1ZjZSeW9iUUk3MDdsYUJDRHh4WTBUUFVtS1NsMm5vcTNqMmxwVVlWZjk2eGxGTmprdHFQVHA1VUxTamd6UVIwWktKYUJld05hZlJadWdPS2UxRnhxeWZpbTJGNHd5bVk?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T07:20:00+00:00"
+   },
+   {
+    "title": "Top 10 52-Week Low Shares To Buy In India December 2026",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RSERnMHJOMFZWbERwRE04WjRzYjNoYUxBQVJONTZSNGJsX01zRlhkUlN2ZlE2aEdCcDBRTm8xM09tajQ5Z1lvWlZxWUNEdWVxSFI4NWtURkg0UWNQaXBjVHBhSUtjYUtzWlZOZDFtc2czLXUyTnpoQw?oc=5",
+    "source": "Samco",
+    "summary": "",
+    "published": "2026-12-30T06:51:29+00:00"
+   },
+   {
+    "title": "10 Best Multibagger Stocks In India December 2026 For Long-Term Gains",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGdFZFhpaFkweTJIZkp6MVhnbkFLLTJ6dDcyXzh2b3JoeHNxOTQ3UTE3czZsdm40MWZNamFscmVhN1o1UTItVTc2OW9DY0I0UHk4aEdyRTNjbUFHSEZ3bXpzUHd0WWpVeldPemJWVHVicnJpYVVmN0c2SjMtVEVQTDlsVDR4NG1qV0Y2SndKNmh4SE1CV2c?oc=5",
+    "source": "Samco",
+    "summary": "",
+    "published": "2026-12-30T06:51:28+00:00"
+   },
+   {
+    "title": "87 Best Penny Stocks Under 5 Rs In India For December 2026",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PSmVSdUMzUGJ2a2FCM2hiSjZvSTNWbzBPSnc5UTlKTjRfbHlyZU9nc2hkamlpbnkxUlF6RlJjNUFjLThGdDdqZ2Q0QVpPMTVIVUV3WmIzZVYxTTJNbXRiMkpXcXhmcFNpb0NnOXRQaWFZU2c?oc=5",
+    "source": "Samco",
+    "summary": "",
+    "published": "2026-12-30T06:51:27+00:00"
+   },
+   {
+    "title": "20 Best Stocks Under 50 Rs In India December 2026 For High Returns",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92U3Fjd2lHOGFGOGZCWE1YTDJpVmo0TktIVk5LUkx5NkE2R3B5M0Y5VjBmZWRYS25aNjB3SlhWMVFVUVNrRVZQX3YzM2FiOHg4b0FhN3kwY1dkejdFWWtFd0dNNlEtRVh4TjNLQnVzRFJWa1ZO?oc=5",
+    "source": "Samco",
+    "summary": "",
+    "published": "2026-12-30T06:51:23+00:00"
+   },
+   {
+    "title": "Top 14 Pharma Stocks To Buy In India December 2026",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSmxaNUxpT2wtdzdBOEMwZ18tbzhmM3NVOXN1RXlaTy1wR1N2SmZRb0RKSlZPSUpvRnhxaTlHQnBpYXV5X2RhNHNlYnEtYjctblphSkpUbWJHRDRoRWZwY3ZXMmMwRlBYZWR2TFhMcUhHU0lOd19VVmY4a0pxYUF2djNyOWp0TE9Rc0E?oc=5",
+    "source": "Samco",
+    "summary": "",
+    "published": "2026-12-30T06:51:12+00:00"
+   },
+   {
+    "title": "Asia stocks mixed as AI concerns weigh on chipmakers; Fed minutes eyed",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ0t4TGRzVEJ3WXNMQm4yQWdMWWUxTXMwT0VGMjl4VHNULXNwS1NVejVwTWpmYlBMUmVXTHpVRnJ3RkZrTmtTZFMwMS1ESXhoQ0RsT2h4VXpkZDNTM040UFV3dEMyaU1ud2hQRDVNS1A2SUNTWTVxYmZmV0NTSlAwNXJ0ODRDZWhtQkV6ZTM1SVRsRUJiQTktd2Z3?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T04:06:00+00:00"
+   },
+   {
+    "title": "Jim Cramer Sees Weeks of ‘Purgatory’ for Stocks After Death Cross Hits S&P 500 and Dow",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRC1UQjlUYkhweHhiQTlZbXV4T1FGcjA1NElqbjBzRmhiX1NQNF85bjdGUndOQUxfWmk1aF9oV05wbHByYjRqNDA1UldIM0Q5ZXR3S2pkS1EwYlcxdHBXNnBzb3NJOTBwRDZhQi1feHlSZXE1RHJ2eVQtRjJXbDA4RktVaS04Wk5FUmY1QXJsX19KcWhGUUhJalBlbUs?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T03:31:00+00:00"
+   },
+   {
+    "title": "CRWD, PANW, RBRK Stocks Could Ride This AI-Driven Cybersecurity Wave In 2027 — What Wedbush Sees Coming",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdEVGcjY4MVVXSTNIOF9DUWx2Tkk2cklLOHBVYkVMaVlPQnNwdENRMFdtRkVQU3VieUVscUNaNkFzZ2t3TGd5Z19UNFZMYzA5cGxYQjlLVFFYSEtodGZxYS1oRGtteklIR2RfdEk1bmdxWDNUVW9MOTJQNGY3dU4wVl9ocEs3OHlXeHQ3b21ZWXVHNnJKREE?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T02:05:00+00:00"
+   },
+   {
+    "title": "How Has Algorhythm Holdings (NASDAQ:RIME) Changed Its Convertible Debt?",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFVUM0VFRG1xRUg3MmNuYWxvenRoUm5SdTU2cHM2UVR0aktUSFUzMUNzWmZIb0c3S2F1T2NXWl81VEVJc1VXcG5ObV82blRMQ3lBSDZ0UHhaMXVuVEk5VU9OeU1kd2lxQmxIcnI5TDU5WU1fWkxWSVVYbXMwY3U0cldyRUJKY3Y2U19Gb2wxTVhCVjVYUkVuZ0tnVk14VW5RNHY2a2ptYmU2OTht?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-30T01:48:00+00:00"
+   },
+   {
+    "title": "Which ASX Penny Stocks Are Bucking Wednesday's Downward Market Trend?",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOHVOamFZaDZGMTkxRXZjZXUxeDZUYjRTVjRxYmRVY0g3Tk9oWURKaXdPbTdLZjE0QmRXc3kyVXRJOUc0Tzg1QXo0RWhZU0RVTWFfSXpRU3FndnBnajZROURkZkFyUncwRl9VMlE3NHVRcXJfTkZfa185NGdBX0h1ZS05OUFUWnlaODltcHlMQ09iWXY3Vmt4M0dWR21fQ3V4Y0hvbXlZcGY5NlM0?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-30T01:40:00+00:00"
+   },
+   {
+    "title": "Which ASX Small-Cap Stocks Are Moving Higher This Wednesday?",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOURGM012cFRGcVVfMXVleG1GdW5kSk9vT3FXX1Z2UWxkaWltVmZ5a2FLZFh1WTVFZ3hZNGNRVVdKNDNqNktPTGszbFVMVlVfLU52Z2trX3Vhb2FwRlowR2M5UFRJcGJKRHVXb0I0VXVuVEplNjBuaVlBc0htT3k0RHpoVk9WQWo1Z2VlY0NGR1NEYVBOVWRXV19YNzVFcUdxWmc?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-30T01:40:00+00:00"
+   },
+   {
+    "title": "What Should Investors Know as Brazilian Critical Minerals (ASX:BCM) Shares Gain Nearly 11%?",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdnhtc3RmYnN0YjlYMTB1NlFhYmE3YWRrRVFrOVdvelJXQWZTU0U4M0lyTmFSNWplNUxmQjBxdlRwaERIeVIyYkdNNlJsaDFQR3RHdGVKSTFYREpUWGVnbEt1REVHdFRfVWNOdC1GaG04ZDJoNHdKMzgxRUZIR0FWWFNNOV84VFYzZ3RDN0ZveEE5WXJFOUtVN29PVENLYzFIWTNRbGtTVndVQm15MGx2UnBKRWd0bmE3SzBXVFl1dmc0d255WGc?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-30T01:40:00+00:00"
+   },
+   {
+    "title": "What's Worth Knowing as Blackstone Minerals (ASX:BSX) Shares Climb 13% Today?",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT1VKcnEwVW44YTZJYXdScnFfYzRoWFJyWjl0d1d4SlBlMWl4TjdfZ2h5YWNyOUFvWjhCWFdBb1NhWE9fVmQtN2ZBVlNsNmdvQnpiZ3ItT0V2SjhFZnoyWFVnVTdXdk1Gd1FSWjVoY09ZcDJhTGxTY29nbEZNRGNnUjdOcTA0aktLbjk3RFlJYUZVR1k0OUJzZWlMNXRiRVdXWk84YnVBaGVOdTRKVTYyOVJR?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-30T01:40:00+00:00"
+   },
+   {
+    "title": "Where Are Besra Gold (ASX:BEZ) Shares Trading After Gaining Nearly 11%?",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaTVaVHZ1M1lLWDZhV29CUi1QY1dQZmtveDU3WlYyeEhzUVFNeUNleDg5NGJVTW9YWnBUVllrc3owWmNlYXBwV2ZqbDJzSU1NR1ZsRVQyM2Q4Rk1zaDVDUlk5R3d3bnhfcElfX2J0d25VdlFVX1dPMUlvZHJZaXZnR3NJTVlOdmVRSFQ4NWQwWjZMWFhHWFl5SzBnV3p0QV9RZDZuRkdDcjc0N00?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-30T01:40:00+00:00"
+   },
+   {
+    "title": "Wall Street ends lower on SpaceX and hawkish Fed minutes, Santa rally under threat",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZktPVS10SDFCXzdTY252bWFwUmIzTjRDZkJza0JfODV3aXBkamlXdDZyRW91dGRZVjBmSTk5Nm01UWg3TFVDRE1TN0pON3RfeTJ5WHJiWDJ2dVcxb0NvWmU3NjdPVXd2cEJNQU1oT0lsTU5WZkpCTmdVTWZEUGt3SGV5VUFnRnk2YkNzbURaSkhELUVzd2c?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T00:35:00+00:00"
+   },
+   {
+    "title": "3 of My Favorite AI Stocks for 2027",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ3dvUDFXcF9wRy1kU1JaaWVvOTNTaWg1TDBxOVQydW1hek5ieEw3Wllxa19uUmpOZ0syR29kS2ttOFdhczJuUDI0NVRwbERjOTFiVjhMZGdIbUVRM1B4aU0zLXllVGctajBZdC1PbXZodjh1eVdNQmNVcFlRaHNaUm5BaXphVmk0bTgwdDFRTHRaOV9I?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-29T21:50:02+00:00"
    },
    {
     "title": "BitVentures (NASDAQ:BVC) Surges 19.9%: Is Bitcoin Behind Tuesday's Penny Stock Run?",
@@ -3669,313 +3895,15 @@
     "source": "Kalkine",
     "summary": "",
     "published": "2026-12-29T18:23:00+00:00"
-   },
-   {
-    "title": "What Sent BitVentures (NASDAQ:BVC) Up 19.9% in Tuesday's Penny Stock Rally?",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTndqblZaaVpldEFSQVRkUkNCd2U0R0ViS0Y3cUoxVHM3V0FnS0tfNmdJM1hiUDRjb1VfeVRZVzVGaUltVlJlMC1nWUpZR0h4NWMxVW14bmdXNFIxWm1OLTFsMW9yUHc5TFpua291dDU2Y1cxckhsbzE0MVZJdjhhWDktU0RWbzZHYUxyTUdMZl9jSW9lUTBlalNvWFZxOFNESlRvQURPMnM?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-29T18:20:00+00:00"
-   },
-   {
-    "title": "What Is Pushing Professional Diversity Network (NASDAQ:IPDN) Down 9.9% on a USD 2 Million Raise?",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRjA4aEJkTk5qVGhBb2ZQUkVwZ25QLWtSbFF4eGw0NVFSdGNFZGdGMVZzRGgtQk5FZHNIZTdGRVFncjdYbVI4REZwQ0RlNDg5MGF3clV5eWxxeENRZ3gtVHNrVnVwckFXb29EUlpXZVduUG5PLWlEWmNaLWxuNVRKckZxS2NyMGxDNmFXZ2IyQXRvbDFmelBTRVc3SjlOYVNHVlRMSnRWcmhIaGxTVmNES0Rmb2J3bVhBNHZyWHMydVlIZUxnWGc?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-29T18:20:00+00:00"
-   },
-   {
-    "title": "3 Stocks Under $10 to Buy for 160%+ Upside, According to Analysts",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa1FLU1BSem1hMHRtRE9fc2l2cDBwYlFieTBLNGszWE01dllTSndsbGgyMk9JTzVKbFpFSDl5dkZpLThWVFU0dHlpUEdvMHpNbTlzSGI3TGR3cnhrTFBrekNtMWpWSjc3bVp5cFVOdUMwd0ZtaGhlRFhvQXdpSmFCencybkFQdk1uYXJHRmVyVENMV3VQUWc?oc=5",
-    "source": "TipRanks",
-    "summary": "",
-    "published": "2026-12-28T15:19:46+00:00"
-   },
-   {
-    "title": "SIMPPLE Penny Stock Surges as Robotics Company Plans AI Business Pivot",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNzdZTEpsQlZtbTQ4TWpZeURwRUtGVlVDeXBfM3RlbUNDS1EzR1F3VUJGd21jX1FzNVVkcVpPN3d2OWplUXBfcjBKUmlxb01GVWZQOXNNVlZBVUtlSzdOSXBkeWdSbGxJeTE3RnlveVMwek8zaFNxSXhfWWZfZUhSNXJWbUpvOXJJczRkc2dzVlkxOFY4VmtvS250VFRvQVVsZHpaQy1lNlJCQzc4RlZlTWlaNjJFWVVMZmRkOWFCQVpFMkZod3MyWVZnbw?oc=5",
-    "source": "Benzinga",
-    "summary": "",
-    "published": "2026-12-28T15:02:26+00:00"
-   },
-   {
-    "title": "Why Is Borealis Foods (NASDAQ:BRLS) Up 59% Pre-Market With Other Penny Stocks?",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTBHOFJPREhuMlRiMVpWdW9Dc3pNMWFaVHc4Q2hIWlZZMWJ3T1BPR2N6RDN1RzhYYzF3aFRrOUl4WUQ4NlN1bFd6M2hhdGVQam1BN2dZb0ZHSFZHTlJzRktHcGFhOTNjUGNIcU45TzZCeUp2YlVKYmhaTERoSllQZGN3VFVLU21Na2xIa1o2VFYwTkdoeUxJZmV5OG5UZ3hrWWMwZVhRbkFTVEQ5ZENleQ?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-28T11:53:00+00:00"
-   },
-   {
-    "title": "Lloyds Banking Group (NYSE:LYG) Tops A Penny Stock List Packed With Giants",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUjZVdGY1TGZiZVVwNlBwYUQ1SnkwMjBqUi1POXZ0ODhKWmkyeVd2TEh6UGFiYkVWU1FyRjBfd3gwTTN3SFN4Wml4ZVd3c2V6Q0F3UFZ6NnlVN1RwdGdpc0NMbFhaUExTWGxnSjhhQUVTM3JiUXdFV2lJaE1ySlN2VTlkTHRERDd2dTd6bUxkb3oyT1VZTEx6NmRQaEtmYTZ3YWVkNkZrX3NHVktUQllHZEN3?oc=5",
-    "source": "Kalkine Media",
-    "summary": "",
-    "published": "2026-12-28T08:00:00+00:00"
-   },
-   {
-    "title": "Stock Market Crashing",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0E4Uy1Ha2MtaDdVOEhhR0k3d2tuam5WbFBZZElnUlhWUmh3bnFQQXFXLXJ3d2I5eDlvUFVYZ25YUWRua3h1b0k5Rlp5S3lLU3UyWkxmV3FIU29XeUdscUpZVkRBSlNTSV9BMW5fTVZyb2N2THpMWm0zdFo3bTBUWTBEVnFQX00tWlFGeFBR?oc=5",
-    "source": "NewsBreak: Local News & Alerts",
-    "summary": "",
-    "published": "2026-12-27T05:33:27+00:00"
-   },
-   {
-    "title": "Stewards (NASDAQ:SWRD) Penny Stock Surges 15% Weeks After Dropping the PIXL at Plantation Purchase",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVEpCbVB1N0o2R3RGZUlEak5sWkdPcktBbEhlREl5enZIUnIwelVYSldVXzRGNm43RXZWbVRBTzVHdDRXQVVrbHVQTE5YbGFGOVczQk1FVmV0YjZWWmlTZmZGY0Y2NU9nU3FlSHNZRzJ1WXA0WVE1LXplcng2U3NTMFhfa0FMT3RoelItNzlhSjZlb3pzdl93d3N0elJzNGpMM2FoS0o0dFUtbXFoaFZhWEVuenBLTXQySFRrZVNkWnJZUlZkaVZR?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "Aterian (NASDAQ:ATER) Sheds 32% as This Penny Stock's $18.0 Million Brand Sale and Reverse Split Plan Stay on the Books",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdG5PNTRjS09Xa1FDWkNrc1VXQ2NnQjd5N2tjVF85aGE1dDhiVDhEdnpCX3dVVUZoU201WWtZYjNCVklzYjd0UTRRQjNVcEJJMGt2SmtVT01VbDdQTERlUzRCMFpnZVRMbUpGMjNBZDhkeFRsSFdOUmlaSHZZRkxmeGt0bFdfYnJmVGY2eklPTkpqYnFkTUVqdm8wM05tOEN6XzdiaUNybUc3aUcyY3lKT2pEdkZneTh2WmpMT3hRMFlLZWdxQVJMczJ4Q0FIOHJ2U2hMN0p3Sy1vdFE?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "York Space Systems (NYSE:YSS) Penny Stock Falls 4% With $581 Million Backlog and $14.9 Billion Pipeline Watched",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUk9hNW1Rb0NZNFVCZXh6Ul9MLUFoTko2NGNpWktCZXJvb1pROVVXRXlVQ3FXRjhpNHk2Wk9YNlVEUjZRbEkzaGdjSlBBWmwzbS04UmtTc2p4ZWFabDFZNkRsREt2TF9vQlhweXdHbzNFR0txZjZYSVd2RTZaOHBVc1dzTXZPZ1M0Vnl6eWR4Z3U2NEk3ZEVXN3RJUE90N2ExR1oxN3VOQmR0ay12cm1ibkY1UXMwUmhpUHZwb2NYSTJiV21BOUtEZzdKMjRXVFFsaEFJQ3JR?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "Icahn Enterprises (NASDAQ:IEP) Penny Stock Surges 9% as Energy Shares Advance During Christmas Eve Trading",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQll2OG5oRlZ5SjN2YldTa3M5T0VpVFdGMDNrLUVqWFNUVi0tWkZrU3RDZFZQMGo1OVQwdWxORlVPUERtN1ZSN3FOdXlRY1E0WVZEbHMzWFQ1WmJYNVRSSWFKU2lsTFN4RzJPLWM0ZlhmeUhsQ0xsbTd1Zi1CX3NJSldtWlA4NGFQVDl4YUtLTlV1LVo0RnBGcm9LeDRuWTNEMWtOMVYtM0RKdnlqNUd2TUQ2TTl1TktXZHpDc0dOelk3T3hrOGszN2lZY2k4QQ?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "Eos Energy (NASDAQ:EOSE) Penny Stock Surges 17% on Christmas Eve After $150 Million Tax Credit Deal",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGdISGZDMUQ3QnUxV3lBRXdCLWdBWWpSQ3ZrQU5LM0FpSXpFQzJWWmM4dmhSaF9HWndfejQ4TU1VUkVaT1M3ZkZZbENPb1MxNGJMUllZLTVnUGpjbk04MFJMbGJVc3Rna200b0x0UVN6S1JBOWQxdDlLUGhpeFZEenV3cDdoUk85VU9pQk5sNXJmOU9mVXdfbUFySzczUlcwLWVKdUI0YV9MbE9pRFFmUjJYY0ZpbG5neWZCd3hLaS1tSjFIWEpfSjVR?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "O-I Glass (NYSE:OI) Penny Stock Gains 7% as Investors Revisit a Third-Quarter Loss and Trimmed 2026 Outlook",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM3VqQ3lYMENYU3RiYWRzNEtKYk1SZ1pYUG5idDRQSlFqV1k1SS1LM1VLQWxKWGMwall5QllSMGxKaDBiOGZHeHlndXBiWmxCXzJTM1J5d21kYUdKTHhFeDNwRG1wM2JiaW5yWXh3ZGZRTWM2anVoQkdTZzdheTg3c2V0VXUzX2hSM0lrdjRWcUlVYWVjSWZwSDU2X3RHa3NDWDJsa2hET2s3Ml9DNUhBNDNfTHlwU3p5UGRtNWo1aDlXRjRyTWxnZEtHelFRQVpUOUtqLVRn?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "MiMedx (NASDAQ:MDXG) Penny Stock Retreats 4% as FTC Clearance for Sanara MedTech Purchase Nears Closing",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNUctMHZZaFdXcVp3SjFPOWxBTU5xZDJKYjk1Mzd0Z2VMdl9IYmI4clNrel9ielhZUlMxemNITjBncHlLVG1fUzcxZzFraVhDRTFSaWhlX0JsUHA3eEtVZEFxUG1XSDYxd1FuRjhxbUJYamF5dkZKcDBGZm9jclU4U19sZXAzVVZISFlldEZsV2RweUpqMHhDSVp6RUowTzFoa0h5bzFyVXg5ajZrSnpzRnJsN3VoUG9jcmltU2VCQkVMNXBTS2tXanozN3dVZ0k?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "NuScale Power (NYSE:SMR) Penny Stock Ends 6% Higher on Christmas Eve With $1.9 Billion Held in Cash and Investments",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOVFrWXZKZF94MGFMN0tQanlfam5qelZWWlZ2Zm5mNS0wVTdnTHI4UFFsajJGVld6V012ZzlDU3kxdWRVVWxkak9COVBZS3c0aHhfem1KUE8yLXhSZDQ2cmFvVUpUVjNqZVpoZ3JINVZBeERQaXJtaWtyRTZGZVc2Vi1RTEY0cE5WSHhXdC05TFVNa0J4YTJkMXF6YUd1bjRiVVdTTTlnQjZnR2tTNkNlQWtBSzdwTGZXVXFBMUQ3RjI0c3dnT29lMHVjSkM2TDlDTnRlX3hGcw?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "Goodyear (NASDAQ:GT) Penny Stock Rallies 7% as a New Transformation Office and $90 Million Forward Gain Draw Focus",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeFhLVEN0Qldpd014YlpTMDhWaHBFZFlxVkJCVlNsQ0FWU1VEQUhSSjIyN2RxYUswTmtLTDBpY1NwUHhYQUYtTklhcG82TWZxWEdNMGMySmQzZzRWYmpxZDFnUHpBanltZEl5bW9RWVQ2Qkl4MDdpUjlyX3piWGo1eVZYQk9IcTRTUUF1OUctVURRSUtPNGZlY2tJcmtweEV2UFRBWVp5T0VhUnZMSmtwT2hETHhZeVA5bVAyUXRlWkF1eGRSTXVxSklsVGxGN0sxMTBRUFdrNEswdw?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "Bitdeer (NASDAQ:BTDR) Leaps 12% as Penny Stock Closes on a 620 MW Texas Site That Lifts U.S. Power to 2.5 GW",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZm9SZEVuajNsLWdodjFPN1JQeHlqYlBwalBLdURFdHBOV2ZKeVBMX2xHWUR5WHFKak9tR2JXc2R2X0U1eDE4bEF0VHFpVVZ2ZHg3SWhkUy0xakpiNmpickFJa0V1S2g5bVhnOFdCcW10amlidmtnSmdEc1hZSEdzSVVGYVF2UndQLTZQdk81OXdfZWl6Q3R5OWlZNXFYczIwSU11RXU5YlZ6OUNBTWZia3ZjcHhZWklQM3pKcGk3RTR1N3UxbnpJeE41a29YVDlFNGc?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "Indaptus Therapeutics (NASDAQ:INDP) Penny Stock Gains 5% After Closing $24 Million Placement With Quarterly Loss Narrowing",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWlNPSy11SnhXNE96S2RDbTVZUGlUdzJhbkhtWGVBblN3RWhqU2RPU05FNG9pTTFudGFCYU1iR202Sk9nYzBiRlFxdXpSbG92NUxXdTJsWmNIRUM2dGk3OWV3LUlXdWxwX0p2VVktLW9teTZZZFdDbTdtaG1ZSzdCQUhYc0RUQVJnZ3ZGbE1QUlk3VWZPUzBsaFFFa0FrUW5sOTd2VGxWQmV0VXliRHd1TmNzY2tLMGtGbFZWN2xfdXJUU3lkRjNMME5GZ1pjYnl5aU9NTTFkLVlXUlVyb1MyWURxNXNNXzQ?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "Kosmos Energy (NYSE:KOS) Slides 4% in Penny Stock Session as Net Debt Sits Near $2.47 Billion",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWUpHQzFiMTE1amk3NGdUT21jTHFCMXQxbGpKTG5kaWhPcVFuaV8tSjJodV9ZT3lwSmw4a2pIdldjWkkwWFZhNUhGYUlLVzhHZElpcWJHMm5IZEo5TG1xS1R5ajl0M0lkX3BIMjZULUFQVHFsOU5XdDVLOHlxTzVDU3RjNUFaM3hlazJYUl9xT3dZSkN4azduN09zaEtGSjFYMUJreFpnbkZ2NnVRMFoza0JTOEtqT0h2Q2c?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "Jin Medical International (NASDAQ:ZJYL) Penny Stock Slides 6% After First-Half Wheelchair Revenue Declines",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQemNrOUg5YXY3cVZ5MmxTM0hxZk9iT2FPX3l1Q2xVenVlOFc0eVJqM1pmSTJtWnAyMmQxV2FwMXhBeGhTeFlmejBmTGtTbXFKQ01CTVJ2UUhKa3RCdHVBNW1qeXczcDg0ZnlXZW9KTzAtZDBTZTJMdWtrYjExUVpqSXh1OFRjcTMxZ0RDOXlJVGlhNHBtV2UzN1hkazJfbHdJSHowV3dHWGtRb3BNQW9jMUxPWW5YejhTYmROaW1lVlIwaWdsVF9kR1N1VjFMWGpIZU9r?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "Xtend AI Robotics (NYSE:XTND) Penny Stock Jumps 11% Following $100.7 Million Backlog Milestone",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWHhqVDlVXzV4LVl1a1E3V1g5OEdfUDRDRGJFU1pVSDFnZVlsWUR4aTFLZ3p1TXAwNWd1MmlHNWg3aElDZWU4U0ROSURFMzNTV05yem9LLVpjRTZpcm9yVVVqOWZPWUc4Z2xXLU04RXFMeTVKSG1vLUpybnp2dU50WGxLNkpNaFZ4LTBLMFQzVU5kUUphZXg1MTZfSC1jOUpGMzd4cDhrVzFsMGJGREhZcVdtU3RCUkdsRG9YMXVwRW9SOHkxVlprR0h5TTdhRWQ1b2c?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "Xanadu (NASDAQ:XNDU) Penny Stock Gains 12% as Photonic Quantum Computing Business Draws Attention",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb3M2ems0WE1aZkFfN1R2N3dkRnpjZk0xNWMwWXYybHZwb3J1WDFkU1BuQzV6ODNBSktJS1gwVDJreDhUenZoWGw4ejZvUFVYUnUtdUl4OVdiQk5LekdfcFlzaTZVdUhnSnp0WFJYcHE5OEN1SnV2YUhDRExiY3ROTFp0Z185Y1l1YnNqZ3JaUmlnTnItemNJdmVFWnZTNWxBc1FEaXIwTTM3VUU0R1h3bExFVnRmZ2VrRHQ1bXZZUGVtTDlGVG5R?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "CoreCivic (NYSE:CXW) Slips 4% on Christmas Eve With Latest Quarterly Earnings of $14.49 a Share",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVNCLURKNTVHenhVVW9ERnMxNHZBRm5QQ0VRcUVxN0kxckpMbU4tdERRdmI1d1JYNUs4WUI4NnNEcUxMSHdUWW4tY0hUVTFRV3NrNGhYQU9lN0RTMjNBNm5fdW96NWV0VWRtOVRVUE5tSXFaX2VBR2dKRktCc3hpS0xRYjZVOEhaU05MUjJmdVZsQ3JCd3ZzbGJ5dnNsT2J6cUdjM3M5YS15WG16bWRoN25oanZKUGJSRkFacDExenc2UEE?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "Anthropic (NASDAQ:ANT) Advances as Year-End Tech Rebound Carries AI Shares Higher",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbHR5V3pMTjgyLUtUc25EcXhqMFJ4ZW5PU2l3UTdsR2FhY0o2WmR2cXFJR3RPWTNjVG11dzRCMS1qenRvQmFocU13ZWNkSm03aGI2cVgyLVM4azhHaC0wT013N1o3SDFwZzNGbnl4U1JyQWlueUtFcERsTzVHLWo4R1lLVmo4QUZTRTVHN3Q4bXBjeEUyMjQ2TnhQVEZiaHFpQno5alNkWC0wbDRnbjIyelcyb2xTY280TzRpTmNFZFpSc0hh?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "LIS Technologies (NASDAQ:LIS) Climbs 25% in Second Week of Trading After $6.00 Nasdaq IPO",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWkZ0SGFyNnRMNllxOHNZUjQ5UlRqQ18wSUgxa2gtSEVkbEpFNnlMNGUxaUo1TnVzZVJuUkpEOU9VU3A4aVlSN19XVEtvMVk5aUNBVXZveFlDbEdsdnl3YXllZjlJSEFjS0ZWcWpqenVETlZRdXVFN2NfT2lBUm5WQTRBbUhLUUF1eURqUVd2cW8zVWtkNVgxOXlNdlVwZXAzMTRVclc1djlWSDVqeHZVNWQyakZESjVnMmRr?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "Tesla (NASDAQ:TSLA) Edges Lower to $393.52 as Shares Linger Around $400 After a Strong December",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYS1pR1VlOVd0ZjVOVEF1Slp3NDA0elBKbElzYjhhNXhtblNFUVRNeUVwdHVBYnBaLXFpekFrelo1RnNyZ1N3cGpzci0xZm5JUXlwaWhRREMzODFXUGxEQXhYU01mN0RvbjVLdzB6ejlxc1M3aFBJSDVPVm5yVHVtMUVWZ1lxeHpObWFBWllrSHhqdXFpQWZrWUxYdHlRLTNnSTR2TTU2dVlXWTFYbWNaVnBsckxERE1helE2dVYyOA?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "IRulya Therapeutics (NASDAQ:IRLA) Rallies 9% as Lung Transplant Trial Readout Approaches in Early 2027",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTFQ2QkNUbU1NSEpwY2d1WDE1TFpiVE5yWGl5cUExeGFVYlRyWWI4YlRNV2NURXQwSEdDTV91b2NibDB6dWMzaFpjd3QxbHQtUU5ycHk4dWxjVkQ4Y2hmNlA0RUhBaW5MM1ZNc0RkU1pWR01WdGpMTFQ0dVlLQk5PU2tTYmZmRTRsZ1VEb3B6R0puSm5NMlNHRTFseWJ2Y3ZnQzh5aWo3amtJNC1RMFk0UEVISGU5X3FkNmF0aUhiSkI4aWpDNWh2WUVkODA5dw?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "Latigo Biotherapeutics (NASDAQ:LTGO) Adds 6% as $401.2 Million Cash Pile Funds Pain Pipeline Into 2029",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORW1TRXAtWWVDdTZ2M2ZYVGtMejdVOGk5NmpOaXlFUU9YTFRqVkdOOUI2QUx5eUFhTVFzdVlfTUQwUnprVlJ0QUVuNXhWME5BRXl3aDhuSFBCei1mVEN0Xy04bklwUWNkSXNYTEtBbUVXWVkyWExJSHpNRlZjWGh5VVF1ZUVPRFZwbUk2RVRpRHY0NWVfSjJ5SEZ6NnRtYUJxaTRBQWlEeEtZVVRDdXpHUkh2UHdUbXV6VDJQTmI3a081WVVjTkxRNjdVUQ?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "GMR Solutions (NYSE:GMRS) Gains 8% as Board's $75 Million Stock Repurchase Plan Stays in Focus",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa185bFZGVXhVb2QzT0pOcTFVdXBCTklHbVBRS3Z6R0RJZ2pHNFkwRW1OSDFtVUJVNHVXTkw0TkVfTm5JMG5JNzBoUzIwSmdaNFBBYWlzV1lYMkJKUGNtcWp4cTBiUVUyUzdac2VXcWtKLVJKVDFEeFh0bG52R1NONWpLc1Y5TDFQVzVTVGFCQ3BqSFJDblM4eWpub05qX05BTzlscXRBaVdsZ3o1aDVFcllvNWdJZkxlQjZiZHRwRW4?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "Johnson & Johnson (NYSE:JNJ) Ticks Higher as 2032 Sales Goals and 2027 EPS Guidance Draw Attention",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS0tnMTZ3N2Y1YnFIU0tGZ2Z6MEhwQTVVNlNjZTJRb19GXzhweHF1VHY5U0xIZkM4Wl9ybTU3Y211QXVDV1hobFdhLUM4NXJ5NmttejA1cUJqOWNQa3ZSNnNwNWlSNXdlVjZZMHI5RzFtTG9MVVdYSktUeXNXZU9XU1BKZXNvbnJJWWpxd0F6MGNHVXZnWUYyVmpGUEEwVWNkT0g2OVFLVnNaM1I1YXM2UVZkNFIwbXVldWVRMXZDMmN0Zk5TX0FJ?oc=5",
-    "source": "kalkine.ca",
-    "summary": "",
-    "published": "2026-12-24T20:07:00+00:00"
-   },
-   {
-    "title": "MiMedx (NASDAQ:MDXG) Penny Stock Slides 4% With FTC-Cleared Sanara MedTech Acquisition in Focus",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObm9qRFY2Y1RDLTlNRC1nTTlUYXUxSU9kY0poN1N0VnZUUGZfREp5LWFCSlNvRG1kWDA3aG4zR2lQd0Q3TmRqN3BpYTBDT0kxUWZjYl9xQ3V6ZUpBWF94TWNMMXltZVJRMl8yNTRvOGV1LWdDZHkteloxM2JRNFBfci01WFE4cHlDcnBHNDhTUnFpR2xkY01uMThFUllPbzlLTDV3MkQ0VHpDQjNWTm42QTNzZHp6MllTLVZTeGZoekxKZFJEU0E?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-24T19:33:00+00:00"
-   },
-   {
-    "title": "Goodyear (NASDAQ:GT) Penny Stock Gains 7% on $90 Million Goodyear Forward Benefit and Transformation Office",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZXNzSWpBNHFiOGJLWDVxSjJ0SXMzSjZ6NGY0WmxZWk1TZF9aUi1UYXI5M3RmRS1tM3ExcDdYNV84NE5DNk9JTU44cEZqQ3BpSEppNmNiMGVVVTBBNllxOVBDTG1zWDV5NThjbVNIWjc5b244ZkxxZFNicU1TR1Q4TTRqaHNvRUxqUXhNeE1QTFdkTy1WaFEwQmJVR2tGanp3TWVaOXhpeml1MS01ZFpTWm5nVWJSeEdJVFJSZ3VTTi1tLWV4TVNzODNpTzJULTc2blE?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-24T19:33:00+00:00"
-   },
-   {
-    "title": "Stewards (NASDAQ:SWRD) Penny Stock Jumps 15% After Passing on PIXL at Plantation Acquisition",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmRRbXQ4blBMMkFvbEpDQlpta1RFM1dzQ2N3d2NhLXhjU2tocFNLb2EyZm5WWXFzY05LNGxSMlU5NE9yUXpqenhVQjVEWmxHMTRSWTlUMHdyTzY2VUpRSVJ0RkNxLXg1ZDVCU1RlSm1ZOFJkSF9kS2lMR01RVGVUR25ORDBnXzFWLVgyZFRHeHNoSXgzZHVWZzBfMUdqM19WdUZTWFVPV0hwbDBpUXZ4V2NJajJZemdRUjJEV2J2OEw?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-24T19:33:00+00:00"
-   },
-   {
-    "title": "What Indaptus Therapeutics (NASDAQ:INDP) Investors Should Know as Penny Stock Gains 5% After $24 Million Placement",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNazQ5RHJfdXhUaEhoSnlDaTZGVWlseFd5SE52NmdFcDYzUEdLVG9Jc0NPNDBCZTF4dDVYY084d2gzNENTNzFJYWZKZE9YVjlRVWxMdUFfLTZDbzJEU1VHR2lDX1BzTFY0RGo4cWZJNVJ0WHZxbUFVSnZReGdFdC1yOU0teThoRUZfbm9yMWRDTlNiOS16MlhaNjZSNUlTcE9WWkpCa2FSbGVwdmdRNUdnTGJ4bHpXa2Z1MHVfdG54R2RwNXdYdXB1T2NVdm5fMmZ1X0VKN2JOeHNXODJ5NFE?oc=5",
-    "source": "kalkine",
-    "summary": "",
-    "published": "2026-12-24T19:33:00+00:00"
    }
   ],
   "stocks": [
    {
-    "symbol": "BVC",
-    "price": 3.92,
-    "change": 0.4339,
-    "change_pct": 12.4466,
-    "prev_close": 3.4861,
-    "as_of": "2026-12-30T21:00:00+00:00",
-    "consensus": {
-     "period": "2025-03-01",
-     "strong_buy": 1,
-     "buy": 3,
-     "hold": 1,
-     "sell": 0,
-     "strong_sell": 0,
-     "score": 1.0,
-     "verdict": "Buy",
-     "prev_score": 1.0,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 2,
-     "headlines": [
-      {
-       "title": "BitVentures (NASDAQ:BVC) Surges 19.9%: Is Bitcoin Behind Tuesday's Penny Stock Run?",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORFNUWFc3VVRKZEJiY2std195Y0d0R2ZUdGtGdUcyMVBnSGJOaG1xMndTbkJfX3otOWFmQnlTWm9YWDdGWUNCNHYwUW1MMTNYYmdHWmxyOFBPc19WWXo0YmpVSWJxbzMwVjF1T01heGYtNkRZTWpxSkZTRTJlZGlQaW9OaDhpaGJxU2dPSnpjMDRNeFJjNHlhdHZhSWRLNDVhVmtfNUFsTTFnMWJzUmhqV0tSVzhzU2c?oc=5",
-       "source": "Kalkine"
-      },
-      {
-       "title": "What Sent BitVentures (NASDAQ:BVC) Up 19.9% in Tuesday's Penny Stock Rally?",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTndqblZaaVpldEFSQVRkUkNCd2U0R0ViS0Y3cUoxVHM3V0FnS0tfNmdJM1hiUDRjb1VfeVRZVzVGaUltVlJlMC1nWUpZR0h4NWMxVW14bmdXNFIxWm1OLTFsMW9yUHc5TFpua291dDU2Y1cxckhsbzE0MVZJdjhhWDktU0RWbzZHYUxyTUdMZl9jSW9lUTBlalNvWFZxOFNESlRvQURPMnM?oc=5",
-       "source": "kalkine.ca"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "SWRD",
-    "price": 2.435,
-    "change": -0.215,
-    "change_pct": -8.1132,
-    "prev_close": 2.65,
-    "as_of": "2026-12-30T21:00:00+00:00",
-    "mentions": {
-     "count": 2,
-     "headlines": [
-      {
-       "title": "Stewards (NASDAQ:SWRD) Penny Stock Surges 15% Weeks After Dropping the PIXL at Plantation Purchase",
-       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVEpCbVB1N0o2R3RGZUlEak5sWkdPcktBbEhlREl5enZIUnIwelVYSldVXzRGNm43RXZWbVRBTzVHdDRXQVVrbHVQTE5YbGFGOVczQk1FVmV0YjZWWmlTZmZGY0Y2NU9nU3FlSHNZRzJ1WXA0WVE1LXplcng2U3NTMFhfa0FMT3RoelItNzlhSjZlb3pzdl93d3N0elJzNGpMM2FoS0o0dFUtbXFoaFZhWEVuenBLTXQySFRrZVNkWnJZUlZkaVZR?oc=5",
-       "source": "kalkine.ca"
-      },
-      {
-       "title": "Stewards (NASDAQ:SWRD) Penny Stock Jumps 15% After Passing on PIXL at Plantation Acquisition",
-       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmRRbXQ4blBMMkFvbEpDQlpta1RFM1dzQ2N3d2NhLXhjU2tocFNLb2EyZm5WWXFzY05LNGxSMlU5NE9yUXpqenhVQjVEWmxHMTRSWTlUMHdyTzY2VUpRSVJ0RkNxLXg1ZDVCU1RlSm1ZOFJkSF9kS2lMR01RVGVUR25ORDBnXzFWLVgyZFRHeHNoSXgzZHVWZzBfMUdqM19WdUZTWFVPV0hwbDBpUXZ4V2NJajJZemdRUjJEV2J2OEw?oc=5",
-       "source": "kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
-   {
-    "symbol": "MDXG",
-    "price": 3.47,
-    "change": 0.07,
-    "change_pct": 2.0588,
-    "prev_close": 3.4,
+    "symbol": "RIME",
+    "price": 0.054,
+    "change": -0.006,
+    "change_pct": -10,
+    "prev_close": 0.06,
     "as_of": "2026-12-30T21:00:00+00:00",
     "consensus": {
      "period": "2026-12-01",
@@ -4371,6 +4299,37 @@
        "title": "Bitdeer (NASDAQ:BTDR) Leaps 12% as Penny Stock Closes on a 620 MW Texas Site That Lifts U.S. Power to 2.5 GW",
        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZm9SZEVuajNsLWdodjFPN1JQeHlqYlBwalBLdURFdHBOV2ZKeVBMX2xHWUR5WHFKak9tR2JXc2R2X0U1eDE4bEF0VHFpVVZ2ZHg3SWhkUy0xakpiNmpickFJa0V1S2g5bVhnOFdCcW10amlidmtnSmdEc1hZSEdzSVVGYVF2UndQLTZQdk81OXdfZWl6Q3R5OWlZNXFYczIwSU11RXU5YlZ6OUNBTWZia3ZjcHhZWklQM3pKcGk3RTR1N3UxbnpJeE41a29YVDlFNGc?oc=5",
        "source": "kalkine.ca"
+      }
+     ]
+    },
+    "watch": false
+   },
+   {
+    "symbol": "BVC",
+    "price": 3.92,
+    "change": 0.4339,
+    "change_pct": 12.4466,
+    "prev_close": 3.4861,
+    "as_of": "2026-12-30T21:00:00+00:00",
+    "consensus": {
+     "period": "2025-03-01",
+     "strong_buy": 1,
+     "buy": 3,
+     "hold": 1,
+     "sell": 0,
+     "strong_sell": 0,
+     "score": 1.0,
+     "verdict": "Buy",
+     "prev_score": 1.0,
+     "trend": "flat"
+    },
+    "mentions": {
+     "count": 1,
+     "headlines": [
+      {
+       "title": "BitVentures (NASDAQ:BVC) Surges 19.9%: Is Bitcoin Behind Tuesday's Penny Stock Run?",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORFNUWFc3VVRKZEJiY2std195Y0d0R2ZUdGtGdUcyMVBnSGJOaG1xMndTbkJfX3otOWFmQnlTWm9YWDdGWUNCNHYwUW1MMTNYYmdHWmxyOFBPc19WWXo0YmpVSWJxbzMwVjF1T01heGYtNkRZTWpxSkZTRTJlZGlQaW9OaDhpaGJxU2dPSnpjMDRNeFJjNHlhdHZhSWRLNDVhVmtfNUFsTTFnMWJzUmhqV0tSVzhzU2c?oc=5",
+       "source": "Kalkine"
       }
      ]
     },
