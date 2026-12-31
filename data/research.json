@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:02:12.201273+00:00",
+ "updated": "2026-12-31T14:07:39.362228+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -243,18 +243,6 @@
    "ticker": null
   },
   {
-   "title": "Freedom Broker initiates Avita Medical stock with Buy rating, $26 target",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejlJZ2NZdFF2OE9SdGR1Y3N2anRmSEE0c0VMWnVrZW5EM0xCM19GSmV0dHNFTUJXV0JCbG1SZTQ1cWs4YTdpZ0dFM0FFYmNBb3l6d0RlRFZLVVltN0R6dThjYno2ZEhIdFdpOGNFc201YU1lMnFHcEYyMUppZ0U3WExRc01DQXBSa2ZWZG0tTEN3ZmY4UUk2MXI3U1lpcUo0amxiR1JyUVhfdWFScUJGOThFS0FfcDVRTWFsS2dtMXlaYXB5RGNRZlBVbw?oc=5",
-   "source": "Investing.com India",
-   "summary": "",
-   "published": "2026-12-31T10:35:43+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": "Buy",
-   "target": "$26",
-   "ticker": null
-  },
-  {
    "title": "Freedom Broker initiates ADM stock coverage with Hold rating at $65 target",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQejJ3azJQcC1KMnJBLUdVaGstQlVKYzdRcDVRWmxLYnB3YUdMTEJ5UGEwSEJBTHBCc0lWWFJJZDh1ZXJhUmEtdUFLWlppVGprekM1SHhINHBmUkkxNFZLbEFwYjFEbm15bXFRamtCTjFuZS1EV0dVTExGMHlfOHJvdDFOLTVVdE1vb0tha1ZjdXF1ME1SblBlSU52Q0Z1bFB1RC1YSC1hb2dyYzFrVTBSaV9fbEZaT091VURHaFc1U2poVlIyMEtlMnVFSGN5SGM?oc=5",
    "source": "Investing.com Nigeria",
@@ -471,15 +459,27 @@
    "ticker": "NTSK"
   },
   {
-   "title": "B of A Securities initiates coverage on Ring Energy with Buy rating",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMVFNbVo0SWpULThPanh4aDY4SzEzamdyTjhpdFZYaHlSLUphdF8zdGNPZXZhd0FhSTdQRkVEcEtSalBud3ItbGo1OVJ4MWlpT2R3SlZWZUZlWkFZVUw5WkVHT3BaX3d5WWxoMHByMGs5TFdLbVdBTHJJZXUyVTB4cEVqXzNaVXdqX2g1VkN6LTRIZHJGWmN5cHlYRDctWmo4N2hIM2ViQzJrVXNjUTVyYmFSSWxpbTlVVzAzbVlvdi12S2ZXZkMtWVVyUQ?oc=5",
+   "title": "Morgan Stanley raises argenx price target to $1180, keeps overweight",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWnZiNUZUeGxobGVSR0F4SzYxSTFGekw3V0pQLTBJdk82NjB6LU1wV215N0psRGFQTnQ3SXN4NzB6Ny1RZ19XZEFRbEQ0M29zaFIxdlV2eERVZUkxRGlxc05ONjdqY1VSa3RSNmZ2RE5IeDYtQndKOVhxcC15Nmxibm1TNHNKbldEUHZienZLX2lyNE9GakFuLUJHNkVkMGJwRV9DZVd0UGJTSGtQaUpIaEhQSWRmV0RTd0x4Nw?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-30T17:46:32+00:00",
+   "published": "2026-12-30T17:48:18+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$1180",
+   "ticker": null
+  },
+  {
+   "title": "B of A Securities downgrades SailPoint to Neutral, keeps target at $16",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZllVMHZwLXQyaDJNZ1ItVHZ0YURIdU9veDBob05wQ0JxZk9aaUZXVWlMZl9iRGxUVU82UXZHQi1vOGxTczVudXNtQzZsSi1WS1gtR29ETnZldElZelpZMzBIZDlKdGRXRXo5V1JoaDU1MGVtQVhvWklnU1lkdndDOHpndW5fQXozeVBCQ0VXYUhzNGM2bl82SkNnRjluZk9VcTJFeWE5aWE0UWF3ZWE4ZDY0QktRbUo3NUxPeW9wbkdyZ2hpWllvZ2dOeU4?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T17:47:27+00:00",
    "firm": null,
-   "action": "New coverage",
-   "rating": "Buy",
-   "target": null,
+   "action": "Downgrade",
+   "rating": "Neutral",
+   "target": "$16",
    "ticker": null
   },
   {
@@ -528,6 +528,18 @@
    "action": "Target cut",
    "rating": null,
    "target": "$10",
+   "ticker": null
+  },
+  {
+   "title": "JP Morgan maintains Overweight on Welltower, raises price target to $273",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcDVFeG1aRUpTX3BPMXpHbUh5X3daNzFEUWdQaEpSaU1OMDdaQnhNQ05fM0piQUpsQnI5a3p1d2d2MFRaWmRFekRBQTNHOTV6ZktKS1JhQmpaaW4tREVjMkh5Zk1aanZCRzJkb0VhNDQ0VGV1WTdRZno0RW9GaDROYVk1aFRLSVE4NTBXODd2ZzRjWDYtU0VpWi12elZJbnYyZ0J0S2tzMGtLa0kwVllGTUlaYmNSclB4N1lxRlZ3?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T17:27:31+00:00",
+   "firm": "JPMorgan",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$273",
    "ticker": null
   },
   {
@@ -624,6 +636,18 @@
    "action": "Target cut",
    "rating": null,
    "target": "$8",
+   "ticker": null
+  },
+  {
+   "title": "Scotiabank raises Freeport-McMoRan price target to $77",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMElHRDFCRWlOUDNFT0NDRmZLNVNVRUtFek9LR0JibUN2c0lIcW9DN09vWk5oTEhzQlJPaFNORVhndXBmenhaQm5fMi14MUVaZk1jcHhTTDJMZmF3c3JxNzJDNEtBX1B1ZGx5eXRjN3VybGR5dTZERjBQWXFSLU14dEhQajFMTUs3azVwa3REM2w0QUI5ZnJPdWZmak9GTzlBcGs5Sk13UkxRZ3J4Y2dMNS11Y3FpTmVm?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T17:06:31+00:00",
+   "firm": null,
+   "action": "Target raised",
+   "rating": null,
+   "target": "$77",
    "ticker": null
   },
   {
@@ -819,15 +843,27 @@
    "ticker": null
   },
   {
-   "title": "BTIG maintains Healthcare Realty Trust at Buy, raises price target to $24 from $22",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcmhaeFN1UFZRMmozOWd0ckxhYndBeG1XZjl2UlhsMDZYNk1tX3pBZ25WRmNaajlPMzNtUndiRDlDQmIwdThFd3hyVEZXdGNMRm53NzlyT2lMSVVQaHVXYzdlMldVeGRiSnRRNHQySlppbWVXa1RLem53WTQxZ1Zub1Ixd3N1eDhUbkR4Y2lRRmtsZ1hkV0ktSlJObkI3eE9fM0d5UEMzVTJSZmVpVXp6bXpPTngyZFVwQkh6VnB3TUU1QlZjTnpVQW5zV1duZWROS3dxMGlGU3A?oc=5",
+   "title": "HC Wainwright & Co. maintains BioStem Technologies at Buy, lowers price target to $3 from $7",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZHpEa25MVTlRTU9rQ0hBbExRdG5KRDRaR01FMmIydXlMazNSbXIyUTY1cXNONERkbzZWMWQ0U1VSSUFkQy1jLURPZWFmSWdKaElDeDJkRVNobS0wbFFqN3dfVDRVLTNfOEI5SkJaUE5sc3VqVl9UVHhIYUgwbHZvNnR4Q2RuOG52UFY5VldUVVM2amFoZ3ZzQnhoYkppY1U1UTZIYmRRLXFZVWV0UU9IWnZsclR5Mk0xNXk2bEtYZEgxSEpuWDlzeE96VHd0WnBQRFJKaWhrRFlOOUtFaXB0SW5n?oc=5",
    "source": "TradingView",
    "summary": "",
-   "published": "2026-12-30T14:49:36+00:00",
+   "published": "2026-12-30T14:46:15+00:00",
    "firm": null,
-   "action": "Target raised",
+   "action": "Target cut",
    "rating": "Buy",
-   "target": "$24",
+   "target": "$3",
+   "ticker": null
+  },
+  {
+   "title": "Stifel raises Supernus Pharmaceuticals stock price target to $42 on Indivior merger",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdTJSOEFDSl8yY3ViUy1LSmU1aHFmQ2hSbnZWcmRNRzQ1aHUzdDVhQ2UwaDVZcUpZc1VVNk1MRk5pMDRVVmhvbzNwTUhPMm1EZUtvYkYtVXpUNUlWVE5ScEY3OXZMRWpVSGt3YlR0eHMzMzhUZzBrZTRpRmtGUC1sUGZCd1Q3UkVUUmpLbmtIMzFLdFhfQ3FMa2xnb0kyRGRTWjlpNGZ2OTh2YU16cjcyOEQxR3lKQTRoYVRhelVoSmo3eFNvb3pVZFFFWVpfMWExOEI2aVpCWGE1R1k?oc=5",
+   "source": "Investing.com Canada",
+   "summary": "",
+   "published": "2026-12-30T14:43:39+00:00",
+   "firm": "Stifel",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$42",
    "ticker": null
   },
   {
@@ -852,18 +888,6 @@
    "action": "Downgrade",
    "rating": null,
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Stifel raises Supernus Pharmaceuticals stock price target to $42 on Indivior merger",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOUc2dDd4QjNwbzhBTTQzSEpQdF9ZdEhZT25nY3N6S3Y2M1lYYXZOMTdLTEw2RFdLTFNUQ283RlJ2dXMxbUxRS0NBV29UTVdTcDhTVkVCSHZnMHk3WmhBNE9xeXRxOTB1U1NFSEVWUkJTSVV0NXJuamZjWjVFejcyY3U3b1haWWhTbzdJaFgxS01uV0Y3ZTJsSXFmUlcyZ2lTZjBoWExfenhVejdJZTZ5QlFZa05hbkZaSXRqYXJvaWRQNnR2MVE0M01hR1VKMEVydEVOYmRrNVBaQQ?oc=5",
-   "source": "Investing",
-   "summary": "",
-   "published": "2026-12-30T14:18:26+00:00",
-   "firm": "Stifel",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$42",
    "ticker": null
   },
   {
@@ -952,8 +976,8 @@
   },
   {
    "title": "PANW Stock Hits Record High In Premarket — StoneX Downgrades Shares Over Capital Allocation Strategy",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSGhadWpiaVcxVmVtdlRlTWVFcVJWd3ZwSkZIMWhZN2hKaGZ5NGJwck5tQzQ4Vi1XSVlzX1VXTEpEemNrdzg3NTFoZWROcE1DdkN0ZDhWeTI4cjF4RlpxSm1rSW1Yc1NVcTFJdTVmUnJHYTd2UjhJZk5zaExscV9sNWlyVV9jX1Bpdy12WmROT0JfWDZtZzhV?oc=5",
-   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTTVsaVpNRll0WEJ3WEYycjlKRWw0eDZha2hnYW0xOW8xeXBRR0ZlUjFxQVJoZG1Gd0syTUpURlpBelUyQlVPQWkyaHNqc1JEY1laV3BFMGo3bzFwbVlmbXZMT3cxdGlfbnI3S0EydWNTREd1TzFRZ2dNV1A5eHpCOG0wbzF1YmpDeHo2d0dmellZTXpvVy1uUi1MTmhfZVBqTFd5ZkY3NlV1ckhxTllNTGRpb2FmOUEwUGFXRDhmVnJXYjNwUk1LdWpmNVVEZGtDZExmSkxDMjNXcVJsMXVkQU9YT2FkRmEzRERaX1BjYw?oc=5",
+   "source": "TradingView",
    "summary": "",
    "published": "2026-12-30T13:10:39+00:00",
    "firm": null,
@@ -1440,6 +1464,42 @@
    "action": "Target cut",
    "rating": null,
    "target": "$75",
+   "ticker": null
+  },
+  {
+   "title": "Susquehanna initiates coverage on Atlanta Braves Holdings with Positive rating",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPemRWdXl3S3Bid2tSWkhMOEVTbnh1Z0lYaVFKUkozaTk4YUNLWENGYXM0N0ZQQVJYVFdoUzhpOXB4Vm9IUXNHNWFHVEhxaWsxd1FqOEVFa2pSWUpjV3gtRTcyeV9WZWNZd2ZUUDNrLXBpajdLbzhUaFdsbkJPYWMwcTlQZ0o2TG9zQzU0Tkw4RjluUm81Z0pUNWNqMW9ZbEdDYkFQVGVlMzRzbFBaeFFoN1lmaWVBeGRfQmFvOS0ydmZ0MnAwRVE?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T00:35:40+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Positive",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Goldman Sachs raised its Brink’s price target t...",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWd0NVFHNnltZ1llZjVxMXJUMEdURXFxbFBUNm8tZDFFeFZmMkJpekxjY1I0WWNGNW5CTEstNEozWDZCazh3MWFhcFQ0a1RLSWNYM3QtVmswUllZMmoxM0xoeFVhLUZveUlEcmdFMHRUV2V5dDV3VlRMQzVwUXYtRERUdEc4ZzI5b2c5NHZScm5JN1UybU5ERA?oc=5",
+   "source": "Pluang",
+   "summary": "",
+   "published": "2026-12-30T00:25:00+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target raised",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "JP Morgan raises United Therapeutics price target to $710",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMHhoWkNoOFhjT2ZEM1l1V1dRNXRRcnZaNGV1ZExseHZXUWVrNTNicFZSQkdVZkNFdmFKaFo3SGo4VVc1WFNCLUQwdkJoNk5iaEpyNkVadmhxOWMwNUNjTWFvcnhXY0VENW16bDVNdnAzRUZ5dzluMUZ4NUpjMzYzSlI4bTc0WnhtVmRjZFJ2RWdzVFc3MkpjaEJQUld0cU1pZUR5SVpMVTg1MVpXZE5R?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-29T23:41:17+00:00",
+   "firm": "JPMorgan",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$710",
    "ticker": null
   }
  ],
@@ -3664,13 +3724,6 @@
     "published": "2026-12-31T06:02:00+00:00"
    },
    {
-    "title": "VanEck Reveals 6 Stocks To Watch For 2027",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaGZOOTg4ekRtb29nQVpnenFNTENhbjAxd21McUtfLU5ySDNsZ3kyQ1BTX3BqM1JwZTd1QlRkd0VQcmFvODEwZkZvMkhCYnZXRHZQVWduUFVaUnZ3d0dfQzJ5UmQ5TEx4ZW9IaFBfcWhhWW14eGU4NV9oMzlQSFdyb24tQzZzU0Vzd2lsY0pnaGtQT1U1RmpXbTdB?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-31T05:00:00+00:00"
-   },
-   {
     "title": "Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjdPbTdkX2RDeGdNNUttWS1oMTJMVC1RZ2Vsd2s1eVRQOHhSVzA4Z3hZWmpuZkdOeUpIM25qU3BSbGF3eFkzbHJpOUFDbEg2ajBHX3NFa1JvY1FoaU44SzJLNHI3dHo2aVNCQ3ozZnhocndMTThZSXBUamg1akRzWDFEN1VyZjUwWGZOWlItSDVIUEdv?oc=5",
     "source": "Yahoo Finance",
@@ -3907,40 +3960,23 @@
     "source": "kalkine.ca",
     "summary": "",
     "published": "2026-12-29T18:20:00+00:00"
+   },
+   {
+    "title": "Cuba-Linked Penny Stocks of Commodity Firms Soar After US Strike",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb1BpLXp2bGZqRnVpZl92b1pMVVMtRUhwOWE2X0RiaDE1alhMMlQ5cWVBV1ZwNnpuclN2b0FGeHhoT2JoZmhPZkd0ai15c1QyeUY5ZEpVLXVfVG1kOWNSNmRKZFQ0MGtkQkc0eWFYSHc3cldVOEc0LWlsN3dEN3BUdjgxdUhJc1dEM2c1Rzd3bmFkdzhOenhUdzBQWlhjTjhaaXB5cU1OWWRQRVhlTkxNQTZROGxMdw?oc=5",
+    "source": "Bloomberg",
+    "summary": "",
+    "published": "2026-12-29T17:10:29+00:00"
+   },
+   {
+    "title": "Penny Stocks in India 2026: NSE & BSE Penny Stocks List",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pLUlJV29ELU04NXVHNEFqWGZFNmlrN2tHU0VrUEJ1Z2E5RE5PZzNILXlpaWROaGRqR0pjN0Z4LUNrRERfWWszWHpYUGxCQjJfajF3cEVqVFlZcFRyU0N2Sg?oc=5",
+    "source": "Trade Brains Portal",
+    "summary": "",
+    "published": "2026-12-29T15:49:31+00:00"
    }
   ],
   "stocks": [
-   {
-    "symbol": "RIME",
-    "price": 0.054,
-    "change": -0.006,
-    "change_pct": -10,
-    "prev_close": 0.06,
-    "as_of": "2026-12-30T21:00:00+00:00",
-    "consensus": {
-     "period": "2026-12-01",
-     "strong_buy": 2,
-     "buy": 4,
-     "hold": 1,
-     "sell": 0,
-     "strong_sell": 0,
-     "score": 1.14,
-     "verdict": "Buy",
-     "prev_score": 1.14,
-     "trend": "flat"
-    },
-    "mentions": {
-     "count": 1,
-     "headlines": [
-      {
-       "title": "How Has Algorhythm Holdings (NASDAQ:RIME) Changed Its Convertible Debt?",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFVUM0VFRG1xRUg3MmNuYWxvenRoUm5SdTU2cHM2UVR0aktUSFUzMUNzWmZIb0c3S2F1T2NXWl81VEVJc1VXcG5ObV82blRMQ3lBSDZ0UHhaMXVuVEk5VU9OeU1kd2lxQmxIcnI5TDU5WU1fWkxWSVVYbXMwY3U0cldyRUJKY3Y2U19Gb2wxTVhCVjVYUkVuZ0tnVk14VW5RNHY2a2ptYmU2OTht?oc=5",
-       "source": "Kalkine"
-      }
-     ]
-    },
-    "watch": false
-   },
    {
     "symbol": "BVC",
     "price": 3.92,
@@ -3978,30 +4014,30 @@
     "watch": false
    },
    {
-    "symbol": "RIME",
-    "price": 0.054,
-    "change": -0.006,
-    "change_pct": -10,
-    "prev_close": 0.06,
+    "symbol": "GPRO",
+    "price": 0.7534,
+    "change": -0.0258,
+    "change_pct": -3.3111,
+    "prev_close": 0.7792,
     "as_of": "2026-12-30T21:00:00+00:00",
     "consensus": {
      "period": "2026-12-01",
-     "strong_buy": 2,
-     "buy": 4,
-     "hold": 1,
-     "sell": 0,
-     "strong_sell": 0,
-     "score": 1.14,
-     "verdict": "Buy",
-     "prev_score": 1.14,
+     "strong_buy": 0,
+     "buy": 0,
+     "hold": 2,
+     "sell": 2,
+     "strong_sell": 2,
+     "score": -1.0,
+     "verdict": "Sell",
+     "prev_score": -1.0,
      "trend": "flat"
     },
     "mentions": {
      "count": 1,
      "headlines": [
       {
-       "title": "How Has Algorhythm Holdings (NASDAQ:RIME) Changed Its Convertible Debt?",
-       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFVUM0VFRG1xRUg3MmNuYWxvenRoUm5SdTU2cHM2UVR0aktUSFUzMUNzWmZIb0c3S2F1T2NXWl81VEVJc1VXcG5ObV82blRMQ3lBSDZ0UHhaMXVuVEk5VU9OeU1kd2lxQmxIcnI5TDU5WU1fWkxWSVVYbXMwY3U0cldyRUJKY3Y2U19Gb2wxTVhCVjVYUkVuZ0tnVk14VW5RNHY2a2ptYmU2OTht?oc=5",
+       "title": "Why Are GoPro (NASDAQ:GPRO) Shares Up 25.86% With a Merger Vote Looming?",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGl3M3VvQUV3Wk4tMFI5ck93eVdOMXRKTEVTc0pLRGhEYUlQcGpSeVhicW1tSmhvTzIzLWVGQmtsb3p5Z1ItaDFVb0plZHZDNmU5eDNVQzVvT25keW5tMUx4MTc3a0FwY0RqazhZU0lGakVOYW9Rc3F1SUs1ZnpuVV8yVHBZVjR6OFVHRnR5N2JXaW1TR21kLTBNOXI4WWs4NHlYZGJRZnNKeFk?oc=5",
        "source": "Kalkine"
       }
      ]
