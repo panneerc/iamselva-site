@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-31T05:47:55.418399+00:00",
+ "updated": "2026-12-31T05:53:18.451355+00:00",
  "finnhub": "ok",
  "analyst_moves": [
+  {
+   "title": "What BellRing Brands Shares Upgrades Means For Shareholders",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaHhHZHlFX0w2cjlOVnNfOVhoSU5lcmV6SllMN3R5eElScktWcXh4QXVfa05vX0tGU0hWZ1BmNlZJTFlpZklRc1R2bzNnOVBlVmJvSGZKajFQWWplUWh2akRnTHN1VzJtblNhWkVNSEhMTUJYdWQ0WEk0RTVCbVVvUDVqMWtVX1FkeGg2TUNZa1RNZHVxNXA1QnlITWtHbWhUd3RmNA?oc=5",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "published": "2026-12-31T04:20:00+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
   {
    "title": "Citi Research: Maintains “Buy” Rating on Bank of America, Lowers Price Target to $57 Due to Higher Cost of Equity",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOclRyMlZzaVVkNWM0dklNOThZdkZkVjBQandMaWdqbGstMU9hX01TVXBTS1NQa2N3SDdrRVVwU1phNmVSRmFGSnhYcjBJMklKSTRCaVk1bmJjM2V6ZE81RGM2OUFqMGVacVFUQnFMbGZuS1J5eDgwUWZqWFlwR3lVM0N4aHRiMUZ4b3ZpY3hQOG1qUFU?oc=5",
@@ -168,18 +180,6 @@
    "action": "Target raised",
    "rating": "Buy",
    "target": "$300",
-   "ticker": null
-  },
-  {
-   "title": "JP Morgan lowers TPG RE Finance Trust price target to $8, keeps Overweight",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMUR0UHhTMWpVTk9aZG4xSExXaHlMVnJxbTlfTU5YMF9ST2NGak91bWMyTWk1WjFXRTdnMm1SamxGX0RMOV96b1N6cnh3QWl3dWh2d2p1VnB6ZWtRRFNzQzRQRVpIblhnbmdMbWJ6RlNjRzF1VGg5VUhHeGF1ZHRNVHM2Q1hmVWYwOFJpbG5zdmxPZ2RSdGl1NzlaeUZOSVI4NGN3dTlrdzdWcC16SHg4ZldkMzVnb2VncmlRa05SdUJuU1Yz?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T17:08:10+00:00",
-   "firm": "JPMorgan",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$8",
    "ticker": null
   },
   {
@@ -447,6 +447,30 @@
    "ticker": null
   },
   {
+   "title": "TMCI Coverage Initiated by Freedom Broker at Hold, PT $5.00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUGJhZHkxbEF4VzhJeE51WG44d0d1bld0Y3FIWFpnLUVZQ3JnOUZfLWJ4Qkt4VEVOQ1JpZk1wVmNnSGdSTExXcENwSTlUVUEtMHYxd0REMWtHMXhNNWNsNkU5TVZVcGc4OXNoSjJFU05zZ2I4Rk9vRHYxdDlKdUc5eXJTNzVFMVlucjJvYndJVmJra0p0OVlHamZRYw?oc=5",
+   "source": "GuruFocus",
+   "summary": "",
+   "published": "2026-12-30T14:22:41+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Hold",
+   "target": "$5.00",
+   "ticker": null
+  },
+  {
+   "title": "Stifel raises Supernus Pharmaceuticals stock price target to $42 on Indivior merger",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOUc2dDd4QjNwbzhBTTQzSEpQdF9ZdEhZT25nY3N6S3Y2M1lYYXZOMTdLTEw2RFdLTFNUQ283RlJ2dXMxbUxRS0NBV29UTVdTcDhTVkVCSHZnMHk3WmhBNE9xeXRxOTB1U1NFSEVWUkJTSVV0NXJuamZjWjVFejcyY3U3b1haWWhTbzdJaFgxS01uV0Y3ZTJsSXFmUlcyZ2lTZjBoWExfenhVejdJZTZ5QlFZa05hbkZaSXRqYXJvaWRQNnR2MVE0M01hR1VKMEVydEVOYmRrNVBaQQ?oc=5",
+   "source": "Investing",
+   "summary": "",
+   "published": "2026-12-30T14:18:26+00:00",
+   "firm": "Stifel",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$42",
+   "ticker": null
+  },
+  {
    "title": "MNOV Downgraded to Hold After MN-166 ALS Trial Miss",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdnpJcUJ0LXh4aGY4SXAtMmVqUmV2Q1VYWS1GLUEzcmhfb2p2Q05PdXZjMF85OUpDMkNnVlVfcGdYQ2pUaTBMTU1LX0xFVkFCZlozNGFtSmlEZVdtTloyWVFHWjd2SG4wdzEwWGhtZURUbDBkMVdTd1E1NUYtWjk5cC1rTEJNazVfdjFuWHJqSWdHbTg?oc=5",
    "source": "GuruFocus",
@@ -492,18 +516,6 @@
    "action": "New coverage",
    "rating": "Buy",
    "target": "$31",
-   "ticker": null
-  },
-  {
-   "title": "Stifel raises Supernus Pharmaceuticals stock price target to $42 on Indivior merger",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdjMyVGNlRk1uTE90MjlNSVBSNGhvVDRZMWVGVloxZ2dsQ3k1Q2ZCOGp5TFQxa3ZuWnE0MGNNeV84dFdVSmtIOXZaV2VQUVlxMC1XMkdEMjdoM1kwQUJBRkpmcG9VSXgzZTNrSjNNd0FROUwtWFF2dUtxemZhNktBYkQzS2FUWjd6RS1jVHNHd0hqazdLa3RkUkZCTnh1ZWxnRTFqSzhOdF9SUFVFMWw5M19jS0l1UXVDeTNzX0hHTHE5OW0tS1BaVEtaRTdyZ3lYOFNwTGRkWFRfUlU?oc=5",
-   "source": "Investing.com UK",
-   "summary": "",
-   "published": "2026-12-30T14:00:00+00:00",
-   "firm": "Stifel",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$42",
    "ticker": null
   },
   {
@@ -580,8 +592,8 @@
   },
   {
    "title": "PANW Stock Hits Record High In Premarket — StoneX Downgrades Shares Over Capital Allocation Strategy",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTTVsaVpNRll0WEJ3WEYycjlKRWw0eDZha2hnYW0xOW8xeXBRR0ZlUjFxQVJoZG1Gd0syTUpURlpBelUyQlVPQWkyaHNqc1JEY1laV3BFMGo3bzFwbVlmbXZMT3cxdGlfbnI3S0EydWNTREd1TzFRZ2dNV1A5eHpCOG0wbzF1YmpDeHo2d0dmellZTXpvVy1uUi1MTmhfZVBqTFd5ZkY3NlV1ckhxTllNTGRpb2FmOUEwUGFXRDhmVnJXYjNwUk1LdWpmNVVEZGtDZExmSkxDMjNXcVJsMXVkQU9YT2FkRmEzRERaX1BjYw?oc=5",
-   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSGhadWpiaVcxVmVtdlRlTWVFcVJWd3ZwSkZIMWhZN2hKaGZ5NGJwck5tQzQ4Vi1XSVlzX1VXTEpEemNrdzg3NTFoZWROcE1DdkN0ZDhWeTI4cjF4RlpxSm1rSW1Yc1NVcTFJdTVmUnJHYTd2UjhJZk5zaExscV9sNWlyVV9jX1Bpdy12WmROT0JfWDZtZzhV?oc=5",
+   "source": "Yahoo Finance",
    "summary": "",
    "published": "2026-12-30T13:10:39+00:00",
    "firm": null,
@@ -1119,15 +1131,15 @@
    "ticker": null
   },
   {
-   "title": "UBS maintains Buy on Diamondback Energy, cuts price target to $242",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDIxeXpZNWNDQ3ZZYnNoVGdQM0VwMFNTNXlNSTE0cWV4OWN3dXFWT1N0UVdscnpfU3g5RUdsel9jdVBnN19MM3BSYjNha2ZoQWZwYTVQVkVnSVNwVkRqTGs3VG1TdzNlUjFVZkdEX281ZURxMGRVMGZ5eUpILTdHMlhCWkJsSlZ2V2YwdndzTVV2NVlRREUwZDZjVFR0LVU0NXVPcTBCZ05IejNqR1ZXbzUzSWo1UQ?oc=5",
+   "title": "JP Morgan maintains Overweight on Maze Therapeutics, cuts target to $51",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNelZJWmIyNzhlX29yRVhfd09EcnBxa3MtT3k2SEVhOFRNRXNWclp5cFhCd3FwN0hnRXdkdmRIUEpBRl9xNDRIZ1J5WnQxc1dLWERSNmNyYnhVd0JOYTNvLU9VLUN6NFFaRHFycmR6RktoU2Nid1pNbkpNOUVsLWxURzMzNy1PdThXSVlGdzZ2WkpQM0ZZV0tfMnJvdWtndEo1dWxIOWJYNU51RC1ITHZwSFJtRjZQTW9pWDRuSg?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-30T03:21:09+00:00",
-   "firm": "UBS",
-   "action": "Target cut",
+   "published": "2026-12-30T03:06:27+00:00",
+   "firm": "JPMorgan",
+   "action": "Reiterated",
    "rating": null,
-   "target": "$242",
+   "target": "$51",
    "ticker": null
   },
   {
@@ -1165,18 +1177,6 @@
    "rating": "Hold",
    "target": null,
    "ticker": "NNOX"
-  },
-  {
-   "title": "Morgan Stanley lowers XPLR Infrastructure price target to $9",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXRQbEhOY2NoTEpQVkozdmpoeXBOcGlzdWdZRzhIRjdDeFQ0VklvQVNUc1JXWGw4Q1g3MFNDc2RvWWtLdEFEY2hXM3dsemJBYTgxeXY4MnQxaVBQYm1yY1FoalFJU2dxUFlqdGd1NUJ5U2RlckJxTkpQQ0tfVFlOMWw5RktGNk9mQnFsTVc3d1g3aXVTdHpHNkMyQVNMb2JsanB4U2tHbVVzWVZ1VG85cw?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T01:46:36+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$9",
-   "ticker": null
   },
   {
    "title": "JP Morgan lowers MGM Resorts price target to $42, keeps overweight",
@@ -1429,30 +1429,6 @@
    "rating": "Buy",
    "target": null,
    "ticker": "MIAX"
-  },
-  {
-   "title": "Goldman Sachs raises price target for Sinch to 26.50 kronor (23.50), reiterates sell",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNW13dFRwRjBYWDJWNC1fclRaemVvUWdJY2trdUUwTTJTTlNwRG5wMkEtWnNqUVRXTG9jbUhucmdmNXNmWnR5bThlX0FieUNmdVY2OUJhbG8yUUd4QS1PQVdWMHNSc0M2SjdkZ0NuWWZXeHl1SDd3dV9sLVlYMkgtTjNPSk1PREVpdENSRHZJUlpoaXVKeFJWbFdFQ3RLQmRFdEZiYXlybXRpdWRKRElGTGF1QWFxY2w5WVprVzNOZFFybkVoRW9aSXZOalZLUmM?oc=5",
-   "source": "www.marketscreener",
-   "summary": "",
-   "published": "2026-12-29T15:51:11+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Target raised",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "JP Morgan lowers Accelevation Holdings price target to $15",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUEdFS1JXQ0RmbEh0U0lRUEpoNHR4YXRHNGdnYUh5Smo1eURSMGwzWDJLcXFvaFROTDJIWHpCMVBnVTFGd2QwQ3NZcmx6QXpPcEROQ0JhOFpobWY1RkZKQzFyNUIzQVVWSXJIT0dScVY4TVppVjZQb2ZVNFlXMFJVRW1TdGRocTNhVUxBa3FPNmVmTzhCMDRZU0JXdVItZWdCVnpiSk01bk9NT1ZNX3dpRA?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T15:49:48+00:00",
-   "firm": "JPMorgan",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$15",
-   "ticker": null
   }
  ],
  "consensus": [
@@ -3788,13 +3764,6 @@
     "published": "2026-12-30T04:06:00+00:00"
    },
    {
-    "title": "META_TITLE_SECTORS",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3RUYzYUthOFRSQ2hwbTY2dWpnN1BWRFBqZDhuQWJfZUUxMm9oZHRTV0I3NkxpV0VWaFBDYWhGVWlndXN3U2pQVG1vR2k4ZFdHTzBLVXBYcjJDM051eExucVExUWFnb2F6dXdUbFY1enZSc0ZvWkRxMEtTQQ?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-30T03:33:56+00:00"
-   },
-   {
     "title": "Jim Cramer Sees Weeks of ‘Purgatory’ for Stocks After Death Cross Hits S&P 500 and Dow",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRC1UQjlUYkhweHhiQTlZbXV4T1FGcjA1NElqbjBzRmhiX1NQNF85bjdGUndOQUxfWmk1aF9oV05wbHByYjRqNDA1UldIM0Q5ZXR3S2pkS1EwYlcxdHBXNnBzb3NJOTBwRDZhQi1feHlSZXE1RHJ2eVQtRjJXbDA4RktVaS04Wk5FUmY1QXJsX19KcWhGUUhJalBlbUs?oc=5",
     "source": "Yahoo Finance",
@@ -3919,6 +3888,20 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-29T15:06:00+00:00"
+   },
+   {
+    "title": "3 Canadian Export Stocks Outside US Trade Risk Radar",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2lndV9MekwyXzl2Zl84RmRIdFZSakJJS09sOUlJME5OYXhFYmZwTVdRZVhQMlNXWk96VWxNWkpkWjd0SkdHS205Nk5odjkyaG5ZYkVGNjRLRmZhWUloUWFxZFM2Tl9odk5UYzhSa0RRYXV6SUdCY0d3SF9jTFItLU9IeHROWWdXSWpCY0p6MGpZd1hZWGI0OHdoNmVzZw?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-29T12:08:26+00:00"
+   },
+   {
+    "title": "3 Beaten-Down Penny Auto Stocks of 2026 to Buy for 2027",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONU5hVGxBMVNhSmgtcWZObk9RN0hIRkttdndaZEoyT0J3SHk2c09fbzNPN2hnVDF0M0V2QUJQUm9qOXN1dE04NW5uUzlpS2VWdFNmTmNoZ1ItWmUwbE5uTUpHc2ZDWEk3SzhRRm41b0JWSVFkOFIzMjBHVmJiaGVsSUJ1b3Fac0tqTUtTQ2JTLTVkWmM?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-29T11:39:00+00:00"
    }
   ],
   "stocks": [
