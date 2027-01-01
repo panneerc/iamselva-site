@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:53:57.925740+00:00",
+ "updated": "2027-01-01T00:59:04.545203+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -12,6 +12,18 @@
    "action": "Upgrade",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Freedom Broker initiates coverage of American Coastal at Hold, sets price target at $10",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNXy1jY0xJNnpMN1FhNU1kaTZJRVQtNTlhTURHaG82X3F6ZExuN2Rjc1Z2UTBDcURoeXluc05DSzN4ejZLa0l2MjY1d3E0QW8zenNoc0lDbGZFbjRBQTlUNW4yeEdUeEE5LTlhbjRoLU92Ylk4ZkU1c2ZMWGh4eVdqOW9tWHNCVC1pYlZaRFdPWUs1bDlOOWNZZ0ZjUlAxdjRlNFhnWHRzSU5OME1rQmhra2U2S3BXMUhNU3liLWxxNl80S1d3aS1fVUM5YVBEbE5LdmNDNzUwajFWcU02VGxQbQ?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-31T20:39:17+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Hold",
+   "target": "$10",
    "ticker": null
   },
   {
@@ -396,18 +408,6 @@
    "action": "Target raised",
    "rating": "Buy",
    "target": "$115",
-   "ticker": null
-  },
-  {
-   "title": "Jefferies Maintains Buy on Core Natural Resources, Raises Target to $90",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTDJpbGR1SkNKT2dpdVlpMFNUTGhSUV81eGhKZm4tb0djNEZPUEU2UzExaHFXaC1NeTZZTTMxT2J0Mm5iNTlqV3dDLXI3NzZ6YThKN1BaZzNRV09ybW9VUmlxNzlDNVhEUWM0QVdXbmFhVFdrZ184bDdvTHY5MmRUb09yWjZxaVRHbFRmSkZQNlg5bzhTR09lTWtwWk9JYndIWDJNZHVtck9LMGYxaVFKN1ZybmZRc2xt?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-31T15:15:17+00:00",
-   "firm": "Jefferies",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$90",
    "ticker": null
   },
   {
@@ -999,6 +999,18 @@
    "ticker": "KAPA"
   },
   {
+   "title": "AI Exposes Cryptographic Flaws, Global Banks' Encryption Upgrades Could Cost $25 Billion",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02WlI1YUdXVXlMWUhTOURUQnZJQ0VYYXhlaUpTYWp0eDkxd2JwX0NQUUdTWVotMGJybTlxYVlfRjJvZUxBcndSRHBjOU5STEtXcnhpNklfYjFHTS1WQ3kzX0dTUjVIYWI1NER4STNnQmM4Z0twSkE?oc=5",
+   "source": "BigGo Finance",
+   "summary": "",
+   "published": "2026-12-30T15:55:00+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "PANW Downgraded by StoneX to Hold from Buy",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFFGYlRoRV9NZ2RxZGR6RjZfVm1TRkZPS010TlJsUG1vUVlyc2IxR25reHhzelVQMlUyc1hURXNsWW1HS0w2eV9TS1JwQVk5QzQtSnEtZUs2Z0w0SWpXX2VCNlFvZ19pSmtRa1dfMU1tb0RLZWI0VklheEppQTVNMnZvd1RZQU9Y?oc=5",
    "source": "GuruFocus",
@@ -1191,6 +1203,18 @@
    "ticker": "CROX"
   },
   {
+   "title": "Citi downgrades Mitsui Chemicals stock rating on JSR deal concerns By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTGU2ZmpoRFVmNmxfd3FCOU9FYlJQMzRmUmF2T0RuS2Y4bWprTnpvNzI0a3BRMi1tSzRMa2RTN0hzT1EtWk50cFMyT2JKNTZGMmpTOFR6VnRsS2pZWF9CM1lVbTYxbUt4ZE9aTV94T1BPSlU4eE9Raks4NHllZzk0bjZ2ZTYzZExtMXlNYWozcW9MNHFpcGJiemw4eVpVTDFYU2lFMEpqenpoTlQzT3BiVVJfRkw5aUVCczF6WEFIQXJLVTZGcnc?oc=5",
+   "source": "Investing.com South Africa",
+   "summary": "",
+   "published": "2026-12-30T11:37:12+00:00",
+   "firm": "Citi",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "StoneX downgrades Palo Alto Networks to Hold on ‘demanding valuation’",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTGdVWEYwc25SQ3BkWDhWdUNDLWNleGdlTkxUZ2hwRjRuMGxUVE5qTnozRW1acjBNeFN1S1FQYm1ESDBWMTc1c2pGOVBRd29LVGp1RldVZjN3T2tnZzlpUkxTaHRUOWtRMTFkc1BYUnNrRHhneGozbkQ4VkI1NWJzVHZBT3lrbGRrVWtkZUI1ckd6U3JobGhkLWVoR0NnbW54ZmhNTlhZaURRakZ6RnY5Z2tEaXl2eHRm?oc=5",
    "source": "TipRanks",
@@ -1273,18 +1297,6 @@
    "rating": "Hold",
    "target": null,
    "ticker": "WYFI"
-  },
-  {
-   "title": "Nebius (NASDAQ:NBIS) Slips on the Nasdaq Composite After Cantor Fitzgerald Downgraded It to Neutral",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMDh0TXhyUHdKWXZ1LUYxaGpSZkFVcVV6WkN4QXZ2YmZfWnRyV0NMQWJPNUlFSHFYd3VRMXlXVXlqeHZCTnVkaTJNNWE3T3Q2ZGRpWFBJa1dFVkZhUmVweDVELUdpTXZhMEVLUTBfMHFyMVhYak0xUDh3Ym8tdXV5Ni0tM0I5b2ZzS251eUV3UGRfMjhMOGlEMS1CYkVWVUg0MGQ0aU5IRkU1TFJZRlRmaVhRcHZhRTJJMC15NWprXzJhaXdnRWJVcDV6V2lVR1hROHh3cG44Qng0SFg4c0RUR0QwY1FPWEtPcUxV?oc=5",
-   "source": "Kalkine Media",
-   "summary": "",
-   "published": "2026-12-30T09:24:00+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Neutral",
-   "target": null,
-   "ticker": "NBIS"
   },
   {
    "title": "Suncrete (NASDAQ:RMIX) Upgraded to \"Sell\" at Wall Street Zen",
@@ -1371,6 +1383,18 @@
    "ticker": "NNOX"
   },
   {
+   "title": "JP Morgan raises Walt Disney price target to $140, keeps Overweight",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1dsM0N5RXZjME0zWEFLVHU1b1p0WTlZSGZvdE9LYnN4S0l2OURMX1NFMndFM2pfbUo0TUI0MGZxU3J4WlZ0c3hJTWktVEVGanRhNVlUWDNaa3EtTXozNlJ2alkzU0p1YjFnMzlUcWd5T1MtVFVhWUNjZFpqNXB1bkR3QUc0SHRjNnFLdGVQMWoxYml2cHhCaDI1RGVHRFVNNXVYdXlpUlZ2N0FBSHVTMFlQcnlYaElrTWo4?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T02:10:08+00:00",
+   "firm": "JPMorgan",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$140",
+   "ticker": null
+  },
+  {
    "title": "Morgan Stanley lowers XPLR Infrastructure price target to $9",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXRQbEhOY2NoTEpQVkozdmpoeXBOcGlzdWdZRzhIRjdDeFQ0VklvQVNUc1JXWGw4Q1g3MFNDc2RvWWtLdEFEY2hXM3dsemJBYTgxeXY4MnQxaVBQYm1yY1FoalFJU2dxUFlqdGd1NUJ5U2RlckJxTkpQQ0tfVFlOMWw5RktGNk9mQnFsTVc3d1g3aXVTdHpHNkMyQVNMb2JsanB4U2tHbVVzWVZ1VG85cw?oc=5",
    "source": "scanx.trade",
@@ -1404,30 +1428,6 @@
    "action": "Target cut",
    "rating": null,
    "target": "$85",
-   "ticker": null
-  },
-  {
-   "title": "Goldman Sachs raised its Brink’s price target t...",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWd0NVFHNnltZ1llZjVxMXJUMEdURXFxbFBUNm8tZDFFeFZmMkJpekxjY1I0WWNGNW5CTEstNEozWDZCazh3MWFhcFQ0a1RLSWNYM3QtVmswUllZMmoxM0xoeFVhLUZveUlEcmdFMHRUV2V5dDV3VlRMQzVwUXYtRERUdEc4ZzI5b2c5NHZScm5JN1UybU5ERA?oc=5",
-   "source": "Pluang",
-   "summary": "",
-   "published": "2026-12-30T00:25:00+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Target raised",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Truist and Morgan Stanley raise Viper Energy price targets to $53 and $47",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdk10UU5XTlg1LXJ4b1I3REV5TXNVSC1ScGRqLWpaRXJlUEpfRWM3bGlXanR3dVppVkljbWgzTDJWMXN4VzdJdVMyUHFrSGxuUmVZcW5fWlFqalB1a0Nob2o1c25nN2ZPZXJiMXcyTUNudEx5SHRUWGdYX0JFSVBrOGlFWTBJcU5ZNWFEMUJ5ZUh3VHdmOHNVT3lvckRIY3p0NWt1T3Y3VzlrUFBwMDZR?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T20:21:00+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Target raised",
-   "rating": null,
-   "target": null,
    "ticker": null
   }
  ],
@@ -3715,6 +3715,13 @@
     "published": "2026-12-31T05:20:00+00:00"
    },
    {
+    "title": "Wedbush Flags 2 Stocks as Long-Term Winners in the Memory Boom",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZE5pbUZwTWF0TU4xOW5aTUh3THJxb2N2TE1HM3RuYmNtbUNCNmJSeThOeDV2RVVscUdpVG96VUVyaVNOOVF3N1Z3RXNjVlpxSTd3Sjlad3EtaEFmS3RBLUFhWmY5bDBUczcyVEZETkZOOTk3VHU5YjUtc1hWZzYxUTFPZk1kRVEwaGlGVVBSalFmdw?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T23:08:55+00:00"
+   },
+   {
     "title": "An Investor Agreed to Pay 245% Above Market for This Penny Stock",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSWJtMHJkWEdJdC1Hcm9sU1ZxMlVMNWJISktGS1JjQ01ZTy1WTDVoUEZVcW1SMUVqajJ1NkRlUVVvTWtNUEFuOTI0NWZwRjl5TXZUZlNtU0hzYi1hY2FxcnowQ0RiRjhRTnQtUERZX2NwcXlVV0ppRnNSOEdhY0FfVlJzY0JKVy1pY0hSLU5LTENnOUItM3NyMWZONkxVY200TWVVcVRWVjI4alU?oc=5",
     "source": "24/7 Wall St.",
@@ -3806,13 +3813,6 @@
     "published": "2026-12-30T11:24:02+00:00"
    },
    {
-    "title": "3 Magnificent Dividend Stocks Down as Much as 40% to Buy and Hold Forever",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNel9zQmNXVUtXWlozMzQ1NXpRZmxlMnNON0lVQk5sQWdocGw5ejBsOUdKbUlhNHZBSjdMVlhBN19LRm15UkJ1cW16Vkg0NTR3X2V5NHBXVE12N1BwTFZRVFU5QWdXb243RUFfUXh0RDlvcm0ta2pFai1wc3IxQlRzZm5NWWxacS0ydlRXZUI3bzAwT2Ztb1UxbnQ3enZvMG1s?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-30T09:15:01+00:00"
-   },
-   {
     "title": "President Donald Trump's 3 Largest Stock Holdings: The 2 Stocks I'd Buy and 1 I'd Hold",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZm15WmlRcmt2WGxRczlOSzFIMEV5VkZIOU9ONzNPVlV2Y01WbHVhZTdSa3RORTE5MGFaRVpPaWR1ZjZSeW9iUUk3MDdsYUJDRHh4WTBUUFVtS1NsMm5vcTNqMmxwVVlWZjk2eGxGTmprdHFQVHA1VUxTamd6UVIwWktKYUJld05hZlJadWdPS2UxRnhxeWZpbTJGNHd5bVk?oc=5",
     "source": "Yahoo Finance",
@@ -3885,6 +3885,13 @@
    {
     "title": "What Should Investors Know as Brazilian Critical Minerals (ASX:BCM) Shares Gain Nearly 11%?",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdnhtc3RmYnN0YjlYMTB1NlFhYmE3YWRrRVFrOVdvelJXQWZTU0U4M0lyTmFSNWplNUxmQjBxdlRwaERIeVIyYkdNNlJsaDFQR3RHdGVKSTFYREpUWGVnbEt1REVHdFRfVWNOdC1GaG04ZDJoNHdKMzgxRUZIR0FWWFNNOV84VFYzZ3RDN0ZveEE5WXJFOUtVN29PVENLYzFIWTNRbGtTVndVQm15MGx2UnBKRWd0bmE3SzBXVFl1dmc0d255WGc?oc=5",
+    "source": "Kalkine",
+    "summary": "",
+    "published": "2026-12-30T01:40:00+00:00"
+   },
+   {
+    "title": "What's Worth Knowing as Blackstone Minerals (ASX:BSX) Shares Climb 13% Today?",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT1VKcnEwVW44YTZJYXdScnFfYzRoWFJyWjl0d1d4SlBlMWl4TjdfZ2h5YWNyOUFvWjhCWFdBb1NhWE9fVmQtN2ZBVlNsNmdvQnpiZ3ItT0V2SjhFZnoyWFVnVTdXdk1Gd1FSWjVoY09ZcDJhTGxTY29nbEZNRGNnUjdOcTA0aktLbjk3RFlJYUZVR1k0OUJzZWlMNXRiRVdXWk84YnVBaGVOdTRKVTYyOVJR?oc=5",
     "source": "Kalkine",
     "summary": "",
     "published": "2026-12-30T01:40:00+00:00"
