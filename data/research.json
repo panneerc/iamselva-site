@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:56:07.674264+00:00",
+ "updated": "2027-01-01T12:01:20.512949+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -60,6 +60,30 @@
    "action": "Target raised",
    "rating": null,
    "target": "$45",
+   "ticker": null
+  },
+  {
+   "title": "Artemis Medicare Services Ltd Downgraded to Hold Amid Mixed Technical and Financial Signals",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOR1c4N3RrV1lCNUczTzQ2VjExZldOOFYtZmI5TFp5Tk9hWXdIOHgxZ2ZCQkk1Wjk5NktFU25aSVEtRHNZMVpucVU2Rjl2VXhGSVBtTEFuNk15aWFubnRpV1JHTll0dDI1X1BNUkhFRGNuWXBkNmpJOVR4ejN1OEo5eElCZzNSWGszSC1DUG5QODlLYW1QLU0xZklKNDVTZ2xQdzJhYXdtbTZqMzE1UVR2aUdTYUtrWUFiZ1luQ3FFM0Vib0g0aTBMaG1va0RnaWd2Njh6RGNZM1ItUDNXNUtldXQ2aXZhV09t?oc=5",
+   "source": "MarketsMojo",
+   "summary": "",
+   "published": "2027-01-01T02:43:30+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Hold",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Tanfac Industries Ltd Downgraded to Sell Amid Mixed Financial and Technical Signals",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUEdxRTdPVUdIdVkyZFlqQzBGdHM3S1RrRGJrSDFSWUZvYkJRLXBjQlUwNzdUTWc2R3oyRS1UU0k4SnBkaUxPTmJxT3FPNzBqZ0pMSU13ZGg3Z0tCOWZ3WjJ6QjRIaHBGZ3N6cEVZNjZfNzJ2WHBvOFFOZ01tRnplY3oydDF5V1BXWW5TVmN6cUNGdEJHYl9FcnJ0VjBzWmo4QUphbjA4YzVaNGR1WHR3TG1mWmZaZjRKeU0zT2dkRGMyRzdRcGtUSkFzbUhybjhxVDQyOW1LMXdPZ3p5aEE?oc=5",
+   "source": "MarketsMojo",
+   "summary": "",
+   "published": "2027-01-01T02:35:51+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Sell",
+   "target": null,
    "ticker": null
   },
   {
@@ -240,18 +264,6 @@
    "action": "New coverage",
    "rating": "Buy",
    "target": "$13",
-   "ticker": null
-  },
-  {
-   "title": "Freedom Broker initiates coverage of Apyx Medical at Buy, sets price target at $3.40",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTzFaa21Ud2ZELUJsRzZNU1dTSlpZMG51TVFhMWxickVZU2kzZDhCOUZTSzNEVnpadmwyUS1ja2puWGhLZ1JsSmd5SGNKNkZ3cjZaMWZLakxXcTJzNldWY3Zvck9yTF9YZ3BLTWp5NWFZZWtyNEF2R1hyNUR6MVZGZ2pjZTQ2Y2ZHZ0YwNTJXWDRSdER1SWxLb3UxWExObmtwWUpDbFEwQWJZVFB2czI4N0RYOUxVSHBhQjBsbl9RN01jZmxhcnN3aGF4cVFSSWp6VzdWcUFmSTlxM2xX?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-31T20:31:17+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": "Buy",
-   "target": "$3.40",
    "ticker": null
   },
   {
@@ -1035,6 +1047,18 @@
    "ticker": null
   },
   {
+   "title": "Solana Falls 56% for the Year, Market Value Wiped Out by 81% as Technical Upgrades and Wall Street Adoption Fail to Deliver",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qSzBTMktKZ1daTFhIeUR1bWZfanJzRS1rWkF4MjdBQTBUZXJnOHJ5a3BmQmlNX1RLalpuVmVWLW8zTlJMWi1RV1h6RU9haWRvMDJNX3lJYkJRSHJIclJPMGhpUEFYMHY0ZnM1eU1YckpwcFFjbEE?oc=5",
+   "source": "BigGo Finance",
+   "summary": "",
+   "published": "2026-12-30T18:15:00+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Morgan Stanley raises argenx price target to $1180, keeps overweight",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWnZiNUZUeGxobGVSR0F4SzYxSTFGekw3V0pQLTBJdk82NjB6LU1wV215N0psRGFQTnQ3SXN4NzB6Ny1RZ19XZEFRbEQ0M29zaFIxdlV2eERVZUkxRGlxc05ONjdqY1VSa3RSNmZ2RE5IeDYtQndKOVhxcC15Nmxibm1TNHNKbldEUHZienZLX2lyNE9GakFuLUJHNkVkMGJwRV9DZVd0UGJTSGtQaUpIaEhQSWRmV0RTd0x4Nw?oc=5",
    "source": "scanx.trade",
@@ -1263,6 +1287,18 @@
    "ticker": null
   },
   {
+   "title": "Freedom Broker initiated coverage on Treace Medical Concepts with a new price target",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT284R3ptck1rVFE5VXVUUEUxeDJOTUZjd09FWHliSHU5SWRsQ1FfbUZxV1JFZjdXa1BDU0t3cFc2akVfa2xhYTdXRjQ2eXpBWlA1Skt0QVQ3VVM2d2ZJdzZDbUhaY0FUd1EydjRobmpEbXNzaGxaZEJKVTkyVDc3dTlqQW5KNTVMMXBYdnRHU2kzekxpWVBNZmg3SmVFOUZKUzQybUMxOEQxeUlwSjQ0?oc=5",
+   "source": "Quantisnow",
+   "summary": "",
+   "published": "2026-12-30T13:00:13+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "PANW Stock: StoneX Downgrades Palo Alto Networks as Valuation Looks Stretched",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORHZ1SmsyTFJjbVpKYkhjY3pKdXJ3azN4ek5OVC05eVAycDEzeGhXejNEQ0lYdzNtV05fUTBUMjFsV3R2SWtMbnVQUFVmY2lRNkNSenZLNzJQR2VmS045a1dWcTZCbkdwaWNVcUZKM3VKVmVzbnBGNmNWNlc5aDFBZTRkWllhTllFczNfaXcyeTdOWWhPbjFzT21pbnZGd0s3dWgza0J5U0RpUQ?oc=5",
    "source": "TipRanks",
@@ -1416,54 +1452,6 @@
    "action": "Target raised",
    "rating": null,
    "target": "$110",
-   "ticker": null
-  },
-  {
-   "title": "Lucid Price Target Slashed 82% at Stifel as Shares Sit at Record Low",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON01kWXVsM2V1RlBRZmtWM0YtcGNNbm0yaWFZQVZjMFRVTU83MGs5aHI2Q2k4WmVwWlV0bWNzSlZDcVIzNE1IZmhSTmNwdmhSYWtzWkJhbUVKOGY4VDFBRTBXNHlaVmd4bHlmOExyd01QbXE0WTg2MzR2UmdxVm1mQ1puNExrUTNMempPNVNQVEJXdE5pSE82RW5qbDhoejZacGtsalVB?oc=5",
-   "source": "eletric-vehicles",
-   "summary": "",
-   "published": "2026-12-29T17:37:59+00:00",
-   "firm": "Stifel",
-   "action": "Target cut",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Goldman Sachs maintains Brink's at Buy, raises price target to $149 from $135",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWW4yQmhzelBJS2RDOU5zRUZsOUZacV94WjVRVGZDS2UwUExvazVhMF9tOWVDbktvb0JDUUU0OGhBY0JsUzBhV1p1Z3RydGI3NVdyTl9zaE1GemVZbzFyZTBhZEktMFRrY1pselBVakV5TlFJRWJxU1h6RjFsWnpIcjlocDRMQVpCSHJsSVE3ODJTcWowVUl1YTVta2wzaEkzOXVlVS1oV09BVk45WUtyMzlTMURZVDA0MFlJRlhLR0lPbjBHV2lsWjNXUFBZYzlzY1E?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-29T17:29:28+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Target raised",
-   "rating": "Buy",
-   "target": "$149",
-   "ticker": null
-  },
-  {
-   "title": "Piper Sandler keeps overweight on Liberty Energy, cuts target to $29",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRGVIaWowSG1UTjcyWFEzN2pHaHBHRkwtRXBacXZhT0VncmFYNi12TzJpWjhocEZNNGF1a2pLa3BMSHhmZ1BnU1BDUmo2dG1xcTVQRmxBTEgxWXREcFZTUXcyLVdQYmxUbmZYWnlhbXdXVEVJNzhYTms0VFplMnZIbW9WMFBUMHNBa3MyaFpsOU1DZFlnYV9JcWV2cG4xLVU1S0FvTDBEVjFlb05JM29mLVFpNE9lcW9HbWc?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T17:27:55+00:00",
-   "firm": "Piper Sandler",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$29",
-   "ticker": null
-  },
-  {
-   "title": "JP Morgan maintains Overweight on Starwood Property Trust, cuts target to $14",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbkdrT3ViU2huWkdHRF9KUFdQZXJMZUs4a3VNRDVuaWlaakZFTWVvLXNGdlFPbnlwVWNEQVFTelR6VlBaZHBacFlmX3FSeVpic2l1dkxvY0ZLZkVLVVFCc3lRaV9JdGh0RmVwcUx5M3hhRUUxTUltbkZOU2RGaGR5OUdnekR2VVcyZGVWYUl5NE1YcmFuU1QtSEtoemMtdTRmUDhYOEJzR3E2VnQzWmlMYXNmZXJUb2EwVFFEQV9SdHIzZ0V4bzJqRmJ2UG5iZw?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T16:47:29+00:00",
-   "firm": "JPMorgan",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$14",
    "ticker": null
   }
  ],
