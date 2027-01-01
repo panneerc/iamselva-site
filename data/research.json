@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:20:13.952272+00:00",
+ "updated": "2027-01-01T04:27:57.291067+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -204,18 +204,6 @@
    "action": "New coverage",
    "rating": null,
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Rosenblatt Cuts Uber Target to $90, Keeps Buy Rating",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWE4wTEhMbjQwak8wZ29kWFhXVXhHbUwzZW1uZm1lVTkzazFHclNiVml3U3JZdnNmb1FudkFraUNYcHl3aUtXMGZqdGFKbUlSOVBmWWVsUGxDcVVBc3dvVFk5ekpuT2ROdXhJOEJWdDBwVEZUTWwwYUtPTkd4MHdmNjQtM2lYVS05dUk5QlNyc2t1cHdpMmNQVA?oc=5",
-   "source": "Dosya Haber",
-   "summary": "",
-   "published": "2026-12-31T17:08:14+00:00",
-   "firm": "Rosenblatt",
-   "action": "Reiterated",
-   "rating": "Buy",
-   "target": "$90",
    "ticker": null
   },
   {
@@ -471,15 +459,15 @@
    "ticker": null
   },
   {
-   "title": "Keybanc keeps Overweight on CenterPoint Energy, cuts price target to $46",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcTl1Tkh1ZDdUTVJhSmZLcEUwSlF2QndPM1FJc1E0eEowcEZScVhPTFh0UFJMODNHUXlHWGxDRl9ZTU5qY3hnckV2Vy1QQS1Kdmt3bVNTazJOck9rSWdGQVl4M25sazFxTEo1ZHFWUDI5RW02UVdDN2FkMmR5WmZIdnVIUXVpSXcxLVUwLW1NSnhyOE16X3NuQWU1WktZY09kWmpYdFQtSktUUmEwVGdCN2oxRmU3SnlubWV3d3R0YXRkMGktTkNPaWZUM3NpV0U?oc=5",
+   "title": "Jefferies Maintains Buy on Core Natural Resources, Raises Target to $90",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTDJpbGR1SkNKT2dpdVlpMFNUTGhSUV81eGhKZm4tb0djNEZPUEU2UzExaHFXaC1NeTZZTTMxT2J0Mm5iNTlqV3dDLXI3NzZ6YThKN1BaZzNRV09ybW9VUmlxNzlDNVhEUWM0QVdXbmFhVFdrZ184bDdvTHY5MmRUb09yWjZxaVRHbFRmSkZQNlg5bzhTR09lTWtwWk9JYndIWDJNZHVtck9LMGYxaVFKN1ZybmZRc2xt?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-31T14:50:34+00:00",
-   "firm": "KeyBanc",
-   "action": "Target cut",
+   "published": "2026-12-31T15:15:17+00:00",
+   "firm": "Jefferies",
+   "action": "Reiterated",
    "rating": null,
-   "target": "$46",
+   "target": "$90",
    "ticker": null
   },
   {
@@ -1371,6 +1359,18 @@
    "ticker": "WYFI"
   },
   {
+   "title": "Nebius (NASDAQ:NBIS) Slips on the Nasdaq Composite After Cantor Fitzgerald Downgraded It to Neutral",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMDh0TXhyUHdKWXZ1LUYxaGpSZkFVcVV6WkN4QXZ2YmZfWnRyV0NMQWJPNUlFSHFYd3VRMXlXVXlqeHZCTnVkaTJNNWE3T3Q2ZGRpWFBJa1dFVkZhUmVweDVELUdpTXZhMEVLUTBfMHFyMVhYak0xUDh3Ym8tdXV5Ni0tM0I5b2ZzS251eUV3UGRfMjhMOGlEMS1CYkVWVUg0MGQ0aU5IRkU1TFJZRlRmaVhRcHZhRTJJMC15NWprXzJhaXdnRWJVcDV6V2lVR1hROHh3cG44Qng0SFg4c0RUR0QwY1FPWEtPcUxV?oc=5",
+   "source": "Kalkine Media",
+   "summary": "",
+   "published": "2026-12-30T09:24:00+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Neutral",
+   "target": null,
+   "ticker": "NBIS"
+  },
+  {
    "title": "Suncrete (NASDAQ:RMIX) Upgraded to \"Sell\" at Wall Street Zen",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcUplSU8ySHVLRzFrNFhQVjNwenZKRWVUa3ZxRDN2aTRBMEVSc09CSUFMVXh6X1BSdjRILWl0TVRMU0VSZ1JEdU53eHFWV3RTTHAtWVBwdGpnQnlHQ1pvd29fMDBBRjVtY0YzeUNtaVJtemxsZWthVFNmaGc5Y2hRWms0cmlrZ1VWcXpLRk9sS3JRY1ZSVXJzZURQQkFwMUpGTW1wcXR4M2Q4TDM1dTVJc1UtbXhHS2cwM0E?oc=5",
    "source": "MarketBeat",
@@ -1419,27 +1419,27 @@
    "ticker": null
   },
   {
-   "title": "Morgan Stanley raises Avis Budget price target to $120, keeps equal-weight",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZFo4cXhnWXgyTldPMENhRF9pcER1MmdMWnVSM1lXX0p5eGVBU0tURzJrelR1Q2JvVURIWEh6YmhyUVo5ekVqbVZxQzFkeFQxUjZic2dSQThDWF9aZU40RE52Tnk2LXZVMlQ3Y1hJYmZJS2VFS0hGODdkZm5RWVhORGZ3MnprTkgwOGwwaVlDRVZkUGRxREdSZ2d5R0lkTDlNZURueFZTWFpOS1pldnUzVGVXbFoyMjloWTl1R1RZazBwVjVuYy13bmFlVGxmUQ?oc=5",
+   "title": "Morgan Stanley lowers XPLR Infrastructure price target to $9",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXRQbEhOY2NoTEpQVkozdmpoeXBOcGlzdWdZRzhIRjdDeFQ0VklvQVNUc1JXWGw4Q1g3MFNDc2RvWWtLdEFEY2hXM3dsemJBYTgxeXY4MnQxaVBQYm1yY1FoalFJU2dxUFlqdGd1NUJ5U2RlckJxTkpQQ0tfVFlOMWw5RktGNk9mQnFsTVc3d1g3aXVTdHpHNkMyQVNMb2JsanB4U2tHbVVzWVZ1VG85cw?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-30T02:45:01+00:00",
+   "published": "2026-12-30T01:46:36+00:00",
    "firm": "Morgan Stanley",
-   "action": "Target raised",
+   "action": "Target cut",
    "rating": null,
-   "target": "$120",
+   "target": "$9",
    "ticker": null
   },
   {
-   "title": "JP Morgan raises Walt Disney price target to $140, keeps Overweight",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1dsM0N5RXZjME0zWEFLVHU1b1p0WTlZSGZvdE9LYnN4S0l2OURMX1NFMndFM2pfbUo0TUI0MGZxU3J4WlZ0c3hJTWktVEVGanRhNVlUWDNaa3EtTXozNlJ2alkzU0p1YjFnMzlUcWd5T1MtVFVhWUNjZFpqNXB1bkR3QUc0SHRjNnFLdGVQMWoxYml2cHhCaDI1RGVHRFVNNXVYdXlpUlZ2N0FBSHVTMFlQcnlYaElrTWo4?oc=5",
+   "title": "JP Morgan lowers MGM Resorts price target to $42, keeps overweight",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ0sxT1FjWTBEd3NLczE5d1BzXzV4WnpnNjBZWFpHN3dqbnAyLWZBeGdUZVQyc1dYbUl2WkhsQnQ5aWtjMng1b2xISzg3WXoxSDFTbTJpYkQ3V2Z2eDBtN0hWM1dLQmt3d3czZG16amdmZXA0SkJZSnRXaU9yc2VVUUE3TmlVZnUwRGEtei15OEhRbGdnbG1pMXdVMjNYcmxKblNoNVZBSnp2czl0WlpxSW51ME5teUlVNGc?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-30T02:10:08+00:00",
+   "published": "2026-12-30T01:16:42+00:00",
    "firm": "JPMorgan",
-   "action": "Target raised",
+   "action": "Target cut",
    "rating": null,
-   "target": "$140",
+   "target": "$42",
    "ticker": null
   }
  ],
@@ -3712,6 +3712,13 @@
     "published": "2026-12-31T10:31:00+00:00"
    },
    {
+    "title": "8 Best Performing Media Stocks In India December 2026",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeWF1S0tRX3I4ZWU5UnRrN2NUclhwaG5sejh0TmxQQXM2WlFvZzEtUjdsVEVZRW50cmI3cXFZV19MNk1iSU00UG12UGVYak9PM3NkdkduZHUzVGRCNmVBdFNuWlQxZ2dmZjlIY0RRekdiNC1yYURrbkhONE1sVEZxSWdYdlctTmNK?oc=5",
+    "source": "Samco",
+    "summary": "",
+    "published": "2026-12-31T06:51:16+00:00"
+   },
+   {
     "title": "20 Best Stocks Under 50 Rs In India December 2026 For High Returns",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92U3Fjd2lHOGFGOGZCWE1YTDJpVmo0TktIVk5LUkx5NkE2R3B5M0Y5VjBmZWRYS25aNjB3SlhWMVFVUVNrRVZQX3YzM2FiOHg4b0FhN3kwY1dkejdFWWtFd0dNNlEtRVh4TjNLQnVzRFJWa1ZO?oc=5",
     "source": "Samco",
@@ -3838,6 +3845,13 @@
     "published": "2026-12-30T15:03:01+00:00"
    },
    {
+    "title": "A $12 Billion Fund Bought These 3 Stocks Last Quarter",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMExXUHo2OXNMZlVzUFE0dGdBczY1eGVYX09UM3VBZTBTZWRNQjhZMklsWEFFZkNtMEVDU0Q4UEUxck9pVlFSdGlRc2pUaXF5OTl1RnRLOGJwWkZ4OHVTVFViTVdMSl9pZkNONjA2b3B2b3o0Qy1rRGdBdlNPUDg1SklHdmhIektWQWx1dGlnZkVvWFk?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T14:38:40+00:00"
+   },
+   {
     "title": "Which ETFs Hold Palo Alto Networks As Software Stocks Slip?",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTFVKUjJVMDFLbWljU2R2c2VjX1l3ZTlMTGV4YW9teWpSM1VWRVRmcU9Ia0F5TC1pOG5SLWFpbUlHQTFVYTRjZm15T0JyZHF0Wi1wVWkzTG84QzBZWXlZeTRwSlNEd2pDWTdyWlV6VmhOd1ZaMVEwcjdZVGh5UGI3UndKWTNrNk1iSXlpOVJCa0NXckdWT2pXcQ?oc=5",
     "source": "Yahoo Finance",
@@ -3850,13 +3864,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-30T13:20:56+00:00"
-   },
-   {
-    "title": "Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQelFQU0FPREhVQWc5TDQ2TmJ0SHgwRlkwQk5DTGgwUDVIOVFKekYwV3JGOGdIU3plLVptTnd1ZUlhQUlxQXZPRGRzWk9yd0ZVWVZfVDlwQTVDWE9zQ1Q2ZF9rYTVETVN6WGFKNHE3Y2toellHVlNlSGQxZHF3TmdRTVd3ZWNYUnZjQXNNZFM5cWpPalV2X0lQRTNwdXJOYThlQUZPSE4wbUtlWHM?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-30T12:52:23+00:00"
    },
    {
     "title": "3 Unstoppable Consumer Stocks to Hold Through 2030",
@@ -3920,13 +3927,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-30T01:56:30+00:00"
-   },
-   {
-    "title": "Which ASX Penny Stocks Are Bucking Wednesday's Downward Market Trend?",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOHVOamFZaDZGMTkxRXZjZXUxeDZUYjRTVjRxYmRVY0g3Tk9oWURKaXdPbTdLZjE0QmRXc3kyVXRJOUc0Tzg1QXo0RWhZU0RVTWFfSXpRU3FndnBnajZROURkZkFyUncwRl9VMlE3NHVRcXJfTkZfa185NGdBX0h1ZS05OUFUWnlaODltcHlMQ09iWXY3Vmt4M0dWR21fQ3V4Y0hvbXlZcGY5NlM0?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-30T01:40:00+00:00"
    }
   ],
   "stocks": [],
