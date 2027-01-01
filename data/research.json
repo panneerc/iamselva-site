@@ -1,7 +1,19 @@
 {
- "updated": "2027-01-01T00:28:31.823053+00:00",
+ "updated": "2027-01-01T00:33:45.472834+00:00",
  "finnhub": "ok",
  "analyst_moves": [
+  {
+   "title": "Barclays lifts Phillips Edison price target to $44, keeps equal-weight",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVGNrclcyd0I4bk5FQVRrTnJOdW5EZHF5VjhqZWFUR3BoNGN3dGpjaGtGRHNkaEQ0N3QzVWstZVVneTNZM2R4cGtEaUFsa182Z19xZVZOVlJ5T1laUVJRY3JUcHlaZFFRNm9tN2xDRWRXYTJ1LVMyVllrMmUxeFQ3Yl9YZEpwRlhWQWJXNlRMYnlEUmQ2OTRQTWZKY1d1TVRSMTloV2c0UGVlNEduYm9IVmlxNHFlUTQzZW1MNEVfcFpqOHFuSGtabg?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-31T22:41:13+00:00",
+   "firm": "Barclays",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$44",
+   "ticker": null
+  },
   {
    "title": "Standard Engineering Technology Long-Term Bank Rating Upgraded to Crisil A+/Stable From A/Positive",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZVg2a0tocEtzNTVMRFBUVXlLc0k5NE9xZGFTTGtJUlpvMERMWnNELUMxNENWRGFUTHF4Q3d3dlFFOV96NE5WNFBwQWtVd2dLWDV3ZGFmWWVfX3E0NDlaOUxGSms4OEo0TXRiRHdQQjNKOEU2OFotSE9ZMjJOSFd5NDUxakd0TlpzTWthQWU1Z3ZjVTVvc0tSLWt5Ul80QnNNNTV4aWtTYmI2UEF0N3BGQjRzZ1JmOGwyaGpHQU52UjFaczhzRmt0TUtQSW9uZXE3RGpnWjBDUzRmS2RaaXlBTG1oRQ?oc=5",
@@ -12,18 +24,6 @@
    "action": "Upgrade",
    "rating": null,
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Jefferies lowers Alpha Metallurgical price target to $130, maintains Hold",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdEdCUXczWlJkOVJLM21YdkVuWTBzMTBNTFBYU18wSmRjcjZhM3IzX2IxWkszMzdlaGltNXZLNGlNdVUzSkdQTzRnbEhZT2NDT1Y1QlhaZFJyVFFzWUxfMG5GNWFxMlltRkJaeWx0QzVFVmM5OTdxMXJCeGhwZWZkdlo3ODVJVk1pM1JNZkV0b3IzNlIycWJVWVd6czdKV1lLSk1SZ1NwVFRSV3hMMnlrWFVHZUxVNUFyWlhVTk05NUZJelU3?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-31T21:05:01+00:00",
-   "firm": "Jefferies",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$130",
    "ticker": null
   },
   {
@@ -891,18 +891,6 @@
    "ticker": null
   },
   {
-   "title": "JP Morgan maintains Overweight on Welltower, raises price target to $273",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcDVFeG1aRUpTX3BPMXpHbUh5X3daNzFEUWdQaEpSaU1OMDdaQnhNQ05fM0piQUpsQnI5a3p1d2d2MFRaWmRFekRBQTNHOTV6ZktKS1JhQmpaaW4tREVjMkh5Zk1aanZCRzJkb0VhNDQ0VGV1WTdRZno0RW9GaDROYVk1aFRLSVE4NTBXODd2ZzRjWDYtU0VpWi12elZJbnYyZ0J0S2tzMGtLa0kwVllGTUlaYmNSclB4N1lxRlZ3?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T17:27:31+00:00",
-   "firm": "JPMorgan",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$273",
-   "ticker": null
-  },
-  {
    "title": "JP Morgan lowers TPG RE Finance Trust price target to $8, keeps Overweight",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMUR0UHhTMWpVTk9aZG4xSExXaHlMVnJxbTlfTU5YMF9ST2NGak91bWMyTWk1WjFXRTdnMm1SamxGX0RMOV96b1N6cnh3QWl3dWh2d2p1VnB6ZWtRRFNzQzRQRVpIblhnbmdMbWJ6RlNjRzF1VGg5VUhHeGF1ZHRNVHM2Q1hmVWYwOFJpbG5zdmxPZ2RSdGl1NzlaeUZOSVI4NGN3dTlrdzdWcC16SHg4ZldkMzVnb2VncmlRa05SdUJuU1Yz?oc=5",
    "source": "scanx.trade",
@@ -985,6 +973,18 @@
    "rating": "Buy",
    "target": null,
    "ticker": "KAPA"
+  },
+  {
+   "title": "AI Exposes Cryptographic Flaws, Global Banks' Encryption Upgrades Could Cost $25 Billion",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02WlI1YUdXVXlMWUhTOURUQnZJQ0VYYXhlaUpTYWp0eDkxd2JwX0NQUUdTWVotMGJybTlxYVlfRjJvZUxBcndSRHBjOU5STEtXcnhpNklfYjFHTS1WQ3kzX0dTUjVIYWI1NER4STNnQmM4Z0twSkE?oc=5",
+   "source": "BigGo Finance",
+   "summary": "",
+   "published": "2026-12-30T15:55:00+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
   },
   {
    "title": "PANW Downgraded by StoneX to Hold from Buy",
@@ -1179,6 +1179,18 @@
    "ticker": "CROX"
   },
   {
+   "title": "Citi downgrades Mitsui Chemicals stock rating on JSR deal concerns By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTGU2ZmpoRFVmNmxfd3FCOU9FYlJQMzRmUmF2T0RuS2Y4bWprTnpvNzI0a3BRMi1tSzRMa2RTN0hzT1EtWk50cFMyT2JKNTZGMmpTOFR6VnRsS2pZWF9CM1lVbTYxbUt4ZE9aTV94T1BPSlU4eE9Raks4NHllZzk0bjZ2ZTYzZExtMXlNYWozcW9MNHFpcGJiemw4eVpVTDFYU2lFMEpqenpoTlQzT3BiVVJfRkw5aUVCczF6WEFIQXJLVTZGcnc?oc=5",
+   "source": "Investing.com South Africa",
+   "summary": "",
+   "published": "2026-12-30T11:37:12+00:00",
+   "firm": "Citi",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "StoneX downgrades Palo Alto Networks to Hold on ‘demanding valuation’",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTGdVWEYwc25SQ3BkWDhWdUNDLWNleGdlTkxUZ2hwRjRuMGxUVE5qTnozRW1acjBNeFN1S1FQYm1ESDBWMTc1c2pGOVBRd29LVGp1RldVZjN3T2tnZzlpUkxTaHRUOWtRMTFkc1BYUnNrRHhneGozbkQ4VkI1NWJzVHZBT3lrbGRrVWtkZUI1ckd6U3JobGhkLWVoR0NnbW54ZmhNTlhZaURRakZ6RnY5Z2tEaXl2eHRm?oc=5",
    "source": "TipRanks",
@@ -1311,15 +1323,15 @@
    "ticker": null
   },
   {
-   "title": "Morgan Stanley raises Avis Budget price target to $120, keeps equal-weight",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZFo4cXhnWXgyTldPMENhRF9pcER1MmdMWnVSM1lXX0p5eGVBU0tURzJrelR1Q2JvVURIWEh6YmhyUVo5ekVqbVZxQzFkeFQxUjZic2dSQThDWF9aZU40RE52Tnk2LXZVMlQ3Y1hJYmZJS2VFS0hGODdkZm5RWVhORGZ3MnprTkgwOGwwaVlDRVZkUGRxREdSZ2d5R0lkTDlNZURueFZTWFpOS1pldnUzVGVXbFoyMjloWTl1R1RZazBwVjVuYy13bmFlVGxmUQ?oc=5",
+   "title": "JP Morgan maintains Overweight on Maze Therapeutics, cuts target to $51",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNelZJWmIyNzhlX29yRVhfd09EcnBxa3MtT3k2SEVhOFRNRXNWclp5cFhCd3FwN0hnRXdkdmRIUEpBRl9xNDRIZ1J5WnQxc1dLWERSNmNyYnhVd0JOYTNvLU9VLUN6NFFaRHFycmR6RktoU2Nid1pNbkpNOUVsLWxURzMzNy1PdThXSVlGdzZ2WkpQM0ZZV0tfMnJvdWtndEo1dWxIOWJYNU51RC1ITHZwSFJtRjZQTW9pWDRuSg?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-30T02:45:01+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Target raised",
+   "published": "2026-12-30T03:06:27+00:00",
+   "firm": "JPMorgan",
+   "action": "Reiterated",
    "rating": null,
-   "target": "$120",
+   "target": "$51",
    "ticker": null
   },
   {
@@ -1425,18 +1437,6 @@
    "summary": "",
    "published": "2026-12-30T00:25:00+00:00",
    "firm": "Goldman Sachs",
-   "action": "Target raised",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Truist and Morgan Stanley raise Viper Energy price targets to $53 and $47",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdk10UU5XTlg1LXJ4b1I3REV5TXNVSC1ScGRqLWpaRXJlUEpfRWM3bGlXanR3dVppVkljbWgzTDJWMXN4VzdJdVMyUHFrSGxuUmVZcW5fWlFqalB1a0Nob2o1c25nN2ZPZXJiMXcyTUNudEx5SHRUWGdYX0JFSVBrOGlFWTBJcU5ZNWFEMUJ5ZUh3VHdmOHNVT3lvckRIY3p0NWt1T3Y3VzlrUFBwMDZR?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T20:21:00+00:00",
-   "firm": "Morgan Stanley",
    "action": "Target raised",
    "rating": null,
    "target": null,
