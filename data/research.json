@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:34:43.889837+00:00",
+ "updated": "2027-01-01T01:39:54.344891+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -24,18 +24,6 @@
    "action": "Upgrade",
    "rating": null,
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Jefferies lowers Alpha Metallurgical price target to $130, maintains Hold",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdEdCUXczWlJkOVJLM21YdkVuWTBzMTBNTFBYU18wSmRjcjZhM3IzX2IxWkszMzdlaGltNXZLNGlNdVUzSkdQTzRnbEhZT2NDT1Y1QlhaZFJyVFFzWUxfMG5GNWFxMlltRkJaeWx0QzVFVmM5OTdxMXJCeGhwZWZkdlo3ODVJVk1pM1JNZkV0b3IzNlIycWJVWVd6czdKV1lLSk1SZ1NwVFRSV3hMMnlrWFVHZUxVNUFyWlhVTk05NUZJelU3?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-31T21:05:01+00:00",
-   "firm": "Jefferies",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$130",
    "ticker": null
   },
   {
@@ -444,6 +432,18 @@
    "action": "Target raised",
    "rating": "Buy",
    "target": "$115",
+   "ticker": null
+  },
+  {
+   "title": "Jefferies Maintains Buy on Core Natural Resources, Raises Target to $90",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTDJpbGR1SkNKT2dpdVlpMFNUTGhSUV81eGhKZm4tb0djNEZPUEU2UzExaHFXaC1NeTZZTTMxT2J0Mm5iNTlqV3dDLXI3NzZ6YThKN1BaZzNRV09ybW9VUmlxNzlDNVhEUWM0QVdXbmFhVFdrZ184bDdvTHY5MmRUb09yWjZxaVRHbFRmSkZQNlg5bzhTR09lTWtwWk9JYndIWDJNZHVtck9LMGYxaVFKN1ZybmZRc2xt?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-31T15:15:17+00:00",
+   "firm": "Jefferies",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$90",
    "ticker": null
   },
   {
@@ -1035,6 +1035,18 @@
    "ticker": "KAPA"
   },
   {
+   "title": "AI Exposes Cryptographic Flaws, Global Banks' Encryption Upgrades Could Cost $25 Billion",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02WlI1YUdXVXlMWUhTOURUQnZJQ0VYYXhlaUpTYWp0eDkxd2JwX0NQUUdTWVotMGJybTlxYVlfRjJvZUxBcndSRHBjOU5STEtXcnhpNklfYjFHTS1WQ3kzX0dTUjVIYWI1NER4STNnQmM4Z0twSkE?oc=5",
+   "source": "BigGo Finance",
+   "summary": "",
+   "published": "2026-12-30T15:55:00+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "PANW Downgraded by StoneX to Hold from Buy",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFFGYlRoRV9NZ2RxZGR6RjZfVm1TRkZPS010TlJsUG1vUVlyc2IxR25reHhzelVQMlUyc1hURXNsWW1HS0w2eV9TS1JwQVk5QzQtSnEtZUs2Z0w0SWpXX2VCNlFvZ19pSmtRa1dfMU1tb0RLZWI0VklheEppQTVNMnZvd1RZQU9Y?oc=5",
    "source": "GuruFocus",
@@ -1428,18 +1440,6 @@
    "action": "Target cut",
    "rating": null,
    "target": "$42",
-   "ticker": null
-  },
-  {
-   "title": "Morgan Stanley lowers Public Service Enterprise price target to $85",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTzVxaVlJV0J3Q2hzbF9KR2JWQ3NCOEJtc2lHV0VJZExOOFR5MlJLR09faEI3ZWV0M1psX1oycTlIczNHZ0FQQ05YX0E2WFphVzF5UnJIa3h4MGJuTHVHRjhrS1NEYUFmc2JZckVfRkt0WUpDZzRvb0hPRlVKaTlsb1p0RmlyVXBIUndQR3lmTFA1WllaSUtLcjJtSGltcWUxN0FKQWM3cXgyeDhNaWpTRDlNUGZkVDNHOE90VA?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T00:48:59+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$85",
    "ticker": null
   }
  ],
@@ -3811,13 +3811,6 @@
     "published": "2026-12-30T11:24:02+00:00"
    },
    {
-    "title": "3 Magnificent Dividend Stocks Down as Much as 40% to Buy and Hold Forever",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNel9zQmNXVUtXWlozMzQ1NXpRZmxlMnNON0lVQk5sQWdocGw5ejBsOUdKbUlhNHZBSjdMVlhBN19LRm15UkJ1cW16Vkg0NTR3X2V5NHBXVE12N1BwTFZRVFU5QWdXb243RUFfUXh0RDlvcm0ta2pFai1wc3IxQlRzZm5NWWxacS0ydlRXZUI3bzAwT2Ztb1UxbnQ3enZvMG1s?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-30T09:15:01+00:00"
-   },
-   {
     "title": "President Donald Trump's 3 Largest Stock Holdings: The 2 Stocks I'd Buy and 1 I'd Hold",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZm15WmlRcmt2WGxRczlOSzFIMEV5VkZIOU9ONzNPVlV2Y01WbHVhZTdSa3RORTE5MGFaRVpPaWR1ZjZSeW9iUUk3MDdsYUJDRHh4WTBUUFVtS1NsMm5vcTNqMmxwVVlWZjk2eGxGTmprdHFQVHA1VUxTamd6UVIwWktKYUJld05hZlJadWdPS2UxRnhxeWZpbTJGNHd5bVk?oc=5",
     "source": "Yahoo Finance",
@@ -3872,6 +3865,13 @@
     "source": "StockTitan",
     "summary": "",
     "published": "2026-12-30T05:08:37+00:00"
+   },
+   {
+    "title": "Jim Cramer Sees Weeks of ‘Purgatory’ for Stocks After Death Cross Hits S&P 500 and Dow",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRC1UQjlUYkhweHhiQTlZbXV4T1FGcjA1NElqbjBzRmhiX1NQNF85bjdGUndOQUxfWmk1aF9oV05wbHByYjRqNDA1UldIM0Q5ZXR3S2pkS1EwYlcxdHBXNnBzb3NJOTBwRDZhQi1feHlSZXE1RHJ2eVQtRjJXbDA4RktVaS04Wk5FUmY1QXJsX19KcWhGUUhJalBlbUs?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T03:31:00+00:00"
    },
    {
     "title": "Which ASX Penny Stocks Are Bucking Wednesday's Downward Market Trend?",
