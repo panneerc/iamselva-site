@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:23:57.035839+00:00",
+ "updated": "2027-01-01T05:29:30.199752+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -34,6 +34,18 @@
    "published": "2027-01-01T02:00:00+00:00",
    "firm": "Citi",
    "action": "Reiterated",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSGJLX0NXTUlXYmdza0x5aWVNdnNUVTc4T2psVDlGbkh2YWFVZVZyanN2TEhPQUJQSlFfVmR6Q1czemxqVHpLWlpTSVVCTlhLY1JZcTcwVHNLcjRudDU5Q2JUbms5czZTa1l0UEtoRVVpZVdfbWdwYktIVkZoT2Z4WnlVcUdLbTR6c1R6S2FaMlV1SUNmMFlOOXNsTzFZRjhYbjd2Szk1ajU0U3ZJb0NxbFh6enVILTBXYXNKaFRtektlRGFETW85OHpPOURZRFFtdHJwNVZvTi1JRGRRMjk3OVY3akZ0VlZZbUVUem9NMVp0RWJwLXB1aQ?oc=5",
+   "source": "Stocktwits",
+   "summary": "",
+   "published": "2026-12-31T23:38:53+00:00",
+   "firm": null,
+   "action": "Downgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -1323,6 +1335,18 @@
    "ticker": "CROX"
   },
   {
+   "title": "Citi downgrades Mitsui Chemicals stock rating on JSR deal concerns By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTGU2ZmpoRFVmNmxfd3FCOU9FYlJQMzRmUmF2T0RuS2Y4bWprTnpvNzI0a3BRMi1tSzRMa2RTN0hzT1EtWk50cFMyT2JKNTZGMmpTOFR6VnRsS2pZWF9CM1lVbTYxbUt4ZE9aTV94T1BPSlU4eE9Raks4NHllZzk0bjZ2ZTYzZExtMXlNYWozcW9MNHFpcGJiemw4eVpVTDFYU2lFMEpqenpoTlQzT3BiVVJfRkw5aUVCczF6WEFIQXJLVTZGcnc?oc=5",
+   "source": "Investing.com South Africa",
+   "summary": "",
+   "published": "2026-12-30T11:37:12+00:00",
+   "firm": "Citi",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "StoneX downgrades Palo Alto Networks to Hold on ‘demanding valuation’",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTGdVWEYwc25SQ3BkWDhWdUNDLWNleGdlTkxUZ2hwRjRuMGxUVE5qTnozRW1acjBNeFN1S1FQYm1ESDBWMTc1c2pGOVBRd29LVGp1RldVZjN3T2tnZzlpUkxTaHRUOWtRMTFkc1BYUnNrRHhneGozbkQ4VkI1NWJzVHZBT3lrbGRrVWtkZUI1ckd6U3JobGhkLWVoR0NnbW54ZmhNTlhZaURRakZ6RnY5Z2tEaXl2eHRm?oc=5",
    "source": "TipRanks",
@@ -1407,18 +1431,6 @@
    "ticker": "WYFI"
   },
   {
-   "title": "Nebius (NASDAQ:NBIS) Slips on the Nasdaq Composite After Cantor Fitzgerald Downgraded It to Neutral",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMDh0TXhyUHdKWXZ1LUYxaGpSZkFVcVV6WkN4QXZ2YmZfWnRyV0NMQWJPNUlFSHFYd3VRMXlXVXlqeHZCTnVkaTJNNWE3T3Q2ZGRpWFBJa1dFVkZhUmVweDVELUdpTXZhMEVLUTBfMHFyMVhYak0xUDh3Ym8tdXV5Ni0tM0I5b2ZzS251eUV3UGRfMjhMOGlEMS1CYkVWVUg0MGQ0aU5IRkU1TFJZRlRmaVhRcHZhRTJJMC15NWprXzJhaXdnRWJVcDV6V2lVR1hROHh3cG44Qng0SFg4c0RUR0QwY1FPWEtPcUxV?oc=5",
-   "source": "Kalkine Media",
-   "summary": "",
-   "published": "2026-12-30T09:24:00+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Neutral",
-   "target": null,
-   "ticker": "NBIS"
-  },
-  {
    "title": "Suncrete (NASDAQ:RMIX) Upgraded to \"Sell\" at Wall Street Zen",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcUplSU8ySHVLRzFrNFhQVjNwenZKRWVUa3ZxRDN2aTRBMEVSc09CSUFMVXh6X1BSdjRILWl0TVRMU0VSZ1JEdU53eHFWV3RTTHAtWVBwdGpnQnlHQ1pvd29fMDBBRjVtY0YzeUNtaVJtemxsZWthVFNmaGc5Y2hRWms0cmlrZ1VWcXpLRk9sS3JRY1ZSVXJzZURQQkFwMUpGTW1wcXR4M2Q4TDM1dTVJc1UtbXhHS2cwM0E?oc=5",
    "source": "MarketBeat",
@@ -1429,18 +1441,6 @@
    "rating": null,
    "target": null,
    "ticker": "RMIX"
-  },
-  {
-   "title": "TD Cowen reiterates Buy on Applied Materials, holds $500 price target",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUDRiT0JrZHBlTU9EeDJuOGJzdmJWckdyMUFORTVvb0RicVVlTC1EbTdhT1ZCX1kzc1I5Y1lKZ3BvVnpEWU9UM3IzVHlnRFJKM1I4ZjFrQkg1dUxYWEFNZGpJMXZWWTNrTElYN25HSkMyVmRCVDhEOGhlYTFDczI3WklNeVRyTlBwY1hKdTFHZWpFQkItRUdLaG5pcWRLaHNHQ3lJRC1QMDhsc0hKWGpHUDhJbU5iaTNsSnlqWXd3?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T04:19:32+00:00",
-   "firm": "TD Cowen",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$500",
-   "ticker": null
   }
  ],
  "consensus": [
@@ -3705,13 +3705,6 @@
     "published": "2026-12-31T12:39:42+00:00"
    },
    {
-    "title": "3 Stocks Under $10 With 10X Potential by 2035",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR09PVXY1SEhZU2ZKYTBwbnJVWUE2Z3FqbW9zVk5XM0xjTDZ2aWgwc2FxdXRpa3BnVHFLWGFPT1Y4Yzd0OGIyVFJabERkNm53VHVOV3V4RE5FaG1tYlBSNnpFSHE0M21vXzNZWVBUY29JSDZZRFFkTDlsOGVFMExfNFpFV2pERnRURTR3MEpZNGs?oc=5",
-    "source": "The Motley Fool",
-    "summary": "",
-    "published": "2026-12-31T10:45:02+00:00"
-   },
-   {
     "title": "I Asked AI to Pick 7 Stocks for 2027. Surprisingly, the Results Weren’t Half Bad",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWEVJdDY0VG5LRW85QU5GSUtBS2FnSGR1NVl2TV85anRMN1BEeC1DRlRfTFhPQXFGeGN3ODNvb1NQWUx0SEVXcjlrVEhId0VRY3d0d0QwX1ZMOVVhWDJpd1dUY3J6VWxPd2o0czJRVVZpUWpDcGg2NGgxckxaMEJmejZ3UWJPME5ERnI4T1Qtckt2QnVqZnZWWm5NX082UE0?oc=5",
     "source": "Nasdaq",
@@ -3927,6 +3920,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-30T05:10:00+00:00"
+   },
+   {
+    "title": "Stock Market News for Dec 29, 2026",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1UUlnY2pQX2p5R3pFTmUyTzRBR3IyajhoeUk5eUlnNURsdjVMQ2NOLTNrcWxVcHRoeFZBRXh0bXVJNmJNb21IY3lmVzVZZUZhNzhkTENB?oc=5",
+    "source": "StockTitan",
+    "summary": "",
+    "published": "2026-12-30T05:08:37+00:00"
    }
   ],
   "stocks": [],
