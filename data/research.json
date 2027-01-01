@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:46:13.914531+00:00",
+ "updated": "2027-01-01T05:51:41.732595+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -96,18 +96,6 @@
    "action": "Target cut",
    "rating": "Hold",
    "target": "$5",
-   "ticker": null
-  },
-  {
-   "title": "Morgan Stanley lowers Criteo price target to $20, maintains equal-weight",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWllna3BIbkVrb0pyY2VSeXBsNUVCdlQ4bnNRbnFHY3JSejZvX09iS1VjcGR0aGZ4RThEdzdzUFZaMEZUWXc4dHRvX0JhbW5VNnlXYTdYaVBXV1hJcllJYWdUbU1RQUo5Y1hiSF95dVRCVE8wTFY3d056ZlIzOWlZZ0x2ZXFFb04zRV9pX3lDZUJiUV9BRmw3dEpDRFhBOGlFcEUyTWItN2JHTFN1WTM4ZzBUbVVHZGFob2pZdzJtRzJzUQ?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-31T20:41:28+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$20",
    "ticker": null
   },
   {
@@ -519,15 +507,15 @@
    "ticker": null
   },
   {
-   "title": "Keybanc keeps Overweight on CenterPoint Energy, cuts price target to $46",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcTl1Tkh1ZDdUTVJhSmZLcEUwSlF2QndPM1FJc1E0eEowcEZScVhPTFh0UFJMODNHUXlHWGxDRl9ZTU5qY3hnckV2Vy1QQS1Kdmt3bVNTazJOck9rSWdGQVl4M25sazFxTEo1ZHFWUDI5RW02UVdDN2FkMmR5WmZIdnVIUXVpSXcxLVUwLW1NSnhyOE16X3NuQWU1WktZY09kWmpYdFQtSktUUmEwVGdCN2oxRmU3SnlubWV3d3R0YXRkMGktTkNPaWZUM3NpV0U?oc=5",
+   "title": "Jefferies Maintains Buy on Core Natural Resources, Raises Target to $90",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTDJpbGR1SkNKT2dpdVlpMFNUTGhSUV81eGhKZm4tb0djNEZPUEU2UzExaHFXaC1NeTZZTTMxT2J0Mm5iNTlqV3dDLXI3NzZ6YThKN1BaZzNRV09ybW9VUmlxNzlDNVhEUWM0QVdXbmFhVFdrZ184bDdvTHY5MmRUb09yWjZxaVRHbFRmSkZQNlg5bzhTR09lTWtwWk9JYndIWDJNZHVtck9LMGYxaVFKN1ZybmZRc2xt?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-31T14:50:34+00:00",
-   "firm": "KeyBanc",
-   "action": "Target cut",
+   "published": "2026-12-31T15:15:17+00:00",
+   "firm": "Jefferies",
+   "action": "Reiterated",
    "rating": null,
-   "target": "$46",
+   "target": "$90",
    "ticker": null
   },
   {
@@ -1203,6 +1191,18 @@
    "ticker": null
   },
   {
+   "title": "Mizuho raises Cloudflare price target to $415, maintains Outperform",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUVhWc09UQmxoaU0wZ1YxejdnV2NRTG1IU25pT3JiUzZIYTZrOUNKaFp4QjNZMExUWnZVTzBaRjcwcTZkeHBYVDJRV0xVMm4wemdGOE5FajAtT29qMC1WRFo1NGRCMjI5TmdFNVlfdm1kRm9GUWlPbWdic0lscUg3eEU1eC1MOU5RdHdTSDhsc3hnRDRhSl9rOHZsRkFDVUZnVjdrTXV3eDl0Wks4NURIRnJzeHg4X1o1aXBz?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T13:46:02+00:00",
+   "firm": "Mizuho",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$415",
+   "ticker": null
+  },
+  {
    "title": "PANW Stock Hits Record High In Premarket — StoneX Downgrades Shares Over Capital Allocation Strategy",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTTVsaVpNRll0WEJ3WEYycjlKRWw0eDZha2hnYW0xOW8xeXBRR0ZlUjFxQVJoZG1Gd0syTUpURlpBelUyQlVPQWkyaHNqc1JEY1laV3BFMGo3bzFwbVlmbXZMT3cxdGlfbnI3S0EydWNTREd1TzFRZ2dNV1A5eHpCOG0wbzF1YmpDeHo2d0dmellZTXpvVy1uUi1MTmhfZVBqTFd5ZkY3NlV1ckhxTllNTGRpb2FmOUEwUGFXRDhmVnJXYjNwUk1LdWpmNVVEZGtDZExmSkxDMjNXcVJsMXVkQU9YT2FkRmEzRERaX1BjYw?oc=5",
    "source": "TradingView",
@@ -1335,6 +1335,18 @@
    "ticker": "CROX"
   },
   {
+   "title": "Citi downgrades Mitsui Chemicals stock rating on JSR deal concerns By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTGU2ZmpoRFVmNmxfd3FCOU9FYlJQMzRmUmF2T0RuS2Y4bWprTnpvNzI0a3BRMi1tSzRMa2RTN0hzT1EtWk50cFMyT2JKNTZGMmpTOFR6VnRsS2pZWF9CM1lVbTYxbUt4ZE9aTV94T1BPSlU4eE9Raks4NHllZzk0bjZ2ZTYzZExtMXlNYWozcW9MNHFpcGJiemw4eVpVTDFYU2lFMEpqenpoTlQzT3BiVVJfRkw5aUVCczF6WEFIQXJLVTZGcnc?oc=5",
+   "source": "Investing.com South Africa",
+   "summary": "",
+   "published": "2026-12-30T11:37:12+00:00",
+   "firm": "Citi",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "StoneX downgrades Palo Alto Networks to Hold on ‘demanding valuation’",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTGdVWEYwc25SQ3BkWDhWdUNDLWNleGdlTkxUZ2hwRjRuMGxUVE5qTnozRW1acjBNeFN1S1FQYm1ESDBWMTc1c2pGOVBRd29LVGp1RldVZjN3T2tnZzlpUkxTaHRUOWtRMTFkc1BYUnNrRHhneGozbkQ4VkI1NWJzVHZBT3lrbGRrVWtkZUI1ckd6U3JobGhkLWVoR0NnbW54ZmhNTlhZaURRakZ6RnY5Z2tEaXl2eHRm?oc=5",
    "source": "TipRanks",
@@ -1405,6 +1417,42 @@
    "rating": null,
    "target": null,
    "ticker": "PFSI"
+  },
+  {
+   "title": "Cantor Fitzgerald downgrades WhiteFiber, Inc. (WYFI) to a Hold",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVzJrY2ZJTTl6dVRLcDl2S0NobU5QdWFEblg0dWxYQXB0LThhRU9XMTZyMW9QSFlPVnRHZWMxWkdXRkhzTDB1UXFrV09pQ0VpbFkxYmRCWTMzWWdDWkQ2ZTFXcm96dmlpOXVyMUdteUVtVVY2cXpzMWdiMHhpSWFxanp1aU5sMW5CTDRhVGRnOEVUVFVZakpwclk1WDlxNkVoX1RTS1VnSUg4a2g1dmFzS1FXQThLUWd1NXJGS040Q3pNcXZTZXBBVHlTZnZ2bEE2RGY4VkJoSGlGN1k?oc=5",
+   "source": "The Globe and Mail",
+   "summary": "",
+   "published": "2026-12-30T09:50:07+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Hold",
+   "target": null,
+   "ticker": "WYFI"
+  },
+  {
+   "title": "Suncrete (NASDAQ:RMIX) Upgraded to \"Sell\" at Wall Street Zen",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcUplSU8ySHVLRzFrNFhQVjNwenZKRWVUa3ZxRDN2aTRBMEVSc09CSUFMVXh6X1BSdjRILWl0TVRMU0VSZ1JEdU53eHFWV3RTTHAtWVBwdGpnQnlHQ1pvd29fMDBBRjVtY0YzeUNtaVJtemxsZWthVFNmaGc5Y2hRWms0cmlrZ1VWcXpLRk9sS3JRY1ZSVXJzZURQQkFwMUpGTW1wcXR4M2Q4TDM1dTVJc1UtbXhHS2cwM0E?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-30T06:12:21+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "RMIX"
+  },
+  {
+   "title": "TD Cowen reiterates Buy on Applied Materials, holds $500 price target",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUDRiT0JrZHBlTU9EeDJuOGJzdmJWckdyMUFORTVvb0RicVVlTC1EbTdhT1ZCX1kzc1I5Y1lKZ3BvVnpEWU9UM3IzVHlnRFJKM1I4ZjFrQkg1dUxYWEFNZGpJMXZWWTNrTElYN25HSkMyVmRCVDhEOGhlYTFDczI3WklNeVRyTlBwY1hKdTFHZWpFQkItRUdLaG5pcWRLaHNHQ3lJRC1QMDhsc0hKWGpHUDhJbU5iaTNsSnlqWXd3?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T04:19:32+00:00",
+   "firm": "TD Cowen",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$500",
+   "ticker": null
   }
  ],
  "consensus": [
@@ -3753,6 +3801,13 @@
     "published": "2026-12-30T19:38:12+00:00"
    },
    {
+    "title": "These 3 Defense Dividend Stocks Have Record Backlogs and Keep Giving Investors a Raise",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSkhRYlF6T29BZENMOGo1SjdwM3NQOFJBMnc4UXNGdDV1ZHpVRHZlNU8zTVBlX0V5OXRfR0ZwVFhublZKU1VHNW5JbDJGN3hxVWVrRWl0Mm55bmRkelNkODNYZW5LcnFDejNUZlpjZU5obmk0dUlOamY3Sks1TV8xak9MSHRWdnN2M3dJdXlpRWp5U2FKVnA3S0lsaHZZUQ?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T19:17:13+00:00"
+   },
+   {
     "title": "Berkshire Sold These 5 Stocks After Warren Buffett Stepped Down as CEO. Each Beat Its 22.73% Return",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY3VpaXhDaDVJYng2Zld0WFZ3dG9La2oxcXpLWTJRa2R0OVEtX1FVanh4N0JqZkJfMUJ6R29vQmZUNFVNOHZyZWZVQ25OUFUxRF9iNHdTcnc3ZlNBUWpxejlvekhKWmdlSGhYOWNDTDRjUDJDb1ZvTjRxbWVkVHdLcERzdnV5TjZHMzJuWWFPRndIVy1uZUI2SDNXcw?oc=5",
     "source": "Yahoo Finance",
@@ -3884,13 +3939,6 @@
     "source": "StockTitan",
     "summary": "",
     "published": "2026-12-30T05:08:37+00:00"
-   },
-   {
-    "title": "META_TITLE_QUOTE",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Mejk4YmowYUdvTW5nelh5UkRzSmUzX05fRnlsc1NQYy1uN0VvQUotVUZqcjRxX3NPdXFBTkZLUi0zTzFUM0NqMTlvNmg?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-30T01:56:30+00:00"
    }
   ],
   "stocks": [],
