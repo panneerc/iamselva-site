@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:20:43.345876+00:00",
+ "updated": "2027-01-01T10:26:40.045346+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -35,6 +35,18 @@
    "firm": "Goldman Sachs",
    "action": "Upgrade",
    "rating": "Overweight",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Tanfac Industries Ltd Downgraded to Sell Amid Mixed Financial and Technical Signals",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUEdxRTdPVUdIdVkyZFlqQzBGdHM3S1RrRGJrSDFSWUZvYkJRLXBjQlUwNzdUTWc2R3oyRS1UU0k4SnBkaUxPTmJxT3FPNzBqZ0pMSU13ZGg3Z0tCOWZ3WjJ6QjRIaHBGZ3N6cEVZNjZfNzJ2WHBvOFFOZ01tRnplY3oydDF5V1BXWW5TVmN6cUNGdEJHYl9FcnJ0VjBzWmo4QUphbjA4YzVaNGR1WHR3TG1mWmZaZjRKeU0zT2dkRGMyRzdRcGtUSkFzbUhybjhxVDQyOW1LMXdPZ3p5aEE?oc=5",
+   "source": "MarketsMojo",
+   "summary": "",
+   "published": "2027-01-01T02:35:51+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Sell",
    "target": null,
    "ticker": null
   },
@@ -156,6 +168,18 @@
    "action": "Reiterated",
    "rating": null,
    "target": "$111",
+   "ticker": null
+  },
+  {
+   "title": "Stifel lowers Under Armour price target to $5, maintains Hold rating",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ3pzb2tWU3FyWEtRQ3REZXNURWFaU1FQcEkzTHZUTmFaMFdROXl1NmNFRjRsSkF3bExMeTlETl9UdS1od2dMZFlLS0FIa3FDZml4OHBfMG56RmRHbjBqcF9SODhzMGliUDN4RldEZDlnOTlydXhtYi05OUliRWMxTUxSaHVjNVpwSnBtcTViVXNXV1RJb2dYZUJ5U3M5YldHd2pRMUNLWHBrNENWeF9mc1VGNUhnaUd6OEN4Wg?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-31T20:52:10+00:00",
+   "firm": "Stifel",
+   "action": "Target cut",
+   "rating": "Hold",
+   "target": "$5",
    "ticker": null
   },
   {
@@ -313,18 +337,6 @@
    "rating": null,
    "target": null,
    "ticker": "BANF"
-  },
-  {
-   "title": "Rosenblatt Cuts Uber Target to $90, Keeps Buy Rating",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWE4wTEhMbjQwak8wZ29kWFhXVXhHbUwzZW1uZm1lVTkzazFHclNiVml3U3JZdnNmb1FudkFraUNYcHl3aUtXMGZqdGFKbUlSOVBmWWVsUGxDcVVBc3dvVFk5ekpuT2ROdXhJOEJWdDBwVEZUTWwwYUtPTkd4MHdmNjQtM2lYVS05dUk5QlNyc2t1cHdpMmNQVA?oc=5",
-   "source": "Dosya Haber",
-   "summary": "",
-   "published": "2026-12-31T17:08:14+00:00",
-   "firm": "Rosenblatt",
-   "action": "Reiterated",
-   "rating": "Buy",
-   "target": "$90",
-   "ticker": null
   },
   {
    "title": "Freedom Broker initiated coverage on South Plains Financial with a new price target",
@@ -1407,18 +1419,6 @@
    "ticker": "FORM"
   },
   {
-   "title": "Shinhan Financial Group (NYSE:SHG) Stock Gets Downgrade from Zacks Research",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSWNZeEpjb1M5eXdTYnF2ZWNJQkoyLTYyVFpNdFMyeTk2RjUxRkd1ZkFlcUxOQXRnYXdpOVF0eHczeUZmUlJEamRjS2hEZjFXcjJYaEdUdmhia0ZmZ3JnQ2I5cWwwNXBxc2puUENKa0FDS09OWDVDLXcxOFBJcHF4Ulhza3NLZUM3WW5RdGxqMGp5Z2RXazE5dHZCT21saHV2VjNqb2d6M0dPNXloZ3YxZ1lWeW8ycklCZWVJMlVpZm9PZDNHSEJ3cHBPSWtEazRj?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-30T11:33:11+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "SHG"
-  },
-  {
    "title": "PennyMac Financial Services (NYSE:PFSI) Upgraded at Zacks Research",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU0tlQXdROFBVZTNEM0JPYlZMbmxDOHd0ZnptRF9JaXRhV0V3TXctcFMwcEFjRkNGWXhySGVuS1lSZ2lTWDVLS21LeUhZUVdjQmtWY0VJcjNnRE4yMDJfa3pVMU15OHBvQTcxWWNOdXg4M25GMzJNRDRON3pEa0cxQUY0UXN1NGdCVlVLMkdTZi1oMXowNVhxbVF0b0lmd3pZWS1HTE52c3JtaHZFYUpndVNnRHBUX2U2c3p5dVhyQjZ6clZ5?oc=5",
    "source": "MarketBeat",
@@ -1440,6 +1440,18 @@
    "action": "Reiterated",
    "rating": null,
    "target": "$500",
+   "ticker": null
+  },
+  {
+   "title": "Goldman Sachs Cuts ASMPT Price Target to HK$160, Stays Neutral Despite Long-Term Bullish View on Advanced Packaging",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Rb3Fab3ItUU5vdVpxZ1NmOFM5MFhqS2o5cGotTVdrY3V2SVppNnptOFpvTlktTEhaTjNmRFhKR1p3N3luTkkzY0t3TGZ6Tlo3TjNwOUZTb2sxanEydEpIVEd1d20tWGFzcENIdzh1UUJWaWZYNkE?oc=5",
+   "source": "BigGo Finance",
+   "summary": "",
+   "published": "2026-12-30T03:55:00+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$160",
    "ticker": null
   }
  ],
