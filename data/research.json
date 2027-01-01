@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:39:54.344891+00:00",
+ "updated": "2027-01-01T01:44:52.853050+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -36,18 +36,6 @@
    "action": "New coverage",
    "rating": "Hold",
    "target": "$10",
-   "ticker": null
-  },
-  {
-   "title": "Freedom Broker initiates coverage of Slide Insurance Holdings at Hold, sets price target at $23",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdHRtdjVrcnpzVXVaazJOaE5qMHNHY0o1UmY5LTZTOVBycjFRMm0yeVl1bDYtRV9XVjhWVmtLWTR0el9hR0RNYTR2XzlpbzlHcFJGN0lFdVBjYnhEaWN4ZVplLWlYaFhNcXkyNTJjaUZ4VHUzdFpaUFZUVmZDS2czUFdkbXcydGoyT1d1bjM0bWpSS19KaEd0U0RqVHZRM25MdXNnSVl1R18tUGVJNTkzQ292MXVZN1dXS2pkUXZsN0t5MEtHX2lERDZ4UGQ2dWxRWDNDSXVwSVViMEJuYTRDUzJiOF8xWnhpa3VN?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-31T20:35:05+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": "Hold",
-   "target": "$23",
    "ticker": null
   },
   {
@@ -1035,18 +1023,6 @@
    "ticker": "KAPA"
   },
   {
-   "title": "AI Exposes Cryptographic Flaws, Global Banks' Encryption Upgrades Could Cost $25 Billion",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02WlI1YUdXVXlMWUhTOURUQnZJQ0VYYXhlaUpTYWp0eDkxd2JwX0NQUUdTWVotMGJybTlxYVlfRjJvZUxBcndSRHBjOU5STEtXcnhpNklfYjFHTS1WQ3kzX0dTUjVIYWI1NER4STNnQmM4Z0twSkE?oc=5",
-   "source": "BigGo Finance",
-   "summary": "",
-   "published": "2026-12-30T15:55:00+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "PANW Downgraded by StoneX to Hold from Buy",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFFGYlRoRV9NZ2RxZGR6RjZfVm1TRkZPS010TlJsUG1vUVlyc2IxR25reHhzelVQMlUyc1hURXNsWW1HS0w2eV9TS1JwQVk5QzQtSnEtZUs2Z0w0SWpXX2VCNlFvZ19pSmtRa1dfMU1tb0RLZWI0VklheEppQTVNMnZvd1RZQU9Y?oc=5",
    "source": "GuruFocus",
@@ -1237,6 +1213,18 @@
    "rating": null,
    "target": null,
    "ticker": "CROX"
+  },
+  {
+   "title": "Citi downgrades Mitsui Chemicals stock rating on JSR deal concerns By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTGU2ZmpoRFVmNmxfd3FCOU9FYlJQMzRmUmF2T0RuS2Y4bWprTnpvNzI0a3BRMi1tSzRMa2RTN0hzT1EtWk50cFMyT2JKNTZGMmpTOFR6VnRsS2pZWF9CM1lVbTYxbUt4ZE9aTV94T1BPSlU4eE9Raks4NHllZzk0bjZ2ZTYzZExtMXlNYWozcW9MNHFpcGJiemw4eVpVTDFYU2lFMEpqenpoTlQzT3BiVVJfRkw5aUVCczF6WEFIQXJLVTZGcnc?oc=5",
+   "source": "Investing.com South Africa",
+   "summary": "",
+   "published": "2026-12-30T11:37:12+00:00",
+   "firm": "Citi",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
   },
   {
    "title": "StoneX downgrades Palo Alto Networks to Hold on ‘demanding valuation’",
@@ -1440,6 +1428,18 @@
    "action": "Target cut",
    "rating": null,
    "target": "$42",
+   "ticker": null
+  },
+  {
+   "title": "Morgan Stanley lowers Public Service Enterprise price target to $85",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTzVxaVlJV0J3Q2hzbF9KR2JWQ3NCOEJtc2lHV0VJZExOOFR5MlJLR09faEI3ZWV0M1psX1oycTlIczNHZ0FQQ05YX0E2WFphVzF5UnJIa3h4MGJuTHVHRjhrS1NEYUFmc2JZckVfRkt0WUpDZzRvb0hPRlVKaTlsb1p0RmlyVXBIUndQR3lmTFA1WllaSUtLcjJtSGltcWUxN0FKQWM3cXgyeDhNaWpTRDlNUGZkVDNHOE90VA?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T00:48:59+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$85",
    "ticker": null
   }
  ],
@@ -3629,6 +3629,20 @@
  "penny": {
   "news": [
    {
+    "title": "5 Best Performing Penny Stocks of 2026",
+    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNaU5jQ3ZneDI4cWliSGNMM0hYNVFCZDJuZHdBMklsZUx3UkE2S2pKUnVyZGZENkowQVVHdmNTdFZ4cDVjVTY0QWlILXEyWThXaWhfZXRWdXhuLUpQQUZlNTk2a1JuXzNsRDVCYVlzQUI5Y09XQmxHWS0zUXpsMDU0bW9SZzZUYUZ0cVhXSVBRdm9ZU3lEWDUtRDJuOEhmM0w1c3hEYnF6dG1LTS1pdkQ4TnJmd25jQ3hyV3pSaVRkZzFRQmVtMllJUG1RaXJhamw4NXhQanhweGlOVjZjcHJzR29OZzZxR0NZUXZhd1h0M0ppMkY3dXhwSE4tbkpCNmxocW9WNVIxcDEyX3ZtZlUyVEFEaWs4RDFOd1c2c0pHN2w0QQ?oc=5",
+    "source": "Equitymaster",
+    "summary": "",
+    "published": "2027-01-01T01:30:00+00:00"
+   },
+   {
+    "title": "Looking for Triple-Digit Upside? These Two Mid-Cap ‘Strong Buy’ Stocks Fit the Bill, Say Top Analysts",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNREo0dHU3TzNreU9KVTBpQkNnRFhESkJTVWZub1hBZkhWWkcyQU5hdlhoaVZ2NVYyWUJrVnlRczlCR2hxM09MSHlsVHJINnVZV0NJNjdvMkhyM1ZVVlZVbVNhS1F1dEZmQk91UVkwOTRRc1gyaS13QVJ1UEVsVl93RnJnUkxkY3RlWjY0cUxCc3hwajFrbWtVejNRWHU?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-31T19:00:00+00:00"
+   },
+   {
     "title": "Why Is Penny Stock Meiwu Technology (WNW) Up 472% Today?",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNXlXX3pjUVBYUFlkYXJPSzNWRS11bjBoSjhaQm9tdW1ZcEQ2SlBSaTNWM2RMNW1qc1A3LWVTSm5PdHF1TGxxV1lJRHRSbmpXc3FvekR4NWd1OGpiUXpvTmFJNFVfRkRBZGpxaW1lZXR3aG9nNG0tMnl0QjhxYlJudjEwSUlMLXl3dXc?oc=5",
     "source": "TipRanks",
@@ -3890,20 +3904,6 @@
    {
     "title": "What Should Investors Know as Brazilian Critical Minerals (ASX:BCM) Shares Gain Nearly 11%?",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdnhtc3RmYnN0YjlYMTB1NlFhYmE3YWRrRVFrOVdvelJXQWZTU0U4M0lyTmFSNWplNUxmQjBxdlRwaERIeVIyYkdNNlJsaDFQR3RHdGVKSTFYREpUWGVnbEt1REVHdFRfVWNOdC1GaG04ZDJoNHdKMzgxRUZIR0FWWFNNOV84VFYzZ3RDN0ZveEE5WXJFOUtVN29PVENLYzFIWTNRbGtTVndVQm15MGx2UnBKRWd0bmE3SzBXVFl1dmc0d255WGc?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-30T01:40:00+00:00"
-   },
-   {
-    "title": "What's Worth Knowing as Blackstone Minerals (ASX:BSX) Shares Climb 13% Today?",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT1VKcnEwVW44YTZJYXdScnFfYzRoWFJyWjl0d1d4SlBlMWl4TjdfZ2h5YWNyOUFvWjhCWFdBb1NhWE9fVmQtN2ZBVlNsNmdvQnpiZ3ItT0V2SjhFZnoyWFVnVTdXdk1Gd1FSWjVoY09ZcDJhTGxTY29nbEZNRGNnUjdOcTA0aktLbjk3RFlJYUZVR1k0OUJzZWlMNXRiRVdXWk84YnVBaGVOdTRKVTYyOVJR?oc=5",
-    "source": "Kalkine",
-    "summary": "",
-    "published": "2026-12-30T01:40:00+00:00"
-   },
-   {
-    "title": "Where Are Besra Gold (ASX:BEZ) Shares Trading After Gaining Nearly 11%?",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaTVaVHZ1M1lLWDZhV29CUi1QY1dQZmtveDU3WlYyeEhzUVFNeUNleDg5NGJVTW9YWnBUVllrc3owWmNlYXBwV2ZqbDJzSU1NR1ZsRVQyM2Q4Rk1zaDVDUlk5R3d3bnhfcElfX2J0d25VdlFVX1dPMUlvZHJZaXZnR3NJTVlOdmVRSFQ4NWQwWjZMWFhHWFl5SzBnV3p0QV9RZDZuRkdDcjc0N00?oc=5",
     "source": "Kalkine",
     "summary": "",
     "published": "2026-12-30T01:40:00+00:00"
