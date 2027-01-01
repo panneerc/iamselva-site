@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:52:36.132730+00:00",
+ "updated": "2027-01-01T02:57:40.971254+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -48,18 +48,6 @@
    "action": "Target cut",
    "rating": null,
    "target": "$130",
-   "ticker": null
-  },
-  {
-   "title": "Freedom Broker initiates coverage of American Coastal at Hold, sets price target at $10",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNXy1jY0xJNnpMN1FhNU1kaTZJRVQtNTlhTURHaG82X3F6ZExuN2Rjc1Z2UTBDcURoeXluc05DSzN4ejZLa0l2MjY1d3E0QW8zenNoc0lDbGZFbjRBQTlUNW4yeEdUeEE5LTlhbjRoLU92Ylk4ZkU1c2ZMWGh4eVdqOW9tWHNCVC1pYlZaRFdPWUs1bDlOOWNZZ0ZjUlAxdjRlNFhnWHRzSU5OME1rQmhra2U2S3BXMUhNU3liLWxxNl80S1d3aS1fVUM5YVBEbE5LdmNDNzUwajFWcU02VGxQbQ?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-31T20:39:17+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": "Hold",
-   "target": "$10",
    "ticker": null
   },
   {
@@ -819,6 +807,18 @@
    "ticker": null
   },
   {
+   "title": "Pharma Stock Downgraded After ALS Trial Misses Endpoint",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVmNPM3B2WTJfOXI1a2JtUG5LbkFfUFRBRXlYSmpSZ19EdzJBeWN6V1lITjZGNjRKTmVDY3Y3TE4ydDlnYVZQY1FLSXkzcE5EdU5IZm5VUS1DWmVaZzdkbWRxUm9Ja1BHRG5BVGRLck5jSGhNeWU2MDFMQWcwb0IwX0F6Z0JLaWVnMDVrTnI1bkhIengtbU9IVzJncndOQ2FXQUlaWWhVYVU2bW9TLVh4SkRMSQ?oc=5",
+   "source": "Streetwise Reports",
+   "summary": "",
+   "published": "2026-12-31T10:24:11+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "LONDON BROKER RATINGS: RBC raises Marshalls price target",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQkNEZzItZzRjaW9SbzFOcWM1SHBXdEVHbG9TWjBSMUhNS3l4YTI1RmdUdnZKTFhzWFBsd0FreGw5NzdtUmxtR2NmQ1pmMkpUVmNkU2FVLUZoVVdzODR2cVJHOEctYmIyUXdxeFNUVWVLQlFGMnVCWjhQTmtXWmk3T1JFWFZSNm9NMnNJTFVodE5fUTJYNmJuSjRXbVdhd2RWaGJrNUVB?oc=5",
    "source": "London South East",
@@ -1081,18 +1081,6 @@
    "rating": "Buy",
    "target": null,
    "ticker": "KAPA"
-  },
-  {
-   "title": "AI Exposes Cryptographic Flaws, Global Banks' Encryption Upgrades Could Cost $25 Billion",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02WlI1YUdXVXlMWUhTOURUQnZJQ0VYYXhlaUpTYWp0eDkxd2JwX0NQUUdTWVotMGJybTlxYVlfRjJvZUxBcndSRHBjOU5STEtXcnhpNklfYjFHTS1WQ3kzX0dTUjVIYWI1NER4STNnQmM4Z0twSkE?oc=5",
-   "source": "BigGo Finance",
-   "summary": "",
-   "published": "2026-12-30T15:55:00+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
   },
   {
    "title": "PANW Downgraded by StoneX to Hold from Buy",
@@ -1431,15 +1419,15 @@
    "ticker": null
   },
   {
-   "title": "JP Morgan raises Walt Disney price target to $140, keeps Overweight",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1dsM0N5RXZjME0zWEFLVHU1b1p0WTlZSGZvdE9LYnN4S0l2OURMX1NFMndFM2pfbUo0TUI0MGZxU3J4WlZ0c3hJTWktVEVGanRhNVlUWDNaa3EtTXozNlJ2alkzU0p1YjFnMzlUcWd5T1MtVFVhWUNjZFpqNXB1bkR3QUc0SHRjNnFLdGVQMWoxYml2cHhCaDI1RGVHRFVNNXVYdXlpUlZ2N0FBSHVTMFlQcnlYaElrTWo4?oc=5",
+   "title": "Morgan Stanley raises Avis Budget price target to $120, keeps equal-weight",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZFo4cXhnWXgyTldPMENhRF9pcER1MmdMWnVSM1lXX0p5eGVBU0tURzJrelR1Q2JvVURIWEh6YmhyUVo5ekVqbVZxQzFkeFQxUjZic2dSQThDWF9aZU40RE52Tnk2LXZVMlQ3Y1hJYmZJS2VFS0hGODdkZm5RWVhORGZ3MnprTkgwOGwwaVlDRVZkUGRxREdSZ2d5R0lkTDlNZURueFZTWFpOS1pldnUzVGVXbFoyMjloWTl1R1RZazBwVjVuYy13bmFlVGxmUQ?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-30T02:10:08+00:00",
-   "firm": "JPMorgan",
+   "published": "2026-12-30T02:45:01+00:00",
+   "firm": "Morgan Stanley",
    "action": "Target raised",
    "rating": null,
-   "target": "$140",
+   "target": "$120",
    "ticker": null
   }
  ],
@@ -3845,6 +3833,13 @@
     "published": "2026-12-30T13:20:56+00:00"
    },
    {
+    "title": "Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQelFQU0FPREhVQWc5TDQ2TmJ0SHgwRlkwQk5DTGgwUDVIOVFKekYwV3JGOGdIU3plLVptTnd1ZUlhQUlxQXZPRGRzWk9yd0ZVWVZfVDlwQTVDWE9zQ1Q2ZF9rYTVETVN6WGFKNHE3Y2toellHVlNlSGQxZHF3TmdRTVd3ZWNYUnZjQXNNZFM5cWpPalV2X0lQRTNwdXJOYThlQUZPSE4wbUtlWHM?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T12:52:23+00:00"
+   },
+   {
     "title": "3 Unstoppable Consumer Stocks to Hold Through 2030",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWUtITEFqNFE4aUhiZm9SbDMzSDZGeWlXV3oyXzVLZ1NQNmR5a0liWks0Q282ajhIdmswUkM5Qll0WF9YR0x6MW94SmxDa1ZWWDc2ZVQxWlI1TGlpdENNS2lCVFBtYmxrekZFSXR4eWpFa2ozUkZhYWZ1NERNMkFqQnR5eEZGcDhEbVF2enEtck5ld1lUYWJmS1VWRmVBcGhT?oc=5",
     "source": "Yahoo Finance",
@@ -3906,13 +3901,6 @@
     "source": "StockTitan",
     "summary": "",
     "published": "2026-12-30T05:08:37+00:00"
-   },
-   {
-    "title": "META_TITLE_QUOTE",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Mejk4YmowYUdvTW5nelh5UkRzSmUzX05fRnlsc1NQYy1uN0VvQUotVUZqcjRxX3NPdXFBTkZLUi0zTzFUM0NqMTlvNmg?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-30T01:56:30+00:00"
    },
    {
     "title": "Which ASX Penny Stocks Are Bucking Wednesday's Downward Market Trend?",
