@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:45:21.530754+00:00",
+ "updated": "2027-01-01T11:50:45.262395+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -1023,18 +1023,6 @@
    "ticker": null
   },
   {
-   "title": "Solana Falls 56% for the Year, Market Value Wiped Out by 81% as Technical Upgrades and Wall Street Adoption Fail to Deliver",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qSzBTMktKZ1daTFhIeUR1bWZfanJzRS1rWkF4MjdBQTBUZXJnOHJ5a3BmQmlNX1RLalpuVmVWLW8zTlJMWi1RV1h6RU9haWRvMDJNX3lJYkJRSHJIclJPMGhpUEFYMHY0ZnM1eU1YckpwcFFjbEE?oc=5",
-   "source": "BigGo Finance",
-   "summary": "",
-   "published": "2026-12-30T18:15:00+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Morgan Stanley raises argenx price target to $1180, keeps overweight",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWnZiNUZUeGxobGVSR0F4SzYxSTFGekw3V0pQLTBJdk82NjB6LU1wV215N0psRGFQTnQ3SXN4NzB6Ny1RZ19XZEFRbEQ0M29zaFIxdlV2eERVZUkxRGlxc05ONjdqY1VSa3RSNmZ2RE5IeDYtQndKOVhxcC15Nmxibm1TNHNKbldEUHZienZLX2lyNE9GakFuLUJHNkVkMGJwRV9DZVd0UGJTSGtQaUpIaEhQSWRmV0RTd0x4Nw?oc=5",
    "source": "scanx.trade",
@@ -1441,6 +1429,42 @@
    "rating": null,
    "target": null,
    "ticker": null
+  },
+  {
+   "title": "Goldman Sachs maintains Brink's at Buy, raises price target to $149 from $135",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWW4yQmhzelBJS2RDOU5zRUZsOUZacV94WjVRVGZDS2UwUExvazVhMF9tOWVDbktvb0JDUUU0OGhBY0JsUzBhV1p1Z3RydGI3NVdyTl9zaE1GemVZbzFyZTBhZEktMFRrY1pselBVakV5TlFJRWJxU1h6RjFsWnpIcjlocDRMQVpCSHJsSVE3ODJTcWowVUl1YTVta2wzaEkzOXVlVS1oV09BVk45WUtyMzlTMURZVDA0MFlJRlhLR0lPbjBHV2lsWjNXUFBZYzlzY1E?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-29T17:29:28+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target raised",
+   "rating": "Buy",
+   "target": "$149",
+   "ticker": null
+  },
+  {
+   "title": "Piper Sandler keeps overweight on Liberty Energy, cuts target to $29",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRGVIaWowSG1UTjcyWFEzN2pHaHBHRkwtRXBacXZhT0VncmFYNi12TzJpWjhocEZNNGF1a2pLa3BMSHhmZ1BnU1BDUmo2dG1xcTVQRmxBTEgxWXREcFZTUXcyLVdQYmxUbmZYWnlhbXdXVEVJNzhYTms0VFplMnZIbW9WMFBUMHNBa3MyaFpsOU1DZFlnYV9JcWV2cG4xLVU1S0FvTDBEVjFlb05JM29mLVFpNE9lcW9HbWc?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-29T17:27:55+00:00",
+   "firm": "Piper Sandler",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$29",
+   "ticker": null
+  },
+  {
+   "title": "JP Morgan maintains Overweight on Starwood Property Trust, cuts target to $14",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbkdrT3ViU2huWkdHRF9KUFdQZXJMZUs4a3VNRDVuaWlaakZFTWVvLXNGdlFPbnlwVWNEQVFTelR6VlBaZHBacFlmX3FSeVpic2l1dkxvY0ZLZkVLVVFCc3lRaV9JdGh0RmVwcUx5M3hhRUUxTUltbkZOU2RGaGR5OUdnekR2VVcyZGVWYUl5NE1YcmFuU1QtSEtoemMtdTRmUDhYOEJzR3E2VnQzWmlMYXNmZXJUb2EwVFFEQV9SdHIzZ0V4bzJqRmJ2UG5iZw?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-29T16:47:29+00:00",
+   "firm": "JPMorgan",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$14",
+   "ticker": null
   }
  ],
  "consensus": [
@@ -1694,7 +1718,7 @@
     "today": -0.7795,
     "high52": 360.83,
     "low52": 243.42,
-    "as_of_close": "2027-01-01T11:45:21.530754+00:00",
+    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
     "week": -0.7155,
     "month": -3.9274,
     "mtd": -3.9605,
@@ -1710,7 +1734,7 @@
     "today": -1.0516,
     "high52": 559.15,
     "low52": 349.2,
-    "as_of_close": "2027-01-01T11:45:21.530754+00:00",
+    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
     "week": 0.4259,
     "month": -3.4804,
     "mtd": -5.1375,
@@ -1726,7 +1750,7 @@
     "today": -1.3317,
     "high52": 243.37,
     "low52": 118.25,
-    "as_of_close": "2027-01-01T11:45:21.530754+00:00",
+    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
     "week": -2.9401,
     "month": -11.5274,
     "mtd": -10.4097,
@@ -1742,7 +1766,7 @@
     "today": -0.6695,
     "high52": 287.2,
     "low52": 196,
-    "as_of_close": "2027-01-01T11:45:21.530754+00:00",
+    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
     "week": -0.5124,
     "month": 3.3332,
     "mtd": 5.063,
@@ -1758,7 +1782,7 @@
     "today": -0.2836,
     "high52": 408.61,
     "low52": 259,
-    "as_of_close": "2027-01-01T11:45:21.530754+00:00",
+    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
     "week": -2.5465,
     "month": -3.9283,
     "mtd": -4.4417,
@@ -1774,7 +1798,7 @@
     "today": -0.2921,
     "high52": 779.8192,
     "low52": 520.26,
-    "as_of_close": "2027-01-01T11:45:21.530754+00:00",
+    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
     "week": -3.4277,
     "month": 9.1291,
     "mtd": 11.3218,
@@ -1790,7 +1814,7 @@
     "today": 0.6322,
     "high52": 463.12,
     "low52": 297.38,
-    "as_of_close": "2027-01-01T11:45:21.530754+00:00",
+    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
     "week": -1.6446,
     "month": -7.9452,
     "mtd": -6.3302,
@@ -1806,7 +1830,7 @@
     "today": -1.7374,
     "high52": 495,
     "low52": 278,
-    "as_of_close": "2027-01-01T11:45:21.530754+00:00",
+    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
     "week": -1.4913,
     "month": 13.3826,
     "mtd": 21.3969,
@@ -1822,7 +1846,7 @@
     "today": -1.4121,
     "high52": 658.52,
     "low52": 188.22,
-    "as_of_close": "2027-01-01T11:45:21.530754+00:00",
+    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
     "week": -2.988,
     "month": 0.8106,
     "mtd": 10.5825,
@@ -1838,7 +1862,7 @@
     "today": -0.9506,
     "high52": 366.5,
     "low52": 279.1,
-    "as_of_close": "2027-01-01T11:45:21.530754+00:00",
+    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
     "week": -0.2492,
     "month": -6.5649,
     "mtd": -4.3716,
@@ -1854,7 +1878,7 @@
     "today": 0.0963,
     "high52": 108.95,
     "low52": 56.56,
-    "as_of_close": "2027-01-01T11:45:21.530754+00:00",
+    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
     "week": -3.8147,
     "month": 3.3831,
     "mtd": 1.1367,
@@ -1870,7 +1894,7 @@
     "today": -1.1178,
     "high52": 216.19,
     "low52": 106.37,
-    "as_of_close": "2027-01-01T11:45:21.530754+00:00",
+    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
     "week": 2.4491,
     "month": 15.3834,
     "mtd": 26.4446,
@@ -1888,7 +1912,7 @@
     "today": -0.8498,
     "high52": 781.62,
     "low52": 629.28,
-    "as_of_close": "2027-01-01T11:45:21.530754+00:00",
+    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
     "week": -0.6576,
     "month": -2.1996,
     "mtd": -0.4516,
@@ -1904,7 +1928,7 @@
     "today": -1.0618,
     "high52": 762.86,
     "low52": 555.6,
-    "as_of_close": "2027-01-01T11:45:21.530754+00:00",
+    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
     "week": -1.1266,
     "month": -0.6806,
     "mtd": 1.7443,
@@ -1917,7 +1941,7 @@
  },
  "_metric_cache": {
   "AAPL": {
-   "fetched": "2027-01-01T11:45:21.530754+00:00",
+   "fetched": "2027-01-01T11:50:45.262395+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 3.2119,
     "26WeekPriceReturnDaily": 19.8041,
@@ -1936,7 +1960,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "MSFT": {
-   "fetched": "2027-01-01T11:45:21.530754+00:00",
+   "fetched": "2027-01-01T11:50:45.262395+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -9.1933,
     "26WeekPriceReturnDaily": 23.9161,
@@ -1955,7 +1979,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "NVDA": {
-   "fetched": "2027-01-01T11:45:21.530754+00:00",
+   "fetched": "2027-01-01T11:50:45.262395+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -39.8486,
     "26WeekPriceReturnDaily": -29.0137,
@@ -1974,7 +1998,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "AMZN": {
-   "fetched": "2027-01-01T11:45:21.530754+00:00",
+   "fetched": "2027-01-01T11:50:45.262395+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 10.2039,
     "26WeekPriceReturnDaily": 16.825,
@@ -1993,7 +2017,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "GOOGL": {
-   "fetched": "2027-01-01T11:45:21.530754+00:00",
+   "fetched": "2027-01-01T11:50:45.262395+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -17.268,
     "26WeekPriceReturnDaily": -16.4024,
@@ -2012,7 +2036,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "META": {
-   "fetched": "2027-01-01T11:45:21.530754+00:00",
+   "fetched": "2027-01-01T11:50:45.262395+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -4.548,
     "26WeekPriceReturnDaily": 28.1581,
@@ -2031,7 +2055,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "TSLA": {
-   "fetched": "2027-01-01T11:45:21.530754+00:00",
+   "fetched": "2027-01-01T11:50:45.262395+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 9.8345,
     "26WeekPriceReturnDaily": 2.0621,
@@ -2050,7 +2074,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "AVGO": {
-   "fetched": "2027-01-01T11:45:21.530754+00:00",
+   "fetched": "2027-01-01T11:50:45.262395+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 10.8674,
     "26WeekPriceReturnDaily": 7.8544,
@@ -2069,7 +2093,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "AMD": {
-   "fetched": "2027-01-01T11:45:21.530754+00:00",
+   "fetched": "2027-01-01T11:50:45.262395+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -22.1407,
     "26WeekPriceReturnDaily": -9.3044,
@@ -2088,7 +2112,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "JPM": {
-   "fetched": "2027-01-01T11:45:21.530754+00:00",
+   "fetched": "2027-01-01T11:50:45.262395+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -7.9885,
     "26WeekPriceReturnDaily": -6.3303,
@@ -2107,7 +2131,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "NFLX": {
-   "fetched": "2027-01-01T11:45:21.530754+00:00",
+   "fetched": "2027-01-01T11:50:45.262395+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -11.4083,
     "26WeekPriceReturnDaily": -15.6212,
@@ -2126,7 +2150,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "PLTR": {
-   "fetched": "2027-01-01T11:45:21.530754+00:00",
+   "fetched": "2027-01-01T11:50:45.262395+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 13.8792,
     "26WeekPriceReturnDaily": 88.5416,
@@ -2145,7 +2169,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "SPY": {
-   "fetched": "2027-01-01T11:45:21.530754+00:00",
+   "fetched": "2027-01-01T11:50:45.262395+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -4.5263,
     "26WeekPriceReturnDaily": 0.085,
@@ -2163,7 +2187,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "QQQ": {
-   "fetched": "2027-01-01T11:45:21.530754+00:00",
+   "fetched": "2027-01-01T11:50:45.262395+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -9.2556,
     "26WeekPriceReturnDaily": -5.2214,
