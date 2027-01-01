@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:46:53.155976+00:00",
+ "updated": "2027-01-01T06:51:59.387312+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -994,6 +994,18 @@
    "published": "2026-12-30T22:04:44+00:00",
    "firm": "JPMorgan",
    "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "MSFT AI Chief Warning Leads to PANW, CRWD Stock Upgrade by Analysts as Palo Alto Networks and CrowdStrike Benfeit",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRjJFUm4waWxvR1ZOMVJoOFh5amFpS3dwb0l4amhncG9JRnc5VWZZeTA1TW1MLUZtQW13NmJsbzRmRUJLUk8xdEhYZW4wLU9FT2ZDTEF4TjlQWEkxaHpkU1FUMlFvV090dTQ3aEwwd2JqRFlTblBwM0N5NmttN05fcy1qT3ZwX2NYamxfS3Y2ejZPaHdZbHFLeDFYTXVIOTJXRzczSV9FTE1hYk9peDY0UUppRmtCSEM3SjJERndRVXV3WHFTelU2SmRUMmtuTEJhYVpJV2QzOV9rQTZTZnFLZHlQdldXOG9Jdy0w?oc=5",
+   "source": "FXLeaders",
+   "summary": "",
+   "published": "2026-12-30T21:08:59+00:00",
+   "firm": null,
+   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -2182,7 +2194,7 @@
   }
  },
  "earnings": {
-  "fetched": "2027-01-01T02:47:18.492735+00:00",
+  "fetched": "2027-01-01T06:51:59.387312+00:00",
   "from": "2027-01-01",
   "to": "2027-01-15",
   "days": [
