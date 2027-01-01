@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:29:27.234789+00:00",
+ "updated": "2027-01-01T16:34:29.362320+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -12,18 +12,6 @@
    "action": "Target cut",
    "rating": null,
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "JP Morgan raises Morgan Stanley price target to $198, keeps Neutral",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVXZWUFp5MEdBX2pvRW1UeHJVSlNIREp3SERwa0xTLTNZeEJIUndYMlhVMjNuV1dWR0ZjajhjbFNpdEJ0T3hzOGVFQ2tubHlXcERxd1oyZzdpODJHSlAwU0h1aGdFVzROTEJlOFZuQnlvQWlSLXR0bF9tRVgwN21pQVc2TXlLTHBuYWs4VzNMUmx4eWNqeWRwM19OZ2Z2X2dvRUNFUVd2N2VNZDQtcE1jZDdCbUZfMHFYdTRyeXRB?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2027-01-01T11:16:27+00:00",
-   "firm": "JPMorgan",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$198",
    "ticker": null
   },
   {
@@ -87,15 +75,27 @@
    "ticker": null
   },
   {
-   "title": "JP Morgan maintains Overweight on SailPoint, lifts price target to $31",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMkxiMVJLR08wT3Q1ZWhYSmZBZTc0enZaRTFiWTF5UG5GU2tyckxvcEcxZnZEX2lud2pGVnVENDRPM1Yzdkcwb1E5Qk1pMms3LXVWcjk2ak9kRFJ6ZGsxVF9WNUM2Rm1mbWVKSkVGNDZPMk8xMEFFRnR5VmpLY1g0dWVITVhHeWVlRENnVlRvdmRHOUJuUi04Zm83X0lNRjZ4LVJqQTU0OGlIRmdqd292X2NpZEJXOFJTMS13?oc=5",
-   "source": "scanx.trade",
+   "title": "UBER Stock Nears Two-Year Low As Wells Fargo Warns Of Waymo, Tesla Competition — Downgrades Lyft",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcXlCbzNOWEJ4bHhLNGp0NkZOOGMwRE9GMW1nMkoyZldjUnBGSG5aOEJrNmZKeGZiNlRGS3VIdGt4TjZJNFJaazM2MDYyMmpLaVAzbW1RVksxdDFpalQxd1hhcmwwMkJiT0g1XzFQcUVrSmJYRGxXVTFkcDZYN0ROZ3Q5UjdDbnpJWVhGMWZDSS1LVzIxQk9ZSmgxSEZmNFZDWXdIZTZ6WlpwTmhMck1qdW5HNjFQYTVnc3NxcE5JZ29jNURxcFB5YmVRS284OVYtODlqdFg3TnQ5QmhjSFpEQUExTkhTZFZJZnNNSVJ3?oc=5",
+   "source": "Stocktwits",
    "summary": "",
-   "published": "2027-01-01T05:51:09+00:00",
-   "firm": "JPMorgan",
-   "action": "Target raised",
+   "published": "2027-01-01T05:31:30+00:00",
+   "firm": "Wells Fargo",
+   "action": "Downgrade",
    "rating": null,
-   "target": "$31",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "GE Aerospace, HEICO And 3 Other Stocks Downgraded By Melius, ‘Several Years Of Robust’ Growth Set To Slow",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd1hwMExoajFadTlNcHd6MUxJWGdEUUg0VFJtQVNjSEdvOERsMkZZSFQ2NUdZbUJ5MXJ4bWJxeUgxWE9MVkN5a0lFVkZnWWVOZWNYOUxxbHFFVU1QejBGeU1VblhZWFQtcFI4UjEwN0VmNmRzNk5leDk1MHJsSy1wTF90LWRLR0JJMGNGSkszSVVhMHRMOG43dUxrcDJ4cTVUeXo4akRjMFpnd2ZoaE5fVy1teDZVQlhyUjN4dW4xOFJfbnRwV2s5c3MxNnc3LWhnYzJSOVE4YTF6UQ?oc=5",
+   "source": "Stocktwits",
+   "summary": "",
+   "published": "2027-01-01T04:30:42+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
    "ticker": null
   },
   {
@@ -107,6 +107,30 @@
    "firm": "Goldman Sachs",
    "action": "Upgrade",
    "rating": "Overweight",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Tanfac Industries Ltd Downgraded to Sell Amid Mixed Financial and Technical Signals",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUEdxRTdPVUdIdVkyZFlqQzBGdHM3S1RrRGJrSDFSWUZvYkJRLXBjQlUwNzdUTWc2R3oyRS1UU0k4SnBkaUxPTmJxT3FPNzBqZ0pMSU13ZGg3Z0tCOWZ3WjJ6QjRIaHBGZ3N6cEVZNjZfNzJ2WHBvOFFOZ01tRnplY3oydDF5V1BXWW5TVmN6cUNGdEJHYl9FcnJ0VjBzWmo4QUphbjA4YzVaNGR1WHR3TG1mWmZaZjRKeU0zT2dkRGMyRzdRcGtUSkFzbUhybjhxVDQyOW1LMXdPZ3p5aEE?oc=5",
+   "source": "MarketsMojo",
+   "summary": "",
+   "published": "2027-01-01T02:35:51+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Sell",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Z F Steering Gear (India) Ltd Downgraded to Hold Amid Mixed Financial and Technical Signals",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOEhWbjJIMmppem5TR2x4bms5amlhMzlyRjl0TGtNTnZJdnRXSmt1dTV6Uml1dkZ0eEpuS0FZeWVXMjltRkEzV3B2ME56aWJjT2ZuY01rYVZVbG91d2ItMkJnakpmTXA1SU1CU1BtVEZBUDhKSnpIeU9vdHVVZnl5SmtzLXp6TXY3STBPdmNMZnczQ1dzRENEWEJORi1nZmg3bUxfd29yVXR3aU1wVDY3akU0N3NaU3V1Nm1JbGxyUEF1a1N3cGFMdE81VDhZLWxtUS1FeExvNFllNGpPZUU4bmRkT2dldw?oc=5",
+   "source": "MarketsMojo",
+   "summary": "",
+   "published": "2027-01-01T02:35:00+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Hold",
    "target": null,
    "ticker": null
   },
@@ -135,6 +159,18 @@
    "ticker": null
   },
   {
+   "title": "Baird maintains Neutral on Paychex, raises price target to $121",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZDlvN1Nhb3l0d3p1anBmYW1qaGZoQVNMMUJxd3E4UHVhRlVMOW85YnVZZjVIVG9XUkhicGRrLWF2dWQ4dGJEM2pIQ1RFWFZ3S2phUVc3Zkd6Ti1LOUg0cVVEcUdoaVAxUGc1cFVQaUpnQl9NS0QzM1QzU2xhcTVMdVE0OExzeXRKdVB0Y2FDTFFjU2I5UlowNTM0VUxHejQtLXBRSHIwcVZ1SWhFX1BIbXlB?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2027-01-01T01:43:58+00:00",
+   "firm": "Baird",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$121",
+   "ticker": null
+  },
+  {
    "title": "CAT Stock Gets Barclays Upgrade: Analyst Says ‘Lagging’ ISM, Price Cost Relief Will Carry 2027 Earnings",
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTlI4NTV4S2gzV1p5T3JYT0ZSNlBIZVFaRkgwUU10enVSak5JSDc1S2tSY0lEbXc0VGV4TkFPX0hTMUY1dldkS0xuS0J6R0Z5SGE0WXpqQTNEMzNmdHFmLW1DcGRTOWZ1cm5DdmUwMndNcm9nOS14MUJkZjhvMGFmTWVTMzlvUjFEQlNoVUdaVjl4aU42Y2tYaU1nQVYwMjc2LWgxUjJPRlZwVElKcmV5RXdOT09uREY1Q0NrMmhCYmFMcmoydmpwWDMzbzhWcWNoaTEzZlRfSDN3eWRaOTZnemQxaWRTM283UnhPeWdzckV0UDQ3cXc?oc=5",
    "source": "Stocktwits",
@@ -156,30 +192,6 @@
    "action": "New coverage",
    "rating": null,
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Arete Downgrades Uber, Lyft To ‘Sell,’ Warns Of Autonomous Vehicle Disruption —What Investors Need To Know",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSnBCeEVEcUw4LWE3M2JEVzRtT1AtZEFfcmFwdWlEQWhDb3Bra3BSbDdCMVhYMkFqeThvZ1hDZHZ1RUJDb3ZULWFQMnYwX3g2Z0lOUTB4NUt4ZFlYX1A3Rm9DVjBCMzA0X3JpRy1FdjF4WVEtVHI3U1p0b0V0UzBOanl2XzFmVS1JSE14eVY3SkhoYXZoZ283a2xVVjJlai1pWDlpQ0dNMlZhcWlhNktuTnZvWWE2N3BSUGxDZHF5VG1zUEx1ZEZoS2pPSHM0NldXTDg0V045QnFwUjNsUlZIOEZ4eElfNU9MWVNMc3JUR1FRQUdYNmhZVw?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2027-01-01T00:33:48+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "JP Morgan raises New Jersey Resources price target to $64",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRHBUTjB0VmN2XzgyQlhBdk1OT2NuVmVWVmFKTlItbGwzWUtYNmdJM2JHMnE4S1ZsY3REVGJ4T1YyOFJlUUdqRC0zamY3S1RkcDNXYzRkQTBXeEc4OTFRRDM4eE82VXo5V2t6ajJTQ2M1bWUzZ2h3cU5qZWxId2RNVHNKNVA1N1dnRVBLRlNSWmY2Y29qbGhBaGNUYXlnNDFQNEJ2OWl3WGN2OWw3dmVr?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2027-01-01T00:25:31+00:00",
-   "firm": "JPMorgan",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$64",
    "ticker": null
   },
   {
@@ -243,15 +255,27 @@
    "ticker": null
   },
   {
-   "title": "SPHR Stock Slapped With Downgrade As 'Wizard Of Oz' Interest Cools, But Retail Is 'Extremely Bullish'",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYmQ3Q2hTNjNVZTNyanpXS2E0SzIyWEtQTHhBdXZwS1Y4UnNoRTJHZFBwM08xNWlsWTAtVUs0ZnVBLXltUV9vdHI1c1M0bndlT0k0cVR3blh4TktQTU5zVWtpcF9hRnVmbTB6SGItbGFCWF8xRWFuY3VfV1hkaURfWkM1VDhNcndYQ0FqT1RRVXJIdzE3VWNfWUFUTnQ0bW1nRGY4N01QbmZvUVJGX1BhMzZZT2hocWlPLVhLd00wMkg1WUplbFpleTRLLUlyNndtWUVxS1ZBUERydUtPcERENU5KdG5TV3NBdWlKTy1EX3FiQQ?oc=5",
-   "source": "Stocktwits",
+   "title": "Jefferies lowers Alpha Metallurgical price target to $130, maintains Hold",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdEdCUXczWlJkOVJLM21YdkVuWTBzMTBNTFBYU18wSmRjcjZhM3IzX2IxWkszMzdlaGltNXZLNGlNdVUzSkdQTzRnbEhZT2NDT1Y1QlhaZFJyVFFzWUxfMG5GNWFxMlltRkJaeWx0QzVFVmM5OTdxMXJCeGhwZWZkdlo3ODVJVk1pM1JNZkV0b3IzNlIycWJVWVd6czdKV1lLSk1SZ1NwVFRSV3hMMnlrWFVHZUxVNUFyWlhVTk05NUZJelU3?oc=5",
+   "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-31T20:54:26+00:00",
-   "firm": null,
-   "action": "Downgrade",
+   "published": "2026-12-31T21:05:01+00:00",
+   "firm": "Jefferies",
+   "action": "Target cut",
    "rating": null,
-   "target": null,
+   "target": "$130",
+   "ticker": null
+  },
+  {
+   "title": "Cantor Fitzgerald maintains Overweight on Rocket Lab, cuts PT to $111",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXg0MXFGTFlOcXZzZkMzcXN3SXlQUHV6OFlfS1RrZVdtM1hBMzBHYTM4bG5pZFpUemtsZ0xnTHgyc1I1TDJpUDIwUmMyY01SMXZMVFBtSVNoVVVGMlV3QkpGenVPSzhoVTg1ODhpY194aUlBaXF5OG83VGlWVjQ3SXA2M2RmZ3FITk9zaEdhYU9LVjQ5Skg0U09qVHVnQW5jenMtX29XbUd5eEtlZzdKbzM5aWt2TTBGd2c?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-31T20:56:40+00:00",
+   "firm": null,
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$111",
    "ticker": null
   },
   {
@@ -504,6 +528,18 @@
    "action": "New coverage",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Consolidated Edison price target raised to $120 from $112 at Argus",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNXhDM09Rak85QUhKLW1pTEktZzVmalRBOWV2SDltOWVZdUNnci1EQ2ZXM2RiX2stNUdubEN2V21Nbl9EbVNwZWVEd2JGbFJERmRCTUNWVE9aRUU1MFJ1cXh4XzdKcGwyNVJpVllaeWszMThBdWhlQ055OHhESEdScFhmN2k3VmN6LUxvdW9VRkNGUVdwUmYyaVZ6MnJFM1JrTm5TOVU1ZGhNU2xLQmg5emRnTDU?oc=5",
+   "source": "TipRanks",
+   "summary": "",
+   "published": "2026-12-31T16:40:10+00:00",
+   "firm": "Argus",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$120",
    "ticker": null
   },
   {
@@ -963,18 +999,6 @@
    "ticker": null
   },
   {
-   "title": "Wells Fargo raises Crescent Energy price target to $22, keeps Overweight",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZmRfMlNCcWcyZXg4NkFHbHQyb3pJMEtCbWZDeG1FTEozRWJHYU4ySWpIYVVMNE1CQUtYTXVKWjNJU19nNGRTN3FLSlNRazloNDh3UFpXRFVGc0Z2WVNLWGVBa28xWmhMbXN6aW9zRnVobEdHVjYxalR1UmJtQldQLUdnbXVQNDljSXZEWm5uS2FrZzZrdW9mQ3hFR2E2dlNOemcyWlg2NUJYWGtyTW5YdWFOcUtLaGN1SlF2cVM5TldhQQ?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-31T11:41:30+00:00",
-   "firm": "Wells Fargo",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$22",
-   "ticker": null
-  },
-  {
    "title": "Wedbush initiates coverage on ExlService with Outperform rating",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVUxheUFsYUxCb2x5NjEyWW94VmhzZDNXZUphUHlxem5VTEIyU3gwbzIzM0p1TFJFVXNENGc3TUNwbkJhaEtDaklDclRkQzBHRDRoeEJBQWJwdHByTVIyeld3MFpRSWwxME0tTVZBa1FxaDQwVVAzRGpRSVlqX3dNN0lFQTVtOVR3d0NNZEtjeGdzZ3NfWVkweWhjVGw0bWxqSlptQ2tKb0xmcGh4RnpNSmJB?oc=5",
    "source": "scanx.trade",
@@ -1155,6 +1179,18 @@
    "ticker": null
   },
   {
+   "title": "JP Morgan maintains Overweight on Welltower, raises price target to $273",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcDVFeG1aRUpTX3BPMXpHbUh5X3daNzFEUWdQaEpSaU1OMDdaQnhNQ05fM0piQUpsQnI5a3p1d2d2MFRaWmRFekRBQTNHOTV6ZktKS1JhQmpaaW4tREVjMkh5Zk1aanZCRzJkb0VhNDQ0VGV1WTdRZno0RW9GaDROYVk1aFRLSVE4NTBXODd2ZzRjWDYtU0VpWi12elZJbnYyZ0J0S2tzMGtLa0kwVllGTUlaYmNSclB4N1lxRlZ3?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T17:27:31+00:00",
+   "firm": "JPMorgan",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$273",
+   "ticker": null
+  },
+  {
    "title": "JP Morgan lowers TPG RE Finance Trust price target to $8, keeps Overweight",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMUR0UHhTMWpVTk9aZG4xSExXaHlMVnJxbTlfTU5YMF9ST2NGak91bWMyTWk1WjFXRTdnMm1SamxGX0RMOV96b1N6cnh3QWl3dWh2d2p1VnB6ZWtRRFNzQzRQRVpIblhnbmdMbWJ6RlNjRzF1VGg5VUhHeGF1ZHRNVHM2Q1hmVWYwOFJpbG5zdmxPZ2RSdGl1NzlaeUZOSVI4NGN3dTlrdzdWcC16SHg4ZldkMzVnb2VncmlRa05SdUJuU1Yz?oc=5",
    "source": "scanx.trade",
@@ -1188,6 +1224,18 @@
    "action": "Target raised",
    "rating": null,
    "target": "$310",
+   "ticker": null
+  },
+  {
+   "title": "AI Exposes Cryptographic Flaws, Global Banks' Encryption Upgrades Could Cost $25 Billion",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02WlI1YUdXVXlMWUhTOURUQnZJQ0VYYXhlaUpTYWp0eDkxd2JwX0NQUUdTWVotMGJybTlxYVlfRjJvZUxBcndSRHBjOU5STEtXcnhpNklfYjFHTS1WQ3kzX0dTUjVIYWI1NER4STNnQmM4Z0twSkE?oc=5",
+   "source": "BigGo Finance",
+   "summary": "",
+   "published": "2026-12-30T15:55:00+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
    "ticker": null
   },
   {
@@ -1248,6 +1296,18 @@
    "action": "Target cut",
    "rating": null,
    "target": "$42",
+   "ticker": null
+  },
+  {
+   "title": "JP Morgan cuts Array Digital Infrastructure target to $43, keeps Overweight",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRHVUUlJDNXpTMXI4MEZhd0JoQmU3RGdwT1dfMmIteE9CbmdBLWpLZFB4QkkzeHNsTVkxUTZZaVBVb1FCYUxzU1A4ME5ESmliZXlGNFRyMm52NGFjM0pfSGwtaGZ5Qjh0M1JUYW9DSzU3Um1tWVBMc1lXRmtfSEY5RlJkLXhacE5UTUJzWW5CTUphSWpwUG5nVXpfME8xaFB3UlYtRXFPZFlSb1V6RlMza0hIRlI2S2stU205cEpjS1Zjdw?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T00:55:34+00:00",
+   "firm": "JPMorgan",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$43",
    "ticker": null
   },
   {
