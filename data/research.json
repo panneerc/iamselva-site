@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:47:18.492735+00:00",
+ "updated": "2027-01-01T02:52:36.132730+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -39,15 +39,15 @@
    "ticker": null
   },
   {
-   "title": "Stifel lowers Under Armour price target to $5, maintains Hold rating",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ3pzb2tWU3FyWEtRQ3REZXNURWFaU1FQcEkzTHZUTmFaMFdROXl1NmNFRjRsSkF3bExMeTlETl9UdS1od2dMZFlLS0FIa3FDZml4OHBfMG56RmRHbjBqcF9SODhzMGliUDN4RldEZDlnOTlydXhtYi05OUliRWMxTUxSaHVjNVpwSnBtcTViVXNXV1RJb2dYZUJ5U3M5YldHd2pRMUNLWHBrNENWeF9mc1VGNUhnaUd6OEN4Wg?oc=5",
+   "title": "Jefferies lowers Alpha Metallurgical price target to $130, maintains Hold",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdEdCUXczWlJkOVJLM21YdkVuWTBzMTBNTFBYU18wSmRjcjZhM3IzX2IxWkszMzdlaGltNXZLNGlNdVUzSkdQTzRnbEhZT2NDT1Y1QlhaZFJyVFFzWUxfMG5GNWFxMlltRkJaeWx0QzVFVmM5OTdxMXJCeGhwZWZkdlo3ODVJVk1pM1JNZkV0b3IzNlIycWJVWVd6czdKV1lLSk1SZ1NwVFRSV3hMMnlrWFVHZUxVNUFyWlhVTk05NUZJelU3?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-31T20:52:10+00:00",
-   "firm": "Stifel",
+   "published": "2026-12-31T21:05:01+00:00",
+   "firm": "Jefferies",
    "action": "Target cut",
-   "rating": "Hold",
-   "target": "$5",
+   "rating": null,
+   "target": "$130",
    "ticker": null
   },
   {
@@ -84,6 +84,18 @@
    "action": "New coverage",
    "rating": "Hold",
    "target": "$44",
+   "ticker": null
+  },
+  {
+   "title": "Freedom Broker initiates coverage of Slide Insurance Holdings at Hold, sets price target at $23",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdHRtdjVrcnpzVXVaazJOaE5qMHNHY0o1UmY5LTZTOVBycjFRMm0yeVl1bDYtRV9XVjhWVmtLWTR0el9hR0RNYTR2XzlpbzlHcFJGN0lFdVBjYnhEaWN4ZVplLWlYaFhNcXkyNTJjaUZ4VHUzdFpaUFZUVmZDS2czUFdkbXcydGoyT1d1bjM0bWpSS19KaEd0U0RqVHZRM25MdXNnSVl1R18tUGVJNTkzQ292MXVZN1dXS2pkUXZsN0t5MEtHX2lERDZ4UGQ2dWxRWDNDSXVwSVViMEJuYTRDUzJiOF8xWnhpa3VN?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-31T20:35:05+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Hold",
+   "target": "$23",
    "ticker": null
   },
   {
@@ -471,15 +483,15 @@
    "ticker": null
   },
   {
-   "title": "Jefferies Maintains Buy on Core Natural Resources, Raises Target to $90",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTDJpbGR1SkNKT2dpdVlpMFNUTGhSUV81eGhKZm4tb0djNEZPUEU2UzExaHFXaC1NeTZZTTMxT2J0Mm5iNTlqV3dDLXI3NzZ6YThKN1BaZzNRV09ybW9VUmlxNzlDNVhEUWM0QVdXbmFhVFdrZ184bDdvTHY5MmRUb09yWjZxaVRHbFRmSkZQNlg5bzhTR09lTWtwWk9JYndIWDJNZHVtck9LMGYxaVFKN1ZybmZRc2xt?oc=5",
+   "title": "Keybanc keeps Overweight on CenterPoint Energy, cuts price target to $46",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcTl1Tkh1ZDdUTVJhSmZLcEUwSlF2QndPM1FJc1E0eEowcEZScVhPTFh0UFJMODNHUXlHWGxDRl9ZTU5qY3hnckV2Vy1QQS1Kdmt3bVNTazJOck9rSWdGQVl4M25sazFxTEo1ZHFWUDI5RW02UVdDN2FkMmR5WmZIdnVIUXVpSXcxLVUwLW1NSnhyOE16X3NuQWU1WktZY09kWmpYdFQtSktUUmEwVGdCN2oxRmU3SnlubWV3d3R0YXRkMGktTkNPaWZUM3NpV0U?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-31T15:15:17+00:00",
-   "firm": "Jefferies",
-   "action": "Reiterated",
+   "published": "2026-12-31T14:50:34+00:00",
+   "firm": "KeyBanc",
+   "action": "Target cut",
    "rating": null,
-   "target": "$90",
+   "target": "$46",
    "ticker": null
   },
   {
@@ -828,6 +840,18 @@
    "action": "Downgrade",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Petroleo Brasileiro S.A. Petrobras Stock 12‑Month Price Target Cut to $21.02, Implies 44% Upside",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOS2t6bmt6QlJPeGZsODF2MFl1SnlsUnh2N2VNM0hxZUZDd0w5VEtXRGFvdk1uLTlPMVM4blNIMktib3ZNOHExU2ZHTTNVanRQMS1DRWs1bkN0QWxWai1mcjd6d0laM2Jyc1F2Q0ZtbmlRMFpLeV83LVUwdk1tQnVfZDdBSlJQNDN6M0ZfckJNOFRRM3NzYUw2d3c3dC15UVdZX3ZyZzdSNkd4bThpLThWWnZBcm9yWklLVTNMRERWV0NKV1FMSTFfQXpqWGdMcWF5dVlvMUVhVjI0R0EyNzlRR1pTWlUzdUhrc3c?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-31T07:20:00+00:00",
+   "firm": null,
+   "action": "Target cut",
+   "rating": null,
+   "target": "$21.02",
    "ticker": null
   },
   {
@@ -1345,18 +1369,6 @@
    "rating": "Hold",
    "target": null,
    "ticker": "WYFI"
-  },
-  {
-   "title": "Nebius (NASDAQ:NBIS) Slips on the Nasdaq Composite After Cantor Fitzgerald Downgraded It to Neutral",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMDh0TXhyUHdKWXZ1LUYxaGpSZkFVcVV6WkN4QXZ2YmZfWnRyV0NMQWJPNUlFSHFYd3VRMXlXVXlqeHZCTnVkaTJNNWE3T3Q2ZGRpWFBJa1dFVkZhUmVweDVELUdpTXZhMEVLUTBfMHFyMVhYak0xUDh3Ym8tdXV5Ni0tM0I5b2ZzS251eUV3UGRfMjhMOGlEMS1CYkVWVUg0MGQ0aU5IRkU1TFJZRlRmaVhRcHZhRTJJMC15NWprXzJhaXdnRWJVcDV6V2lVR1hROHh3cG44Qng0SFg4c0RUR0QwY1FPWEtPcUxV?oc=5",
-   "source": "Kalkine Media",
-   "summary": "",
-   "published": "2026-12-30T09:24:00+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Neutral",
-   "target": null,
-   "ticker": "NBIS"
   },
   {
    "title": "Suncrete (NASDAQ:RMIX) Upgraded to \"Sell\" at Wall Street Zen",
