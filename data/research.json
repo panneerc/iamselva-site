@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:03:56.747101+00:00",
+ "updated": "2027-01-01T16:09:10.541350+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -12,6 +12,18 @@
    "action": "Target cut",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Citigroup upgrades Adecoagro to Buy, lowers price target to $9.75",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa1Zwc3pQTk10MmU4V21mR3c3RGVPdmFzVG5BUkRvVHR6VDEwU0FQNm5KNUladjFDbzE4b3FpSU5qYTRLSVF0LUdTcWI1VzFQUmRLa0ZvckRnRTBtNmNZUm1lYVIxUU9oT2dhOVBDMkJYZFBNVXRDSWY4a2VyRFFiT1BiRzBRcXJXcFZpWTBDblVsVV9IQ1VhVXliNE9USFA4ZEhHRXhKVU0tZ1hSdnV6bkZvRGU?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2027-01-01T11:37:38+00:00",
+   "firm": "Citi",
+   "action": "Upgrade",
+   "rating": "Buy",
+   "target": "$9.75",
    "ticker": null
   },
   {
@@ -58,30 +70,6 @@
    "published": "2027-01-01T08:34:55+00:00",
    "firm": null,
    "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Morgan Stanley downgrades PDD Holdings to Equal-Weight, cuts target",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa3dxa0JHR2dGY3lWaEtKbkZOcnRzNEl2bzJTcHl5ZkJnVjFHWFNzZ004cGlyZVhEU2NYNXdmNG02YUtjdm44MmpLWmpycmI4YjhHTGRLVW5EUUQ5LWpsVE9HOHhlQU1ZV0hTZERCVExSdTNnQ2hWbEhweFktWFpVVHJKNGIzNTJlYjhsTmVRQThiMEg3RUw5Nlg5SmszNTh5UWVvSVBmY1ptSnBXV0JrVjNQaEV2cVZsQXVpTg?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2027-01-01T06:02:19+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Downgrade",
-   "rating": "Equal-weight",
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Skydance Could Outscale Netflix, Disney, Says JPMorgan In Upgrade",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV2Q2OE5PV2ZteFdyNzN3TExiTnV4RnRlc1BmMzV4R0NJVnNmdjZMdmpZQjBzTmxSVU1iS1VsRkxEN0JBdF92ME9yQk9PVW5FVDNkWks1Q3JIT1JoeTZFTlpnLWhtY2RMOVh4d1l3OExnWVVnV1hCbF90M2JqczJicjNPYnZBMXhvWlFwZEliN09Na1ZpOG9jelVXVHlpNUFiNnZ4MC0yLXNNT0hpRDFIRGRhdnBFMnB6aGtnZkpabFZ5c2FWbnNPQg?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2027-01-01T05:33:25+00:00",
-   "firm": "JPMorgan",
-   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -231,15 +219,27 @@
    "ticker": null
   },
   {
-   "title": "Rothschild Initiates Coverage On AVAV, KTOS, NOC Stocks – Flags Changing Warfare And Rising Military Spending",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNNlNnMUREN3BMeXdWZ284NFZfUzRUQUlPUWJWVk1qcnBDVk1zLWQ4Z19URDVaVm5GZ2JfLXVTSlRGU3FQeFhhNzZvOTlkUzFnb1BGT29nZWlpZnZwZXF5anBqcldvNUNUSElxMzFNMERCOUVJbXg5N1E5RVZicm8tRExSU19JSExSWEpERE9rUG9XSjlxUVV4THU4QTVYR2RUZi1uSjM1V3I1LTZlNEZRR1Q2VG9SYVRFZXN1ZlVENlVhWnpURnJ6M0tzbEZKeThWbGM4OERSZmVwTjNNeFRYbFFzUGtJdEgzLUNhMkNjOXNqN0tHWGp4R2Nmak9DZw?oc=5",
-   "source": "Stocktwits",
+   "title": "Jefferies lowers Alpha Metallurgical price target to $130, maintains Hold",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdEdCUXczWlJkOVJLM21YdkVuWTBzMTBNTFBYU18wSmRjcjZhM3IzX2IxWkszMzdlaGltNXZLNGlNdVUzSkdQTzRnbEhZT2NDT1Y1QlhaZFJyVFFzWUxfMG5GNWFxMlltRkJaeWx0QzVFVmM5OTdxMXJCeGhwZWZkdlo3ODVJVk1pM1JNZkV0b3IzNlIycWJVWVd6czdKV1lLSk1SZ1NwVFRSV3hMMnlrWFVHZUxVNUFyWlhVTk05NUZJelU3?oc=5",
+   "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-31T21:22:03+00:00",
-   "firm": null,
-   "action": "New coverage",
+   "published": "2026-12-31T21:05:01+00:00",
+   "firm": "Jefferies",
+   "action": "Target cut",
    "rating": null,
-   "target": null,
+   "target": "$130",
+   "ticker": null
+  },
+  {
+   "title": "Cantor Fitzgerald maintains Overweight on Rocket Lab, cuts PT to $111",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXg0MXFGTFlOcXZzZkMzcXN3SXlQUHV6OFlfS1RrZVdtM1hBMzBHYTM4bG5pZFpUemtsZ0xnTHgyc1I1TDJpUDIwUmMyY01SMXZMVFBtSVNoVVVGMlV3QkpGenVPSzhoVTg1ODhpY194aUlBaXF5OG83VGlWVjQ3SXA2M2RmZ3FITk9zaEdhYU9LVjQ5Skg0U09qVHVnQW5jenMtX29XbUd5eEtlZzdKbzM5aWt2TTBGd2c?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-31T20:56:40+00:00",
+   "firm": null,
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$111",
    "ticker": null
   },
   {
@@ -1023,18 +1023,6 @@
    "ticker": null
   },
   {
-   "title": "SMS Pharmaceuticals Ltd Downgraded to Sell Amid Mixed Financial and Technical Signals",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTkxiUDAyMEFPcHdENHlzcVVCRXJYLVFqN0RjMUdsMFFuVVZFV25GRlg3cGxtR1FDZzJuNWd1TWZkRUJZYUpUckZGX0hiQ2RPRlNrc192c05YLXNIZ3pGWnU3TjlKd3dPYmZSaXNmTG5uYURHRXBNNnN2aERPVVUweW85STNRTW8wRVcyNHB4OVhZNXZMbzYyQ2w5eFB0MnBVcVVvN01yT3BZX0xsZFpHOVplekJ4RHJ5RWtPd0ZvTzVINVE3MDJBc3U2OWFmV1JNZkFuMnU1bXhtVGNRNWI2Sw?oc=5",
-   "source": "MarketsMojo",
-   "summary": "",
-   "published": "2026-12-31T02:38:45+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Sell",
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Sakthi Sugars Ltd Downgraded to Hold Amid Mixed Financial and Technical Signals",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTllEMnlQWHpCU29faUJScFp4Yy1WYklCR1ZvYVJiWXhSdVZ1azRORlRTamdGS1doMEluQ0hHZ1VsRGJCc094Mmc3MGJzbUU4LTV4UkZJMUhFcEVabUVzMlZaS0Y5UU5ESUdOOG85WjZ4ZXc0VTBid3c1ZEVWT3NlYktMRC01MzAyMHdUV3hmUTZzY2Zjc19GQ0E5Um5sR2dtMV9fd1NESnd0Rlh5UmdEd0RBNkowLTRzSnpOdHpBeTFkRWRlUG5ZRm92T0NWWnNIc3BNcjFpVHU?oc=5",
    "source": "MarketsMojo",
@@ -1119,18 +1107,6 @@
    "ticker": null
   },
   {
-   "title": "Solana Falls 56% for the Year, Market Value Wiped Out by 81% as Technical Upgrades and Wall Street Adoption Fail to Deliver",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qSzBTMktKZ1daTFhIeUR1bWZfanJzRS1rWkF4MjdBQTBUZXJnOHJ5a3BmQmlNX1RLalpuVmVWLW8zTlJMWi1RV1h6RU9haWRvMDJNX3lJYkJRSHJIclJPMGhpUEFYMHY0ZnM1eU1YckpwcFFjbEE?oc=5",
-   "source": "BigGo Finance",
-   "summary": "",
-   "published": "2026-12-30T18:15:00+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Morgan Stanley raises argenx price target to $1180, keeps overweight",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWnZiNUZUeGxobGVSR0F4SzYxSTFGekw3V0pQLTBJdk82NjB6LU1wV215N0psRGFQTnQ3SXN4NzB6Ny1RZ19XZEFRbEQ0M29zaFIxdlV2eERVZUkxRGlxc05ONjdqY1VSa3RSNmZ2RE5IeDYtQndKOVhxcC15Nmxibm1TNHNKbldEUHZienZLX2lyNE9GakFuLUJHNkVkMGJwRV9DZVd0UGJTSGtQaUpIaEhQSWRmV0RTd0x4Nw?oc=5",
    "source": "scanx.trade",
@@ -1176,6 +1152,18 @@
    "action": "Target raised",
    "rating": null,
    "target": "$273",
+   "ticker": null
+  },
+  {
+   "title": "Piper Sandler initiates Bread Financial Holdings with Overweight rating",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSExzeGsxLWJsNGV0NHJ5ai1oQlo3OHc1QWNScjhDNHhscXFiSERuS3dkeHV5UWI3b2NfZ0ZtY1pyUDczWjdsZnRfR2VwTXk5SEgtdWNWa3lzYlFnNUNfMTRuS180c0JKbHAwUEFvNmY5eXBJaHhMU0h5VHBRWkpQZjIzQVZ0cUFfRnhNM2xoN3dIeUNoZk1fZ3FnUG00c3VzRHVrWDFfaExRSzJWcU91YmVrZXNJZFp3LUt1eXBZYUE?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T17:25:39+00:00",
+   "firm": "Piper Sandler",
+   "action": "New coverage",
+   "rating": "Overweight",
+   "target": null,
    "ticker": null
   },
   {
@@ -3898,7 +3886,7 @@
  },
  "_rec_cache": {
   "AAPL": {
-   "fetched": "2026-12-31T16:08:33.338189+00:00",
+   "fetched": "2027-01-01T16:09:10.541350+00:00",
    "latest": {
     "symbol": "AAPL",
     "period": "2026-12-01",
@@ -3919,7 +3907,7 @@
    }
   },
   "MSFT": {
-   "fetched": "2026-12-31T16:08:33.338189+00:00",
+   "fetched": "2027-01-01T16:09:10.541350+00:00",
    "latest": {
     "symbol": "MSFT",
     "period": "2026-12-01",
@@ -3940,7 +3928,7 @@
    }
   },
   "NVDA": {
-   "fetched": "2026-12-31T16:08:33.338189+00:00",
+   "fetched": "2027-01-01T16:09:10.541350+00:00",
    "latest": {
     "symbol": "NVDA",
     "period": "2026-12-01",
@@ -3961,7 +3949,7 @@
    }
   },
   "AMZN": {
-   "fetched": "2026-12-31T16:08:33.338189+00:00",
+   "fetched": "2027-01-01T16:09:10.541350+00:00",
    "latest": {
     "symbol": "AMZN",
     "period": "2026-12-01",
@@ -3982,7 +3970,7 @@
    }
   },
   "GOOGL": {
-   "fetched": "2026-12-31T16:08:33.338189+00:00",
+   "fetched": "2027-01-01T16:09:10.541350+00:00",
    "latest": {
     "symbol": "GOOGL",
     "period": "2026-12-01",
@@ -4003,7 +3991,7 @@
    }
   },
   "META": {
-   "fetched": "2026-12-31T16:08:33.338189+00:00",
+   "fetched": "2027-01-01T16:09:10.541350+00:00",
    "latest": {
     "symbol": "META",
     "period": "2026-12-01",
@@ -4024,7 +4012,7 @@
    }
   },
   "TSLA": {
-   "fetched": "2026-12-31T16:08:33.338189+00:00",
+   "fetched": "2027-01-01T16:09:10.541350+00:00",
    "latest": {
     "symbol": "TSLA",
     "period": "2026-12-01",
@@ -4045,7 +4033,7 @@
    }
   },
   "AVGO": {
-   "fetched": "2026-12-31T16:08:33.338189+00:00",
+   "fetched": "2027-01-01T16:09:10.541350+00:00",
    "latest": {
     "symbol": "AVGO",
     "period": "2026-12-01",
@@ -4066,7 +4054,7 @@
    }
   },
   "AMD": {
-   "fetched": "2026-12-31T16:08:33.338189+00:00",
+   "fetched": "2027-01-01T16:09:10.541350+00:00",
    "latest": {
     "symbol": "AMD",
     "period": "2026-12-01",
@@ -4087,7 +4075,7 @@
    }
   },
   "JPM": {
-   "fetched": "2026-12-31T16:08:33.338189+00:00",
+   "fetched": "2027-01-01T16:09:10.541350+00:00",
    "latest": {
     "symbol": "JPM",
     "period": "2026-12-01",
@@ -4108,7 +4096,7 @@
    }
   },
   "NFLX": {
-   "fetched": "2026-12-31T16:08:33.338189+00:00",
+   "fetched": "2027-01-01T16:09:10.541350+00:00",
    "latest": {
     "symbol": "NFLX",
     "period": "2026-12-01",
@@ -4129,7 +4117,7 @@
    }
   },
   "PLTR": {
-   "fetched": "2026-12-31T16:08:33.338189+00:00",
+   "fetched": "2027-01-01T16:09:10.541350+00:00",
    "latest": {
     "symbol": "PLTR",
     "period": "2026-12-01",
