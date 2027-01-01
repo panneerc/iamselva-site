@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:47:02.167029+00:00",
+ "updated": "2027-01-01T14:52:16.718970+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -12,6 +12,18 @@
    "action": "Target cut",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "JP Morgan raises Morgan Stanley price target to $198, keeps Neutral",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVXZWUFp5MEdBX2pvRW1UeHJVSlNIREp3SERwa0xTLTNZeEJIUndYMlhVMjNuV1dWR0ZjajhjbFNpdEJ0T3hzOGVFQ2tubHlXcERxd1oyZzdpODJHSlAwU0h1aGdFVzROTEJlOFZuQnlvQWlSLXR0bF9tRVgwN21pQVc2TXlLTHBuYWs4VzNMUmx4eWNqeWRwM19OZ2Z2X2dvRUNFUVd2N2VNZDQtcE1jZDdCbUZfMHFYdTRyeXRB?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2027-01-01T11:16:27+00:00",
+   "firm": "JPMorgan",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$198",
    "ticker": null
   },
   {
@@ -48,18 +60,6 @@
    "action": "Target raised",
    "rating": null,
    "target": "$232",
-   "ticker": null
-  },
-  {
-   "title": "INTC Stock Heads For Worst Day In Over 2 Years: ‘Strong Beat’ Fails To Offset Weak Q4 Outlook, Analyst Downgrades",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOZGZGdWFBNlZ1OHIycUs5bzRrQzBVSzZldUdpZDBlM2kyV0lFRHoxMFNZbVJram9Vb2t6Y1JQNXA5SkNUYy1MQnVsRk1kLWdqd3k0WG5QcUFjYTdRUHRFMWJvbFY5akZ5YlRaTExoejFURWxLRGQwTkpaRUVKNlg1dWxxNG9QdldJREtIaUF2V0Z2S2ZZN0o5OFRBTHBVckVZdGRZcFlQV3ByVjJPTHZEdk9henh1Um9qYmpIMHBvdERhYzViNGJZZ2c2VzEwbVZxTm4yb0tFNGI1MVZrejV5d29nalZFbTZQMWI5ZEVEQlJ6d0dVRTNuYmowQXhvczNkRmt0ZHJXMXVabUNlbkVYX1cteVdyRUVUeS1BTjZXcDVUdw?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2027-01-01T08:34:55+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
    "ticker": null
   },
   {
@@ -135,6 +135,18 @@
    "ticker": null
   },
   {
+   "title": "Tanfac Industries Ltd Downgraded to Sell Amid Mixed Financial and Technical Signals",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUEdxRTdPVUdIdVkyZFlqQzBGdHM3S1RrRGJrSDFSWUZvYkJRLXBjQlUwNzdUTWc2R3oyRS1UU0k4SnBkaUxPTmJxT3FPNzBqZ0pMSU13ZGg3Z0tCOWZ3WjJ6QjRIaHBGZ3N6cEVZNjZfNzJ2WHBvOFFOZ01tRnplY3oydDF5V1BXWW5TVmN6cUNGdEJHYl9FcnJ0VjBzWmo4QUphbjA4YzVaNGR1WHR3TG1mWmZaZjRKeU0zT2dkRGMyRzdRcGtUSkFzbUhybjhxVDQyOW1LMXdPZ3p5aEE?oc=5",
+   "source": "MarketsMojo",
+   "summary": "",
+   "published": "2027-01-01T02:35:51+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Sell",
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Z F Steering Gear (India) Ltd Downgraded to Hold Amid Mixed Financial and Technical Signals",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOEhWbjJIMmppem5TR2x4bms5amlhMzlyRjl0TGtNTnZJdnRXSmt1dTV6Uml1dkZ0eEpuS0FZeWVXMjltRkEzV3B2ME56aWJjT2ZuY01rYVZVbG91d2ItMkJnakpmTXA1SU1CU1BtVEZBUDhKSnpIeU9vdHVVZnl5SmtzLXp6TXY3STBPdmNMZnczQ1dzRENEWEJORi1nZmg3bUxfd29yVXR3aU1wVDY3akU0N3NaU3V1Nm1JbGxyUEF1a1N3cGFMdE81VDhZLWxtUS1FeExvNFllNGpPZUU4bmRkT2dldw?oc=5",
    "source": "MarketsMojo",
@@ -183,15 +195,27 @@
    "ticker": null
   },
   {
-   "title": "UPS Stock: Citi Trims Price Target To $122 Ahead Of Q3 Earnings, Maintains 'Buy'",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOEpvbFI3Tl9Ocy1ELXBSNnc2V3pDUEF3eEVveFBRZ0dYVk9Xc3dla3JJQVVyNVViQ1NrWVphWWVraTRoeXMtZnp3SGlqUkg5ZGpoaExCem1Uby1DVF91Q2NMUWh1SGx3d3ZxOE9hNDZCTGl4V0NVeHo3RG9TQTZXY1pzOGlXMXlSdmFzcWl2ck5XcGFuQmZja2l1MGNLQTFqaml4NXZmSFM2MkI3b0NlYzdWbW55UDVGWk1GRmt6ckFjaC10UFVKbDN6Y1M0ekxpWGc3XzhR?oc=5",
+   "title": "JP Morgan raises New Jersey Resources price target to $64",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRHBUTjB0VmN2XzgyQlhBdk1OT2NuVmVWVmFKTlItbGwzWUtYNmdJM2JHMnE4S1ZsY3REVGJ4T1YyOFJlUUdqRC0zamY3S1RkcDNXYzRkQTBXeEc4OTFRRDM4eE82VXo5V2t6ajJTQ2M1bWUzZ2h3cU5qZWxId2RNVHNKNVA1N1dnRVBLRlNSWmY2Y29qbGhBaGNUYXlnNDFQNEJ2OWl3WGN2OWw3dmVr?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2027-01-01T00:25:31+00:00",
+   "firm": "JPMorgan",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$64",
+   "ticker": null
+  },
+  {
+   "title": "Adobe Stock: Citi Sees 'Achievable Set-Up' Ahead Of Q3 Earnings, Raises Price Target",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcEdnTjRxV3dmNTJqQ2ZoWkU2a3MyMDYtUVdwLURZLVllN0tYaFZoNmtJZHFPSzRXekFDbTdEa3NkQ1A1Q0ItTEJFdjJyNzM4cmowc1JBWGVDUHpYaVNQaW45bEZKb0QwSG9LTXRwOW9ITFg1QlB5a25DQ004Tm1YZElvcWlZcW5xZzRFRkZpODhVNGFncTIta2NLaFlVS3dkaHNocVl0eWJoS2RrVnJubmE3bC1iMFhzVWg2NnRlSDRzRlJWUEdicWMtOTc4aEtfUTFhd0oxSmVHZFVy?oc=5",
    "source": "Stocktwits",
    "summary": "",
-   "published": "2026-12-31T23:46:32+00:00",
+   "published": "2026-12-31T23:03:29+00:00",
    "firm": "Citi",
-   "action": "Target cut",
+   "action": "Target raised",
    "rating": null,
-   "target": "$122",
+   "target": null,
    "ticker": null
   },
   {
@@ -243,30 +267,6 @@
    "ticker": null
   },
   {
-   "title": "Rothschild Initiates Coverage On AVAV, KTOS, NOC Stocks – Flags Changing Warfare And Rising Military Spending",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNNlNnMUREN3BMeXdWZ284NFZfUzRUQUlPUWJWVk1qcnBDVk1zLWQ4Z19URDVaVm5GZ2JfLXVTSlRGU3FQeFhhNzZvOTlkUzFnb1BGT29nZWlpZnZwZXF5anBqcldvNUNUSElxMzFNMERCOUVJbXg5N1E5RVZicm8tRExSU19JSExSWEpERE9rUG9XSjlxUVV4THU4QTVYR2RUZi1uSjM1V3I1LTZlNEZRR1Q2VG9SYVRFZXN1ZlVENlVhWnpURnJ6M0tzbEZKeThWbGM4OERSZmVwTjNNeFRYbFFzUGtJdEgzLUNhMkNjOXNqN0tHWGp4R2Nmak9DZw?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2026-12-31T21:22:03+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Stifel lowers Under Armour price target to $5, maintains Hold rating",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ3pzb2tWU3FyWEtRQ3REZXNURWFaU1FQcEkzTHZUTmFaMFdROXl1NmNFRjRsSkF3bExMeTlETl9UdS1od2dMZFlLS0FIa3FDZml4OHBfMG56RmRHbjBqcF9SODhzMGliUDN4RldEZDlnOTlydXhtYi05OUliRWMxTUxSaHVjNVpwSnBtcTViVXNXV1RJb2dYZUJ5U3M5YldHd2pRMUNLWHBrNENWeF9mc1VGNUhnaUd6OEN4Wg?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-31T21:22:03+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Jefferies lowers Alpha Metallurgical price target to $130, maintains Hold",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdEdCUXczWlJkOVJLM21YdkVuWTBzMTBNTFBYU18wSmRjcjZhM3IzX2IxWkszMzdlaGltNXZLNGlNdVUzSkdQTzRnbEhZT2NDT1Y1QlhaZFJyVFFzWUxfMG5GNWFxMlltRkJaeWx0QzVFVmM5OTdxMXJCeGhwZWZkdlo3ODVJVk1pM1JNZkV0b3IzNlIycWJVWVd6czdKV1lLSk1SZ1NwVFRSV3hMMnlrWFVHZUxVNUFyWlhVTk05NUZJelU3?oc=5",
    "source": "scanx.trade",
@@ -291,15 +291,15 @@
    "ticker": null
   },
   {
-   "title": "Cantor Fitzgerald maintains Overweight on Rocket Lab, cuts PT to $111",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXg0MXFGTFlOcXZzZkMzcXN3SXlQUHV6OFlfS1RrZVdtM1hBMzBHYTM4bG5pZFpUemtsZ0xnTHgyc1I1TDJpUDIwUmMyY01SMXZMVFBtSVNoVVVGMlV3QkpGenVPSzhoVTg1ODhpY194aUlBaXF5OG83VGlWVjQ3SXA2M2RmZ3FITk9zaEdhYU9LVjQ5Skg0U09qVHVnQW5jenMtX29XbUd5eEtlZzdKbzM5aWt2TTBGd2c?oc=5",
+   "title": "Stifel lowers Under Armour price target to $5, maintains Hold rating",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ3pzb2tWU3FyWEtRQ3REZXNURWFaU1FQcEkzTHZUTmFaMFdROXl1NmNFRjRsSkF3bExMeTlETl9UdS1od2dMZFlLS0FIa3FDZml4OHBfMG56RmRHbjBqcF9SODhzMGliUDN4RldEZDlnOTlydXhtYi05OUliRWMxTUxSaHVjNVpwSnBtcTViVXNXV1RJb2dYZUJ5U3M5YldHd2pRMUNLWHBrNENWeF9mc1VGNUhnaUd6OEN4Wg?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-31T20:56:40+00:00",
-   "firm": null,
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$111",
+   "published": "2026-12-31T20:52:10+00:00",
+   "firm": "Stifel",
+   "action": "Target cut",
+   "rating": "Hold",
+   "target": "$5",
    "ticker": null
   },
   {
@@ -312,6 +312,18 @@
    "action": "Target cut",
    "rating": null,
    "target": "$48",
+   "ticker": null
+  },
+  {
+   "title": "Morgan Stanley lowers Criteo price target to $20, maintains equal-weight",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWllna3BIbkVrb0pyY2VSeXBsNUVCdlQ4bnNRbnFHY3JSejZvX09iS1VjcGR0aGZ4RThEdzdzUFZaMEZUWXc4dHRvX0JhbW5VNnlXYTdYaVBXV1hJcllJYWdUbU1RQUo5Y1hiSF95dVRCVE8wTFY3d056ZlIzOWlZZ0x2ZXFFb04zRV9pX3lDZUJiUV9BRmw3dEpDRFhBOGlFcEUyTWItN2JHTFN1WTM4ZzBUbVVHZGFob2pZdzJtRzJzUQ?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-31T20:41:28+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$20",
    "ticker": null
   },
   {
@@ -481,18 +493,6 @@
    "rating": null,
    "target": null,
    "ticker": "BANF"
-  },
-  {
-   "title": "Rosenblatt Cuts Uber Target to $90, Keeps Buy Rating",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWE4wTEhMbjQwak8wZ29kWFhXVXhHbUwzZW1uZm1lVTkzazFHclNiVml3U3JZdnNmb1FudkFraUNYcHl3aUtXMGZqdGFKbUlSOVBmWWVsUGxDcVVBc3dvVFk5ekpuT2ROdXhJOEJWdDBwVEZUTWwwYUtPTkd4MHdmNjQtM2lYVS05dUk5QlNyc2t1cHdpMmNQVA?oc=5",
-   "source": "Dosya Haber",
-   "summary": "",
-   "published": "2026-12-31T17:08:14+00:00",
-   "firm": "Rosenblatt",
-   "action": "Reiterated",
-   "rating": "Buy",
-   "target": "$90",
-   "ticker": null
   },
   {
    "title": "Freedom Broker initiated coverage on Third Coast Bancshares with a new price target",
@@ -783,18 +783,6 @@
    "ticker": null
   },
   {
-   "title": "Keybanc keeps Overweight on CenterPoint Energy, cuts price target to $46",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcTl1Tkh1ZDdUTVJhSmZLcEUwSlF2QndPM1FJc1E0eEowcEZScVhPTFh0UFJMODNHUXlHWGxDRl9ZTU5qY3hnckV2Vy1QQS1Kdmt3bVNTazJOck9rSWdGQVl4M25sazFxTEo1ZHFWUDI5RW02UVdDN2FkMmR5WmZIdnVIUXVpSXcxLVUwLW1NSnhyOE16X3NuQWU1WktZY09kWmpYdFQtSktUUmEwVGdCN2oxRmU3SnlubWV3d3R0YXRkMGktTkNPaWZUM3NpV0U?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-31T14:50:34+00:00",
-   "firm": "KeyBanc",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$46",
-   "ticker": null
-  },
-  {
    "title": "Freedom Broker initiated coverage on Gulfport Energy with a new price target",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSlMzOUlGT2xuYmtYWk9ad3dXai1oSWpGS181OHY4QUVkUzFDTWVqOTN1X095WlFxWjZScnNMYkhmUkZ2UVVjTGlMb2FURnRIcXpFa0lEdHZvY0F0MnE3XzRseXVVejFGOURrQ19IWFF2N2NMLTBRcHdsZHlSXzNmUzVNelNGOFhtQm9xdm1lQnJHTFBHYk1tanhnYTJ2X1NyVk1YSEl3Qk83dw?oc=5",
    "source": "Quantisnow",
@@ -973,6 +961,18 @@
    "rating": null,
    "target": null,
    "ticker": "ADAM"
+  },
+  {
+   "title": "Freedom Broker initiates coverage of Andersons at Buy, sets price target at $57",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSVZPaUI4STNBQlhKcS1XYzA3NFRFZmFpMHRJTEFyVEYzNmxSWExoZ3Y0c3YwN0dOODl0SHNaYWdRRzY4OXRNNnFrdVFZQ0JaeUlyZTFtVTJ2em5RenFBMTdtaGlxZklkZE1iVnV2a045YlZEbTlRV3BIanU2VjFjN1ZoV2trVWZFRURhN2dVOUtKcGdfNTdGWDI4NGZKRkR3VEE1ekkyWXRhMXA1b2VGdktsLWJZdnkyZmFyUFQwTy1QV1pYbXEwVk00TlVJQVdfRnpnNDlR?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-31T12:00:05+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Buy",
+   "target": "$57",
+   "ticker": null
   },
   {
    "title": "Freedom Broker initiates coverage of AVITA Medical at Buy, sets price target at $26",
@@ -1227,15 +1227,15 @@
    "ticker": null
   },
   {
-   "title": "JP Morgan maintains Overweight on Welltower, raises price target to $273",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcDVFeG1aRUpTX3BPMXpHbUh5X3daNzFEUWdQaEpSaU1OMDdaQnhNQ05fM0piQUpsQnI5a3p1d2d2MFRaWmRFekRBQTNHOTV6ZktKS1JhQmpaaW4tREVjMkh5Zk1aanZCRzJkb0VhNDQ0VGV1WTdRZno0RW9GaDROYVk1aFRLSVE4NTBXODd2ZzRjWDYtU0VpWi12elZJbnYyZ0J0S2tzMGtLa0kwVllGTUlaYmNSclB4N1lxRlZ3?oc=5",
+   "title": "Piper Sandler initiates Bread Financial Holdings with Overweight rating",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSExzeGsxLWJsNGV0NHJ5ai1oQlo3OHc1QWNScjhDNHhscXFiSERuS3dkeHV5UWI3b2NfZ0ZtY1pyUDczWjdsZnRfR2VwTXk5SEgtdWNWa3lzYlFnNUNfMTRuS180c0JKbHAwUEFvNmY5eXBJaHhMU0h5VHBRWkpQZjIzQVZ0cUFfRnhNM2xoN3dIeUNoZk1fZ3FnUG00c3VzRHVrWDFfaExRSzJWcU91YmVrZXNJZFp3LUt1eXBZYUE?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-30T17:27:31+00:00",
-   "firm": "JPMorgan",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$273",
+   "published": "2026-12-30T17:25:39+00:00",
+   "firm": "Piper Sandler",
+   "action": "New coverage",
+   "rating": "Overweight",
+   "target": null,
    "ticker": null
   },
   {
@@ -1351,7 +1351,7 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUDRiT0JrZHBlTU9EeDJuOGJzdmJWckdyMUFORTVvb0RicVVlTC1EbTdhT1ZCX1kzc1I5Y1lKZ3BvVnpEWU9UM3IzVHlnRFJKM1I4ZjFrQkg1dUxYWEFNZGpJMXZWWTNrTElYN25HSkMyVmRCVDhEOGhlYTFDczI3WklNeVRyTlBwY1hKdTFHZWpFQkItRUdLaG5pcWRLaHNHQ3lJRC1QMDhsc0hKWGpHUDhJbU5iaTNsSnlqWXd3?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-30T12:19:32+00:00",
+   "published": "2026-12-30T04:19:32+00:00",
    "firm": "TD Cowen",
    "action": "Reiterated",
    "rating": null,
@@ -1419,18 +1419,6 @@
    "ticker": null
   },
   {
-   "title": "JP Morgan cuts Array Digital Infrastructure target to $43, keeps Overweight",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRHVUUlJDNXpTMXI4MEZhd0JoQmU3RGdwT1dfMmIteE9CbmdBLWpLZFB4QkkzeHNsTVkxUTZZaVBVb1FCYUxzU1A4ME5ESmliZXlGNFRyMm52NGFjM0pfSGwtaGZ5Qjh0M1JUYW9DSzU3Um1tWVBMc1lXRmtfSEY5RlJkLXhacE5UTUJzWW5CTUphSWpwUG5nVXpfME8xaFB3UlYtRXFPZFlSb1V6RlMza0hIRlI2S2stU205cEpjS1Zjdw?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T00:55:34+00:00",
-   "firm": "JPMorgan",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$43",
-   "ticker": null
-  },
-  {
    "title": "Goldman Sachs raised its Brink’s price target t...",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWd0NVFHNnltZ1llZjVxMXJUMEdURXFxbFBUNm8tZDFFeFZmMkJpekxjY1I0WWNGNW5CTEstNEozWDZCazh3MWFhcFQ0a1RLSWNYM3QtVmswUllZMmoxM0xoeFVhLUZveUlEcmdFMHRUV2V5dDV3VlRMQzVwUXYtRERUdEc4ZzI5b2c5NHZScm5JN1UybU5ERA?oc=5",
    "source": "Pluang",
@@ -1449,78 +1437,6 @@
    "summary": "",
    "published": "2026-12-29T20:21:00+00:00",
    "firm": "Morgan Stanley",
-   "action": "Target raised",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Goldman Sachs raises Science Applications Intl price target to $110",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZloxeFNGNVhlMVJXSnJFVGFJWUZtZDdlMXV2S0g0TXdKOFFiSUNVZjlybWxWVTBURzJRbU53MmwxT0lyZ01ETzYyQ0lvdzNrVjN6c2FUdzEwWkdZeW0xci1VcXFKRnZFckFMTU5fZkJyR0xrM1lwSHFPWjF3enRIYWFpZ3F6S0dOc2hPNWozZzI3Q19RR0otdzhOYVo4dnlUY2h1NjF5SFk2UkdkWVVkWmtUTGZqd3V6aXpsZQ?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T18:21:25+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$110",
-   "ticker": null
-  },
-  {
-   "title": "Lucid Price Target Slashed 82% at Stifel as Shares Sit at Record Low",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON01kWXVsM2V1RlBRZmtWM0YtcGNNbm0yaWFZQVZjMFRVTU83MGs5aHI2Q2k4WmVwWlV0bWNzSlZDcVIzNE1IZmhSTmNwdmhSYWtzWkJhbUVKOGY4VDFBRTBXNHlaVmd4bHlmOExyd01QbXE0WTg2MzR2UmdxVm1mQ1puNExrUTNMempPNVNQVEJXdE5pSE82RW5qbDhoejZacGtsalVB?oc=5",
-   "source": "eletric-vehicles",
-   "summary": "",
-   "published": "2026-12-29T17:37:59+00:00",
-   "firm": "Stifel",
-   "action": "Target cut",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Goldman Sachs maintains Brink's at Buy, raises price target to $149 from $135",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWW4yQmhzelBJS2RDOU5zRUZsOUZacV94WjVRVGZDS2UwUExvazVhMF9tOWVDbktvb0JDUUU0OGhBY0JsUzBhV1p1Z3RydGI3NVdyTl9zaE1GemVZbzFyZTBhZEktMFRrY1pselBVakV5TlFJRWJxU1h6RjFsWnpIcjlocDRMQVpCSHJsSVE3ODJTcWowVUl1YTVta2wzaEkzOXVlVS1oV09BVk45WUtyMzlTMURZVDA0MFlJRlhLR0lPbjBHV2lsWjNXUFBZYzlzY1E?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2026-12-29T17:29:28+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Target raised",
-   "rating": "Buy",
-   "target": "$149",
-   "ticker": null
-  },
-  {
-   "title": "Piper Sandler keeps overweight on Liberty Energy, cuts target to $29",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRGVIaWowSG1UTjcyWFEzN2pHaHBHRkwtRXBacXZhT0VncmFYNi12TzJpWjhocEZNNGF1a2pLa3BMSHhmZ1BnU1BDUmo2dG1xcTVQRmxBTEgxWXREcFZTUXcyLVdQYmxUbmZYWnlhbXdXVEVJNzhYTms0VFplMnZIbW9WMFBUMHNBa3MyaFpsOU1DZFlnYV9JcWV2cG4xLVU1S0FvTDBEVjFlb05JM29mLVFpNE9lcW9HbWc?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T17:27:55+00:00",
-   "firm": "Piper Sandler",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$29",
-   "ticker": null
-  },
-  {
-   "title": "JP Morgan maintains Overweight on Starwood Property Trust, cuts target to $14",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbkdrT3ViU2huWkdHRF9KUFdQZXJMZUs4a3VNRDVuaWlaakZFTWVvLXNGdlFPbnlwVWNEQVFTelR6VlBaZHBacFlmX3FSeVpic2l1dkxvY0ZLZkVLVVFCc3lRaV9JdGh0RmVwcUx5M3hhRUUxTUltbkZOU2RGaGR5OUdnekR2VVcyZGVWYUl5NE1YcmFuU1QtSEtoemMtdTRmUDhYOEJzR3E2VnQzWmlMYXNmZXJUb2EwVFFEQV9SdHIzZ0V4bzJqRmJ2UG5iZw?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-29T16:47:29+00:00",
-   "firm": "JPMorgan",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$14",
-   "ticker": null
-  },
-  {
-   "title": "Goldman Sachs raises price target for Sinch to 26.50 kronor (23.50), reiterates sell",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNW13dFRwRjBYWDJWNC1fclRaemVvUWdJY2trdUUwTTJTTlNwRG5wMkEtWnNqUVRXTG9jbUhucmdmNXNmWnR5bThlX0FieUNmdVY2OUJhbG8yUUd4QS1PQVdWMHNSc0M2SjdkZ0NuWWZXeHl1SDd3dV9sLVlYMkgtTjNPSk1PREVpdENSRHZJUlpoaXVKeFJWbFdFQ3RLQmRFdEZiYXlybXRpdWRKRElGTGF1QWFxY2w5WVprVzNOZFFybkVoRW9aSXZOalZLUmM?oc=5",
-   "source": "www.marketscreener",
-   "summary": "",
-   "published": "2026-12-29T15:51:11+00:00",
-   "firm": "Goldman Sachs",
    "action": "Target raised",
    "rating": null,
    "target": null,
@@ -1778,7 +1694,7 @@
     "today": -0.7677,
     "high52": 360.83,
     "low52": 243.42,
-    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
+    "as_of_close": "2027-01-01T14:52:16.718970+00:00",
     "week": -0.7155,
     "month": -3.916,
     "mtd": -3.9605,
@@ -1794,7 +1710,7 @@
     "today": -1.0429,
     "high52": 559.15,
     "low52": 349.2,
-    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
+    "as_of_close": "2027-01-01T14:52:16.718970+00:00",
     "week": 0.4259,
     "month": -3.4719,
     "mtd": -5.1375,
@@ -1810,7 +1726,7 @@
     "today": -1.3097,
     "high52": 243.37,
     "low52": 118.25,
-    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
+    "as_of_close": "2027-01-01T14:52:16.718970+00:00",
     "week": -2.9401,
     "month": -11.5077,
     "mtd": -10.4097,
@@ -1826,7 +1742,7 @@
     "today": -0.6548,
     "high52": 287.2,
     "low52": 196,
-    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
+    "as_of_close": "2027-01-01T14:52:16.718970+00:00",
     "week": -0.5124,
     "month": 3.3485,
     "mtd": 5.063,
@@ -1842,7 +1758,7 @@
     "today": -0.2695,
     "high52": 408.61,
     "low52": 259,
-    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
+    "as_of_close": "2027-01-01T14:52:16.718970+00:00",
     "week": -2.5465,
     "month": -3.9146,
     "mtd": -4.4417,
@@ -1858,7 +1774,7 @@
     "today": -0.2864,
     "high52": 779.8192,
     "low52": 520.26,
-    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
+    "as_of_close": "2027-01-01T14:52:16.718970+00:00",
     "week": -3.4277,
     "month": 9.1354,
     "mtd": 11.3218,
@@ -1874,7 +1790,7 @@
     "today": 0.6425,
     "high52": 463.12,
     "low52": 297.38,
-    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
+    "as_of_close": "2027-01-01T14:52:16.718970+00:00",
     "week": -1.6446,
     "month": -7.9358,
     "mtd": -6.3302,
@@ -1890,7 +1806,7 @@
     "today": -1.7272,
     "high52": 495,
     "low52": 278,
-    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
+    "as_of_close": "2027-01-01T14:52:16.718970+00:00",
     "week": -1.4913,
     "month": 13.3943,
     "mtd": 21.3969,
@@ -1906,7 +1822,7 @@
     "today": -1.4037,
     "high52": 658.52,
     "low52": 188.22,
-    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
+    "as_of_close": "2027-01-01T14:52:16.718970+00:00",
     "week": -2.988,
     "month": 0.8192,
     "mtd": 10.5825,
@@ -1922,7 +1838,7 @@
     "today": -0.9376,
     "high52": 366.5,
     "low52": 279.1,
-    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
+    "as_of_close": "2027-01-01T14:52:16.718970+00:00",
     "week": -0.2492,
     "month": -6.5526,
     "mtd": -4.3716,
@@ -1938,7 +1854,7 @@
     "today": 0.1285,
     "high52": 108.95,
     "low52": 56.56,
-    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
+    "as_of_close": "2027-01-01T14:52:16.718970+00:00",
     "week": -3.8147,
     "month": 3.4163,
     "mtd": 1.1367,
@@ -1954,7 +1870,7 @@
     "today": -1.099,
     "high52": 216.19,
     "low52": 106.37,
-    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
+    "as_of_close": "2027-01-01T14:52:16.718970+00:00",
     "week": 2.4491,
     "month": 15.4053,
     "mtd": 26.4446,
@@ -1972,7 +1888,7 @@
     "today": -0.8443,
     "high52": 781.62,
     "low52": 629.28,
-    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
+    "as_of_close": "2027-01-01T14:52:16.718970+00:00",
     "week": -0.6576,
     "month": -2.1942,
     "mtd": -0.4516,
@@ -1988,7 +1904,7 @@
     "today": -1.0558,
     "high52": 762.86,
     "low52": 555.6,
-    "as_of_close": "2027-01-01T11:50:45.262395+00:00",
+    "as_of_close": "2027-01-01T14:52:16.718970+00:00",
     "week": -1.1266,
     "month": -0.6746,
     "mtd": 1.7443,
@@ -2001,7 +1917,7 @@
  },
  "_metric_cache": {
   "AAPL": {
-   "fetched": "2027-01-01T11:50:45.262395+00:00",
+   "fetched": "2027-01-01T14:52:16.718970+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 3.2119,
     "26WeekPriceReturnDaily": 19.8041,
@@ -2020,7 +1936,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "MSFT": {
-   "fetched": "2027-01-01T11:50:45.262395+00:00",
+   "fetched": "2027-01-01T14:52:16.718970+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -9.1933,
     "26WeekPriceReturnDaily": 23.9161,
@@ -2039,7 +1955,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "NVDA": {
-   "fetched": "2027-01-01T11:50:45.262395+00:00",
+   "fetched": "2027-01-01T14:52:16.718970+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -39.8486,
     "26WeekPriceReturnDaily": -29.0137,
@@ -2058,7 +1974,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "AMZN": {
-   "fetched": "2027-01-01T11:50:45.262395+00:00",
+   "fetched": "2027-01-01T14:52:16.718970+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 10.2039,
     "26WeekPriceReturnDaily": 16.825,
@@ -2077,7 +1993,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "GOOGL": {
-   "fetched": "2027-01-01T11:50:45.262395+00:00",
+   "fetched": "2027-01-01T14:52:16.718970+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -17.268,
     "26WeekPriceReturnDaily": -16.4024,
@@ -2096,7 +2012,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "META": {
-   "fetched": "2027-01-01T11:50:45.262395+00:00",
+   "fetched": "2027-01-01T14:52:16.718970+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -4.548,
     "26WeekPriceReturnDaily": 28.1581,
@@ -2115,7 +2031,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "TSLA": {
-   "fetched": "2027-01-01T11:50:45.262395+00:00",
+   "fetched": "2027-01-01T14:52:16.718970+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 9.8345,
     "26WeekPriceReturnDaily": 2.0621,
@@ -2134,7 +2050,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "AVGO": {
-   "fetched": "2027-01-01T11:50:45.262395+00:00",
+   "fetched": "2027-01-01T14:52:16.718970+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 10.8674,
     "26WeekPriceReturnDaily": 7.8544,
@@ -2153,7 +2069,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "AMD": {
-   "fetched": "2027-01-01T11:50:45.262395+00:00",
+   "fetched": "2027-01-01T14:52:16.718970+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -22.1407,
     "26WeekPriceReturnDaily": -9.3044,
@@ -2172,7 +2088,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "JPM": {
-   "fetched": "2027-01-01T11:50:45.262395+00:00",
+   "fetched": "2027-01-01T14:52:16.718970+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -7.9885,
     "26WeekPriceReturnDaily": -6.3303,
@@ -2191,7 +2107,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "NFLX": {
-   "fetched": "2027-01-01T11:50:45.262395+00:00",
+   "fetched": "2027-01-01T14:52:16.718970+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -11.4083,
     "26WeekPriceReturnDaily": -15.6212,
@@ -2210,7 +2126,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "PLTR": {
-   "fetched": "2027-01-01T11:50:45.262395+00:00",
+   "fetched": "2027-01-01T14:52:16.718970+00:00",
    "metric": {
     "13WeekPriceReturnDaily": 13.8792,
     "26WeekPriceReturnDaily": 88.5416,
@@ -2229,7 +2145,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "SPY": {
-   "fetched": "2027-01-01T11:50:45.262395+00:00",
+   "fetched": "2027-01-01T14:52:16.718970+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -4.5263,
     "26WeekPriceReturnDaily": 0.085,
@@ -2247,7 +2163,7 @@
    "name_fetched": "2027-01-01T00:01:47.433219+00:00"
   },
   "QQQ": {
-   "fetched": "2027-01-01T11:50:45.262395+00:00",
+   "fetched": "2027-01-01T14:52:16.718970+00:00",
    "metric": {
     "13WeekPriceReturnDaily": -9.2556,
     "26WeekPriceReturnDaily": -5.2214,
@@ -3892,13 +3808,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-30T19:38:12+00:00"
-   },
-   {
-    "title": "These 3 Defense Dividend Stocks Have Record Backlogs and Keep Giving Investors a Raise",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSkhRYlF6T29BZENMOGo1SjdwM3NQOFJBMnc4UXNGdDV1ZHpVRHZlNU8zTVBlX0V5OXRfR0ZwVFhublZKU1VHNW5JbDJGN3hxVWVrRWl0Mm55bmRkelNkODNYZW5LcnFDejNUZlpjZU5obmk0dUlOamY3Sks1TV8xak9MSHRWdnN2M3dJdXlpRWp5U2FKVnA3S0lsaHZZUQ?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-30T19:17:13+00:00"
    },
    {
     "title": "The Final Frontier: Bank of America Says Buy These 2 Space Stocks",
