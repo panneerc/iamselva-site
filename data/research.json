@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:00:21.376417+00:00",
+ "updated": "2027-01-01T11:05:57.826924+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -35,6 +35,18 @@
    "firm": "Goldman Sachs",
    "action": "Upgrade",
    "rating": "Overweight",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Tanfac Industries Ltd Downgraded to Sell Amid Mixed Financial and Technical Signals",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUEdxRTdPVUdIdVkyZFlqQzBGdHM3S1RrRGJrSDFSWUZvYkJRLXBjQlUwNzdUTWc2R3oyRS1UU0k4SnBkaUxPTmJxT3FPNzBqZ0pMSU13ZGg3Z0tCOWZ3WjJ6QjRIaHBGZ3N6cEVZNjZfNzJ2WHBvOFFOZ01tRnplY3oydDF5V1BXWW5TVmN6cUNGdEJHYl9FcnJ0VjBzWmo4QUphbjA4YzVaNGR1WHR3TG1mWmZaZjRKeU0zT2dkRGMyRzdRcGtUSkFzbUhybjhxVDQyOW1LMXdPZ3p5aEE?oc=5",
+   "source": "MarketsMojo",
+   "summary": "",
+   "published": "2027-01-01T02:35:51+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Sell",
    "target": null,
    "ticker": null
   },
@@ -99,18 +111,6 @@
    "ticker": null
   },
   {
-   "title": "Adobe Stock: Citi Sees 'Achievable Set-Up' Ahead Of Q3 Earnings, Raises Price Target",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcEdnTjRxV3dmNTJqQ2ZoWkU2a3MyMDYtUVdwLURZLVllN0tYaFZoNmtJZHFPSzRXekFDbTdEa3NkQ1A1Q0ItTEJFdjJyNzM4cmowc1JBWGVDUHpYaVNQaW45bEZKb0QwSG9LTXRwOW9ITFg1QlB5a25DQ004Tm1YZElvcWlZcW5xZzRFRkZpODhVNGFncTIta2NLaFlVS3dkaHNocVl0eWJoS2RrVnJubmE3bC1iMFhzVWg2NnRlSDRzRlJWUEdicWMtOTc4aEtfUTFhd0oxSmVHZFVy?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2026-12-31T23:03:29+00:00",
-   "firm": "Citi",
-   "action": "Target raised",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Barclays lifts Phillips Edison price target to $44, keeps equal-weight",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVGNrclcyd0I4bk5FQVRrTnJOdW5EZHF5VjhqZWFUR3BoNGN3dGpjaGtGRHNkaEQ0N3QzVWstZVVneTNZM2R4cGtEaUFsa182Z19xZVZOVlJ5T1laUVJRY3JUcHlaZFFRNm9tN2xDRWRXYTJ1LVMyVllrMmUxeFQ3Yl9YZEpwRlhWQWJXNlRMYnlEUmQ2OTRQTWZKY1d1TVRSMTloV2c0UGVlNEduYm9IVmlxNHFlUTQzZW1MNEVfcFpqOHFuSGtabg?oc=5",
    "source": "scanx.trade",
@@ -135,15 +135,27 @@
    "ticker": null
   },
   {
-   "title": "Standard Engineering Technology Long-Term Bank Rating Upgraded to Crisil A+/Stable From A/Positive",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZVg2a0tocEtzNTVMRFBUVXlLc0k5NE9xZGFTTGtJUlpvMERMWnNELUMxNENWRGFUTHF4Q3d3dlFFOV96NE5WNFBwQWtVd2dLWDV3ZGFmWWVfX3E0NDlaOUxGSms4OEo0TXRiRHdQQjNKOEU2OFotSE9ZMjJOSFd5NDUxakd0TlpzTWthQWU1Z3ZjVTVvc0tSLWt5Ul80QnNNNTV4aWtTYmI2UEF0N3BGQjRzZ1JmOGwyaGpHQU52UjFaczhzRmt0TUtQSW9uZXE3RGpnWjBDUzRmS2RaaXlBTG1oRQ?oc=5",
-   "source": "TipRanks",
+   "title": "Jefferies lowers Alpha Metallurgical price target to $130, maintains Hold",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdEdCUXczWlJkOVJLM21YdkVuWTBzMTBNTFBYU18wSmRjcjZhM3IzX2IxWkszMzdlaGltNXZLNGlNdVUzSkdQTzRnbEhZT2NDT1Y1QlhaZFJyVFFzWUxfMG5GNWFxMlltRkJaeWx0QzVFVmM5OTdxMXJCeGhwZWZkdlo3ODVJVk1pM1JNZkV0b3IzNlIycWJVWVd6czdKV1lLSk1SZ1NwVFRSV3hMMnlrWFVHZUxVNUFyWlhVTk05NUZJelU3?oc=5",
+   "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-31T21:56:06+00:00",
-   "firm": null,
-   "action": "Upgrade",
+   "published": "2026-12-31T21:05:01+00:00",
+   "firm": "Jefferies",
+   "action": "Target cut",
    "rating": null,
-   "target": null,
+   "target": "$130",
+   "ticker": null
+  },
+  {
+   "title": "Cantor Fitzgerald maintains Overweight on Rocket Lab, cuts PT to $111",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXg0MXFGTFlOcXZzZkMzcXN3SXlQUHV6OFlfS1RrZVdtM1hBMzBHYTM4bG5pZFpUemtsZ0xnTHgyc1I1TDJpUDIwUmMyY01SMXZMVFBtSVNoVVVGMlV3QkpGenVPSzhoVTg1ODhpY194aUlBaXF5OG83VGlWVjQ3SXA2M2RmZ3FITk9zaEdhYU9LVjQ5Skg0U09qVHVnQW5jenMtX29XbUd5eEtlZzdKbzM5aWt2TTBGd2c?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-31T20:56:40+00:00",
+   "firm": null,
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$111",
    "ticker": null
   },
   {
@@ -301,18 +313,6 @@
    "rating": null,
    "target": null,
    "ticker": "BANF"
-  },
-  {
-   "title": "Rosenblatt Cuts Uber Target to $90, Keeps Buy Rating",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWE4wTEhMbjQwak8wZ29kWFhXVXhHbUwzZW1uZm1lVTkzazFHclNiVml3U3JZdnNmb1FudkFraUNYcHl3aUtXMGZqdGFKbUlSOVBmWWVsUGxDcVVBc3dvVFk5ekpuT2ROdXhJOEJWdDBwVEZUTWwwYUtPTkd4MHdmNjQtM2lYVS05dUk5QlNyc2t1cHdpMmNQVA?oc=5",
-   "source": "Dosya Haber",
-   "summary": "",
-   "published": "2026-12-31T17:08:14+00:00",
-   "firm": "Rosenblatt",
-   "action": "Reiterated",
-   "rating": "Buy",
-   "target": "$90",
-   "ticker": null
   },
   {
    "title": "Freedom Broker initiated coverage on South Plains Financial with a new price target",
@@ -891,18 +891,6 @@
    "ticker": null
   },
   {
-   "title": "Quantinuum stock price target raised to $90 from $60 by BTIG on qubit leadership",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT1A5SlFNRDZjdGQ1WkJYdEpSd1R4R2NXQ0JrUG9ReHdtZzdBU3gwcTJsbHo5ME5DVnN3SVNMYmtOUkYxUi1ZV2pOUTBicWhpMVFMcTJIeUNJOFNzeEVaQ2h4S0FYdm9yV3pmTzBvTEQxN0djei1VOHBob1FydWM1ZklxWGI1WFVoTjc4RnBHZm44bk9qb3F5ektuMjNDNVN3b1pIRFYyWm9QcUZlbDBIOXltVHMtN3pfeENORnphVjdkOTFVYVpFNUdENTVmNWhHZzg1eg?oc=5",
-   "source": "Investing",
-   "summary": "",
-   "published": "2026-12-31T11:05:30+00:00",
-   "firm": null,
-   "action": "Target raised",
-   "rating": null,
-   "target": "$90",
-   "ticker": null
-  },
-  {
    "title": "Freedom Broker initiates ADM stock coverage with Hold rating at $65 target",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMERDVFZFRUVHUzdydExWMmFGTy0yNkVWLU9ESzZVbVJxckZqNHBQY0hHdDZla1dJMVlzVnR6bmx1ZktwMlV1c20wOWlCVkVod3BEV3Z0Z2FqWEZJYTVKSTIzLXdvWUNaQmNTZnk0NnZqNEFzM3hFczV5MXVweVBYQjVCMnFuUmloWjRFYi1qWWx2b0tZS09IUWhDUmNfYU5SVlFoRlk5LXV0NzZJVGlPaGpINUt6ZW1GQXR3VkRFb2ZPWEtxZE1rOW5waDdIUQ?oc=5",
    "source": "Investing",
@@ -1080,18 +1068,6 @@
    "action": "New coverage",
    "rating": "Buy",
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "JP Morgan maintains Overweight on Welltower, raises price target to $273",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcDVFeG1aRUpTX3BPMXpHbUh5X3daNzFEUWdQaEpSaU1OMDdaQnhNQ05fM0piQUpsQnI5a3p1d2d2MFRaWmRFekRBQTNHOTV6ZktKS1JhQmpaaW4tREVjMkh5Zk1aanZCRzJkb0VhNDQ0VGV1WTdRZno0RW9GaDROYVk1aFRLSVE4NTBXODd2ZzRjWDYtU0VpWi12elZJbnYyZ0J0S2tzMGtLa0kwVllGTUlaYmNSclB4N1lxRlZ3?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T17:27:31+00:00",
-   "firm": "JPMorgan",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$273",
    "ticker": null
   },
   {
@@ -1287,8 +1263,8 @@
    "ticker": null
   },
   {
-   "title": "Freedom Broker initiated coverage on Century Aluminum with a new price target",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1MyZVJaVGtKMnhJTkhuX25QY3Z5WGFVX2xaNldBaFhKVnR2RjZlS3JQUU1RcmRBMUs2RDhJWm1wQkx5b3pzdkQwNDRYdU00SlJ4WVRQVVVwNFNxenpzYkpwSXI1d3A1QUlSTkJScjBYRFY2YzN1bHV4SFk3bUpxd3JUaU05emFqWF9wbWZxNXRhS0F5YkpoUVlZbTlMQTM0NTRNVTJ1WnJZbTg?oc=5",
+   "title": "Freedom Broker initiated coverage on Constellium with a new price target",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSEZsTmRQTUhxZ3JuNl90SnhiRVhNajQxLS1Ic1RaVlBRM1AyZ1VhQmNlbjJaWVQyTE9qV0xmMXJFb2hxR2hoTVlIWTExWk5oYXhlVFpGeHVNRUI1ZDhYa0JzLUxvdTFmY1NDSGQ5ZXh2bVJJU1VRVFJjYUY4Y2V3TGhtYXJIc3JjZk5xVk1PcTEtdGZsLXZ0cGVEMXkzYXhJdG5wQmRxUkFLbzBU?oc=5",
    "source": "Quantisnow",
    "summary": "",
    "published": "2026-12-30T12:35:13+00:00",
@@ -1299,8 +1275,8 @@
    "ticker": null
   },
   {
-   "title": "Freedom Broker initiated coverage on Constellium with a new price target",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSEZsTmRQTUhxZ3JuNl90SnhiRVhNajQxLS1Ic1RaVlBRM1AyZ1VhQmNlbjJaWVQyTE9qV0xmMXJFb2hxR2hoTVlIWTExWk5oYXhlVFpGeHVNRUI1ZDhYa0JzLUxvdTFmY1NDSGQ5ZXh2bVJJU1VRVFJjYUY4Y2V3TGhtYXJIc3JjZk5xVk1PcTEtdGZsLXZ0cGVEMXkzYXhJdG5wQmRxUkFLbzBU?oc=5",
+   "title": "Freedom Broker initiated coverage on Century Aluminum with a new price target",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1MyZVJaVGtKMnhJTkhuX25QY3Z5WGFVX2xaNldBaFhKVnR2RjZlS3JQUU1RcmRBMUs2RDhJWm1wQkx5b3pzdkQwNDRYdU00SlJ4WVRQVVVwNFNxenpzYkpwSXI1d3A1QUlSTkJScjBYRFY2YzN1bHV4SFk3bUpxd3JUaU05emFqWF9wbWZxNXRhS0F5YkpoUVlZbTlMQTM0NTRNVTJ1WnJZbTg?oc=5",
    "source": "Quantisnow",
    "summary": "",
    "published": "2026-12-30T12:35:13+00:00",
@@ -1335,6 +1311,18 @@
    "ticker": "CCS"
   },
   {
+   "title": "Zacks Research Upgrades Dell Technologies (NYSE:DELL) to Strong-Buy",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTzlIcV9CZG1ybFhiUE41Q2txVFhvODIxLUtTVXhRY2oxcm92MTNvLUJIQV85c1V3a25hU0NsdVR4RkZpU2Z0cTFFTUR0dzNpN0UxQ3hyOS1lNW1SU09kdTlnUk5WZzVhX1hjUE9yOHB5SWwweDNNQ0tsUDhrQy1rdFZId0hXQ1JuNzE1T1BCTHBtYm85ZFZvT0xyQUJ2WWRaYXRvdGpMWmZOODlJNlJTTEd2Y1JDc01tRmdNcmF6b1J0SjZ3SFE?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-30T11:43:53+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "DELL"
+  },
+  {
    "title": "Crocs (NASDAQ:CROX) Downgraded by Zacks Research to \"Hold\"",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT0xpelJVdkxNUW55Z2dWS2tlOGtwck9pSGhwU1UwTjJ4VWQwSkJxSlAzUmQ5SE1Md0N4Q0dYZnJuamZFc1cybkxPdFhRNGprWE0wMGRTNmkxUDk4VFFaNGt0VHViMG1wY0VOd1RFTjI5VGppYTE2UDNpSi1NdzA0RXlkSUx1YWVSNlI3Z0dYYXU3QWtMY0x0cG1pbTRyRVgzdGxmWXV6enk1d0plaUVobERwaTRBX2c?oc=5",
    "source": "MarketBeat",
@@ -1345,18 +1333,6 @@
    "rating": null,
    "target": null,
    "ticker": "CROX"
-  },
-  {
-   "title": "StoneX downgrades Palo Alto Networks to Hold on ‘demanding valuation’",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTGdVWEYwc25SQ3BkWDhWdUNDLWNleGdlTkxUZ2hwRjRuMGxUVE5qTnozRW1acjBNeFN1S1FQYm1ESDBWMTc1c2pGOVBRd29LVGp1RldVZjN3T2tnZzlpUkxTaHRUOWtRMTFkc1BYUnNrRHhneGozbkQ4VkI1NWJzVHZBT3lrbGRrVWtkZUI1ckd6U3JobGhkLWVoR0NnbW54ZmhNTlhZaURRakZ6RnY5Z2tEaXl2eHRm?oc=5",
-   "source": "TipRanks",
-   "summary": "",
-   "published": "2026-12-30T11:35:10+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Hold",
-   "target": null,
-   "ticker": null
   },
   {
    "title": "NetEase (NASDAQ:NTES) Downgraded by Zacks Research to \"Strong Sell\"",
@@ -1419,27 +1395,51 @@
    "ticker": null
   },
   {
-   "title": "Morgan Stanley raises Avis Budget price target to $120, keeps equal-weight",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZFo4cXhnWXgyTldPMENhRF9pcER1MmdMWnVSM1lXX0p5eGVBU0tURzJrelR1Q2JvVURIWEh6YmhyUVo5ekVqbVZxQzFkeFQxUjZic2dSQThDWF9aZU40RE52Tnk2LXZVMlQ3Y1hJYmZJS2VFS0hGODdkZm5RWVhORGZ3MnprTkgwOGwwaVlDRVZkUGRxREdSZ2d5R0lkTDlNZURueFZTWFpOS1pldnUzVGVXbFoyMjloWTl1R1RZazBwVjVuYy13bmFlVGxmUQ?oc=5",
+   "title": "Morgan Stanley lowers XPLR Infrastructure price target to $9",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXRQbEhOY2NoTEpQVkozdmpoeXBOcGlzdWdZRzhIRjdDeFQ0VklvQVNUc1JXWGw4Q1g3MFNDc2RvWWtLdEFEY2hXM3dsemJBYTgxeXY4MnQxaVBQYm1yY1FoalFJU2dxUFlqdGd1NUJ5U2RlckJxTkpQQ0tfVFlOMWw5RktGNk9mQnFsTVc3d1g3aXVTdHpHNkMyQVNMb2JsanB4U2tHbVVzWVZ1VG85cw?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-30T02:45:01+00:00",
+   "published": "2026-12-30T01:46:36+00:00",
    "firm": "Morgan Stanley",
-   "action": "Target raised",
+   "action": "Target cut",
    "rating": null,
-   "target": "$120",
+   "target": "$9",
    "ticker": null
   },
   {
-   "title": "JP Morgan raises Walt Disney price target to $140, keeps Overweight",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1dsM0N5RXZjME0zWEFLVHU1b1p0WTlZSGZvdE9LYnN4S0l2OURMX1NFMndFM2pfbUo0TUI0MGZxU3J4WlZ0c3hJTWktVEVGanRhNVlUWDNaa3EtTXozNlJ2alkzU0p1YjFnMzlUcWd5T1MtVFVhWUNjZFpqNXB1bkR3QUc0SHRjNnFLdGVQMWoxYml2cHhCaDI1RGVHRFVNNXVYdXlpUlZ2N0FBSHVTMFlQcnlYaElrTWo4?oc=5",
+   "title": "JP Morgan lowers MGM Resorts price target to $42, keeps overweight",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ0sxT1FjWTBEd3NLczE5d1BzXzV4WnpnNjBZWFpHN3dqbnAyLWZBeGdUZVQyc1dYbUl2WkhsQnQ5aWtjMng1b2xISzg3WXoxSDFTbTJpYkQ3V2Z2eDBtN0hWM1dLQmt3d3czZG16amdmZXA0SkJZSnRXaU9yc2VVUUE3TmlVZnUwRGEtei15OEhRbGdnbG1pMXdVMjNYcmxKblNoNVZBSnp2czl0WlpxSW51ME5teUlVNGc?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-30T02:10:08+00:00",
+   "published": "2026-12-30T01:16:42+00:00",
    "firm": "JPMorgan",
-   "action": "Target raised",
+   "action": "Target cut",
    "rating": null,
-   "target": "$140",
+   "target": "$42",
+   "ticker": null
+  },
+  {
+   "title": "JP Morgan cuts Array Digital Infrastructure target to $43, keeps Overweight",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRHVUUlJDNXpTMXI4MEZhd0JoQmU3RGdwT1dfMmIteE9CbmdBLWpLZFB4QkkzeHNsTVkxUTZZaVBVb1FCYUxzU1A4ME5ESmliZXlGNFRyMm52NGFjM0pfSGwtaGZ5Qjh0M1JUYW9DSzU3Um1tWVBMc1lXRmtfSEY5RlJkLXhacE5UTUJzWW5CTUphSWpwUG5nVXpfME8xaFB3UlYtRXFPZFlSb1V6RlMza0hIRlI2S2stU205cEpjS1Zjdw?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T00:55:34+00:00",
+   "firm": "JPMorgan",
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$43",
+   "ticker": null
+  },
+  {
+   "title": "Morgan Stanley lowers Public Service Enterprise price target to $85",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTzVxaVlJV0J3Q2hzbF9KR2JWQ3NCOEJtc2lHV0VJZExOOFR5MlJLR09faEI3ZWV0M1psX1oycTlIczNHZ0FQQ05YX0E2WFphVzF5UnJIa3h4MGJuTHVHRjhrS1NEYUFmc2JZckVfRkt0WUpDZzRvb0hPRlVKaTlsb1p0RmlyVXBIUndQR3lmTFA1WllaSUtLcjJtSGltcWUxN0FKQWM3cXgyeDhNaWpTRDlNUGZkVDNHOE90VA?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T00:48:59+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$85",
    "ticker": null
   }
  ],
@@ -3782,13 +3782,6 @@
     "published": "2026-12-30T19:38:12+00:00"
    },
    {
-    "title": "These 3 Defense Dividend Stocks Have Record Backlogs and Keep Giving Investors a Raise",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSkhRYlF6T29BZENMOGo1SjdwM3NQOFJBMnc4UXNGdDV1ZHpVRHZlNU8zTVBlX0V5OXRfR0ZwVFhublZKU1VHNW5JbDJGN3hxVWVrRWl0Mm55bmRkelNkODNYZW5LcnFDejNUZlpjZU5obmk0dUlOamY3Sks1TV8xak9MSHRWdnN2M3dJdXlpRWp5U2FKVnA3S0lsaHZZUQ?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-30T19:17:13+00:00"
-   },
-   {
     "title": "The Final Frontier: Bank of America Says Buy These 2 Space Stocks",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZDZsYS12SmdhR1BoU0VqTkFVMXk3U1Bwc2V1ZkVIbjAxTTd5YUFfS3Z4bWQzTkFfUENrQnhWZmVpOFJTUmg3Wnc5YlRuclE3OXhFTzlHZS12OVhUUF8wR2d2YzZTdlVTYi11NFNPQ1FwYjVBRlNLTVNyRU01bmZOemJSXzFEemdMMFNZaFR3OWU2b3BHdFIyOURCYXdXUQ?oc=5",
     "source": "Yahoo Finance",
@@ -3859,13 +3852,6 @@
     "published": "2026-12-30T15:03:01+00:00"
    },
    {
-    "title": "A $12 Billion Fund Bought These 3 Stocks Last Quarter",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMExXUHo2OXNMZlVzUFE0dGdBczY1eGVYX09UM3VBZTBTZWRNQjhZMklsWEFFZkNtMEVDU0Q4UEUxck9pVlFSdGlRc2pUaXF5OTl1RnRLOGJwWkZ4OHVTVFViTVdMSl9pZkNONjA2b3B2b3o0Qy1rRGdBdlNPUDg1SklHdmhIektWQWx1dGlnZkVvWFk?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-30T14:38:40+00:00"
-   },
-   {
     "title": "Which ETFs Hold Palo Alto Networks As Software Stocks Slip?",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTFVKUjJVMDFLbWljU2R2c2VjX1l3ZTlMTGV4YW9teWpSM1VWRVRmcU9Ia0F5TC1pOG5SLWFpbUlHQTFVYTRjZm15T0JyZHF0Wi1wVWkzTG84QzBZWXlZeTRwSlNEd2pDWTdyWlV6VmhOd1ZaMVEwcjdZVGh5UGI3UndKWTNrNk1iSXlpOVJCa0NXckdWT2pXcQ?oc=5",
     "source": "Yahoo Finance",
@@ -3927,6 +3913,20 @@
     "source": "Samco",
     "summary": "",
     "published": "2026-12-30T06:51:27+00:00"
+   },
+   {
+    "title": "Wall Street ends lower on SpaceX and hawkish Fed minutes, Santa rally under threat",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZktPVS10SDFCXzdTY252bWFwUmIzTjRDZkJza0JfODV3aXBkamlXdDZyRW91dGRZVjBmSTk5Nm01UWg3TFVDRE1TN0pON3RfeTJ5WHJiWDJ2dVcxb0NvWmU3NjdPVXd2cEJNQU1oT0lsTU5WZkpCTmdVTWZEUGt3SGV5VUFnRnk2YkNzbURaSkhELUVzd2c?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T05:26:57+00:00"
+   },
+   {
+    "title": "5 Stocks I Like More Than Nvidia for 2027",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUms1WHlmMExmWVlNSmpqQ1dNM05Zc2lKY0czVHkxMDItbG80a2lIbXFHeWtJb1pEbUZEMGFISl9IemwzSnF5Q1BxOFZ1RzBHWnp5d0ZZRWN0OVl5dmhQbVVpQ0tRWkh2TEJHenpOck85a1RMNktfM0stWEZqR29DWEFxc0tmTTY2N3lOZFhxdXRHX3Q5?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T05:20:00+00:00"
    }
   ],
   "stocks": [],
