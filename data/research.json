@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:17:49.583638+00:00",
+ "updated": "2027-01-01T08:23:02.495917+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -75,18 +75,6 @@
    "ticker": null
   },
   {
-   "title": "Adobe Stock: Citi Sees 'Achievable Set-Up' Ahead Of Q3 Earnings, Raises Price Target",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcEdnTjRxV3dmNTJqQ2ZoWkU2a3MyMDYtUVdwLURZLVllN0tYaFZoNmtJZHFPSzRXekFDbTdEa3NkQ1A1Q0ItTEJFdjJyNzM4cmowc1JBWGVDUHpYaVNQaW45bEZKb0QwSG9LTXRwOW9ITFg1QlB5a25DQ004Tm1YZElvcWlZcW5xZzRFRkZpODhVNGFncTIta2NLaFlVS3dkaHNocVl0eWJoS2RrVnJubmE3bC1iMFhzVWg2NnRlSDRzRlJWUEdicWMtOTc4aEtfUTFhd0oxSmVHZFVy?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2026-12-31T23:03:29+00:00",
-   "firm": "Citi",
-   "action": "Target raised",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Barclays lifts Phillips Edison price target to $44, keeps equal-weight",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVGNrclcyd0I4bk5FQVRrTnJOdW5EZHF5VjhqZWFUR3BoNGN3dGpjaGtGRHNkaEQ0N3QzVWstZVVneTNZM2R4cGtEaUFsa182Z19xZVZOVlJ5T1laUVJRY3JUcHlaZFFRNm9tN2xDRWRXYTJ1LVMyVllrMmUxeFQ3Yl9YZEpwRlhWQWJXNlRMYnlEUmQ2OTRQTWZKY1d1TVRSMTloV2c0UGVlNEduYm9IVmlxNHFlUTQzZW1MNEVfcFpqOHFuSGtabg?oc=5",
    "source": "scanx.trade",
@@ -123,15 +111,27 @@
    "ticker": null
   },
   {
-   "title": "Stifel lowers Under Armour price target to $5, maintains Hold rating",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ3pzb2tWU3FyWEtRQ3REZXNURWFaU1FQcEkzTHZUTmFaMFdROXl1NmNFRjRsSkF3bExMeTlETl9UdS1od2dMZFlLS0FIa3FDZml4OHBfMG56RmRHbjBqcF9SODhzMGliUDN4RldEZDlnOTlydXhtYi05OUliRWMxTUxSaHVjNVpwSnBtcTViVXNXV1RJb2dYZUJ5U3M5YldHd2pRMUNLWHBrNENWeF9mc1VGNUhnaUd6OEN4Wg?oc=5",
+   "title": "Jefferies lowers Alpha Metallurgical price target to $130, maintains Hold",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdEdCUXczWlJkOVJLM21YdkVuWTBzMTBNTFBYU18wSmRjcjZhM3IzX2IxWkszMzdlaGltNXZLNGlNdVUzSkdQTzRnbEhZT2NDT1Y1QlhaZFJyVFFzWUxfMG5GNWFxMlltRkJaeWx0QzVFVmM5OTdxMXJCeGhwZWZkdlo3ODVJVk1pM1JNZkV0b3IzNlIycWJVWVd6czdKV1lLSk1SZ1NwVFRSV3hMMnlrWFVHZUxVNUFyWlhVTk05NUZJelU3?oc=5",
    "source": "scanx.trade",
    "summary": "",
-   "published": "2026-12-31T20:52:10+00:00",
-   "firm": "Stifel",
+   "published": "2026-12-31T21:05:01+00:00",
+   "firm": "Jefferies",
    "action": "Target cut",
-   "rating": "Hold",
-   "target": "$5",
+   "rating": null,
+   "target": "$130",
+   "ticker": null
+  },
+  {
+   "title": "Cantor Fitzgerald maintains Overweight on Rocket Lab, cuts PT to $111",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXg0MXFGTFlOcXZzZkMzcXN3SXlQUHV6OFlfS1RrZVdtM1hBMzBHYTM4bG5pZFpUemtsZ0xnTHgyc1I1TDJpUDIwUmMyY01SMXZMVFBtSVNoVVVGMlV3QkpGenVPSzhoVTg1ODhpY194aUlBaXF5OG83VGlWVjQ3SXA2M2RmZ3FITk9zaEdhYU9LVjQ5Skg0U09qVHVnQW5jenMtX29XbUd5eEtlZzdKbzM5aWt2TTBGd2c?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-31T20:56:40+00:00",
+   "firm": null,
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$111",
    "ticker": null
   },
   {
@@ -348,18 +348,6 @@
    "action": "New coverage",
    "rating": null,
    "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Consolidated Edison price target raised to $120 from $112 at Argus",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNXhDM09Rak85QUhKLW1pTEktZzVmalRBOWV2SDltOWVZdUNnci1EQ2ZXM2RiX2stNUdubEN2V21Nbl9EbVNwZWVEd2JGbFJERmRCTUNWVE9aRUU1MFJ1cXh4XzdKcGwyNVJpVllaeWszMThBdWhlQ055OHhESEdScFhmN2k3VmN6LUxvdW9VRkNGUVdwUmYyaVZ6MnJFM1JrTm5TOVU1ZGhNU2xLQmg5emRnTDU?oc=5",
-   "source": "TipRanks",
-   "summary": "",
-   "published": "2026-12-31T16:40:10+00:00",
-   "firm": "Argus",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$120",
    "ticker": null
   },
   {
@@ -1263,18 +1251,6 @@
    "ticker": null
   },
   {
-   "title": "Mizuho raises Cloudflare price target to $415, maintains Outperform",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUVhWc09UQmxoaU0wZ1YxejdnV2NRTG1IU25pT3JiUzZIYTZrOUNKaFp4QjNZMExUWnZVTzBaRjcwcTZkeHBYVDJRV0xVMm4wemdGOE5FajAtT29qMC1WRFo1NGRCMjI5TmdFNVlfdm1kRm9GUWlPbWdic0lscUg3eEU1eC1MOU5RdHdTSDhsc3hnRDRhSl9rOHZsRkFDVUZnVjdrTXV3eDl0Wks4NURIRnJzeHg4X1o1aXBz?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T13:46:02+00:00",
-   "firm": "Mizuho",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$415",
-   "ticker": null
-  },
-  {
    "title": "PANW Stock Hits Record High In Premarket — StoneX Downgrades Shares Over Capital Allocation Strategy",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTTVsaVpNRll0WEJ3WEYycjlKRWw0eDZha2hnYW0xOW8xeXBRR0ZlUjFxQVJoZG1Gd0syTUpURlpBelUyQlVPQWkyaHNqc1JEY1laV3BFMGo3bzFwbVlmbXZMT3cxdGlfbnI3S0EydWNTREd1TzFRZ2dNV1A5eHpCOG0wbzF1YmpDeHo2d0dmellZTXpvVy1uUi1MTmhfZVBqTFd5ZkY3NlV1ckhxTllNTGRpb2FmOUEwUGFXRDhmVnJXYjNwUk1LdWpmNVVEZGtDZExmSkxDMjNXcVJsMXVkQU9YT2FkRmEzRERaX1BjYw?oc=5",
    "source": "TradingView",
@@ -1453,6 +1429,18 @@
    "rating": null,
    "target": null,
    "ticker": "MCHB"
+  },
+  {
+   "title": "PennyMac Financial Services (NYSE:PFSI) Upgraded at Zacks Research",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU0tlQXdROFBVZTNEM0JPYlZMbmxDOHd0ZnptRF9JaXRhV0V3TXctcFMwcEFjRkNGWXhySGVuS1lSZ2lTWDVLS21LeUhZUVdjQmtWY0VJcjNnRE4yMDJfa3pVMU15OHBvQTcxWWNOdXg4M25GMzJNRDRON3pEa0cxQUY0UXN1NGdCVlVLMkdTZi1oMXowNVhxbVF0b0lmd3pZWS1HTE52c3JtaHZFYUpndVNnRHBUX2U2c3p5dVhyQjZ6clZ5?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-30T11:32:31+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "PFSI"
   }
  ],
  "consensus": [
@@ -3920,13 +3908,6 @@
     "published": "2026-12-30T06:51:27+00:00"
    },
    {
-    "title": "Wall Street ends lower on SpaceX and hawkish Fed minutes, Santa rally under threat",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZktPVS10SDFCXzdTY252bWFwUmIzTjRDZkJza0JfODV3aXBkamlXdDZyRW91dGRZVjBmSTk5Nm01UWg3TFVDRE1TN0pON3RfeTJ5WHJiWDJ2dVcxb0NvWmU3NjdPVXd2cEJNQU1oT0lsTU5WZkpCTmdVTWZEUGt3SGV5VUFnRnk2YkNzbURaSkhELUVzd2c?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-30T05:26:57+00:00"
-   },
-   {
     "title": "5 Stocks I Like More Than Nvidia for 2027",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUms1WHlmMExmWVlNSmpqQ1dNM05Zc2lKY0czVHkxMDItbG80a2lIbXFHeWtJb1pEbUZEMGFISl9IemwzSnF5Q1BxOFZ1RzBHWnp5d0ZZRWN0OVl5dmhQbVVpQ0tRWkh2TEJHenpOck85a1RMNktfM0stWEZqR29DWEFxc0tmTTY2N3lOZFhxdXRHX3Q5?oc=5",
     "source": "Yahoo Finance",
@@ -3939,6 +3920,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-30T05:10:00+00:00"
+   },
+   {
+    "title": "Stock Market News for Dec 29, 2026",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1UUlnY2pQX2p5R3pFTmUyTzRBR3IyajhoeUk5eUlnNURsdjVMQ2NOLTNrcWxVcHRoeFZBRXh0bXVJNmJNb21IY3lmVzVZZUZhNzhkTENB?oc=5",
+    "source": "StockTitan",
+    "summary": "",
+    "published": "2026-12-30T05:08:37+00:00"
    }
   ],
   "stocks": [],
