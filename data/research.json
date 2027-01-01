@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:15:23.980588+00:00",
+ "updated": "2027-01-01T10:20:43.345876+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -22,18 +22,6 @@
    "published": "2027-01-01T04:51:18+00:00",
    "firm": "Goldman Sachs",
    "action": "Reiterated",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "GE Aerospace, HEICO And 3 Other Stocks Downgraded By Melius, ‘Several Years Of Robust’ Growth Set To Slow",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd1hwMExoajFadTlNcHd6MUxJWGdEUUg0VFJtQVNjSEdvOERsMkZZSFQ2NUdZbUJ5MXJ4bWJxeUgxWE9MVkN5a0lFVkZnWWVOZWNYOUxxbHFFVU1QejBGeU1VblhZWFQtcFI4UjEwN0VmNmRzNk5leDk1MHJsSy1wTF90LWRLR0JJMGNGSkszSVVhMHRMOG43dUxrcDJ4cTVUeXo4akRjMFpnd2ZoaE5fVy1teDZVQlhyUjN4dW4xOFJfbnRwV2s5c3MxNnc3LWhnYzJSOVE4YTF6UQ?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2027-01-01T04:30:42+00:00",
-   "firm": null,
-   "action": "Downgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -219,6 +207,18 @@
    "ticker": null
   },
   {
+   "title": "Freedom Broker initiates coverage of Slide Insurance Holdings at Hold, sets price target at $23",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdHRtdjVrcnpzVXVaazJOaE5qMHNHY0o1UmY5LTZTOVBycjFRMm0yeVl1bDYtRV9XVjhWVmtLWTR0el9hR0RNYTR2XzlpbzlHcFJGN0lFdVBjYnhEaWN4ZVplLWlYaFhNcXkyNTJjaUZ4VHUzdFpaUFZUVmZDS2czUFdkbXcydGoyT1d1bjM0bWpSS19KaEd0U0RqVHZRM25MdXNnSVl1R18tUGVJNTkzQ292MXVZN1dXS2pkUXZsN0t5MEtHX2lERDZ4UGQ2dWxRWDNDSXVwSVViMEJuYTRDUzJiOF8xWnhpa3VN?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-31T20:35:05+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Hold",
+   "target": "$23",
+   "ticker": null
+  },
+  {
    "title": "Freedom Broker initiates coverage of Evolus at Buy, sets price target at $13",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWmR0LVNtREJlam85WVZrQlhjWUxyenlGXzg2RTd5THlwcGlxODlBY0lrdXJPenJHb1FUTVFDNVRHdy10X2c1UVFfWVhRREdJOV9VRlNCaE44TWd0dmFHZ2c5elhPVlhNQTA3cENYYjNhVWpxYWFFeW0yLUI2aWhxdDdSWHg0bzk3M3NUZUtjemo4LTgwal9xM2xieGxyUU1iSnJDM0dSZTlVUnh1RzcyMEtaMFdRMk9xcGNJWWFvXzBvSEhjUTB6V0hFQkZTcmRFYUE?oc=5",
    "source": "TradingView",
@@ -372,6 +372,18 @@
    "action": "New coverage",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Consolidated Edison price target raised to $120 from $112 at Argus",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNXhDM09Rak85QUhKLW1pTEktZzVmalRBOWV2SDltOWVZdUNnci1EQ2ZXM2RiX2stNUdubEN2V21Nbl9EbVNwZWVEd2JGbFJERmRCTUNWVE9aRUU1MFJ1cXh4XzdKcGwyNVJpVllaeWszMThBdWhlQ055OHhESEdScFhmN2k3VmN6LUxvdW9VRkNGUVdwUmYyaVZ6MnJFM1JrTm5TOVU1ZGhNU2xLQmg5emRnTDU?oc=5",
+   "source": "TipRanks",
+   "summary": "",
+   "published": "2026-12-31T16:40:10+00:00",
+   "firm": "Argus",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$120",
    "ticker": null
   },
   {
@@ -1347,6 +1359,18 @@
    "ticker": "CCS"
   },
   {
+   "title": "Zacks Research Upgrades Dell Technologies (NYSE:DELL) to Strong-Buy",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTzlIcV9CZG1ybFhiUE41Q2txVFhvODIxLUtTVXhRY2oxcm92MTNvLUJIQV85c1V3a25hU0NsdVR4RkZpU2Z0cTFFTUR0dzNpN0UxQ3hyOS1lNW1SU09kdTlnUk5WZzVhX1hjUE9yOHB5SWwweDNNQ0tsUDhrQy1rdFZId0hXQ1JuNzE1T1BCTHBtYm85ZFZvT0xyQUJ2WWRaYXRvdGpMWmZOODlJNlJTTEd2Y1JDc01tRmdNcmF6b1J0SjZ3SFE?oc=5",
+   "source": "MarketBeat",
+   "summary": "",
+   "published": "2026-12-30T11:43:53+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": "DELL"
+  },
+  {
    "title": "Crocs (NASDAQ:CROX) Downgraded by Zacks Research to \"Hold\"",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT0xpelJVdkxNUW55Z2dWS2tlOGtwck9pSGhwU1UwTjJ4VWQwSkJxSlAzUmQ5SE1Md0N4Q0dYZnJuamZFc1cybkxPdFhRNGprWE0wMGRTNmkxUDk4VFFaNGt0VHViMG1wY0VOd1RFTjI5VGppYTE2UDNpSi1NdzA0RXlkSUx1YWVSNlI3Z0dYYXU3QWtMY0x0cG1pbTRyRVgzdGxmWXV6enk1d0plaUVobERwaTRBX2c?oc=5",
    "source": "MarketBeat",
@@ -1416,30 +1440,6 @@
    "action": "Reiterated",
    "rating": null,
    "target": "$500",
-   "ticker": null
-  },
-  {
-   "title": "Goldman Sachs Cuts ASMPT Price Target to HK$160, Stays Neutral Despite Long-Term Bullish View on Advanced Packaging",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Rb3Fab3ItUU5vdVpxZ1NmOFM5MFhqS2o5cGotTVdrY3V2SVppNnptOFpvTlktTEhaTjNmRFhKR1p3N3luTkkzY0t3TGZ6Tlo3TjNwOUZTb2sxanEydEpIVEd1d20tWGFzcENIdzh1UUJWaWZYNkE?oc=5",
-   "source": "BigGo Finance",
-   "summary": "",
-   "published": "2026-12-30T03:55:00+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$160",
-   "ticker": null
-  },
-  {
-   "title": "JP Morgan maintains Overweight on Maze Therapeutics, cuts target to $51",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNelZJWmIyNzhlX29yRVhfd09EcnBxa3MtT3k2SEVhOFRNRXNWclp5cFhCd3FwN0hnRXdkdmRIUEpBRl9xNDRIZ1J5WnQxc1dLWERSNmNyYnhVd0JOYTNvLU9VLUN6NFFaRHFycmR6RktoU2Nid1pNbkpNOUVsLWxURzMzNy1PdThXSVlGdzZ2WkpQM0ZZV0tfMnJvdWtndEo1dWxIOWJYNU51RC1ITHZwSFJtRjZQTW9pWDRuSg?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T03:06:27+00:00",
-   "firm": "JPMorgan",
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$51",
    "ticker": null
   }
  ],
@@ -3782,6 +3782,13 @@
     "published": "2026-12-30T19:38:12+00:00"
    },
    {
+    "title": "These 3 Defense Dividend Stocks Have Record Backlogs and Keep Giving Investors a Raise",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSkhRYlF6T29BZENMOGo1SjdwM3NQOFJBMnc4UXNGdDV1ZHpVRHZlNU8zTVBlX0V5OXRfR0ZwVFhublZKU1VHNW5JbDJGN3hxVWVrRWl0Mm55bmRkelNkODNYZW5LcnFDejNUZlpjZU5obmk0dUlOamY3Sks1TV8xak9MSHRWdnN2M3dJdXlpRWp5U2FKVnA3S0lsaHZZUQ?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T19:17:13+00:00"
+   },
+   {
     "title": "The Final Frontier: Bank of America Says Buy These 2 Space Stocks",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZDZsYS12SmdhR1BoU0VqTkFVMXk3U1Bwc2V1ZkVIbjAxTTd5YUFfS3Z4bWQzTkFfUENrQnhWZmVpOFJTUmg3Wnc5YlRuclE3OXhFTzlHZS12OVhUUF8wR2d2YzZTdlVTYi11NFNPQ1FwYjVBRlNLTVNyRU01bmZOemJSXzFEemdMMFNZaFR3OWU2b3BHdFIyOURCYXdXUQ?oc=5",
     "source": "Yahoo Finance",
@@ -3920,13 +3927,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-30T05:26:57+00:00"
-   },
-   {
-    "title": "5 Stocks I Like More Than Nvidia for 2027",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUms1WHlmMExmWVlNSmpqQ1dNM05Zc2lKY0czVHkxMDItbG80a2lIbXFHeWtJb1pEbUZEMGFISl9IemwzSnF5Q1BxOFZ1RzBHWnp5d0ZZRWN0OVl5dmhQbVVpQ0tRWkh2TEJHenpOck85a1RMNktfM0stWEZqR29DWEFxc0tmTTY2N3lOZFhxdXRHX3Q5?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-30T05:20:00+00:00"
    }
   ],
   "stocks": [],
