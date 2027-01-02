@@ -1,17 +1,29 @@
 {
- "updated": "2027-01-02T15:07:01.782354+00:00",
+ "updated": "2027-01-02T15:12:15.462866+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
    "title": "Goldman Sachs Raises TSMC's 12-Month Price Target to NT$3,500",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WME52Qk1OY3A0dkxheUoxclg2UlhNZm9Ib3hRQnBFZDlodmtXWkNXbTY0XzRfMTRabU1aOENSUGJSMWxSWmxYUXd6NGVKWmFReHRzY01FY09Qdw?oc=5",
-   "source": "www.tokenpost",
+   "source": "TOKENPOST",
    "summary": "",
    "published": "2027-01-02T13:49:52+00:00",
    "firm": "Goldman Sachs",
    "action": "Target raised",
    "rating": null,
    "target": "$3,500",
+   "ticker": null
+  },
+  {
+   "title": "TD Cowen maintains Buy on Ciena, lowers price target to $310",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTU51aUoxNUpBWDZtc3piSUpUODY0X0loMGxVX2k3OUtQUllaUFhiUlFXNWRtVmtoTDlCV1luek1BeUpGQ01IRmx3dFBLd1pKcFllbTliLTdrUzNIUEsyR2QzT1VpVzhOX1lYbzB4SkVtWXllaHpxVWFIOW9uVEpoY2drUTJRMUJkUEpJeEQtT0RnYnp4QnpRQ2NyYXAxSHZkQXpNekx3RnJld1g1SUE?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2027-01-02T13:17:47+00:00",
+   "firm": "TD Cowen",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$310",
    "ticker": null
   },
   {
@@ -39,18 +51,6 @@
    "ticker": null
   },
   {
-   "title": "Redwood Trust, Inc. Stock 12‑Month Price Target Cut to $4.04, Implies 75% Upside",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0Jzd3JLTWZodGxRWFNlQmpDcl9CdWdRdlJaZFRoRlNkOHBRLUR5ZURVVGpZRmZlQ0hEQThzREl4UkxjdWZDaGpBMXZxbUpDYUNUY2FwSnVzekN3dmVEMkJuVTR6WGxjMkVaUGpGY0oyLWs3QlRjRFMtWDRpUzhjN3pUUzczV3lGN0VjdmZLQXczajIzSk5IOExycktjMGNzWnE0VURkQ1QxX2p5LWJrLUR6YWwyazVvNGs1aEdpSFNRa0xsSWhzUm0tQXFTdWRCaVFZ?oc=5",
-   "source": "TradingView",
-   "summary": "",
-   "published": "2027-01-02T10:20:00+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": "$4.04",
-   "ticker": null
-  },
-  {
    "title": "Bank of America stock: Citi keeps Buy rating, cuts target to $57",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORWtMeGRVYTR5ZDhLOXVRZS1ZNkpWaGlXeVh5dXZNbm1ETGdLanpkU1J4Si1WelhLNk5sajVhbVQ4LXRlY01FNm1wZG1NeEZJSTBzZndYbjNlWUViNEIzVE93V0hiMWJIektiZFZYOExvd3VOOEV0LVhaTXVpOG9DMWlDc1A1R1UweFlCVkZpRDlNd2lHcjhEWk9ramo5REtKdkJMT3RGTUNST3RNZ0Y5RXNNdGY5dWZuQU1NZ1NFRElZZw?oc=5",
    "source": "AD HOC NEWS",
@@ -60,18 +60,6 @@
    "action": "Reiterated",
    "rating": "Buy",
    "target": "$57",
-   "ticker": null
-  },
-  {
-   "title": "Mizuho raises Axalta Coating Systems price target to $44",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFVVenhQZmFwajR4YWlhYkJNTFd6UkJtSS12QjM3RjJRYWJpNDBVZnljSXlFYjJlT05odXF5WnZSR2ZZQjdJeG9NdW0tampnb01jSml6TjV1dUNKMGNhZzNHNEJCUzItTExwNlFlM3ZFcjhibzRRYjR2eUZKa01wY0pRRDhPZmhCeVlmUGJZN3BEd3dYUGVQWl93VnNIXy1NQktNOEFjdHlJZm9fbVE?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2027-01-02T08:22:44+00:00",
-   "firm": "Mizuho",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$44",
    "ticker": null
   },
   {
@@ -411,6 +399,18 @@
    "ticker": null
   },
   {
+   "title": "Huatai downgrades GE Vernova to Sell on AI power order peak risk",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3BwLXFIN1RWS2Ftd2otMW15RDlpN1R0V0pBZVUwdWo5UXU2bTdrQXV3c2hmVVhqVEs1QXVSa013NGk0WXRMX2ZlM2s0Qjl5VUJ2Y0RrUFlRYkVhcDRpRmRtaFFJVkdVRmJueFV0b2VTb2NMZXJrQ05RNU5mWnNvNF9vYWpralRQMjJRMmRNNUtYTjA4ZnJnSVVkRXIxeTlyZVNxZ0ZpcGxvdzNCMEZSdlJuNEc3Zw?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2027-01-01T17:53:32+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Sell",
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Should Earnings Estimate Upgrades Require Action From Twilio (TWLO) Investors?",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdC1COWREZFFPZjRZNnJockdSZzlKaU5LZ3RfLWJDRlNMbTFFU2xDZ0FtSGt4MHhmc2RmUFNCU0s0WHNjODZBY2k2OTBuV25tOEE0VncxamdUWC16OWh4aXA5MjNOWmxUdmtOeVZURVhvazRKLVRLUDJUSFpZbFR5UlVXcWl6MnMzUldrMzM5NG53TlhKcUdlWXF6VGJiYkU0LVVXellyZFM3ZGF0c3ZnQnRqR1FtUDlWRTd1aWJRR0zSAcYBQVVfeXFMTmVVTTZiaXppNlhJY09LUDN5YV9VYlFGb25NcFJyaHMtWDQ0djQ3TGRtNklkVmVPeWVtN3Jjbkp5SlA5NHVZQ3RLRkNuQmVHWHFmLXBLY2dSd3JIa1QwNkFxTndtMkQxdC05QUx1UnZnTjlaQWpkVXlIbEJhN1lJakQ4NUFZZXNvbG9WMkdianM0bGJXYkNud1VUcV9qdjkybXI4cUVOa2pWTzhmUUFzWDNzSnBPc3JRb1hvamFhSVdjUUkyYlN3?oc=5",
    "source": "Simply Wall St",
@@ -421,6 +421,18 @@
    "rating": null,
    "target": null,
    "ticker": "TWLO"
+  },
+  {
+   "title": "Netskope stock rises as Rosenblatt hikes price target to $48 on ARR growth",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc3I5a1FFTXQ2ZFBOcUdYZXU4MTBRUlZCaGNuWkkwb3Y4Wm43Y2pldW8taldORFJDMFgwQnZrQ1V5c2tvWDdjTE1LWjl0QmpFcU90UDdkMmtIMENnMnNvOFVCMEtDZ2kzNVJObFlhSU81MVdZNTRUWWQybjJFSlpuVFlnaGx0SWVleFhoTG9sVG1ULVV6YVhJbC1wQ3lfemZBNmJZSmtVazRxQmhyWHhtWHhIaHFOeUNoM3hhQzBn?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2027-01-01T16:46:41+00:00",
+   "firm": "Rosenblatt",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$48",
+   "ticker": null
   },
   {
    "title": "RKLB Stock Eyes Worst Month Ever, But Cathie Wood Keeps Buying — ARK Adds Rocket Lab, Cuts Exposure To $8B Takeover Target",
@@ -537,6 +549,18 @@
    "summary": "",
    "published": "2027-01-01T14:01:22+00:00",
    "firm": "Bank of America",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "AAPL Stock Downgraded As iPhone Shipment Concerns Mount — Analysts Flag Sales Growth Slowing",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdmZ6d3B6ZENra2lLa0xMcDNhTENJVERRRUd1dFhEcEV4eDNuMC12dm9keWxLWExnWWhuVjBieDNKTDZjNGZzd1FfZWxXRFhnM0VuQzA2d2RMRWxnZTU5NVZzRnp5TDFWZ29MUmFKbDlwZ2doLWJhTDlabTRGby1yeGVlRzNvVUJlMWZFZ1R0cmM3eml5Y1d6VlRjUDJMMUFsODRlYnVOZVJrOW9heHozNUl4dUhha0hpVEowMllPc0xlMzg3Y0NJVzUwczItQ0c4ZXN0X3YtX0psWlBmcWNZZGJleERYdmsydThB?oc=5",
+   "source": "Stocktwits",
+   "summary": "",
+   "published": "2027-01-01T12:37:33+00:00",
+   "firm": null,
    "action": "Downgrade",
    "rating": null,
    "target": null,
@@ -867,13 +891,13 @@
    "ticker": null
   },
   {
-   "title": "Standard Engineering Technology Long-Term Bank Rating Upgraded to Crisil A+/Stable From A/Positive",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZVg2a0tocEtzNTVMRFBUVXlLc0k5NE9xZGFTTGtJUlpvMERMWnNELUMxNENWRGFUTHF4Q3d3dlFFOV96NE5WNFBwQWtVd2dLWDV3ZGFmWWVfX3E0NDlaOUxGSms4OEo0TXRiRHdQQjNKOEU2OFotSE9ZMjJOSFd5NDUxakd0TlpzTWthQWU1Z3ZjVTVvc0tSLWt5Ul80QnNNNTV4aWtTYmI2UEF0N3BGQjRzZ1JmOGwyaGpHQU52UjFaczhzRmt0TUtQSW9uZXE3RGpnWjBDUzRmS2RaaXlBTG1oRQ?oc=5",
-   "source": "TipRanks",
+   "title": "RDW Stock On Track For Biggest Single-Day Drop In 6 Months – This Analyst Downgraded Redwire On Valuation Concerns",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZVJVRXFMZWctMkFmVzhkVmVhTzhGQVEyc2dfdnQ4R0hvcEZMRmxlU2hPclJ4SjBiTWJRTVNlZXIySzFBN2pIem5IUzc1bGEybDZkN1pSOHFCdmhBVUFWYkk1TmZQWnBPUEtMTXRlRzA5N0hIVjc3bDlJMXNQejBPRndXREpVd0FITmk4STVvR3UxNEJSVUVfT2djOWZLTUlPWUNoQU84MlpSYnVxTV82aFlKb2plb3NrLXp5b05xV29uUDlsdUdUbEJaOGVweUVaNWh4RW1ySEVRYmNIU2hodHRxMFVBck83VEFqRTh5N0tkenZJNU5FaU8xUVB0Ulo5Q2ZLQnRydw?oc=5",
+   "source": "Stocktwits",
    "summary": "",
-   "published": "2026-12-31T21:56:06+00:00",
+   "published": "2027-01-01T00:17:44+00:00",
    "firm": null,
-   "action": "Upgrade",
+   "action": "Downgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -1213,6 +1237,18 @@
    "rating": null,
    "target": null,
    "ticker": null
+  },
+  {
+   "title": "Sumitomo Mitsui (SMFG) Upgraded to Buy: Here's Why",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMFpwMFUtTmx6bmdzSFNqWnhUaU1iRmQtRjBEM21fVTB1dHE1NnZFRXk0MXUwajFOdFpXeUFJNXRtM0dIYVozaFZlZ191YVJRWHJiS1hXZzVDcEMzMFFzcHFQTFphaS1CUUlqZFlJT1lDdGlfZjZBbUpmTm1GcEFYd2VkdjluV2hEZ2RCczRtSmFxOVVneVZEYjYwX0R4d0U?oc=5",
+   "source": "Yahoo Finance",
+   "summary": "",
+   "published": "2026-12-31T16:00:02+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": "Buy",
+   "target": null,
+   "ticker": "SMFG"
   },
   {
    "title": "Why Bunge (BG) Stock Is Up Today: Freedom Broker Starts Coverage at Buy",
