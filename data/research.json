@@ -1,19 +1,7 @@
 {
- "updated": "2027-01-02T17:17:03.749406+00:00",
+ "updated": "2027-01-02T17:22:05.937934+00:00",
  "finnhub": "ok",
  "analyst_moves": [
-  {
-   "title": "Morgan Stanley lifts Vir Biotechnology price target to $28",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMl92bVZfOFVxVWp2a25jZTBSTFZiZGZYaHdJWWtTNUV1WDByLXFRYjhLd0VVX3ZETWVKOUREM3l3bjJkTEZPcXFWTGVvWThaQUx5TUwxOGRGWGs5UzdKd1RGWVBuME1ETG4zMi16SWJyb25lZ01NaTFVUVBiZ3VtSjZrNjFjZnVob0xGZXJEdHFkNEFkdFlOTnc5MlhCU21OMUw2ay1ERWdEQ1E3SmE3Zg?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2027-01-02T14:54:59+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$28",
-   "ticker": null
-  },
   {
    "title": "HC Wainwright maintains Buy on ProQR Therapeutics, cuts target to $3",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMXVfam5EVGpzNGx4R29EbWt2dWE1OU1mSUtHU093cTVzVklHN3ViaGI0YWxJQTNJSjljc09nQVA3MDJqNXVxeVVRa1N5YkZCazRmUWhfaURpbldNSzZta05LM0N3WnBOMmNZRHpEVVFiN1JIZHhNOGNFZUR3UWpEYUo4YndIYkRXODYxakM2UW00MVloMk1BVEt4NkVYTkxSamhQa0VBUVBkdlFJbWlnX0NlUnVFVXZH?oc=5",
@@ -75,6 +63,18 @@
    "ticker": null
   },
   {
+   "title": "TD Cowen cuts HF Sinclair price target to $105, keeps Hold",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaHdUcUtEeEpJeFhhOVFmeEpabGVFMHRoVUdkaTR5U2ZWZkdnZ2xYek1LTEVOQVBETEw5SlA0SkhmMlVpMElHYlN1RU1xbnhkdnJLQXh1bU9VNGVqZnFxSEhWel9XY0RMU1hxcnItRXFtbVhzVUFvcnZPOWVqY25kRTVORmEycXFOVndEekdpV1NVVHZEclpsdWRaT1hJbEFEN2VXclhYUFFMckFtVXM4c2F6M0xaWWM?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2027-01-02T11:08:23+00:00",
+   "firm": "TD Cowen",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$105",
+   "ticker": null
+  },
+  {
    "title": "Bank of America stock: Citi keeps Buy rating, cuts target to $57",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORWtMeGRVYTR5ZDhLOXVRZS1ZNkpWaGlXeVh5dXZNbm1ETGdLanpkU1J4Si1WelhLNk5sajVhbVQ4LXRlY01FNm1wZG1NeEZJSTBzZndYbjNlWUViNEIzVE93V0hiMWJIektiZFZYOExvd3VOOEV0LVhaTXVpOG9DMWlDc1A1R1UweFlCVkZpRDlNd2lHcjhEWk9ramo5REtKdkJMT3RGTUNST3RNZ0Y5RXNNdGY5dWZuQU1NZ1NFRElZZw?oc=5",
    "source": "AD HOC NEWS",
@@ -87,18 +87,6 @@
    "ticker": null
   },
   {
-   "title": "Cantor Fitzgerald maintains Overweight on Rocket Lab, cuts PT to $111",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXg0MXFGTFlOcXZzZkMzcXN3SXlQUHV6OFlfS1RrZVdtM1hBMzBHYTM4bG5pZFpUemtsZ0xnTHgyc1I1TDJpUDIwUmMyY01SMXZMVFBtSVNoVVVGMlV3QkpGenVPSzhoVTg1ODhpY194aUlBaXF5OG83VGlWVjQ3SXA2M2RmZ3FITk9zaEdhYU9LVjQ5Skg0U09qVHVnQW5jenMtX29XbUd5eEtlZzdKbzM5aWt2TTBGd2c?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2027-01-02T08:46:06+00:00",
-   "firm": null,
-   "action": "Reiterated",
-   "rating": null,
-   "target": "$111",
-   "ticker": null
-  },
-  {
    "title": "Truist Securities raises Viking Holdings price target to $101",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOODFfSU1kajNVdEVfeGhXb2dvU2tuZVg1N0pYQmR0VEFnXzRta29BZXdOT2YxSy11YkE5Z2l6Y0ZPUDF4dG10T1hjSVZtc1lkSkdXTDVjbXNnd3RLOXVUcFZFTlJDeWd4NzFRRWFLQ09FaHo4MVB4RWtfNDdTSWJyb0hoWEJlU2ZGVHQ2RGpwQlByVVZ2RGd3QUthNDl6c2xTX0VETVh2aDExT2FLdjFVUm1WSDA?oc=5",
    "source": "scanx.trade",
@@ -108,18 +96,6 @@
    "action": "Target raised",
    "rating": null,
    "target": "$101",
-   "ticker": null
-  },
-  {
-   "title": "Goldman Sachs cuts PBF Energy price target to $67, maintains neutral",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcnlUQUJ3dHNkUkpYY2xZQWFZeE4xaFR0SEsxeDZ6TVVXMDBGMXZUSF95Uk9ielhQYXcwQzM4U1pVdEw4aC1zc1BIc1BhbkJ4aXdTSkZMQ1Y1MTRaNjBkcUt1UVJGZEVCMVhGMnpydHVOZmQ4TkVDRGhuSGNCU2lqajlZakNhdFVZVzRBUkc1ZGl5aXFGZ0dEbGR0eUZ0a0x5c3VZVzltU0RSc1p5cGRWdjdINW9KOFJ1S3psNg?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2027-01-02T07:01:31+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$67",
    "ticker": null
   },
   {
@@ -459,6 +435,18 @@
    "ticker": null
   },
   {
+   "title": "Huatai downgrades GE Vernova to Sell on AI power order peak risk",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3BwLXFIN1RWS2Ftd2otMW15RDlpN1R0V0pBZVUwdWo5UXU2bTdrQXV3c2hmVVhqVEs1QXVSa013NGk0WXRMX2ZlM2s0Qjl5VUJ2Y0RrUFlRYkVhcDRpRmRtaFFJVkdVRmJueFV0b2VTb2NMZXJrQ05RNU5mWnNvNF9vYWpralRQMjJRMmRNNUtYTjA4ZnJnSVVkRXIxeTlyZVNxZ0ZpcGxvdzNCMEZSdlJuNEc3Zw?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2027-01-01T17:53:32+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Sell",
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Should Earnings Estimate Upgrades Require Action From Twilio (TWLO) Investors?",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdC1COWREZFFPZjRZNnJockdSZzlKaU5LZ3RfLWJDRlNMbTFFU2xDZ0FtSGt4MHhmc2RmUFNCU0s0WHNjODZBY2k2OTBuV25tOEE0VncxamdUWC16OWh4aXA5MjNOWmxUdmtOeVZURVhvazRKLVRLUDJUSFpZbFR5UlVXcWl6MnMzUldrMzM5NG53TlhKcUdlWXF6VGJiYkU0LVVXellyZFM3ZGF0c3ZnQnRqR1FtUDlWRTd1aWJRR0zSAcYBQVVfeXFMTmVVTTZiaXppNlhJY09LUDN5YV9VYlFGb25NcFJyaHMtWDQ0djQ3TGRtNklkVmVPeWVtN3Jjbkp5SlA5NHVZQ3RLRkNuQmVHWHFmLXBLY2dSd3JIa1QwNkFxTndtMkQxdC05QUx1UnZnTjlaQWpkVXlIbEJhN1lJakQ4NUFZZXNvbG9WMkdianM0bGJXYkNud1VUcV9qdjkybXI4cUVOa2pWTzhmUUFzWDNzSnBPc3JRb1hvamFhSVdjUUkyYlN3?oc=5",
    "source": "Simply Wall St",
@@ -573,6 +561,18 @@
    "summary": "",
    "published": "2027-01-01T14:01:22+00:00",
    "firm": "Bank of America",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "AAPL Stock Downgraded As iPhone Shipment Concerns Mount — Analysts Flag Sales Growth Slowing",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdmZ6d3B6ZENra2lLa0xMcDNhTENJVERRRUd1dFhEcEV4eDNuMC12dm9keWxLWExnWWhuVjBieDNKTDZjNGZzd1FfZWxXRFhnM0VuQzA2d2RMRWxnZTU5NVZzRnp5TDFWZ29MUmFKbDlwZ2doLWJhTDlabTRGby1yeGVlRzNvVUJlMWZFZ1R0cmM3eml5Y1d6VlRjUDJMMUFsODRlYnVOZVJrOW9heHozNUl4dUhha0hpVEowMllPc0xlMzg3Y0NJVzUwczItQ0c4ZXN0X3YtX0psWlBmcWNZZGJleERYdmsydThB?oc=5",
+   "source": "Stocktwits",
+   "summary": "",
+   "published": "2027-01-01T12:37:33+00:00",
+   "firm": null,
    "action": "Downgrade",
    "rating": null,
    "target": null,
@@ -779,18 +779,6 @@
    "firm": "JPMorgan",
    "action": "Upgrade",
    "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Unicommerce eSolutions Ltd Downgraded to Sell Amid Technical Weakness and Flat Financials",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMzBtYmQ2UmhYa2JsNWc3UVRsQkpvcXhIbU83VHRJNTltbDZ5SmZiM3ZXbUZLTWxOMXAtUmZ4QlZrQ3paRC1NLU80TXd6S2ZZaDJGWGx5dEZiMkVEa1RlVHAxcDYwd2pkZi1FYlVFWlRibTA4MlFYOV9sSHJRUFRDNnVYSmZFSVg0cUdhLW1QMGUtdmVmU0wwNlhtblNtVmdTWlRDSXg0M0tneWFUU19MMXZCMDhNMUVuejY3cDdFZUYxU2R6Skg1MUhVYWdaNXB0VDM2aHF2amFQamlNWXFyUmtFX2wzUQ?oc=5",
-   "source": "MarketsMojo",
-   "summary": "",
-   "published": "2027-01-01T02:47:17+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Sell",
    "target": null,
    "ticker": null
   },
@@ -3504,13 +3492,6 @@
     "published": "2027-01-01T17:08:58+00:00"
    },
    {
-    "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcXVEZTd0SEZvTEVqaDJsaWV4aVNYQ1czNW9yYWhNNFRuTUtidlZHTjBwM0dsVkNuUXpIYlEydlhKQ1JrTzlYR29YWWV6YUVDZi1vMm5JcUtqSHlzOVdSUmdUMlhuaEFWc3B3VUk4Y2Y3M2cySElJQVExcGg1c3o5WFhhckY1OUxiUzVTNVNlRVJQLTZZRk00?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2027-01-01T16:35:02+00:00"
-   },
-   {
     "title": "3 Oil Stocks Retail Investors Are Screening As Strait Of Hormuz Risk Returns",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV3cyb1ljVHFtQzZDOE14Yno1TGg1ellQU0dlZ1JNSGFTaVJfZGQ3YTVBRmtmaXZLcUlabkhKaUxNLURBNThMb2pBRnZzSDF3SzUxWXphRW5VZFhlcG04cDh5bXBIVE5MU1JqVmFEVDlsa2JGOEFjOGFycUF3dlBOOVNpOXZmakJJbTdXY2Vrcw?oc=5",
     "source": "Yahoo Finance",
@@ -3623,13 +3604,6 @@
     "published": "2026-12-31T13:12:01+00:00"
    },
    {
-    "title": "Best 5G Penny Stocks Right Now • Updated Daily",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHWjI5NWtmNUFEMnhzT1Y4SWJmSThxRlhBVDdGMEhrN3BSYXd4U1VrSElYRGQ3ekdFQzhnbHo2bGZPSVhSb3FOMEdCaG4zamp4WF9BYmsxWldVUjBkaTZ5OER2S2NfM0g1anBOOHJ3?oc=5",
-    "source": "Benzinga",
-    "summary": "",
-    "published": "2026-12-31T12:59:00+00:00"
-   },
-   {
     "title": "Prices Are Pinching Shoppers. Here Are 3 Consumer Staples Stocks to Buy for 2027.",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNy1lRE8tSDBZYlF2bVZvNVJ3ZUcwREFyMGZ2THFJYmRQMEx4ZktjdTc0T1d1VERvM0kyNlJJVmM1Wmk5T0lkekNONjJ6Z1c0c0IyM1JsQWVxLWRCOEk0MFdCVzlYdjl1Q0pGRk1sRUo0MGtYR0hoSGZzZUk2S0tYZmx4UTRzTFFjYk9IVWplUXRjSFQzZlFPUkYzRzE0cW10X2c?oc=5",
     "source": "Yahoo Finance",
@@ -3719,6 +3693,20 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-30T20:28:28+00:00"
+   },
+   {
+    "title": "Trump Media Stock Is Sliding 8% Today and Has Lost 87% This Year. Could DJT Become a Sub-$1 Stock in 2027?",
+    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPTktUM1ROZ3hTbmNjb1E4TVJkN09kTG15NTBOTTJ6d0VuNnZkUDNPSnAyZnM3cmpIcE80LWV3eHhvWTBWWkxnaTNUQ0xSNng1ZDVpbjFZbW94d2dxLWJ3bHV3T1Z1OTNPRm1jR29ySVl3S3RYSjgwbjhsUXhEZ0JqY1JYekdseFlEMlZHQ3RPcC1CejRPNEZIMHp0SWpNc1o0cUpfVWlJZkFqRmxSN1RTWDYyZmdMbTJNR21WMDBQMTFjWlZsLW1zYkVKLVJoaXFZMkRIT3djdFNlMFJfZjdMVnd6dnY5STU0a1FwbWcxWHh1cnVmZVJURV9SN0pQSG9jQjZlQjE4aV8xN2Q3VjRscGw0VQ?oc=5",
+    "source": "The Globe and Mail",
+    "summary": "",
+    "published": "2026-12-30T20:15:00+00:00"
+   },
+   {
+    "title": "5 Best Industrial Distribution Stocks to Invest In According to Hedge Funds",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObzdMUXRUeVVydFhmTkxzdHNUNWpMOVlqSV9QRTE1WmQ5WERmVlFja1JnX1VUOTFucU5IbkhocUFjV0RvUXhnZ24xQ3lWeE02SnJ1ckhhU0JRYnVldmJXSW92ZkRIRGZBNl9BWnJLLTIwbTFVNk1IZGpMd2E5T3BDSEUwb2c0TVhGeC1PQ05nQlJvUGp4ZXppU3JFRlJRMGpfZVoxZg?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T19:50:47+00:00"
    }
   ],
   "stocks": [],
