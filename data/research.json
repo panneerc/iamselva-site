@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:51:24.582752+00:00",
+ "updated": "2027-01-02T06:57:14.063082+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -660,18 +660,6 @@
    "action": "Target cut",
    "rating": null,
    "target": "$107",
-   "ticker": null
-  },
-  {
-   "title": "Needham Initiates GameStop At ‘Buy’ — Says Collectibles Push And Improved Profitability Could Unlock Upside For GME",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOeVFWOFNiZmsxVGI1NUo5TVRmMmV5c3hkM2oxMXRCZWV2S21nTWYzX3VwZm9ZekliMXQ0OXo2VWlXZnZOcDhFYnFrRS1sR0RpMG9yTmUtZ3o4MUJsck9HNi1qcHBYbjlaQk9EYm9uekR1N2pqMDlnSnZ3UkpwazhZd0d6X0FIMkxkRlRjS1pmRFRUQzY4aUNMTkZBRnVpYjNybmNxOXVuSzdSRHVqNl9JZ2lRQXZXWEFDUVVCZnppVmV2aEN1Si1qSXVxcC0tQkFWVU9ZMzlCOWNvLVZzb0VnQnhnRDVnSUxuNzRqTVZyRUUtTXloRWZYSDZKcTFrTVdfWDFzMTk3QQ?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2027-01-01T06:34:03+00:00",
-   "firm": "Needham",
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
    "ticker": null
   },
   {
@@ -1452,6 +1440,18 @@
    "action": "New coverage",
    "rating": "Hold",
    "target": "$65",
+   "ticker": null
+  },
+  {
+   "title": "H.C. Wainwright Upgrades Stock to Buy With US$3 Price Target Ahead of February 2027 Clinical Tick-Borne Disease Results",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOTFh2a0t5YjlQUFg2NTllY3hpVURNWnhBVnFJelVYa0JhNlVCQ1gxTTVQNDdVMjNoOTR6TU9GUzItZFctdHRSQnlJVndZVE5aOWFkS2c1YTdUTk9PSmdOZk5uRWYwaUtvR0tOT1ZSNXltRnhSekt5M0R2X0UyYXBPUzF4S0xOQTZNdHhjRHhwN2Vqa0dvY2RCRnFGOUpnbndLOWl5SVFWU1kxZU8yZk5Zd244Nm1QenJEWm55b2p6dlp3UGg3TnhSZU5VXzJYNm9rU2E0amF3VDI4ZFZTODRrWXJvemZEYjJCOUl3Y3B6X1RZLU8zYXVsWkdNajIzYW5MUDUwMHcyQQ?oc=5",
+   "source": "Streetwise Reports",
+   "summary": "",
+   "published": "2026-12-31T10:24:11+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": "Buy",
+   "target": "$3",
    "ticker": null
   }
  ],
@@ -3862,13 +3862,6 @@
     "published": "2026-12-30T21:00:00+00:00"
    },
    {
-    "title": "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcmxnMnBlR1ZYZ2VmVmFlWmIxY1J6R3dycjNEUmFYc2R3bDdqd1lpaDNwVTVKRU5aRnE5OHBoeVY5eXl6dmtiUk5nZkUwR25Lc0FUaEhwZVFqTldhYnNPMmNQTkFNODZKZlE1RlNmU2t2OVZyTE9lcHZLc3RVcTJTLVcxRnlCS0d6ZWU3dFNGZmdUc1lWNDUyRHgyUmpGbzg?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-30T20:32:27+00:00"
-   },
-   {
     "title": "Bill Ackman Says Stocks Are “Stupid Cheap.” 5 Undervalued Stocks With Massive Upside According to Wall Street",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPazFheUpqRFN0QnRIZVlfYkhoOXV3b3dtUWdIenhYQzFkc0NST2toQVJreTlGeHBHd1RuZjd1U29ucGdvQXdsWURLTkJyR0Z3di0zYUFJMVpXM0hUbGV3ZUFRdDNlazBGVkNidFRockhUTVNuaDIyeUJaMml5Ql9HXzVKbldLdEwzcWplLVRtZjlLWXR2WUJSQ0FGMA?oc=5",
     "source": "Yahoo Finance",
@@ -3923,6 +3916,13 @@
     "source": "Kalkine",
     "summary": "",
     "published": "2026-12-30T16:13:00+00:00"
+   },
+   {
+    "title": "3 US Social Media Stocks Facing New Youth Safety Rules",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZFFYbHIxejNJRHNRSGNUVG1CMnRLOEcxbWwwOFBhYnJIc3N4TkJKelhPWVBwSVJJTGR1Z3ZkbnBOeXNhSUlJSTl5ay1DcWJGY1FRZzlnLW5UNkQ5eTQzUGdHaC1oYjdMRWptN3lJRFY2dVE1T0V3a1dvQ21Sc1UyUzRTX1RWN0tGQXpGREpGRmdneWs?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T16:06:42+00:00"
    }
   ],
   "stocks": [],
