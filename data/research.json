@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:23:03.226858+00:00",
+ "updated": "2027-01-02T13:27:59.646193+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -36,6 +36,18 @@
    "action": "Target raised",
    "rating": null,
    "target": "$101",
+   "ticker": null
+  },
+  {
+   "title": "Goldman Sachs cuts PBF Energy price target to $67, maintains neutral",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcnlUQUJ3dHNkUkpYY2xZQWFZeE4xaFR0SEsxeDZ6TVVXMDBGMXZUSF95Uk9ielhQYXcwQzM4U1pVdEw4aC1zc1BIc1BhbkJ4aXdTSkZMQ1Y1MTRaNjBkcUt1UVJGZEVCMVhGMnpydHVOZmQ4TkVDRGhuSGNCU2lqajlZakNhdFVZVzRBUkc1ZGl5aXFGZ0dEbGR0eUZ0a0x5c3VZVzltU0RSc1p5cGRWdjdINW9KOFJ1S3psNg?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2027-01-02T07:01:31+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$67",
    "ticker": null
   },
   {
@@ -459,18 +471,6 @@
    "ticker": "SEZL"
   },
   {
-   "title": "Wells Fargo lowers NVIDIA price target to $200, keeps Overweight rating",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRHBJb0gyOVBFOXlmTmUzdjFGSHVmTFppbW1SekozSW9jZXhwZHdPaTVpeVI4aHFNRy04M1QzamVqYmlxWTlXMFkxczJvZGg2TjNXY3hvM0JhdlE0WHI2YktUeHE4VmJMTlhXU3FoZkNWbnRpckVLNXJiTEtyVjVjaFhRdDZfTWFkY0FadVJ6b0Z2eU9HVE5Ga2JlOWljOUVyU2pqVnJ2a1RBeGd1eVg2TUE2a1pYRURCcUphOFEyRDY?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2027-01-01T15:59:32+00:00",
-   "firm": "Wells Fargo",
-   "action": "Target cut",
-   "rating": "Overweight",
-   "target": "$200",
-   "ticker": null
-  },
-  {
    "title": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdF9ScjRYd3FfWE1YbDJOSlJZMFVEUUl6RnJESlVjbDQwVmNyZFhUWHlRam0zRnNaNjNrdTBvd2M5STA4aEc2QnQ0NFlsYzJNQzVGZXpJSjlfdDc1eFJUTzVsY0hsalBVdldZWk85a1F3M2FoZC1NbVBFNmI1NW5wTVdYWlRtVmFuMkdjTW10LTZXMUJja2pFNjFhM2pwemd4WGR5c0gwZ2Y5NHNPTGptVmpKQlBwVDJuWllIY2FxN0dGRnpINVdPMnk5MXhScGJMN1dQcWZyRl8?oc=5",
    "source": "Stocktwits",
@@ -507,6 +507,18 @@
    "ticker": null
   },
   {
+   "title": "NVDA, ZM, SPCX Stocks Rise Premarket: Nvidia Announces AI Factory Pods, Zoom Gets Upgrade, SpaceX Target Rises",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZlFJaFlxdXZfVUtISFMweUw5V0EydFZsNm5Vci1zLVNyWkpFM3JtOEdrcXR1WnpPV0wyd0RvZDBGYmZYNzVUQVkwamgxdTRsTkJ3aVc2QlBZS2ZOa0NQc253X0YwTmlPQ3NPOXVrWllCWDVwLXExTGpkdzNWVHpBTjN6QWlBVHhwSEJJa0pCUi1sWDJEWUNqdExEdXZmMnplcWJsV0NndW4wM0Y4RWQ4ZWVlMEIxYUt0VUVPc0o4Q3FLczYxeEptUVdaR2szdW5SUUVRWkFOZVVialc1eW8zQm12WmNMNS0wX1hUcmt3b1NtNDZBQm5jYUw0amlOMnc?oc=5",
+   "source": "Stocktwits",
+   "summary": "",
+   "published": "2027-01-01T15:00:51+00:00",
+   "firm": null,
+   "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Scotiabank lowers Hecla Mining price target to $20, keeps Sector Perform",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONnU4ZlJlQ01JSnJNOC1hUlMwU1lLUkJ2blRxZHcwNkF2Vm5EeVVIVWIwWWd5NDl4N212QXlWNEs4RzZfNlhTUUpxOUV1VGs3WVJwWnhmRl9XWDMzdE1lQmR1b2UtYVZjdHFwZW85aUpqd2ZWVmVCVUl3cDZsRVlTZ0ZiY1J5UkFkZXlSUXdvYTFxb1pFSEhjRGhwOERRQldsMGVZV2xhckprd0hNY09rQlpRWGtfMVUxczFsZkRZVlZZQQ?oc=5",
    "source": "scanx.trade",
@@ -531,12 +543,12 @@
    "ticker": null
   },
   {
-   "title": "SMR Stock Slumps Further Overnight: BofA Downgrades NuScale Power After Romanian Opportunity Ends",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbTA4VG9CZHJsR3QtSmZ4YmNBVjlDdmszVVJGX1BzRFd4SFowbXJzVk9NWTdCdFNGZGtWQ21GVFFJTHptQ2FyLThHSHo2TzJ5ZlFjd2wxcjZjZlBQTS15N0xPVmhCMHBPZUpIajU0WWtNNEhqRFJCcEhSM2RSMUdpd3BZYU9UMV9zVzFSZE1CWENNbUFzaEE3cVZIUjJ0Z2lRNGR3VGdiR1FMY1UtbnY2ZkJfMVV2R3pxS3hhcEVqVndaTF96cEQ5c19Bb0EyLW1JV1o5Zk5vMkRScW5la1VhVnRTSW1HSFlYM201S0RrR3I5OXBm?oc=5",
+   "title": "AAPL Stock Downgraded As iPhone Shipment Concerns Mount — Analysts Flag Sales Growth Slowing",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdmZ6d3B6ZENra2lLa0xMcDNhTENJVERRRUd1dFhEcEV4eDNuMC12dm9keWxLWExnWWhuVjBieDNKTDZjNGZzd1FfZWxXRFhnM0VuQzA2d2RMRWxnZTU5NVZzRnp5TDFWZ29MUmFKbDlwZ2doLWJhTDlabTRGby1yeGVlRzNvVUJlMWZFZ1R0cmM3eml5Y1d6VlRjUDJMMUFsODRlYnVOZVJrOW9heHozNUl4dUhha0hpVEowMllPc0xlMzg3Y0NJVzUwczItQ0c4ZXN0X3YtX0psWlBmcWNZZGJleERYdmsydThB?oc=5",
    "source": "Stocktwits",
    "summary": "",
-   "published": "2027-01-01T14:01:22+00:00",
-   "firm": "Bank of America",
+   "published": "2027-01-01T12:37:33+00:00",
+   "firm": null,
    "action": "Downgrade",
    "rating": null,
    "target": null,
@@ -552,6 +564,18 @@
    "action": "Upgrade",
    "rating": null,
    "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Citigroup upgrades Adecoagro to Buy, lowers price target to $9.75",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa1Zwc3pQTk10MmU4V21mR3c3RGVPdmFzVG5BUkRvVHR6VDEwU0FQNm5KNUladjFDbzE4b3FpSU5qYTRLSVF0LUdTcWI1VzFQUmRLa0ZvckRnRTBtNmNZUm1lYVIxUU9oT2dhOVBDMkJYZFBNVXRDSWY4a2VyRFFiT1BiRzBRcXJXcFZpWTBDblVsVV9IQ1VhVXliNE9USFA4ZEhHRXhKVU0tZ1hSdnV6bkZvRGU?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2027-01-01T11:37:38+00:00",
+   "firm": "Citi",
+   "action": "Upgrade",
+   "rating": "Buy",
+   "target": "$9.75",
    "ticker": null
   },
   {
@@ -574,18 +598,6 @@
    "published": "2027-01-01T10:57:39+00:00",
    "firm": "UBS",
    "action": "Target cut",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "SPHR Stock Slapped With Downgrade As 'Wizard Of Oz' Interest Cools, But Retail Is 'Extremely Bullish'",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYmQ3Q2hTNjNVZTNyanpXS2E0SzIyWEtQTHhBdXZwS1Y4UnNoRTJHZFBwM08xNWlsWTAtVUs0ZnVBLXltUV9vdHI1c1M0bndlT0k0cVR3blh4TktQTU5zVWtpcF9hRnVmbTB6SGItbGFCWF8xRWFuY3VfV1hkaURfWkM1VDhNcndYQ0FqT1RRVXJIdzE3VWNfWUFUTnQ0bW1nRGY4N01QbmZvUVJGX1BhMzZZT2hocWlPLVhLd00wMkg1WUplbFpleTRLLUlyNndtWUVxS1ZBUERydUtPcERENU5KdG5TV3NBdWlKTy1EX3FiQQ?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2027-01-01T10:55:59+00:00",
-   "firm": null,
-   "action": "Downgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -711,6 +723,18 @@
    "ticker": null
   },
   {
+   "title": "SMR Stock Slumps Further Overnight: BofA Downgrades NuScale Power After Romanian Opportunity Ends",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbTA4VG9CZHJsR3QtSmZ4YmNBVjlDdmszVVJGX1BzRFd4SFowbXJzVk9NWTdCdFNGZGtWQ21GVFFJTHptQ2FyLThHSHo2TzJ5ZlFjd2wxcjZjZlBQTS15N0xPVmhCMHBPZUpIajU0WWtNNEhqRFJCcEhSM2RSMUdpd3BZYU9UMV9zVzFSZE1CWENNbUFzaEE3cVZIUjJ0Z2lRNGR3VGdiR1FMY1UtbnY2ZkJfMVV2R3pxS3hhcEVqVndaTF96cEQ5c19Bb0EyLW1JV1o5Zk5vMkRScW5la1VhVnRTSW1HSFlYM201S0RrR3I5OXBm?oc=5",
+   "source": "Stocktwits",
+   "summary": "",
+   "published": "2027-01-01T04:04:16+00:00",
+   "firm": "Bank of America",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Divided Wall Street: Wells Fargo Upgrades US Large Caps To ‘Most Favorable,’ But JPMorgan Is Taking A Measured Approach",
    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZmhYaWxCUkxNQUZNQW92blpDQ1IyRmN3S0xVYXljSURTNEhMT0ZCZ2d2b0xGWFlxZGhoZE9vS3VOWW92b2xjUkNURlNWOGhYV3R5SVVJU2VDNHlpdkdCWjljNlhEV2JqZVFGcEJzTVZ3S1lrS1FKMGxzc3hqTTFsMmx4MVFnMTJMcjVobVhyZTJ4OEF1SWVaZ2szb0oxREprbXlEOEtVcmFSdXlZTEZrZXdTZEttMVB3UXU1TWVla3ZVeFI0TkV4c3A2X0llSzg1OTM3NEthNnZEcXIzaU1LQ3ZfeTFLS1BZeGVlY0ppR1NyaDBJTmxvU0FVbDJRcFpPcEZTVFRTX200Slc1?oc=5",
    "source": "Stocktwits",
@@ -807,20 +831,20 @@
    "ticker": null
   },
   {
-   "title": "Genuine Parts: The Dividend Reset Changes Things, I'm Cutting My Price Target (NYSE:GPC)",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTmRfNDNJTXdwdGNacGdiMGZYNWswdzVVU1NjYVJHVlNBc2YxLUxNd3loVGp3V2loendiUnRDdXQyTDhpbWFvOGxrdm9lbFJKWUM4bWFhR0twdGNEMi1uUkZOWWFIRi1zVkJjNnJOQTR4SnhKV0VEazRDLWtBX1l6SEdtczlxYVFwaVRQOUNXSFZtTnVCbV9xOE5fcVV5a3phNmg4MERzbmpBbTVVNi10aVA2d3hDUQ?oc=5",
-   "source": "Seeking Alpha",
+   "title": "RDW Stock On Track For Biggest Single-Day Drop In 6 Months – This Analyst Downgraded Redwire On Valuation Concerns",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZVJVRXFMZWctMkFmVzhkVmVhTzhGQVEyc2dfdnQ4R0hvcEZMRmxlU2hPclJ4SjBiTWJRTVNlZXIySzFBN2pIem5IUzc1bGEybDZkN1pSOHFCdmhBVUFWYkk1TmZQWnBPUEtMTXRlRzA5N0hIVjc3bDlJMXNQejBPRndXREpVd0FITmk4STVvR3UxNEJSVUVfT2djOWZLTUlPWUNoQU84MlpSYnVxTV82aFlKb2plb3NrLXp5b05xV29uUDlsdUdUbEJaOGVweUVaNWh4RW1ySEVRYmNIU2hodHRxMFVBck83VEFqRTh5N0tkenZJNU5FaU8xUVB0Ulo5Q2ZLQnRydw?oc=5",
+   "source": "Stocktwits",
    "summary": "",
-   "published": "2026-12-31T23:02:14+00:00",
+   "published": "2027-01-01T00:17:44+00:00",
    "firm": null,
-   "action": "Target cut",
+   "action": "Downgrade",
    "rating": null,
    "target": null,
-   "ticker": "GPC"
+   "ticker": null
   },
   {
-   "title": "ACIC Coverage Initiated by Freedom Broker at Hold, PT $10",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM2JhdVFpQmZ0VFh0cUJ3OUFvYUxkbXR3SFNhSDlWU2Z4ZnBybVdvek5XTUNDdVROWjZzd0FUM2Zxa3VSMm1NN2pRZE9SLXh3eFhkOUEwZGY0b3FpN0ZKRllGU3VqVWsxX1k3blN1WHR5OU5jZ0s4QXl3Mm54bjhkcXpLV2o5VmVudVRaeF9rSDhmNmNtZWQ0WTZ3?oc=5",
+   "title": "MGNI Coverage Initiated by Freedom Broker at Hold, PT $26",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU2tCNTNZUGdTRGJGX1VKN3BpQkR6MUJobkJFdjdWS1JPT3J6NDNkSlVtVGFwajBfZ0FDUWR3QVpxZ1FScFFXd3ZGSm1zcF9WM0dxYTlwRFdSbzZvbWJmZEQtbk1BSFY5VF82Ml9PSkhiM3hfZ2VDRFJPell4RU1mODVlQVRwMnhReFRobm5MNmFId2dUQS1kTjJn?oc=5",
    "source": "GuruFocus",
    "summary": "",
    "published": "2026-12-31T21:23:12+00:00",
@@ -1203,15 +1227,27 @@
    "ticker": null
   },
   {
-   "title": "B of A Securities maintains Pinnacle West Capital at Buy, raises price target to $115 from $113",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU0tfeHNqQ2lZRGFVRzVyVDBkc1dTbEdPNF9NYV9HZjA1X2lkbG5JYjgwTlRjZXNMVFJvTjhienBtS05rTTBDLUZINzVES1JlbHBFLWhOWTFfNHNseG1FUWxXSEt2QnJhWC0tdG5QaUF0dnU2SHEtSjJibW1WdnljSkhBUE1fUGJNS1BkNU9XbW96cTI5NWpPMzllb2U3SFduQThNT1REaW9HMVNMa2tWS0sybjBNdDEyak44YUF3TmphOEFNTmNPNW9NVU45eUY1Y284a1F6WlhjYVhMdXpJT2lsRDhXb05hZlE?oc=5",
-   "source": "TradingView",
+   "title": "INR Coverage Initiated by Freedom Broker at Buy, PT $17",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT21IdlJiSVZpY01qUGlTcGV1U2o3bktLcWpRY1BMMnhfSUxUbldLUWM3WmtMQ1VwZjJpUmtUVnRMUExxYXVFN0lqcEprZC11cFN2Q2RxOTRobFVCVFdtQXBQdk9hRW1hakliOFR3OFhPb3h0c1piOUVYbWc2SDdHV21IenFuR1I4c1hMSUtQV3pwaFdnVG5z?oc=5",
+   "source": "GuruFocus",
    "summary": "",
-   "published": "2026-12-31T15:22:08+00:00",
+   "published": "2026-12-31T15:19:42+00:00",
    "firm": null,
-   "action": "Target raised",
+   "action": "New coverage",
    "rating": "Buy",
-   "target": "$115",
+   "target": "$17",
+   "ticker": null
+  },
+  {
+   "title": "GPOR Coverage Initiated by Freedom Broker at Buy, PT $208",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcUtoS2dnUzE3X0VRQ3VjZ0JFVnhfb2pMbTFWLUs3eFNXanlMMFFWM2lrTFhCd0tpRF8xcXFMWDBMcE9JWFQ2VExqXzZZM0kzRzJWWDdNaFVlM1VrOUdJNllwN3A0WFNReW1TemNsS0RsU25IT2luV3BoZnJEUEZkQ1lzekt2M2R5UVF6cmZJWkktNGZXeG9ZMFR3?oc=5",
+   "source": "GuruFocus",
+   "summary": "",
+   "published": "2026-12-31T15:19:42+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Buy",
+   "target": "$208",
    "ticker": null
   },
   {
@@ -3561,6 +3597,13 @@
  "penny": {
   "news": [
    {
+    "title": "Top 10 52-Week Low Shares To Buy In India January 2027",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RSERnMHJOMFZWbERwRE04WjRzYjNoYUxBQVJONTZSNGJsX01zRlhkUlN2ZlE2aEdCcDBRTm8xM09tajQ5Z1lvWlZxWUNEdWVxSFI4NWtURkg0UWNQaXBjVHBhSUtjYUtzWlZOZDFtc2czLXUyTnpoQw?oc=5",
+    "source": "Samco",
+    "summary": "",
+    "published": "2027-01-02T06:51:19+00:00"
+   },
+   {
     "title": "The Best Growth Stocks to Buy in 2027 With $1,000",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYkU0QlRVLVgtYVk4MV9HMHg1SjIwOVZvNGN2bW5iOU8yN0xyY3huYjVnYTBIWDlPNXRpN2V6d0dsa2ktMUVJQlVBbGtTdENwTDJmbmo5bjlMWlp1UkNiUHc2cHpHUXhmcGU3azg3YlNpVjZpcFdfZXZzaklUYjNJRldNdFZ3c18tNjN1dTJkaWtXTS01N21z?oc=5",
     "source": "Yahoo Finance",
@@ -3832,13 +3875,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-30T19:50:47+00:00"
-   },
-   {
-    "title": "Want $1,000 a Month In Passive Income? These 3 Dividend Stocks Could Get You There for Less Than $115,000",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR296eGtaY25HdU5mbk8zVHYtLS1CdzBucnUzcDNneVdDRjhkY1VObWpuUUNEVEVHSWxRVXZkbWNOTnRPTEhIX3RhYmhnOW5FdHRWQ3R4X2JsUkhyQTNSQ0hyMFhNZTFLeGVMWWd6UUUyUnJMY2JFVGN3eTFvcHJkTjdsdUdzc0dxNmtWVTJMekVnekU?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-30T18:47:28+00:00"
    }
   ],
   "stocks": [],
