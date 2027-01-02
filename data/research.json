@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:45:46.020723+00:00",
+ "updated": "2027-01-02T06:51:24.582752+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -303,18 +303,6 @@
    "ticker": null
   },
   {
-   "title": "JPMorgan Downgrades UPS Stock – Analyst Expects Higher Labor Costs In Second Half Of 2027",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUU1kV3V2bklpV1ZKMTM5eXBSN1ZTZEtwc0hoOWdBRXdldFpHa1UzXzdZdWVHQTlBN3dBcVdha1J1ZUhsZ1lUZUgzQjB5NElXWlNoNlhUbW5WNkp5ZFZZYXpSaWczVER1ejAydWdyZk5uTzNrM0pldlNPZVlWXzBPNDFob2Z1dFJMU05BTkV2Ylkzd0RvT0tsNi1qU2lwZG9RQVgxZThkX3hrc3hUVVU3eEFVU2NxSndsbXMtcTlpR2hqeFFQQmhfWDVweFdXNnQwNFJ0VVZaRDk2bjVvNW5uSzJUNGM0Sms?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2027-01-01T18:26:05+00:00",
-   "firm": "JPMorgan",
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Today's Analyst Rating | United Airlines Price Target Raised to $215 by J.P. Morgan, NRG Energy Price Target Raised to $139 by BMO Capital",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY3k1Uk1QTE9wam5zY29rRVAtSmtreEhVRGR3QnZPelFuWDVhNWJpWjV3UElPSGYxczJzc1YxaGVENWd1WTdRLW1wWWpob1NiVkhFUVhnNVoxR1hsOXRMMno3NkRGVEZmZEM5enFBVzJxYUg1V2VtRldjS2doOTRYeGlTN29JLTdiaUNfQUhYcG96d1JUWk9DQXJNWXhpV0dzMlczSlpySkE?oc=5",
    "source": "Moomoo",
@@ -324,6 +312,18 @@
    "action": "Target raised",
    "rating": null,
    "target": "$215",
+   "ticker": null
+  },
+  {
+   "title": "Huatai downgrades GE Vernova to Sell on AI power order peak risk",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3BwLXFIN1RWS2Ftd2otMW15RDlpN1R0V0pBZVUwdWo5UXU2bTdrQXV3c2hmVVhqVEs1QXVSa013NGk0WXRMX2ZlM2s0Qjl5VUJ2Y0RrUFlRYkVhcDRpRmRtaFFJVkdVRmJueFV0b2VTb2NMZXJrQ05RNU5mWnNvNF9vYWpralRQMjJRMmRNNUtYTjA4ZnJnSVVkRXIxeTlyZVNxZ0ZpcGxvdzNCMEZSdlJuNEc3Zw?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2027-01-01T17:53:32+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Sell",
+   "target": null,
    "ticker": null
   },
   {
@@ -639,6 +639,18 @@
    "ticker": null
   },
   {
+   "title": "INTC Stock Heads For Worst Day In Over 2 Years: ‘Strong Beat’ Fails To Offset Weak Q4 Outlook, Analyst Downgrades",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOZGZGdWFBNlZ1OHIycUs5bzRrQzBVSzZldUdpZDBlM2kyV0lFRHoxMFNZbVJram9Vb2t6Y1JQNXA5SkNUYy1MQnVsRk1kLWdqd3k0WG5QcUFjYTdRUHRFMWJvbFY5akZ5YlRaTExoejFURWxLRGQwTkpaRUVKNlg1dWxxNG9QdldJREtIaUF2V0Z2S2ZZN0o5OFRBTHBVckVZdGRZcFlQV3ByVjJPTHZEdk9henh1Um9qYmpIMHBvdERhYzViNGJZZ2c2VzEwbVZxTm4yb0tFNGI1MVZrejV5d29nalZFbTZQMWI5ZEVEQlJ6d0dVRTNuYmowQXhvczNkRmt0ZHJXMXVabUNlbkVYX1cteVdyRUVUeS1BTjZXcDVUdw?oc=5",
+   "source": "Stocktwits",
+   "summary": "",
+   "published": "2027-01-01T08:34:55+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "B of A Securities maintains Buy on CRH, lowers price target to $107",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGVHbFA5V1oybjhLdDVpRmhJSVlHakNBSVAzZ2VhZC1yb2pnZ2lSa3hReV8yUC1oYXhBSVMzeWZNWWVzSjY1bzlSc3VJTGIxbDFEeXVWRXJmMUdMQjQ3ZzFNT2ZLeGVoLXhudzRJRlBWQzVnNVRkUlp0dlM2UmNqRVoxNjhxNEZRRUdpNDViMHFGRllmOXFOMUZqNkxHYkd3d2tXS3B5RkZhZ3k1U2hrYw?oc=5",
    "source": "scanx.trade",
@@ -711,18 +723,6 @@
    "ticker": null
   },
   {
-   "title": "Divided Wall Street: Wells Fargo Upgrades US Large Caps To ‘Most Favorable,’ But JPMorgan Is Taking A Measured Approach",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZmhYaWxCUkxNQUZNQW92blpDQ1IyRmN3S0xVYXljSURTNEhMT0ZCZ2d2b0xGWFlxZGhoZE9vS3VOWW92b2xjUkNURlNWOGhYV3R5SVVJU2VDNHlpdkdCWjljNlhEV2JqZVFGcEJzTVZ3S1lrS1FKMGxzc3hqTTFsMmx4MVFnMTJMcjVobVhyZTJ4OEF1SWVaZ2szb0oxREprbXlEOEtVcmFSdXlZTEZrZXdTZEttMVB3UXU1TWVla3ZVeFI0TkV4c3A2X0llSzg1OTM3NEthNnZEcXIzaU1LQ3ZfeTFLS1BZeGVlY0ppR1NyaDBJTmxvU0FVbDJRcFpPcEZTVFRTX200Slc1?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2027-01-01T03:22:59+00:00",
-   "firm": "JPMorgan",
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Goldman Sachs upgrades India to overweight, calls it 'clearest AI diversifier' for 2027",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPLVJWVEZFX28tNGI4empsT0lNUjRfMXRrN1hreHRnVFZiVFNTVFYzUjFETHFEekdQUnVkRU9kTTNKY01IMmZDSGI2bW93NU12TzVRdmNVQW5CeGRBRkwyZ0N2MzlNc0s2djFoVnhrN05xU1htbVQwME1zTmQwZ2NfSHU4LUdSYVpMYzVHY1FBMmRhcFc2d1QxT05CUVZveVpmOVR5MmNrLXNXTnp5UXBiV05jZjJoaW5oME9KcDQza1Y0cmNWTGZmYV9qaTd4V3RvRUVrYkN0Y0pkWTVRTDFWMDVlXzbSAeoBQVVfeXFMTW83bWl5R2FiMlFWWFRsN0tMWUVBWVFlOVFWWFZ1ZWM0UjV6bnpKblFvWEg3eUZnSE1BMDZOWFVHNkh1R1R1czdKOFk2aE5JQUlxU183eV9fZGNIbkFJN3p1X2dZOENLVnNHcFhCR3NacUxyV2lNa3VyN0FxTUM2Y3ltNU9HNDBBdG1JNzlzbTd5RVRGWG9DTE9MaTRxdDhHNnBfOC0tQVNfNzdJamZ2ZG84eEIwZTI4d1preGJ3T1AwZUtEbFVub2dCQTM2dnFnUUxieXlSU3o4d2RyZGlyREVpRmRmZl83eHVB?oc=5",
    "source": "CNBC TV18",
@@ -731,18 +731,6 @@
    "firm": "Goldman Sachs",
    "action": "Upgrade",
    "rating": "Overweight",
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "IREN Stock Slips, But A Top Wall Street Bank Is Bullish With Double-Upgrade And 50% Upside",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ29va2Zlc01NODlFWmhzNUlTQ0VRSlk5UkZ1NUJOaVRUOWJiYmdZaFVYbV83eGg1aEZtcFFOc3BHbk5WdkpnSkprdGU3QXJ3UWx0c3FVSUU4LVhFNVVvcjBBWF9OUFZTaFVlN1I1Smdpc2NHZ0ctd1BoRUxWNnhDNXFndjRFLUFYb1pQa2N3MUphU2JNZ01oWnVqMzNxNjZQQktjSmd2ZmFHRHBKQnBsQUZkY1B2b1R0b0E?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2027-01-01T02:46:30+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
    "target": null,
    "ticker": null
   },
@@ -927,6 +915,18 @@
    "ticker": null
   },
   {
+   "title": "Freedom Broker initiates coverage of Apyx Medical at Buy, sets price target at $3.40",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTzFaa21Ud2ZELUJsRzZNU1dTSlpZMG51TVFhMWxickVZU2kzZDhCOUZTSzNEVnpadmwyUS1ja2puWGhLZ1JsSmd5SGNKNkZ3cjZaMWZLakxXcTJzNldWY3Zvck9yTF9YZ3BLTWp5NWFZZWtyNEF2R1hyNUR6MVZGZ2pjZTQ2Y2ZHZ0YwNTJXWDRSdER1SWxLb3UxWExObmtwWUpDbFEwQWJZVFB2czI4N0RYOUxVSHBhQjBsbl9RN01jZmxhcnN3aGF4cVFSSWp6VzdWcUFmSTlxM2xX?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-31T20:31:17+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Buy",
+   "target": "$3.40",
+   "ticker": null
+  },
+  {
    "title": "Freedom Broker initiates coverage of BancFirst at Buy, sets price target at $113",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcFdFMm1HQjRjeEZMS0ZqOXM3WXA3WFRzal9TNkJyN1Q1MkJUYWM4cWFfTXBXa2FpMVpidnFkX0x0bElSUURtXzVKWHhxTFZyb204ZHdiV1pqaUJ5VHUtZFV6VlpoWGdqbTRSaVExNjIyc2prcFlHSTNZVGtQV1NEeXZVSU16QzFYRk8wMVpLNUdodzJIS3RaWC1YVlBJUEV6M2c1QXU0ZTBWV1RZcjQwbTlzTThzZDAzSHZvOUpBZjluT1VuUldiaERtenB0YjI5dmJPYndtZw?oc=5",
    "source": "TradingView",
@@ -985,18 +985,6 @@
    "rating": null,
    "target": null,
    "ticker": null
-  },
-  {
-   "title": "Freedom Broker Initiates Coverage on BancFirst (NASDAQ:BANF)",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWU1ISWtFaVVGQ3RLeVc3RGt6NWhQbE1wUENYUldXWmNfbUJjdUNOQmNzcUZiUWg0c0s0dm9FNGxlZVE5elZwdS1RYldGT3FyaGVnOTBwT2licEo3cjlXZU5DU0liUTk2VDBDWlFaS0tQeFphQk9nbFlPR2Y1dXJaUjBYbmREV2lIOHh0UU1Ld0lOVWJZa043amw2SXVqTmwxa3ltaHpEajh4N29IdmxLM3U3RUR4R3NRdDVBNw?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-31T17:13:38+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": "BANF"
   },
   {
    "title": "Freedom Broker initiated coverage on Third Coast Bancshares with a new price target",
@@ -1069,30 +1057,6 @@
    "rating": null,
    "target": null,
    "ticker": null
-  },
-  {
-   "title": "Freedom Broker Initiates Coverage on Universal Insurance (NYSE:UVE)",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX0xaNE40NlhLUGZvbHJlcFE2S1RxakhsYlpQcmUyZ2k5VW9CWVJXT3pod2JTcjdzVEt0RUtQUTN4M1NoQkZZMUgzam8zVWRRQmxWNkJtVTVnUnhQRmhOZF9RMDRGcUJMdDhKZFVVN1J4b2NDSGtIU1Q2Q3hRTWZlSUhmRXZkV21ad2MtU3RjQ1l1bnFWTHVNYVl3ZUlfUGw0LXozQmVTa3pKNzZ6czViUEZFbERoVTMySnVRSGdFYlRxWGpkN2c?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-31T16:13:50+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": "UVE"
-  },
-  {
-   "title": "Freedom Broker Initiates Coverage on Heritage Insurance (NYSE:HRTG)",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNk5IZW5mXzdsWlRTOWhZZk4tRWw3c0dSdjFnak1id1pBV2lucXN5YmdGNHpjVkhPUnlXVWh1RlRRbmVGSjE0cEZCT1JNT3oxWHk5WnhmUmw2N2hyMU5qWDlmUXZ0M2NQbzV2QnJNT2swOFZWbXBFTy10QTcySF9DWmNTTk9oS0lMbGJ2TkNIYXpuSmI2Y3otNWdPdkpXaTNMYTRFRjEteTh4WlRXZTM0T3pENjBJRENYN0lBV3lqNGxzN0d2N0E?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-31T16:13:50+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": "HRTG"
   },
   {
    "title": "Broadcom (NASDAQ:AVGO) Stock Rating Upgraded by Erste Group Bank",
@@ -1371,18 +1335,6 @@
    "ticker": null
   },
   {
-   "title": "Zacks Research Upgrades BankUnited (NYSE:BKU) to \"Hold\"",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQzEwU3pQcXdXMk5zSGo3QXY5bm9xQ2UwZzBmSVBkN09kSzVDV3huNHFHaXczQU5oYzc2WFlPQVJvRDhwTS1ETVAtZVpzdkFaeW5Nb1FOMkQ2WmYyb0lJWDdDTXI0ZUlESkhNT0JHY2U4YTl6dWFWS09LV2Zoc3FNd3NuR2drSTVaaWFlSFdoZ2x1VFZFNmlkNGFBYVFndHVyZ21sTkhsUXVxZnlvRTEtXzltbw?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-31T12:34:08+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "BKU"
-  },
-  {
    "title": "Zacks Research Upgrades PepsiCo (NASDAQ:PEP) to Hold",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbUFMZ3FBQk94VUJIY2R4eEN6ejhRandCQTJEVEtIX3dzVzk2WlVWMjl1MTBzMXRHd2x4Nmk3ODRKSlNvdmdMNXcyQzVsaWJpamlBSjB5aDVuWmVZQ0dQY3R4M3ZRRlZJd2pKN0hMQ29jTndDRi1wTk51eDFWWkZHVTV3R0Nlc2VkVW9xZWFCXy11VEVueGF2ZE1pQWZOeUtjNnprdmxTa1kyaTMwOVk4M3NR?oc=5",
    "source": "MarketBeat",
@@ -1431,6 +1383,30 @@
    "ticker": "ADAM"
   },
   {
+   "title": "Freedom Broker initiates coverage of Andersons at Buy, sets price target at $57",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSVZPaUI4STNBQlhKcS1XYzA3NFRFZmFpMHRJTEFyVEYzNmxSWExoZ3Y0c3YwN0dOODl0SHNaYWdRRzY4OXRNNnFrdVFZQ0JaeUlyZTFtVTJ2em5RenFBMTdtaGlxZklkZE1iVnV2a045YlZEbTlRV3BIanU2VjFjN1ZoV2trVWZFRURhN2dVOUtKcGdfNTdGWDI4NGZKRkR3VEE1ekkyWXRhMXA1b2VGdktsLWJZdnkyZmFyUFQwTy1QV1pYbXEwVk00TlVJQVdfRnpnNDlR?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-31T12:00:05+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Buy",
+   "target": "$57",
+   "ticker": null
+  },
+  {
+   "title": "Freedom Broker initiates coverage of Organogenesis Holdings at Hold, sets price target at $0.70",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYmVGR1ctOVZPZzRUcUtDa2NDY2JZWHBPRW9vUHJfaWNJTTYyeXlQUWhrVFIzdjhtYTlwNk1HSmRyWWpad2thWkk5S0xldVh3blctUWljdkpET1V2dHYtVFZvUzZ4YWhsbnB5Q1FUSjdudy02MFVENy11UHVSNmdsdTJ6LXp1TDlFanBreTZGMFBRZUh6YWtLSWZlUUQ2WWVYS2l6ZE5vMjVJWEtzMVN6RFVwbTc3aml0cWJnek9FQ1hvUDQwOEM0anpOVnk0SUFPQ2xJTlFEQUxsdWFoVEZtcVJnR0JUaHVmNWN3?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-31T11:54:55+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Hold",
+   "target": "$0.70",
+   "ticker": null
+  },
+  {
    "title": "Freedom Broker initiates coverage of AVITA Medical at Buy, sets price target at $26",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVVVhMkdIU3E3WTZ0SHplbThiTGdKSmhrWVRMNFVNMjVKWElKVGoxQ1J0RFBwYWRGazg3a3NGVDF6b2NrdU9lcTRTVlJkblh1LWZBMUVvZ0lOSGVySWU4aUo4bTI3aVZqR01NWXlJQXFRODJxNWRDYkNuNmxYWHhJamxWOGZCMks1ZlM3RDZ5S3hFOG4wblB6TXdaazZuZ3FOYUhtMEgtbFZ1a2hEbWdLb2tiNVM4TV95OU9idWcyQUFyZE55dmQ4UkpfczZCMzJHSFdPalBkamNVeVk?oc=5",
    "source": "TradingView",
@@ -1440,6 +1416,42 @@
    "action": "New coverage",
    "rating": "Buy",
    "target": "$26",
+   "ticker": null
+  },
+  {
+   "title": "Freedom Broker initiates coverage of MiMedx Group at Buy, sets price target at $4.70",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZHZibkFiQ1hCb3NER0I5WWFnMFBjRkRaMDRLeU9NNVpqakF3NkZTREREZTd3cEZSaFhxUTVleDg3UzNDZk1wQ3A0d3RPN3BHN0tXaU1RM0pKRzAwdHJfUnBNLVlHNnctMHRBZEYtUGt6Rm54WFRVd2NRZVB0TkJ4YWg0a3FxdnJZc3ZzSFhVcU91bE9kcE1YQWhhRmRoVndXaE5CMGFMMjhTeHlJekgtcW9FNFBPOG94eHBTX1A1TFdBUHdrMFdpU0ZpMHlGZGhpb2l6RHZFZ0RLTlpV?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-31T11:51:58+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Buy",
+   "target": "$4.70",
+   "ticker": null
+  },
+  {
+   "title": "Goldman Sachs price target lowered to $850 from $1,000 at Citi",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd3EwR3pEU2RoNW11NTZGUGczYmdIZkZtOGUtVzhtMGJHOVlSaG1BVjBkXzZpd0JOOEhMRnljZFpDRWkxYmVGYzdjaGoyNm04MFdBTWF6elNzdlNGalVQZnpibmlwVDNFOEpWdjhPV3VXSnVRYk8wblVVZHhEQlNVb3FMRlVLay1jcWFudzhuajRVcmdaV3k0TFVBODFZUlVHYXNVX1pFaTRROEVHeUE?oc=5",
+   "source": "TipRanks",
+   "summary": "",
+   "published": "2026-12-31T11:20:25+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$850",
+   "ticker": null
+  },
+  {
+   "title": "Freedom Broker initiates ADM stock coverage with Hold rating at $65 target",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMERDVFZFRUVHUzdydExWMmFGTy0yNkVWLU9ESzZVbVJxckZqNHBQY0hHdDZla1dJMVlzVnR6bmx1ZktwMlV1c20wOWlCVkVod3BEV3Z0Z2FqWEZJYTVKSTIzLXdvWUNaQmNTZnk0NnZqNEFzM3hFczV5MXVweVBYQjVCMnFuUmloWjRFYi1qWWx2b0tZS09IUWhDUmNfYU5SVlFoRlk5LXV0NzZJVGlPaGpINUt6ZW1GQXR3VkRFb2ZPWEtxZE1rOW5waDdIUQ?oc=5",
+   "source": "Investing",
+   "summary": "",
+   "published": "2026-12-31T10:33:36+00:00",
+   "firm": null,
+   "action": "New coverage",
+   "rating": "Hold",
+   "target": "$65",
    "ticker": null
   }
  ],
@@ -3675,11 +3687,11 @@
     "published": "2027-01-01T06:51:11+00:00"
    },
    {
-    "title": "11 Best Penny Stocks Under 20 Rs In January 2027: A Guide For New Investors",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sazNKTWx5R2RmR2dwLWgyaXJJdlhLWUwxeGVhYnd0bFJwZWhrbU82XzJsd0U0UVNrenEyTll1RlVvY0dWXzRDQ0h1SkNwNTVEUmh4SDVNWkFkYlVYQXBSeHpLMXJnOUVpR1ZiWVVSRENlempD?oc=5",
+    "title": "47 Best Hotel Stocks To Watch In India For January 2027",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ic3FzeFQyaEpjMXNXdENnNzR3SU5YdE8xTDR5RjZMVXJHTEhidkpKUGZ2NXhVNWplVVFuZDFZN0tZLWw0MzZGY05QQ1ByYzFDTFlMQTZWeUcxd2tmeURFeWdtc2hYbXZIVW9CWA?oc=5",
     "source": "Samco",
     "summary": "",
-    "published": "2027-01-01T06:51:09+00:00"
+    "published": "2027-01-01T06:51:10+00:00"
    },
    {
     "title": "META_TITLE_QUOTE",
