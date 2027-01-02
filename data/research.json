@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:27:40.817780+00:00",
+ "updated": "2027-01-02T14:32:27.853746+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -351,6 +351,18 @@
    "ticker": "IEP"
   },
   {
+   "title": "Jefferies maintains Buy on Applied Materials, cuts price target to $580",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUEo2MkhOMUtFOUt5cHU4WmtZNGVVWXYtX05vWmM0WVlMTkRkM2VjSHBqdnRiQ3J0MXZULWs4TVJISi1iRzNuTy1XSVdNeF9ZVjM2RGRaNXlWWEh1b2d1a3FObEs4c3k1VHhJSjF3aEZJQmVOVDhNdXlJVGFBNklZUmw3NGlYRkYxY3NCdFkxMXQxWFNXNWhvek9ISnZlQUFHcmZaNUgwX2dZU20zeEFQY2JaaXh6OER1VDdXTg?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2027-01-01T22:25:11+00:00",
+   "firm": "Jefferies",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$580",
+   "ticker": null
+  },
+  {
    "title": "NKE Stock In Focus: Barclays Raises Price Target To $45, Says Shares Are ‘Near Bottom’",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ3pRMUJHUHdpanR1MHBoQ2l2Mk9EQTU4QWd0WC1ZalhuM3FJbnlPNGI0VUZjSjRfNXNGM3JneWFqeHVHc0dHSnItODlPX0lrRmw5WWxLWlZPWFdSSm9FN3pBSXE4SEhLSHVZYmhSaDJ5bl9UQkhmcmRqdWd0Wi14alJJbWVjcms2SnI1THgxdHdHdDNPSUtEajg3SjBwdEpvWWJCMHd0TkxDVWRnYUwteG1BYURjS3BQZWhWeWQ3ZnRpQXpYXzA1dEktc0ZaZU1RQ3lnNmkyYWI5WjkxNGc?oc=5",
    "source": "Stocktwits",
@@ -561,6 +573,18 @@
    "summary": "",
    "published": "2027-01-01T14:01:22+00:00",
    "firm": "Bank of America",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "AAPL Stock Downgraded As iPhone Shipment Concerns Mount — Analysts Flag Sales Growth Slowing",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdmZ6d3B6ZENra2lLa0xMcDNhTENJVERRRUd1dFhEcEV4eDNuMC12dm9keWxLWExnWWhuVjBieDNKTDZjNGZzd1FfZWxXRFhnM0VuQzA2d2RMRWxnZTU5NVZzRnp5TDFWZ29MUmFKbDlwZ2doLWJhTDlabTRGby1yeGVlRzNvVUJlMWZFZ1R0cmM3eml5Y1d6VlRjUDJMMUFsODRlYnVOZVJrOW9heHozNUl4dUhha0hpVEowMllPc0xlMzg3Y0NJVzUwczItQ0c4ZXN0X3YtX0psWlBmcWNZZGJleERYdmsydThB?oc=5",
+   "source": "Stocktwits",
+   "summary": "",
+   "published": "2027-01-01T12:37:33+00:00",
+   "firm": null,
    "action": "Downgrade",
    "rating": null,
    "target": null,
@@ -874,30 +898,6 @@
    "published": "2027-01-01T00:23:02+00:00",
    "firm": "Goldman Sachs",
    "action": "Target raised",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "Genuine Parts: The Dividend Reset Changes Things, I'm Cutting My Price Target (NYSE:GPC)",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTmRfNDNJTXdwdGNacGdiMGZYNWswdzVVU1NjYVJHVlNBc2YxLUxNd3loVGp3V2loendiUnRDdXQyTDhpbWFvOGxrdm9lbFJKWUM4bWFhR0twdGNEMi1uUkZOWWFIRi1zVkJjNnJOQTR4SnhKV0VEazRDLWtBX1l6SEdtczlxYVFwaVRQOUNXSFZtTnVCbV9xOE5fcVV5a3phNmg4MERzbmpBbTVVNi10aVA2d3hDUQ?oc=5",
-   "source": "Seeking Alpha",
-   "summary": "",
-   "published": "2026-12-31T23:02:14+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": null,
-   "ticker": "GPC"
-  },
-  {
-   "title": "Standard Engineering Technology Long-Term Bank Rating Upgraded to Crisil A+/Stable From A/Positive",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZVg2a0tocEtzNTVMRFBUVXlLc0k5NE9xZGFTTGtJUlpvMERMWnNELUMxNENWRGFUTHF4Q3d3dlFFOV96NE5WNFBwQWtVd2dLWDV3ZGFmWWVfX3E0NDlaOUxGSms4OEo0TXRiRHdQQjNKOEU2OFotSE9ZMjJOSFd5NDUxakd0TlpzTWthQWU1Z3ZjVTVvc0tSLWt5Ul80QnNNNTV4aWtTYmI2UEF0N3BGQjRzZ1JmOGwyaGpHQU52UjFaczhzRmt0TUtQSW9uZXE3RGpnWjBDUzRmS2RaaXlBTG1oRQ?oc=5",
-   "source": "TipRanks",
-   "summary": "",
-   "published": "2026-12-31T21:56:06+00:00",
-   "firm": null,
-   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
