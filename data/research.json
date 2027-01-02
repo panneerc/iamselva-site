@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:37:28.639242+00:00",
+ "updated": "2027-01-02T14:42:36.315445+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -12,6 +12,18 @@
    "action": "Target raised",
    "rating": null,
    "target": "$3,500",
+   "ticker": null
+  },
+  {
+   "title": "TD Cowen maintains Buy on Ciena, lowers price target to $310",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTU51aUoxNUpBWDZtc3piSUpUODY0X0loMGxVX2k3OUtQUllaUFhiUlFXNWRtVmtoTDlCV1luek1BeUpGQ01IRmx3dFBLd1pKcFllbTliLTdrUzNIUEsyR2QzT1VpVzhOX1lYbzB4SkVtWXllaHpxVWFIOW9uVEpoY2drUTJRMUJkUEpJeEQtT0RnYnp4QnpRQ2NyYXAxSHZkQXpNekx3RnJld1g1SUE?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2027-01-02T13:17:47+00:00",
+   "firm": "TD Cowen",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$310",
    "ticker": null
   },
   {
@@ -531,15 +543,27 @@
    "ticker": null
   },
   {
-   "title": "Scotiabank lowers Hecla Mining price target to $20, keeps Sector Perform",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONnU4ZlJlQ01JSnJNOC1hUlMwU1lLUkJ2blRxZHcwNkF2Vm5EeVVIVWIwWWd5NDl4N212QXlWNEs4RzZfNlhTUUpxOUV1VGs3WVJwWnhmRl9XWDMzdE1lQmR1b2UtYVZjdHFwZW85aUpqd2ZWVmVCVUl3cDZsRVlTZ0ZiY1J5UkFkZXlSUXdvYTFxb1pFSEhjRGhwOERRQldsMGVZV2xhckprd0hNY09rQlpRWGtfMVUxczFsZkRZVlZZQQ?oc=5",
-   "source": "scanx.trade",
+   "title": "SMR Stock Slumps Further Overnight: BofA Downgrades NuScale Power After Romanian Opportunity Ends",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbTA4VG9CZHJsR3QtSmZ4YmNBVjlDdmszVVJGX1BzRFd4SFowbXJzVk9NWTdCdFNGZGtWQ21GVFFJTHptQ2FyLThHSHo2TzJ5ZlFjd2wxcjZjZlBQTS15N0xPVmhCMHBPZUpIajU0WWtNNEhqRFJCcEhSM2RSMUdpd3BZYU9UMV9zVzFSZE1CWENNbUFzaEE3cVZIUjJ0Z2lRNGR3VGdiR1FMY1UtbnY2ZkJfMVV2R3pxS3hhcEVqVndaTF96cEQ5c19Bb0EyLW1JV1o5Zk5vMkRScW5la1VhVnRTSW1HSFlYM201S0RrR3I5OXBm?oc=5",
+   "source": "Stocktwits",
    "summary": "",
-   "published": "2027-01-01T14:38:27+00:00",
-   "firm": null,
-   "action": "Target cut",
+   "published": "2027-01-01T14:01:22+00:00",
+   "firm": "Bank of America",
+   "action": "Downgrade",
    "rating": null,
-   "target": "$20",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "AAPL Stock Downgraded As iPhone Shipment Concerns Mount — Analysts Flag Sales Growth Slowing",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdmZ6d3B6ZENra2lLa0xMcDNhTENJVERRRUd1dFhEcEV4eDNuMC12dm9keWxLWExnWWhuVjBieDNKTDZjNGZzd1FfZWxXRFhnM0VuQzA2d2RMRWxnZTU5NVZzRnp5TDFWZ29MUmFKbDlwZ2doLWJhTDlabTRGby1yeGVlRzNvVUJlMWZFZ1R0cmM3eml5Y1d6VlRjUDJMMUFsODRlYnVOZVJrOW9heHozNUl4dUhha0hpVEowMllPc0xlMzg3Y0NJVzUwczItQ0c4ZXN0X3YtX0psWlBmcWNZZGJleERYdmsydThB?oc=5",
+   "source": "Stocktwits",
+   "summary": "",
+   "published": "2027-01-01T12:37:33+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
    "ticker": null
   },
   {
@@ -867,18 +891,6 @@
    "ticker": null
   },
   {
-   "title": "MU Stock Upgraded By Goldman Sachs After Pullback, Analyst Sees Tight DRAM Supply Supporting 2027 Outlook",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ2RMUVcyOXVlQUdiOHVUak45U3lOWHFyaU5sYW1ZT28ydEwzQnVlVmgyQXRJVU5leUhNYjl5S0NYRVlYX3NSTVZCV2dPcm1tOGk0OTk3QWJjU0x1anVnUnNlNVlaY0NWUnhTOUlLbVJSUi1XUlpLTG9Nb25fM1h6T3BjUUVBNnZuOGN0YkZ0am91YnAwNUpPV1lZMWlaOVBOZFc2dlJ2di1uRkJycmVVQVZJSERTdTU3ZWE3WnRPS1phUzRPcnRYU3BCYXdadlEySGs2dlBzYURFTTBfOTRPX3FQY194dVFGbXY3RHRVOGtQTWQ2RzljLU40Smo?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2027-01-01T00:41:20+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
    "title": "Premarket Movers: MU, ASTS, ADBE Slide As China Chip Threat And Analyst Downgrades Rattle Stocks",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ0FpWEtkaXg2TjZJZ3pRcjJKclVRT2JPV2Q3YVZjcXFfSWhONnFDSDVUQVNLZE9ZV29QcDhUZk9pZUJMSGdtcHp2dGJESkJtWk5LMkx3bVlvRmRycXZuYWlnc2xFOGUxSXJzUEo0ZTBNYUNJSVctM2NHNmNSSXhXZU9ROVRBaXVRc1dCdUhtaTdwZFdFaTJuQ1hJX0M4MlRieGpiVVhxcHV5RkdvYk1PaTI5cXcwQlhlaW5OSWxkN1h5b2F1VkIzU28wLVBVOHNpdmQ3T0t4VExRakxYYTc1dlpjRjhiWS15bjNoeHp3?oc=5",
    "source": "Stocktwits",
@@ -925,30 +937,6 @@
    "rating": null,
    "target": null,
    "ticker": "GPC"
-  },
-  {
-   "title": "The PNC Financial Services Group Has Finally Grown Into Its Valuation (Upgrade) (NYSE:PNC)",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeFlFampVek1pVGVSaVRTS01LUnZkT1F0Rk1XLTFOdTRnTWZ0Z0Q4dW5vNjJ5dWd4VkVCZm1sYm4tb1QyV2l5VGhtS1NNT3JteUZQVzBCZVlYQW9JWFdrYUtoRHZWSGxJcGJjMklVMWQzemUycE51bFh2NFJ0TG9YeWhaUGZ5aWZoY0tZSTRDVVpCX1IyMmtQQlA3SmV4YkpCcDZDV1dHV1p3S2N2dkI4bDJ2RkpyaDdRNGc?oc=5",
-   "source": "Seeking Alpha",
-   "summary": "",
-   "published": "2026-12-31T22:47:31+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "PNC"
-  },
-  {
-   "title": "Palo Alto Networks (NASDAQ:PANW) Shares Down 1.7% Following Analyst Downgrade",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObUFDeEhyMzQtd0RlR2NUNDk5MlUyT3Zjb1lQWmFNd240YkdXYkdJSW9LTEV5NlBWYmVWeF8xeVZPWFNlVE5DcmxtNlRPQ19SZ1FqQVFDcWpvZ2FmMVdobzhVVHZtcERkc0d3ZFdMYkkyQVdpSGs2X3ozR2I0Z2xWQW11YWpJYkxncUdPX21VMTBtWWt4TFBZV0xjSllPbk1nY1owMTE0VnBWTk1JUGdieFRCWG9lR3FuVk5LZWFlWkJfQ19XM3FfdlhqZGVZQQ?oc=5",
-   "source": "MarketBeat",
-   "summary": "",
-   "published": "2026-12-31T22:10:01+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": "PANW"
   },
   {
    "title": "MGNI Coverage Initiated by Freedom Broker at Hold, PT $26",
@@ -1359,6 +1347,18 @@
    "ticker": null
   },
   {
+   "title": "B of A Securities maintains Pinnacle West Capital at Buy, raises price target to $115 from $113",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU0tfeHNqQ2lZRGFVRzVyVDBkc1dTbEdPNF9NYV9HZjA1X2lkbG5JYjgwTlRjZXNMVFJvTjhienBtS05rTTBDLUZINzVES1JlbHBFLWhOWTFfNHNseG1FUWxXSEt2QnJhWC0tdG5QaUF0dnU2SHEtSjJibW1WdnljSkhBUE1fUGJNS1BkNU9XbW96cTI5NWpPMzllb2U3SFduQThNT1REaW9HMVNMa2tWS0sybjBNdDEyak44YUF3TmphOEFNTmNPNW9NVU45eUY1Y284a1F6WlhjYVhMdXpJT2lsRDhXb05hZlE?oc=5",
+   "source": "TradingView",
+   "summary": "",
+   "published": "2026-12-31T15:22:08+00:00",
+   "firm": null,
+   "action": "Target raised",
+   "rating": "Buy",
+   "target": "$115",
+   "ticker": null
+  },
+  {
    "title": "INR Coverage Initiated by Freedom Broker at Buy, PT $17",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT21IdlJiSVZpY01qUGlTcGV1U2o3bktLcWpRY1BMMnhfSUxUbldLUWM3WmtMQ1VwZjJpUmtUVnRMUExxYXVFN0lqcEprZC11cFN2Q2RxOTRobFVCVFdtQXBQdk9hRW1hakliOFR3OFhPb3h0c1piOUVYbWc2SDdHV21IenFuR1I4c1hMSUtQV3pwaFdnVG5z?oc=5",
    "source": "GuruFocus",
@@ -1453,6 +1453,66 @@
    "rating": "Hold",
    "target": null,
    "ticker": "WDS"
+  },
+  {
+   "title": "Goldman Sachs price target lowered to $850 from $1,000 at Citi",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd3EwR3pEU2RoNW11NTZGUGczYmdIZkZtOGUtVzhtMGJHOVlSaG1BVjBkXzZpd0JOOEhMRnljZFpDRWkxYmVGYzdjaGoyNm04MFdBTWF6elNzdlNGalVQZnpibmlwVDNFOEpWdjhPV3VXSnVRYk8wblVVZHhEQlNVb3FMRlVLay1jcWFudzhuajRVcmdaV3k0TFVBODFZUlVHYXNVX1pFaTRROEVHeUE?oc=5",
+   "source": "TipRanks",
+   "summary": "",
+   "published": "2026-12-31T11:20:25+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Target cut",
+   "rating": null,
+   "target": "$850",
+   "ticker": null
+  },
+  {
+   "title": "UPS Slips After Nine-Day Rally as JPMorgan Downgrades",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX0VYS1hpX1UxenY5ejl4SHlaejZ3eXhRRTNJSWUydFJzdVo1NS0zeWpoLTBPNjRvV2VXREtqaUpkTGVOYjNwUkRtTjFuamVwNnF3RlRRdU9rN2ttdkJXNVB2a2NMazYwVGZ2Rm9QQWNQTFBzbU41WHJVZEdJZm9KZHM1Z1poc1g0Y2h4YVFsT0hCLUV3bGc?oc=5",
+   "source": "GuruFocus",
+   "summary": "",
+   "published": "2026-12-30T22:04:44+00:00",
+   "firm": "JPMorgan",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Goldman Sachs Asset Management Cuts Memory Exposure for 2027 While Research Desk Upgrades Micron to Buy",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SU2lvUFlMQlFZTENkdkwtTlQxejl2dnRhYmtlQmRCZ1pnbmlHOTVqdUVYUkNMbUtYVlB3UDZuRFdSdHpOTFN3SzMycWduMmkzNGZwUnRfaHNPVnFoMndVbFVUY2pHYkRELXVPS0xrdWdlaEgyblE?oc=5",
+   "source": "BigGo Finance",
+   "summary": "",
+   "published": "2026-12-30T21:05:00+00:00",
+   "firm": "Goldman Sachs",
+   "action": "Upgrade",
+   "rating": "Buy",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Morgan Stanley raises argenx price target to $1180, keeps overweight",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWnZiNUZUeGxobGVSR0F4SzYxSTFGekw3V0pQLTBJdk82NjB6LU1wV215N0psRGFQTnQ3SXN4NzB6Ny1RZ19XZEFRbEQ0M29zaFIxdlV2eERVZUkxRGlxc05ONjdqY1VSa3RSNmZ2RE5IeDYtQndKOVhxcC15Nmxibm1TNHNKbldEUHZienZLX2lyNE9GakFuLUJHNkVkMGJwRV9DZVd0UGJTSGtQaUpIaEhQSWRmV0RTd0x4Nw?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T17:48:18+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$1180",
+   "ticker": null
+  },
+  {
+   "title": "Morgan Stanley raises Johnson & Johnson price target to $310",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRVV5SkpBVkpKVmgyZDdpNng3c2ktNUVlX19kTkJuMlUyYkV2cXFZRkVLMEtkOWUxUWV2WGl3U3ZTOTBVLUtlQklUS1RNb19VajVXNkxoNTFvUTJNbFJnMkdyb2s2cV9PVXBiYklRRmxRNnFLMFJuYUdnel9OTWx4OUNyR25EWEoxUWxBMHloN2pYaFZjQU9tVWZQamYxQlJ2RGZFWS1WQnp4UWc5X0pqMHdTWTg5N3RZYUE?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2026-12-30T16:48:28+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$310",
+   "ticker": null
   }
  ],
  "consensus": [
@@ -3706,13 +3766,6 @@
     "source": "Samco",
     "summary": "",
     "published": "2027-01-01T06:51:11+00:00"
-   },
-   {
-    "title": "47 Best Hotel Stocks To Watch In India For January 2027",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ic3FzeFQyaEpjMXNXdENnNzR3SU5YdE8xTDR5RjZMVXJHTEhidkpKUGZ2NXhVNWplVVFuZDFZN0tZLWw0MzZGY05QQ1ByYzFDTFlMQTZWeUcxd2tmeURFeWdtc2hYbXZIVW9CWA?oc=5",
-    "source": "Samco",
-    "summary": "",
-    "published": "2027-01-01T06:51:10+00:00"
    },
    {
     "title": "11 Best Penny Stocks Under 20 Rs In January 2027: A Guide For New Investors",
