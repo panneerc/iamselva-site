@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:02:11.460083+00:00",
+ "updated": "2027-01-02T15:07:01.782354+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -84,18 +84,6 @@
    "action": "Target raised",
    "rating": null,
    "target": "$101",
-   "ticker": null
-  },
-  {
-   "title": "Goldman Sachs cuts PBF Energy price target to $67, maintains neutral",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcnlUQUJ3dHNkUkpYY2xZQWFZeE4xaFR0SEsxeDZ6TVVXMDBGMXZUSF95Uk9ielhQYXcwQzM4U1pVdEw4aC1zc1BIc1BhbkJ4aXdTSkZMQ1Y1MTRaNjBkcUt1UVJGZEVCMVhGMnpydHVOZmQ4TkVDRGhuSGNCU2lqajlZakNhdFVZVzRBUkc1ZGl5aXFGZ0dEbGR0eUZ0a0x5c3VZVzltU0RSc1p5cGRWdjdINW9KOFJ1S3psNg?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2027-01-02T07:01:31+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$67",
    "ticker": null
   },
   {
@@ -387,6 +375,18 @@
    "ticker": null
   },
   {
+   "title": "JPMorgan Downgrades UPS Stock – Analyst Expects Higher Labor Costs In Second Half Of 2027",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUU1kV3V2bklpV1ZKMTM5eXBSN1ZTZEtwc0hoOWdBRXdldFpHa1UzXzdZdWVHQTlBN3dBcVdha1J1ZUhsZ1lUZUgzQjB5NElXWlNoNlhUbW5WNkp5ZFZZYXpSaWczVER1ejAydWdyZk5uTzNrM0pldlNPZVlWXzBPNDFob2Z1dFJMU05BTkV2Ylkzd0RvT0tsNi1qU2lwZG9RQVgxZThkX3hrc3hUVVU3eEFVU2NxSndsbXMtcTlpR2hqeFFQQmhfWDVweFdXNnQwNFJ0VVZaRDk2bjVvNW5uSzJUNGM0Sms?oc=5",
+   "source": "Stocktwits",
+   "summary": "",
+   "published": "2027-01-01T18:26:05+00:00",
+   "firm": "JPMorgan",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Citigroup raises Pebblebrook Hotel Trust price target to $23",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa09NenhSajdtZi1MaXEyQ1ZaVUk5VWs2a0w2VDI5bWM5VklvazNHdE0yNVlZWGwzeXc3RjIxNE42X05pRkZOSzJRZ0tTXzRZUjRXemVwU1BqMWx0ZnZ4cDdXeG9PNzF0eU1WenNWU2xuekMzakFqemFMZHBzX0tVZFJXNkpfMEJud2FaaVdzdFRUMDFTV1dFUy1XT01JQzRPLXRFdUVZRktzZXVLdDU1eVVLX2ZQbjlwYldR?oc=5",
    "source": "scanx.trade",
@@ -408,18 +408,6 @@
    "action": "Target raised",
    "rating": null,
    "target": "$215",
-   "ticker": null
-  },
-  {
-   "title": "Huatai downgrades GE Vernova to Sell on AI power order peak risk",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3BwLXFIN1RWS2Ftd2otMW15RDlpN1R0V0pBZVUwdWo5UXU2bTdrQXV3c2hmVVhqVEs1QXVSa013NGk0WXRMX2ZlM2s0Qjl5VUJ2Y0RrUFlRYkVhcDRpRmRtaFFJVkdVRmJueFV0b2VTb2NMZXJrQ05RNU5mWnNvNF9vYWpralRQMjJRMmRNNUtYTjA4ZnJnSVVkRXIxeTlyZVNxZ0ZpcGxvdzNCMEZSdlJuNEc3Zw?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2027-01-01T17:53:32+00:00",
-   "firm": null,
-   "action": "Downgrade",
-   "rating": "Sell",
-   "target": null,
    "ticker": null
   },
   {
@@ -555,13 +543,13 @@
    "ticker": null
   },
   {
-   "title": "AAPL Stock Downgraded As iPhone Shipment Concerns Mount — Analysts Flag Sales Growth Slowing",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdmZ6d3B6ZENra2lLa0xMcDNhTENJVERRRUd1dFhEcEV4eDNuMC12dm9keWxLWExnWWhuVjBieDNKTDZjNGZzd1FfZWxXRFhnM0VuQzA2d2RMRWxnZTU5NVZzRnp5TDFWZ29MUmFKbDlwZ2doLWJhTDlabTRGby1yeGVlRzNvVUJlMWZFZ1R0cmM3eml5Y1d6VlRjUDJMMUFsODRlYnVOZVJrOW9heHozNUl4dUhha0hpVEowMllPc0xlMzg3Y0NJVzUwczItQ0c4ZXN0X3YtX0psWlBmcWNZZGJleERYdmsydThB?oc=5",
+   "title": "DT Stock Gains After Morgan Stanley Upgrade — Why Brokerage Says Dynatrace Could Be An AI Boom Winner",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQ3ZwTjE4TlhoX05lTE90QlVyYmZJa0pHbzdTQVNhNmtZS2VDczhRd1Z5OWsxUDVfVHRpX0ZILUo3VG1wRnVYOW5VQWp0cUllbVZIT2NxRG9rVnhqZVpOd0VpZFRhT0tmbVhTZm90SmRhaTZqcGNfRFZlbWNQcFhWRlpGLWdnOFhUYllGM01hRmhhRElYZWR1bXU1azdjSGlJSFR5Sk9NbE01VEV2M2FZVXVBUUFBV29pY3VFS0xhaW5yanV5cGZxeExicWpGcEJZd011cHQ2X01NeGV2LUtiQVR0RlBOVzlqc2xPWnpPMTJTeEluUVE?oc=5",
    "source": "Stocktwits",
    "summary": "",
-   "published": "2027-01-01T12:37:33+00:00",
-   "firm": null,
-   "action": "Downgrade",
+   "published": "2027-01-01T12:10:53+00:00",
+   "firm": "Morgan Stanley",
+   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -783,6 +771,18 @@
    "ticker": null
   },
   {
+   "title": "Kiran Vyapar Ltd Downgraded to Strong Sell Amid Weak Fundamentals and Mixed Technicals",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOa3N4dDZiZFRDNkwwdHlBem1WN3Z6QVUtRk9ybW1RZzBuSDFBaG9vM1A2WjlBazJhdE1CNk1SLXBmUjZ4S21LZk1pU2pqYXBFemlLa0RwbllGOEloT0NIQm9oZGdYWTExVkpsTGRwS1BTVFpELTJJX3pDMy1rcHNKenVDVnlKTHNGaV9XODRfMVFNQTFzcGVFRHp4NXVMSzN0eXFRdzZTOXM3blV1Q2xDaFNIU0dkUktleHdkckUwcHZTUFZYSEIxcDV2LWdVZ3lkVGxicF94ZG5HM09NVEdyM3V3?oc=5",
+   "source": "MarketsMojo",
+   "summary": "",
+   "published": "2027-01-01T02:37:36+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "Tanfac Industries Ltd Downgraded to Sell Amid Mixed Financial and Technical Signals",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUEdxRTdPVUdIdVkyZFlqQzBGdHM3S1RrRGJrSDFSWUZvYkJRLXBjQlUwNzdUTWc2R3oyRS1UU0k4SnBkaUxPTmJxT3FPNzBqZ0pMSU13ZGg3Z0tCOWZ3WjJ6QjRIaHBGZ3N6cEVZNjZfNzJ2WHBvOFFOZ01tRnplY3oydDF5V1BXWW5TVmN6cUNGdEJHYl9FcnJ0VjBzWmo4QUphbjA4YzVaNGR1WHR3TG1mWmZaZjRKeU0zT2dkRGMyRzdRcGtUSkFzbUhybjhxVDQyOW1LMXdPZ3p5aEE?oc=5",
    "source": "MarketsMojo",
@@ -867,28 +867,16 @@
    "ticker": null
   },
   {
-   "title": "RDW Stock On Track For Biggest Single-Day Drop In 6 Months – This Analyst Downgraded Redwire On Valuation Concerns",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZVJVRXFMZWctMkFmVzhkVmVhTzhGQVEyc2dfdnQ4R0hvcEZMRmxlU2hPclJ4SjBiTWJRTVNlZXIySzFBN2pIem5IUzc1bGEybDZkN1pSOHFCdmhBVUFWYkk1TmZQWnBPUEtMTXRlRzA5N0hIVjc3bDlJMXNQejBPRndXREpVd0FITmk4STVvR3UxNEJSVUVfT2djOWZLTUlPWUNoQU84MlpSYnVxTV82aFlKb2plb3NrLXp5b05xV29uUDlsdUdUbEJaOGVweUVaNWh4RW1ySEVRYmNIU2hodHRxMFVBck83VEFqRTh5N0tkenZJNU5FaU8xUVB0Ulo5Q2ZLQnRydw?oc=5",
-   "source": "Stocktwits",
+   "title": "Standard Engineering Technology Long-Term Bank Rating Upgraded to Crisil A+/Stable From A/Positive",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZVg2a0tocEtzNTVMRFBUVXlLc0k5NE9xZGFTTGtJUlpvMERMWnNELUMxNENWRGFUTHF4Q3d3dlFFOV96NE5WNFBwQWtVd2dLWDV3ZGFmWWVfX3E0NDlaOUxGSms4OEo0TXRiRHdQQjNKOEU2OFotSE9ZMjJOSFd5NDUxakd0TlpzTWthQWU1Z3ZjVTVvc0tSLWt5Ul80QnNNNTV4aWtTYmI2UEF0N3BGQjRzZ1JmOGwyaGpHQU52UjFaczhzRmt0TUtQSW9uZXE3RGpnWjBDUzRmS2RaaXlBTG1oRQ?oc=5",
+   "source": "TipRanks",
    "summary": "",
-   "published": "2027-01-01T00:17:44+00:00",
+   "published": "2026-12-31T21:56:06+00:00",
    "firm": null,
-   "action": "Downgrade",
+   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
-  },
-  {
-   "title": "Genuine Parts: The Dividend Reset Changes Things, I'm Cutting My Price Target (NYSE:GPC)",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTmRfNDNJTXdwdGNacGdiMGZYNWswdzVVU1NjYVJHVlNBc2YxLUxNd3loVGp3V2loendiUnRDdXQyTDhpbWFvOGxrdm9lbFJKWUM4bWFhR0twdGNEMi1uUkZOWWFIRi1zVkJjNnJOQTR4SnhKV0VEazRDLWtBX1l6SEdtczlxYVFwaVRQOUNXSFZtTnVCbV9xOE5fcVV5a3phNmg4MERzbmpBbTVVNi10aVA2d3hDUQ?oc=5",
-   "source": "Seeking Alpha",
-   "summary": "",
-   "published": "2026-12-31T23:02:14+00:00",
-   "firm": null,
-   "action": "Target cut",
-   "rating": null,
-   "target": null,
-   "ticker": "GPC"
   },
   {
    "title": "MGNI Coverage Initiated by Freedom Broker at Hold, PT $26",
@@ -936,18 +924,6 @@
    "action": "New coverage",
    "rating": "Buy",
    "target": "$113",
-   "ticker": null
-  },
-  {
-   "title": "SKIN Coverage Initiated by Freedom Broker at Buy, PT $18",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUU12cWVsX2twRThCVWE0V19XaGJVU1JOSGEyUk1xemE4YW1iMGZoWm00N0I3aU80YW1EckJ1eFJUY3pWU3d3aTB4TEVzSFRLdTdMRkYxeUgwREhXeDJBOGY1bGVwMUlwZTRHOWhYWGktS3JINEdmaEdDNFFWXzhmVkpxQ0dfM3RnaWFFOWFDUUJRdWRWTzJ3VQ?oc=5",
-   "source": "GuruFocus",
-   "summary": "",
-   "published": "2026-12-31T21:23:12+00:00",
-   "firm": null,
-   "action": "New coverage",
-   "rating": "Buy",
-   "target": "$18",
    "ticker": null
   },
   {
@@ -1237,18 +1213,6 @@
    "rating": null,
    "target": null,
    "ticker": null
-  },
-  {
-   "title": "Sumitomo Mitsui (SMFG) Upgraded to Buy: Here's Why",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMFpwMFUtTmx6bmdzSFNqWnhUaU1iRmQtRjBEM21fVTB1dHE1NnZFRXk0MXUwajFOdFpXeUFJNXRtM0dIYVozaFZlZ191YVJRWHJiS1hXZzVDcEMzMFFzcHFQTFphaS1CUUlqZFlJT1lDdGlfZjZBbUpmTm1GcEFYd2VkdjluV2hEZ2RCczRtSmFxOVVneVZEYjYwX0R4d0U?oc=5",
-   "source": "Yahoo Finance",
-   "summary": "",
-   "published": "2026-12-31T16:00:02+00:00",
-   "firm": null,
-   "action": "Upgrade",
-   "rating": "Buy",
-   "target": null,
-   "ticker": "SMFG"
   },
   {
    "title": "Why Bunge (BG) Stock Is Up Today: Freedom Broker Starts Coverage at Buy",
@@ -3684,6 +3648,13 @@
     "published": "2027-01-01T06:51:11+00:00"
    },
    {
+    "title": "47 Best Hotel Stocks To Watch In India For January 2027",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ic3FzeFQyaEpjMXNXdENnNzR3SU5YdE8xTDR5RjZMVXJHTEhidkpKUGZ2NXhVNWplVVFuZDFZN0tZLWw0MzZGY05QQ1ByYzFDTFlMQTZWeUcxd2tmeURFeWdtc2hYbXZIVW9CWA?oc=5",
+    "source": "Samco",
+    "summary": "",
+    "published": "2027-01-01T06:51:10+00:00"
+   },
+   {
     "title": "11 Best Penny Stocks Under 20 Rs In January 2027: A Guide For New Investors",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sazNKTWx5R2RmR2dwLWgyaXJJdlhLWUwxeGVhYnd0bFJwZWhrbU82XzJsd0U0UVNrenEyTll1RlVvY0dWXzRDQ0h1SkNwNTVEUmh4SDVNWkFkYlVYQXBSeHpLMXJnOUVpR1ZiWVVSRENlempD?oc=5",
     "source": "Samco",
@@ -3892,13 +3863,6 @@
     "source": "The Globe and Mail",
     "summary": "",
     "published": "2026-12-30T20:15:00+00:00"
-   },
-   {
-    "title": "5 Best Industrial Distribution Stocks to Invest In According to Hedge Funds",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObzdMUXRUeVVydFhmTkxzdHNUNWpMOVlqSV9QRTE1WmQ5WERmVlFja1JnX1VUOTFucU5IbkhocUFjV0RvUXhnZ24xQ3lWeE02SnJ1ckhhU0JRYnVldmJXSW92ZkRIRGZBNl9BWnJLLTIwbTFVNk1IZGpMd2E5T3BDSEUwb2c0TVhGeC1PQ05nQlJvUGp4ZXppU3JFRlJRMGpfZVoxZg?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-30T19:50:47+00:00"
    }
   ],
   "stocks": [],
