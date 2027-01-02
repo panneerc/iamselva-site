@@ -1,7 +1,19 @@
 {
- "updated": "2027-01-02T16:46:57.987689+00:00",
+ "updated": "2027-01-02T16:51:49.622946+00:00",
  "finnhub": "ok",
  "analyst_moves": [
+  {
+   "title": "HC Wainwright maintains Buy on ProQR Therapeutics, cuts target to $3",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMXVfam5EVGpzNGx4R29EbWt2dWE1OU1mSUtHU093cTVzVklHN3ViaGI0YWxJQTNJSjljc09nQVA3MDJqNXVxeVVRa1N5YkZCazRmUWhfaURpbldNSzZta05LM0N3WnBOMmNZRHpEVVFiN1JIZHhNOGNFZUR3UWpEYUo4YndIYkRXODYxakM2UW00MVloMk1BVEt4NkVYTkxSamhQa0VBUVBkdlFJbWlnX0NlUnVFVXZH?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2027-01-02T14:47:50+00:00",
+   "firm": null,
+   "action": "Reiterated",
+   "rating": null,
+   "target": "$3",
+   "ticker": null
+  },
   {
    "title": "Goldman Sachs Raises TSMC's 12-Month Price Target to NT$3,500",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WME52Qk1OY3A0dkxheUoxclg2UlhNZm9Ib3hRQnBFZDlodmtXWkNXbTY0XzRfMTRabU1aOENSUGJSMWxSWmxYUXd6NGVKWmFReHRzY01FY09Qdw?oc=5",
@@ -72,6 +84,18 @@
    "action": "Reiterated",
    "rating": "Buy",
    "target": "$57",
+   "ticker": null
+  },
+  {
+   "title": "Mizuho raises Axalta Coating Systems price target to $44",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFVVenhQZmFwajR4YWlhYkJNTFd6UkJtSS12QjM3RjJRYWJpNDBVZnljSXlFYjJlT05odXF5WnZSR2ZZQjdJeG9NdW0tampnb01jSml6TjV1dUNKMGNhZzNHNEJCUzItTExwNlFlM3ZFcjhibzRRYjR2eUZKa01wY0pRRDhPZmhCeVlmUGJZN3BEd3dYUGVQWl93VnNIXy1NQktNOEFjdHlJZm9fbVE?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2027-01-02T08:22:44+00:00",
+   "firm": "Mizuho",
+   "action": "Target raised",
+   "rating": null,
+   "target": "$44",
    "ticker": null
   },
   {
@@ -363,18 +387,6 @@
    "ticker": "IEP"
   },
   {
-   "title": "Jefferies maintains Buy on Applied Materials, cuts price target to $580",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUEo2MkhOMUtFOUt5cHU4WmtZNGVVWXYtX05vWmM0WVlMTkRkM2VjSHBqdnRiQ3J0MXZULWs4TVJISi1iRzNuTy1XSVdNeF9ZVjM2RGRaNXlWWEh1b2d1a3FObEs4c3k1VHhJSjF3aEZJQmVOVDhNdXlJVGFBNklZUmw3NGlYRkYxY3NCdFkxMXQxWFNXNWhvek9ISnZlQUFHcmZaNUgwX2dZU20zeEFQY2JaaXh6OER1VDdXTg?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2027-01-01T22:25:11+00:00",
-   "firm": "Jefferies",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$580",
-   "ticker": null
-  },
-  {
    "title": "NKE Stock In Focus: Barclays Raises Price Target To $45, Says Shares Are ‘Near Bottom’",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ3pRMUJHUHdpanR1MHBoQ2l2Mk9EQTU4QWd0WC1ZalhuM3FJbnlPNGI0VUZjSjRfNXNGM3JneWFqeHVHc0dHSnItODlPX0lrRmw5WWxLWlZPWFdSSm9FN3pBSXE4SEhLSHVZYmhSaDJ5bl9UQkhmcmRqdWd0Wi14alJJbWVjcms2SnI1THgxdHdHdDNPSUtEajg3SjBwdEpvWWJCMHd0TkxDVWRnYUwteG1BYURjS3BQZWhWeWQ3ZnRpQXpYXzA1dEktc0ZaZU1RQ3lnNmkyYWI5WjkxNGc?oc=5",
    "source": "Stocktwits",
@@ -514,30 +526,6 @@
    "published": "2027-01-01T15:30:21+00:00",
    "firm": null,
    "action": "Target raised",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "SMR Stock Slumps Further Overnight: BofA Downgrades NuScale Power After Romanian Opportunity Ends",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbTA4VG9CZHJsR3QtSmZ4YmNBVjlDdmszVVJGX1BzRFd4SFowbXJzVk9NWTdCdFNGZGtWQ21GVFFJTHptQ2FyLThHSHo2TzJ5ZlFjd2wxcjZjZlBQTS15N0xPVmhCMHBPZUpIajU0WWtNNEhqRFJCcEhSM2RSMUdpd3BZYU9UMV9zVzFSZE1CWENNbUFzaEE3cVZIUjJ0Z2lRNGR3VGdiR1FMY1UtbnY2ZkJfMVV2R3pxS3hhcEVqVndaTF96cEQ5c19Bb0EyLW1JV1o5Zk5vMkRScW5la1VhVnRTSW1HSFlYM201S0RrR3I5OXBm?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2027-01-01T14:01:22+00:00",
-   "firm": "Bank of America",
-   "action": "Downgrade",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "AAPL Stock Downgraded As iPhone Shipment Concerns Mount — Analysts Flag Sales Growth Slowing",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdmZ6d3B6ZENra2lLa0xMcDNhTENJVERRRUd1dFhEcEV4eDNuMC12dm9keWxLWExnWWhuVjBieDNKTDZjNGZzd1FfZWxXRFhnM0VuQzA2d2RMRWxnZTU5NVZzRnp5TDFWZ29MUmFKbDlwZ2doLWJhTDlabTRGby1yeGVlRzNvVUJlMWZFZ1R0cmM3eml5Y1d6VlRjUDJMMUFsODRlYnVOZVJrOW9heHozNUl4dUhha0hpVEowMllPc0xlMzg3Y0NJVzUwczItQ0c4ZXN0X3YtX0psWlBmcWNZZGJleERYdmsydThB?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2027-01-01T12:37:33+00:00",
-   "firm": null,
-   "action": "Downgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -759,6 +747,18 @@
    "ticker": null
   },
   {
+   "title": "Unicommerce eSolutions Ltd Downgraded to Sell Amid Technical Weakness and Flat Financials",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMzBtYmQ2UmhYa2JsNWc3UVRsQkpvcXhIbU83VHRJNTltbDZ5SmZiM3ZXbUZLTWxOMXAtUmZ4QlZrQ3paRC1NLU80TXd6S2ZZaDJGWGx5dEZiMkVEa1RlVHAxcDYwd2pkZi1FYlVFWlRibTA4MlFYOV9sSHJRUFRDNnVYSmZFSVg0cUdhLW1QMGUtdmVmU0wwNlhtblNtVmdTWlRDSXg0M0tneWFUU19MMXZCMDhNMUVuejY3cDdFZUYxU2R6Skg1MUhVYWdaNXB0VDM2aHF2amFQamlNWXFyUmtFX2wzUQ?oc=5",
+   "source": "MarketsMojo",
+   "summary": "",
+   "published": "2027-01-01T02:47:17+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": "Sell",
+   "target": null,
+   "ticker": null
+  },
+  {
    "title": "IREN Stock Slips, But A Top Wall Street Bank Is Bullish With Double-Upgrade And 50% Upside",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ29va2Zlc01NODlFWmhzNUlTQ0VRSlk5UkZ1NUJOaVRUOWJiYmdZaFVYbV83eGg1aEZtcFFOc3BHbk5WdkpnSkprdGU3QXJ3UWx0c3FVSUU4LVhFNVVvcjBBWF9OUFZTaFVlN1I1Smdpc2NHZ0ctd1BoRUxWNnhDNXFndjRFLUFYb1pQa2N3MUphU2JNZ01oWnVqMzNxNjZQQktjSmd2ZmFHRHBKQnBsQUZkY1B2b1R0b0E?oc=5",
    "source": "Stocktwits",
@@ -791,6 +791,18 @@
    "firm": null,
    "action": "Downgrade",
    "rating": "Hold",
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "Kiran Vyapar Ltd Downgraded to Strong Sell Amid Weak Fundamentals and Mixed Technicals",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOa3N4dDZiZFRDNkwwdHlBem1WN3Z6QVUtRk9ybW1RZzBuSDFBaG9vM1A2WjlBazJhdE1CNk1SLXBmUjZ4S21LZk1pU2pqYXBFemlLa0RwbllGOEloT0NIQm9oZGdYWTExVkpsTGRwS1BTVFpELTJJX3pDMy1rcHNKenVDVnlKTHNGaV9XODRfMVFNQTFzcGVFRHp4NXVMSzN0eXFRdzZTOXM3blV1Q2xDaFNIU0dkUktleHdkckUwcHZTUFZYSEIxcDV2LWdVZ3lkVGxicF94ZG5HM09NVEdyM3V3?oc=5",
+   "source": "MarketsMojo",
+   "summary": "",
+   "published": "2027-01-01T02:37:36+00:00",
+   "firm": null,
+   "action": "Downgrade",
+   "rating": null,
    "target": null,
    "ticker": null
   },
@@ -1248,18 +1260,6 @@
    "action": "Target raised",
    "rating": null,
    "target": "$1180",
-   "ticker": null
-  },
-  {
-   "title": "Morgan Stanley raises Johnson & Johnson price target to $310",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRVV5SkpBVkpKVmgyZDdpNng3c2ktNUVlX19kTkJuMlUyYkV2cXFZRkVLMEtkOWUxUWV2WGl3U3ZTOTBVLUtlQklUS1RNb19VajVXNkxoNTFvUTJNbFJnMkdyb2s2cV9PVXBiYklRRmxRNnFLMFJuYUdnel9OTWx4OUNyR25EWEoxUWxBMHloN2pYaFZjQU9tVWZQamYxQlJ2RGZFWS1WQnp4UWc5X0pqMHdTWTg5N3RZYUE?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2026-12-30T16:48:28+00:00",
-   "firm": "Morgan Stanley",
-   "action": "Target raised",
-   "rating": null,
-   "target": "$310",
    "ticker": null
   }
  ],
@@ -3474,13 +3474,6 @@
     "published": "2027-01-02T06:51:19+00:00"
    },
    {
-    "title": "Vanguard's Growth ETF Finished 2026 Within a Penny of Where It Started. Here's Why I Think That's Good News for Buyers.",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc1N0NzFwNTR4WlN5MnctMTk3SnROM29EczJ2bWNhbWhaWWt0ZzhjcXh6MW52YTF4SVdpRDJUQUNuVWl1V0szUUluTzVFaHJYQlZWRFhUV19rTmRwNmxsd082eEE2blZIdkZ1Q2lFVkZhRFVkLTNLb2c1QXNFRFEwci1NdUZRLTh6cm12VW1TZ1BhazNfV2tKenhjR1BWZ0JO?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2027-01-02T04:32:00+00:00"
-   },
-   {
     "title": "How to Invest in Rare Earths in 2027: 3 Stocks to Know",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMk4yM1hRd2hIUnNkOWstcVZKZlEzUzlSblN2aHNUcnk3RmZPR2pKaC11WGc1dWJKaXd4eFRXMjdKUmdqSS01d2lqLXRLZ0kyNVJKejFvbDlyMDlIU3FDT0NnVDhnRFptOW81eXdqU21vSlJUOS1kMGhRRXFUdm9lNHNlTExkdzNnX2VpMFBUZnJsS3JJ?oc=5",
     "source": "Yahoo Finance",
@@ -3738,13 +3731,6 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-30T20:28:28+00:00"
-   },
-   {
-    "title": "Trump Media Stock Is Sliding 8% Today and Has Lost 87% This Year. Could DJT Become a Sub-$1 Stock in 2027?",
-    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPTktUM1ROZ3hTbmNjb1E4TVJkN09kTG15NTBOTTJ6d0VuNnZkUDNPSnAyZnM3cmpIcE80LWV3eHhvWTBWWkxnaTNUQ0xSNng1ZDVpbjFZbW94d2dxLWJ3bHV3T1Z1OTNPRm1jR29ySVl3S3RYSjgwbjhsUXhEZ0JqY1JYekdseFlEMlZHQ3RPcC1CejRPNEZIMHp0SWpNc1o0cUpfVWlJZkFqRmxSN1RTWDYyZmdMbTJNR21WMDBQMTFjWlZsLW1zYkVKLVJoaXFZMkRIT3djdFNlMFJfZjdMVnd6dnY5STU0a1FwbWcxWHh1cnVmZVJURV9SN0pQSG9jQjZlQjE4aV8xN2Q3VjRscGw0VQ?oc=5",
-    "source": "The Globe and Mail",
-    "summary": "",
-    "published": "2026-12-30T20:15:00+00:00"
    }
   ],
   "stocks": [],
