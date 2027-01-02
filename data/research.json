@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:32:54.679452+00:00",
+ "updated": "2027-01-02T13:37:49.159678+00:00",
  "finnhub": "ok",
  "analyst_moves": [
   {
@@ -24,18 +24,6 @@
    "action": "Target raised",
    "rating": null,
    "target": "$101",
-   "ticker": null
-  },
-  {
-   "title": "Goldman Sachs cuts PBF Energy price target to $67, maintains neutral",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcnlUQUJ3dHNkUkpYY2xZQWFZeE4xaFR0SEsxeDZ6TVVXMDBGMXZUSF95Uk9ielhQYXcwQzM4U1pVdEw4aC1zc1BIc1BhbkJ4aXdTSkZMQ1Y1MTRaNjBkcUt1UVJGZEVCMVhGMnpydHVOZmQ4TkVDRGhuSGNCU2lqajlZakNhdFVZVzRBUkc1ZGl5aXFGZ0dEbGR0eUZ0a0x5c3VZVzltU0RSc1p5cGRWdjdINW9KOFJ1S3psNg?oc=5",
-   "source": "scanx.trade",
-   "summary": "",
-   "published": "2027-01-02T07:01:31+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Target cut",
-   "rating": null,
-   "target": "$67",
    "ticker": null
   },
   {
@@ -483,6 +471,18 @@
    "ticker": "SEZL"
   },
   {
+   "title": "Wells Fargo lowers NVIDIA price target to $200, keeps Overweight rating",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRHBJb0gyOVBFOXlmTmUzdjFGSHVmTFppbW1SekozSW9jZXhwZHdPaTVpeVI4aHFNRy04M1QzamVqYmlxWTlXMFkxczJvZGg2TjNXY3hvM0JhdlE0WHI2YktUeHE4VmJMTlhXU3FoZkNWbnRpckVLNXJiTEtyVjVjaFhRdDZfTWFkY0FadVJ6b0Z2eU9HVE5Ga2JlOWljOUVyU2pqVnJ2a1RBeGd1eVg2TUE2a1pYRURCcUphOFEyRDY?oc=5",
+   "source": "scanx.trade",
+   "summary": "",
+   "published": "2027-01-01T15:59:32+00:00",
+   "firm": "Wells Fargo",
+   "action": "Target cut",
+   "rating": "Overweight",
+   "target": "$200",
+   "ticker": null
+  },
+  {
    "title": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdF9ScjRYd3FfWE1YbDJOSlJZMFVEUUl6RnJESlVjbDQwVmNyZFhUWHlRam0zRnNaNjNrdTBvd2M5STA4aEc2QnQ0NFlsYzJNQzVGZXpJSjlfdDc1eFJUTzVsY0hsalBVdldZWk85a1F3M2FoZC1NbVBFNmI1NW5wTVdYWlRtVmFuMkdjTW10LTZXMUJja2pFNjFhM2pwemd4WGR5c0gwZ2Y5NHNPTGptVmpKQlBwVDJuWllIY2FxN0dGRnpINVdPMnk5MXhScGJMN1dQcWZyRl8?oc=5",
    "source": "Stocktwits",
@@ -502,6 +502,18 @@
    "published": "2027-01-01T15:35:37+00:00",
    "firm": null,
    "action": "Upgrade",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "HOOD Stock Gains After Price Target Hike Driven By Rothera’s Prediction Market Success",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSmZjczkwZEdwem5pMTRPaUJoZTJHalRjcGxUWWRTcmJ1XzBOSU83S0ZMTXdRYlgtS3RwM0xPQ2NYRkZncG52ZWdRTTlOYzJ2M1laYy0ya3JxaGlKb2Q5bmFvSkRNYXFhbHRYdWwzNkF5LW1CVm8wUU8yQ2ZGR2taSXdoODNKNk90SkhRQUtZeEhRMjBfYnRPRGJNbDBEN0dwXzhOZHpuSlFfVGF1MVpSRkk3TzNHMmZzUDQyNk9RNEhqT3BVRzZzVHFxLWFyN19mWV9MU1FjWmg1Q3hKZW9MNW5VWC0?oc=5",
+   "source": "Stocktwits",
+   "summary": "",
+   "published": "2027-01-01T15:30:21+00:00",
+   "firm": null,
+   "action": "Target raised",
    "rating": null,
    "target": null,
    "ticker": null
@@ -528,6 +540,18 @@
    "action": "Target raised",
    "rating": null,
    "target": "$20",
+   "ticker": null
+  },
+  {
+   "title": "SMR Stock Slumps Further Overnight: BofA Downgrades NuScale Power After Romanian Opportunity Ends",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbTA4VG9CZHJsR3QtSmZ4YmNBVjlDdmszVVJGX1BzRFd4SFowbXJzVk9NWTdCdFNGZGtWQ21GVFFJTHptQ2FyLThHSHo2TzJ5ZlFjd2wxcjZjZlBQTS15N0xPVmhCMHBPZUpIajU0WWtNNEhqRFJCcEhSM2RSMUdpd3BZYU9UMV9zVzFSZE1CWENNbUFzaEE3cVZIUjJ0Z2lRNGR3VGdiR1FMY1UtbnY2ZkJfMVV2R3pxS3hhcEVqVndaTF96cEQ5c19Bb0EyLW1JV1o5Zk5vMkRScW5la1VhVnRTSW1HSFlYM201S0RrR3I5OXBm?oc=5",
+   "source": "Stocktwits",
+   "summary": "",
+   "published": "2027-01-01T14:01:22+00:00",
+   "firm": "Bank of America",
+   "action": "Downgrade",
+   "rating": null,
+   "target": null,
    "ticker": null
   },
   {
@@ -598,6 +622,18 @@
    "published": "2027-01-01T10:57:39+00:00",
    "firm": "UBS",
    "action": "Target cut",
+   "rating": null,
+   "target": null,
+   "ticker": null
+  },
+  {
+   "title": "SPHR Stock Slapped With Downgrade As 'Wizard Of Oz' Interest Cools, But Retail Is 'Extremely Bullish'",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYmQ3Q2hTNjNVZTNyanpXS2E0SzIyWEtQTHhBdXZwS1Y4UnNoRTJHZFBwM08xNWlsWTAtVUs0ZnVBLXltUV9vdHI1c1M0bndlT0k0cVR3blh4TktQTU5zVWtpcF9hRnVmbTB6SGItbGFCWF8xRWFuY3VfV1hkaURfWkM1VDhNcndYQ0FqT1RRVXJIdzE3VWNfWUFUTnQ0bW1nRGY4N01QbmZvUVJGX1BhMzZZT2hocWlPLVhLd00wMkg1WUplbFpleTRLLUlyNndtWUVxS1ZBUERydUtPcERENU5KdG5TV3NBdWlKTy1EX3FiQQ?oc=5",
+   "source": "Stocktwits",
+   "summary": "",
+   "published": "2027-01-01T10:55:59+00:00",
+   "firm": null,
+   "action": "Downgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -802,18 +838,6 @@
    "published": "2027-01-01T00:50:43+00:00",
    "firm": null,
    "action": "New coverage",
-   "rating": null,
-   "target": null,
-   "ticker": null
-  },
-  {
-   "title": "MU Stock Upgraded By Goldman Sachs After Pullback, Analyst Sees Tight DRAM Supply Supporting 2027 Outlook",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ2RMUVcyOXVlQUdiOHVUak45U3lOWHFyaU5sYW1ZT28ydEwzQnVlVmgyQXRJVU5leUhNYjl5S0NYRVlYX3NSTVZCV2dPcm1tOGk0OTk3QWJjU0x1anVnUnNlNVlaY0NWUnhTOUlLbVJSUi1XUlpLTG9Nb25fM1h6T3BjUUVBNnZuOGN0YkZ0am91YnAwNUpPV1lZMWlaOVBOZFc2dlJ2di1uRkJycmVVQVZJSERTdTU3ZWE3WnRPS1phUzRPcnRYU3BCYXdadlEySGs2dlBzYURFTTBfOTRPX3FQY194dVFGbXY3RHRVOGtQTWQ2RzljLU40Smo?oc=5",
-   "source": "Stocktwits",
-   "summary": "",
-   "published": "2027-01-01T00:41:20+00:00",
-   "firm": "Goldman Sachs",
-   "action": "Upgrade",
    "rating": null,
    "target": null,
    "ticker": null
@@ -3709,13 +3733,6 @@
     "published": "2026-12-31T18:47:08+00:00"
    },
    {
-    "title": "My Top 3 Under-the-Radar AI Stocks for 2027",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORXJIazI3U2M1TG1QRHVLMnFTOFVoeGJSTGhvNHFwQkNKVDFtMk5pZDUyQ3doMW5UblFsRWZfbkJWc3RDZFVHaFVtenpITzRIT0lST05IaFVvd0t5V0J2Vno3ZUlGRXR5Z0Z6bEgxUWg5dTN3cEsyS0VGWlZiTnZSMDZ2WFFGbGs4eDl5QQ?oc=5",
-    "source": "Yahoo Finance",
-    "summary": "",
-    "published": "2026-12-31T16:21:02+00:00"
-   },
-   {
     "title": "Why Is Penny Stock Meiwu Technology (WNW) Up 472% Today?",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNXlXX3pjUVBYUFlkYXJPSzNWRS11bjBoSjhaQm9tdW1ZcEQ2SlBSaTNWM2RMNW1qc1A3LWVTSm5PdHF1TGxxV1lJRHRSbmpXc3FvekR4NWd1OGpiUXpvTmFJNFVfRkRBZGpxaW1lZXR3aG9nNG0tMnl0QjhxYlJudjEwSUlMLXl3dXc?oc=5",
     "source": "TipRanks",
@@ -3875,6 +3892,13 @@
     "source": "Yahoo Finance",
     "summary": "",
     "published": "2026-12-30T19:50:47+00:00"
+   },
+   {
+    "title": "Want $1,000 a Month In Passive Income? These 3 Dividend Stocks Could Get You There for Less Than $115,000",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR296eGtaY25HdU5mbk8zVHYtLS1CdzBucnUzcDNneVdDRjhkY1VObWpuUUNEVEVHSWxRVXZkbWNOTnRPTEhIX3RhYmhnOW5FdHRWQ3R4X2JsUkhyQTNSQ0hyMFhNZTFLeGVMWWd6UUUyUnJMY2JFVGN3eTFvcHJkTjdsdUdzc0dxNmtWVTJMekVnekU?oc=5",
+    "source": "Yahoo Finance",
+    "summary": "",
+    "published": "2026-12-30T18:47:28+00:00"
    }
   ],
   "stocks": [],
