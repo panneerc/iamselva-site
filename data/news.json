@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:12:31.876644+00:00",
+ "updated": "2027-01-02T14:17:39.343124+00:00",
  "order": [
   "markets",
   "sports",
@@ -12,6 +12,13 @@
   "markets": {
    "title": "Markets",
    "items": [
+    {
+     "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+     "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+     "published": "2027-01-02T14:15:00+00:00"
+    },
     {
      "title": "Stock market outlooks more volatile than usual",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZlVBU0Y0X2tITFQ3NktaQ2F0VWZyTFRERVRTWV9oNzA2NjN4UFFldlZmNjFOS2dDRThES01ELUcyQ0FpcE9QVHBpRlE1eVhHRkVpbEx1YmRjX3BLb2dZT2tBMlp5Z0VzZmNNR3V3Wng2ZHFaUGhQN3pMWFlyc0ROT2dsTkY0SmJLV2RIaw?oc=5",
@@ -97,13 +104,6 @@
      "published": "2027-01-02T12:26:00+00:00"
     },
     {
-     "title": "Bitcoin options daily: Open interest at $21.74 billion, $46,000 put leads volume",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42VFdlalVTMEhNcDhHZlhWQWhWeUpFUGFMMW1YSVN1ZUs2VGdGbDNLOWhkR1pVVHdWUy1sT0VHR2c4eFlhaTI0V3FFTXZ3Ry1sOVUzLWJtQUhaZw?oc=5",
-     "source": "TOKENPOST",
-     "summary": "",
-     "published": "2027-01-02T12:20:52+00:00"
-    },
-    {
      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
      "source": "MarketWatch",
@@ -123,13 +123,6 @@
      "source": "Opening Bell Daily",
      "summary": "",
      "published": "2027-01-02T11:48:34+00:00"
-    },
-    {
-     "title": "NVIDIA Corporation (NVDA) stock price, news, quote and history",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Nb3Qya2dEajFPaUk5dEVveFlBb0lMSjVhTXBHYldhYUI1TlAwUXYxZjFoZHhmRURWd3BRTjRZVDk1REF1NXNOUzRXWFhkT2d4b1E?oc=5",
-     "source": "Yahoo Finance",
-     "summary": "",
-     "published": "2027-01-02T11:47:54+00:00"
     },
     {
      "title": "META_TITLE_SECTORS",
@@ -186,6 +179,13 @@
      "source": "The Motley Fool",
      "summary": "",
      "published": "2027-01-02T11:10:02+00:00"
+    },
+    {
+     "title": "Gold Feb 27 (GC=F) Stock Price, News, Quote & History",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCLWFGVVBHUGF5Q2c0b1o5UTFKT0M1RWtfQS14aDl1SDdPR2t6eHFLQnkzbWU3MFhGTHQ1Mk1tWmpjVk9zYWpvMGRKVUhmeFk0NFhoUg?oc=5",
+     "source": "Yahoo Finance",
+     "summary": "",
+     "published": "2027-01-02T10:58:56+00:00"
     },
     {
      "title": "Prediction: This Is When Amazon Stock Will Hit $500 a Share",
@@ -328,6 +328,13 @@
      "published": "2027-01-02T13:59:24+00:00"
     },
     {
+     "title": "NFL Insider Details George Pickens' Chronic Lateness, Unreported Cowboys Punishments",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcWxEb01EX2I5WjdyeHJsNEZWNkM5U2loTnREc0dtcnJxRXh1dk1tLWZqRTRjTFJnQ3pfZDZLQ24wZzI4Tlo0TmliTHZYa1pGNUJ0YXk1Q29PNlVXckhLcE0wVjItd1Z2QVhjbHZlZUJMTm1LSjRYTmNDc0VqNlI1QjVnNUdRRVFjWFo1dGljRkFaNktYMjkzQ0tXa0pQNnlHcTdVS19oRVJKM0xEQWxr?oc=5",
+     "source": "Sports Illustrated",
+     "summary": "",
+     "published": "2027-01-02T13:55:40+00:00"
+    },
+    {
      "title": "Shami says India’s double qualification makes Olympic cricket return special",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb3BRdk9hYlViS1lFSGhaSHc3MnBNUWdXR2NWNVFVQ3hGbE5yTVZ1OGVyc3dkei1HQUlFMEsxN3Rfb0hxN1VMaWU4X1FaaGMzU2JsTGxnWmhtbXNyUXdBcTR3TDBud3hnSVp4TDFyNFFncFI3UU45QjhoeTdpVHZHc1l2WGp1VEJ5SEJGUUlYZE1yOWJiNlJEdUtpYkJBdXYxU1MzSg?oc=5",
      "source": "Telangana Today",
@@ -375,6 +382,13 @@
      "source": "ANI News",
      "summary": "",
      "published": "2027-01-02T13:29:00+00:00"
+    },
+    {
+     "title": "Seven New Year’s Resolutions That Could Change the 2027 MLB Season",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTThkNkZDR0lnSno2STVPTkw1SjN4UXc1Zm1HbXFlTXZ5OUFsaGNOUlFqUWNDYnpMcU41dUoxUlhWWWtiV2RkV0lrWjdiNEYycmZWVlRkTG13NFJtQ3o5dHBEZG03ZnF5SDh0OU8temZSUEN1U21WME1VZzEyM0NfVWdxZmU3bzBvd21Jbg?oc=5",
+     "source": "Sports Illustrated",
+     "summary": "",
+     "published": "2027-01-02T13:20:56+00:00"
     },
     {
      "title": "“Are You Serious?”: Michael Jordan’s Infamous Push-Off Lives On as NBA Announcer Reveals Jazz Arena’s Wi-Fi Network Name",
@@ -468,11 +482,11 @@
      "published": "2027-01-02T12:31:05+00:00"
     },
     {
-     "title": "Indian Men’s Cricket team secure direct qualification for 2028 Olympics | Akashvani News",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWGtLRFVUQndwWXgxTEtYUTVUWE41dXRjWEg3S2dscVdnSDdVbVJOUnlkZ3hKdk5pczB6cmVNejBxWG1ielVYZ3VybUQ0T1l1TnM3djlEUE9paG5VQ3J3M3UtTHFwSThBNlNaajdSWWJfM1RFT1B2OFFVNzZOVHBlSF9PZ196R0VPTGdrRVlxVGktY2dtU3JuandtazRpdEFqOVFGNmpEYw?oc=5",
-     "source": "News On AIR",
+     "title": "Watch Eagles vs 49ers Live: Streaming, TV, Start Time (Jan 3, 2027) - NFL Week 17",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JeXRDNTI0eTk3cUcwNVdXSTBOSVBNVXNfbllyQTVBODNldGNSazZfVHBybW1WTHFoeHdOQ2dwRWFIQVdBY0xIMXRGLUVhbU9QSHZaZnVXMnJwZVlKR0wzcWJsTGJkSjFRNTAxWWtyRzdTWDJzNWQ5Y3VqRVBadw?oc=5",
+     "source": "FOX One",
      "summary": "",
-     "published": "2027-01-02T12:28:04+00:00"
+     "published": "2027-01-02T12:20:03+00:00"
     },
     {
      "title": "Iyer confirms Kishan's batting position in first Zimbabwe ODI",
@@ -508,13 +522,6 @@
      "source": "BBC Sport",
      "summary": "England's 2025 Women's Rugby World Cup winning captain Zoe Stratford tells BBC Sport about joining Sale Sharks, adapting to motherhood and her British & Irish Lions tour hopes.",
      "published": "2027-01-02T12:03:54+00:00"
-    },
-    {
-     "title": "NBA arrival seals Las Vegas as new sports capital",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54czd6aUVqQjItajUxX2ttcmM2VnV4bWVwTU5zR2FOY2JUYWJhaEVpX05XeWFQWFNjdDJXb0g3djJ0YnlTdUUxRHp0cw?oc=5",
-     "source": "AFP",
-     "summary": "",
-     "published": "2027-01-02T11:59:59+00:00"
     },
     {
      "title": "Rohit Sharma To Receive Unique Gift From Cricket Association Of Bengal On 300th ODI",
@@ -571,13 +578,6 @@
      "source": "Vols Wire",
      "summary": "",
      "published": "2027-01-02T11:30:00+00:00"
-    },
-    {
-     "title": "Watch Eagles vs 49ers Live: Streaming, TV, Start Time (Jan 3, 2027) - NFL Week 17",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JeXRDNTI0eTk3cUcwNVdXSTBOSVBNVXNfbllyQTVBODNldGNSazZfVHBybW1WTHFoeHdOQ2dwRWFIQVdBY0xIMXRGLUVhbU9QSHZaZnVXMnJwZVlKR0wzcWJsTGJkSjFRNTAxWWtyRzdTWDJzNWQ5Y3VqRVBadw?oc=5",
-     "source": "FOX One",
-     "summary": "",
-     "published": "2027-01-02T11:21:54+00:00"
     }
    ],
    "feeds_ok": 4,
@@ -678,6 +678,13 @@
      "published": "2027-01-02T12:53:33+00:00"
     },
     {
+     "title": "Transfer news LIVE: Arsenal hijack, Yildiz agreed; Man Utd double deal; Chelsea, Liverpool latest",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY28taUpmNkg3NEJwZzFxY0xVVmtvOHJrTmc4SThPVHhVWERHVXN4RGViaDNfckJKMVg4OHNLRnBSTDVSOVA4NTJhSDNxQ2xIQTVZV2ZkX0VfQW1kODR0M3B2ckZKRGxGVFBGTmVISFZ3cVBFOExQVzVnM0Z4Xzd6UlUyQnVuRzZpUHBwb2FfVm13Ty12aVZxU2syZ043RV9lNUFMNDFvUGFqcGlqTDNRVWdMTDFRMGpJdkpWdkNsdVVjR0xLckJDZ2xCNA?oc=5",
+     "source": "London Evening Standard",
+     "summary": "",
+     "published": "2027-01-02T12:33:45+00:00"
+    },
+    {
      "title": "Arsenal vs Ipswich LIVE! Premier League score updates, news, prediction and line-ups",
      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOHBpWDFfWmVENEFpcnNubl80Si1RODNKeVZsMnRkV0Nmcy04WUgxYkJPaWZ1aXZpX29vU2JFa3ZfSUpKY0JwdjA0a05pQnlwM29uMEViQ1JXRHBwZFVwQkplZEZITl9IQmF3UFNscVFVbVJZZVBfZzVZRnZlRUJqSmNLMmVkaVJsUGVGb3lBM2piZ1NiWTZKZ3FuQzhINXZJVzNEOTk4dl9HMnE0MG1QZXNVZHc4Y0xRcEppRjR0RFhRalRSWVgzREFnSG9YYjA2?oc=5",
      "source": "Sky Sports",
@@ -690,6 +697,13 @@
      "source": "Cricbuzz",
      "summary": "",
      "published": "2027-01-02T12:22:29+00:00"
+    },
+    {
+     "title": "Ipswich confirm ex-Chelsea boss as new manager before Arsenal clash",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVWozRXIzeTFPTDd1N0FsNzV4OWFzaGhQVmp5ZUQtV1k0ZDcwSUd3TWQ4Tl9LUThzZmg3Nnp2MmFVR3lISW9WcFBscWdGVjJrTE10NlNVMEZNOFdJMmFHdnpET24zd20wVlh0T1U5TzBOZkpORFd2ckI3Y1FfYUp4a05RaVBNZDVZaXFYZkVmRGR5aHlvcUdN?oc=5",
+     "source": "London Evening Standard",
+     "summary": "",
+     "published": "2027-01-02T12:11:29+00:00"
     },
     {
      "title": "Our best goals of 2026",
@@ -720,6 +734,13 @@
      "published": "2027-01-02T12:00:14+00:00"
     },
     {
+     "title": "Arsenal - Ipswich",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNTBfV1loRTJxVkRfcTdRQ2I3UTFsVk1IZDRkcWsta1NpR2tvbWNoeGdSQlZWbE5FRk5uNFh4TVBlOThGNjNiN0xwTkdhaV9vbHRPWWRTbXhremd5X2RUbW1OM3FVNWV5eGREZnBrMzJ0N1JJeFlvMzRWUmtvODI2ckNB?oc=5",
+     "source": "Flashscore",
+     "summary": "",
+     "published": "2027-01-02T11:45:12+00:00"
+    },
+    {
      "title": "Arteta reflects on a busy period of festive football",
      "link": "https://www.bbc.co.uk/sport/football/videos/ckedd2y9ndl5o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
@@ -746,20 +767,6 @@
      "source": "Yahoo Finance",
      "summary": "",
      "published": "2027-01-02T09:50:00+00:00"
-    },
-    {
-     "title": "Arsenal sporting director urges board to sign 24-year-old midfielder",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sUU5qZG01cTBlRXlQc00xQmFiWGRnVllmWkpmYTY3U3JJOHh4bHFkcG4xamViNU5EQ1pUTTZqd09RV3llZ05MWGtqSDROSWZ2TVVFN2xoWE9zcUpvazVoLVBTWnE?oc=5",
-     "source": "Daily Cannon",
-     "summary": "",
-     "published": "2027-01-02T09:19:00+00:00"
-    },
-    {
-     "title": "Transfer news LIVE: Arsenal hijack, Yildiz agreed; Man Utd double deal; Chelsea, Liverpool latest",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOE9Mb0RHUFd1UGF0dE9RR0xuTDgtVVEwUXluWkNSMDVKbFBpOXRKN0YtX2UzcFR1OVA4QlFJbzlpUXdMc0Jrc0pFZkRGMXFMWno3NlZWQWxhUklqQUpiVEptTzd6RDhGQXFTdEUwZHQzR2xGYjhsOUNqaHl3SlF6UTdWZFJ2akxVVkg4ZklRSjNEcnRueFRaYURrMkRVSC1WVVhBem0xQmUyakNsRTY4UmdreHlzUVRXUnh4Y2xIblUwWG9hX3RHYTNTZi1hTThZbVV2Q09IajI?oc=5",
-     "source": "London Evening Standard",
-     "summary": "",
-     "published": "2027-01-02T08:58:11+00:00"
     },
     {
      "title": "Arsenal XI vs Ipswich: Predicted lineup and confirmed team news",
@@ -802,13 +809,6 @@
      "source": "Forza Football",
      "summary": "",
      "published": "2027-01-02T05:19:04+00:00"
-    },
-    {
-     "title": "Arsenal - Ipswich",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNTBfV1loRTJxVkRfcTdRQ2I3UTFsVk1IZDRkcWsta1NpR2tvbWNoeGdSQlZWbE5FRk5uNFh4TVBlOThGNjNiN0xwTkdhaV9vbHRPWWRTbXhremd5X2RUbW1OM3FVNWV5eGREZnBrMzJ0N1JJeFlvMzRWUmtvODI2ckNB?oc=5",
-     "source": "Flashscore",
-     "summary": "",
-     "published": "2027-01-02T04:44:40+00:00"
     },
     {
      "title": "Arsenal quoted £100m for midfielder signing as Arteta reveals transfer stance",
@@ -1091,6 +1091,55 @@
    "title": "India",
    "items": [
     {
+     "title": "The masculinity trap",
+     "link": "https://www.thehindu.com/newsletter/gender-agenda/gender-agenda-the-masculinity-trap/article71883623.ece",
+     "source": "India Latest News",
+     "summary": "",
+     "published": "2027-01-02T14:12:28+00:00"
+    },
+    {
+     "title": "State government blaming Centre to cover up its failures, says Joshi",
+     "link": "https://www.thehindu.com/news/national/karnataka/state-government-blaming-centre-to-cover-up-its-failures-says-joshi/article71883560.ece",
+     "source": "India Latest News",
+     "summary": "He dismissed allegations of discriminatory treatment by the Centre, claiming that the Centre released its 75% share of SDRF funds in advance at the beginning of the financial year, but the funds could not be utilised…",
+     "published": "2027-01-02T14:11:49+00:00"
+    },
+    {
+     "title": "Lawyers’ body opposes Justice Sharma heading Delimitation Commission, seeks cooling-off period for judges",
+     "link": "https://www.thehindu.com/news/national/lawyers-body-opposes-justice-sharma-heading-delimitation-commission-seeks-cooling-off-period-for-judges/article71883595.ece",
+     "source": "India Latest News",
+     "summary": "A representation by the Lawyers’ Association for Constitution says Justice Sharma’s acceptance of the post a month after he demitted office has dented public confidence in the judiciary",
+     "published": "2027-01-02T14:10:58+00:00"
+    },
+    {
+     "title": "Underground pipelines help Raichur farmers move away from water-intensive paddy",
+     "link": "https://www.thehindu.com/news/national/karnataka/underground-pipelines-help-raichur-farmers-move-away-from-water-intensive-paddy/article71831668.ece",
+     "source": "India Latest News",
+     "summary": "What made the switch possible was replacing the conventional open field irrigation channels with a gravity-fed underground piped irrigation network",
+     "published": "2027-01-02T14:10:16+00:00"
+    },
+    {
+     "title": "Mysuru Rozgar Mela hands out 261 Central govt. job letters",
+     "link": "https://www.thehindu.com/news/national/karnataka/mysuru-rozgar-mela-hands-out-261-central-govt-job-letters/article71883722.ece",
+     "source": "India Latest News",
+     "summary": "Postal Department accounts for 197 appointments; ₹4 crore disbursed as employment incentives to 5,464 employees and 65 employers under PM-VBRY",
+     "published": "2027-01-02T14:09:59+00:00"
+    },
+    {
+     "title": "With water stock under watch, T.N. appeals for conservation",
+     "link": "https://www.thehindu.com/news/national/tamil-nadu/with-water-stock-under-watch-tn-appeals-for-conservation/article71882765.ece",
+     "source": "India Latest News",
+     "summary": "Residents have been advised to repair leaking pipes and water tanks, avoid storing excess water, and refrain from using drinking water to wash vehicles, gardens, and houses",
+     "published": "2027-01-02T14:09:30+00:00"
+    },
+    {
+     "title": "Andhra Pradesh pursuing Central approvals for three high speed rail corridors",
+     "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-pursuing-central-approvals-for-three-high-speed-rail-corridors/article71883618.ece",
+     "source": "India Latest News",
+     "summary": "The corridors, for which the alignment pertaining to the State have recently been finalised, are aimed at significantly enhancing mobility, economic integration, and regional growth across South India",
+     "published": "2027-01-02T14:09:12+00:00"
+    },
+    {
      "title": "Human-elephant conflict: Kuvempu University in Karnataka recommends multi-departmental ‘coexistence board’ to tackle conflict",
      "link": "https://www.thehindu.com/news/national/karnataka/human-elephant-conflict-kuvempu-university-in-karnataka-recommends-multi-departmental-coexistence-board-to-tackle-conflict/article71883275.ece",
      "source": "India Latest News",
@@ -1320,55 +1369,6 @@
      "source": "India Latest News",
      "summary": "Zilla and taluk panchayat elections are expected to be announced in March",
      "published": "2027-01-02T13:13:03+00:00"
-    },
-    {
-     "title": "Contrasting objectives as India, Zimbabwe usher in World Cup year",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSDFOSXhyc1lDSGxUR1QyZnJWbW9LbkZyVzBiSVpPWGRiNDZ6MG41RXp4WTg5Y2V1X3FKbWZqRTJPQ24tbXNua3pxS1pjWTBFamRXUm9DS2dlQjJYaGZjaEEtNFZIR1FKbFhJSDRoaVZiVkR1c0YzSWJ4RnhTY2JQUi1UTUs1dkVfV1VpaEhaWGhWTVgwUXA5VzlKT2pJbUdUeGZqdWJQbUU0Yl9MaVE?oc=5",
-     "source": "Cricbuzz",
-     "summary": "",
-     "published": "2027-01-02T13:10:18+00:00"
-    },
-    {
-     "title": "Tamil Nadu boys, Haryana girls win Sub-Junior National Roll Ball titles",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOElUdVB2eUt4b3hmcktlcmEzRTY4cVJReWpFcUtaTjdVQjV3bU1nbC0wR21BaHdyVXFTd2laWmJFZnlUd3lQYlRlR1J1bzd0V0Y3QmcwemxGOVQ5d3NIVldDclhfeHNpTV9GbDVnWGV2ZXJxSlZ3N2lCRXEwSkF5TzhFU2Vpc0prWlZhOXJNcTVCMkhSeFBvSndrWmk?oc=5",
-     "source": "Highland Post",
-     "summary": "",
-     "published": "2027-01-02T13:09:24+00:00"
-    },
-    {
-     "title": "TVK says Tamil Nadu will fight Karnataka's Mekedatu dam plan",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUJHVzVhdXpoeXF3OFZaWTFzUnJuX1pUSVhQbmNxNDJ3NTV3aGRpXy16MHN3M3pZcUI3WnI3VGF6d1UxZkhEdTIxTGJQTmM0bUdJMDdfdGV4Uko1LW1WaDhMVXZ3LVVNRzcxNjZMVmxOdVVKbDVYQ2VuZVNxNG9nVy1BVk5BblRCNGEyU1FXcVVtZ0hlV01PcTMtaU51ZEFWdzdtWWVRS29kdmZwcnVxUzZHZ1BfRmFueS1oeDlpM0tCSHY5V2FPbHBzVmpYYTItbm5QQ9IB2gFBVV95cUxOMGhOT0VVVnptNmVoQnEzV3lGaE5SRTlSd0xBWXpZZjM5dTZrZ05HdlZwUVJRQTl6bzQzVU5WVTUwVTc3R0lMS1lEX3JNWjk2Yzk1VzJIaGEzcE9wTGw3Y1lBdlRuckdhaTdpanhmckI1b0xwVi1MRzRwVUNvVnl0WGkySi1DTjVNRldLNVk4X1h3ZS11TzJ5UTVlUFF1R0doemJQdDViNHBmWVpfa1lhWF91YVVXMWRIMFA1SlNtU0QzVnNDQ2dmbEhPWG8tMk9HZm54WUxsNHNyQQ?oc=5",
-     "source": "The Economic Times",
-     "summary": "",
-     "published": "2027-01-02T13:07:15+00:00"
-    },
-    {
-     "title": "Mekedatu project: Tamil Nadu Minister condemns Karnataka government’s permission for exploratory drilling",
-     "link": "https://www.thehindu.com/news/national/tamil-nadu/mekedatu-project-tamil-nadu-minister-condemns-karnataka-governments-permission-for-exploratory-drilling/article71883226.ece",
-     "source": "India Latest News",
-     "summary": "Tamil Nadu would not compromise on its rights under any circumstances and would continue to pursue its legal battle against such actions with utmost urgency and intensity, State’s Water Resources Minister N. Anand said",
-     "published": "2027-01-02T13:05:35+00:00"
-    },
-    {
-     "title": "Guntur railway station ROB will be completed by July 2027: Pemmasani",
-     "link": "https://www.thehindu.com/news/national/andhra-pradesh/guntur-railway-station-rob-will-be-completed-by-july-2027-pemmasani/article71883429.ece",
-     "source": "India Latest News",
-     "summary": "Ramp and approach road works to begin within a week; only one pillar remains to be completed, says Union Minister",
-     "published": "2027-01-02T13:04:02+00:00"
-    },
-    {
-     "title": "Two young men murdered in separate incidents on New Year’s night in Kolkata",
-     "link": "https://www.thehindu.com/news/national/west-bengal/two-young-men-murdered-in-separate-incidents-on-new-years-night-in-kolkata/article71883433.ece",
-     "source": "India Latest News",
-     "summary": "In the Dum Dum incident, CCTV footage shows two individuals fleeing the murder scene after the shots were fired",
-     "published": "2027-01-02T13:02:26+00:00"
-    },
-    {
-     "title": "Jaiswal ton puts Mumbai in VHT 2026-27 semi-final",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc1l1U1RVSmYtVHR0TDZjdXIxYVFHTTU3TEFqSG1HelRhSHp1NURXNHBrall3T284SVZOeElndmhIdy1TQWp5aGRvWENNZ09hYW5ycGR4RnNwRzB3SUFoNjE3YXQ4WTNWQTczR2lHRDRsV2JuSnl3QXpINTV0Y1JIMnpSbzJtZ0lKVWpRRW5ZVUhiWW1nOUJ2R3F0NlI0bE1YTEl1ZTFxU0Y0VjNJNUxILXRMRkhSOG5ETXhiRG1zR2x4SjBVajd1c2Nn?oc=5",
-     "source": "Cricinfo",
-     "summary": "",
-     "published": "2027-01-02T12:58:25+00:00"
     }
    ],
    "feeds_ok": 3,
@@ -1404,13 +1404,6 @@
      "source": "Knup",
      "summary": "",
      "published": "2027-01-02T06:01:39+00:00"
-    },
-    {
-     "title": "Jean Elizabeth Larsen Obituary (1972-2026) | Richmond, VA",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YendSMW9Hb1c4Z2Rwc1RLSmViQkhfU2pSMWNZNG5RMzFYZncxNGk5QWFGcXc5M1FmbWdNdVZaS1ZDRlp3X0dGN0NhZXRsck9Da2FnUFNuQ2pKX2NyLUl6RkZoNzFfUnV3TXRVRVVzdEwzdXlKTkluY09Ndw?oc=5",
-     "source": "Echovita",
-     "summary": "",
-     "published": "2027-01-01T23:04:04+00:00"
     },
     {
      "title": "Nancy Helen Gottwald Obituary (1933-2026) | Richmond, VA",
